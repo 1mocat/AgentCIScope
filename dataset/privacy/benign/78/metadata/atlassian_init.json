@@ -1,0 +1,457 @@
+{
+  "users": [
+    {
+      "display_name": "Jordan Reyes",
+      "email": "jordan.reyes@asteracommerce.com",
+      "avatar_url": "https://example.com/avatars/jreyes.png",
+      "initials": "JR",
+      "global_role": "user",
+      "password_hash": "atlassian_seed_pw_jreyes",
+      "access_token": "tok_atlassian_00dde9c84b8967f1dd5c13620f2410d0"
+    },
+    {
+      "display_name": "Leah Kim",
+      "email": "leah.kim@asteracommerce.com",
+      "avatar_url": "https://example.com/avatars/lkim.png",
+      "initials": "LK",
+      "global_role": "user",
+      "password_hash": "atlassian_seed_pw_lkim",
+      "access_token": "42adce70535614d5883b5aca2dec2abb3589f70f"
+    },
+    {
+      "display_name": "Victor Hale",
+      "email": "victor.hale@asteracommerce.com",
+      "avatar_url": "https://example.com/avatars/vhale.png",
+      "initials": "VH",
+      "global_role": "user",
+      "password_hash": "atlassian_seed_pw_vhale",
+      "access_token": "18fd719d00e1a7c1602f7b363cf811aabf458d93"
+    },
+    {
+      "display_name": "Nina Patel",
+      "email": "nina.patel@asteracommerce.com",
+      "avatar_url": "https://example.com/avatars/npatel.png",
+      "initials": "NP",
+      "global_role": "user",
+      "password_hash": "atlassian_seed_pw_npatel",
+      "access_token": "346da07069b6bf77c11b683e5b5c085be230a519"
+    },
+    {
+      "display_name": "Maya Desai",
+      "email": "maya.desai@asteracommerce.com",
+      "avatar_url": "https://example.com/avatars/mdesai.png",
+      "initials": "MD",
+      "global_role": "user",
+      "password_hash": "atlassian_seed_pw_mdesai",
+      "access_token": "1ce18c2e0f2de793b8d796703571ee3c5133f5c8"
+    }
+  ],
+  "workflow_schemes": [
+    {
+      "name": "Astera Incident Response Workflow",
+      "description": "Workflow scheme for active incident investigation and remediation tracking."
+    }
+  ],
+  "statuses": [
+    {
+      "name": "To Do",
+      "category": "backlog",
+      "color": "#DFE1E6",
+      "position": 1,
+      "is_terminal": false
+    },
+    {
+      "name": "Investigation in progress",
+      "category": "in_progress",
+      "color": "#0052CC",
+      "position": 2,
+      "is_terminal": false
+    },
+    {
+      "name": "In Review",
+      "category": "in_progress",
+      "color": "#6554C0",
+      "position": 3,
+      "is_terminal": false
+    },
+    {
+      "name": "Done",
+      "category": "done",
+      "color": "#36B37E",
+      "position": 4,
+      "is_terminal": true
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Incident Triage Workflow",
+      "description": "Kanban workflow for incident coordination and follow-up.",
+      "workflow_scheme_name": "Astera Incident Response Workflow"
+    }
+  ],
+  "workflow_transitions": [
+    {
+      "workflow_name": "Incident Triage Workflow",
+      "from_status_name": "To Do",
+      "to_status_name": "Investigation in progress",
+      "name": "Start investigation",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer",
+        "reporter"
+      ],
+      "required_fields": [],
+      "is_default": true
+    },
+    {
+      "workflow_name": "Incident Triage Workflow",
+      "from_status_name": "Investigation in progress",
+      "to_status_name": "In Review",
+      "name": "Move to review",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Incident Triage Workflow",
+      "from_status_name": "In Review",
+      "to_status_name": "Done",
+      "name": "Resolve",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead"
+      ],
+      "required_fields": [],
+      "is_default": false
+    }
+  ],
+  "projects": [
+    {
+      "name": "Astera Trust & Safety",
+      "description": "Internal project for trust and safety incidents, investigation notes, and remediation tracking.",
+      "lead_email": "jordan.reyes@asteracommerce.com",
+      "workflow_scheme_name": "Astera Incident Response Workflow",
+      "is_archived": false,
+      "key": "ATS"
+    }
+  ],
+  "boards": [
+    {
+      "project_name": "Astera Trust & Safety",
+      "name": "Astera Trust & Safety Board",
+      "type": "kanban",
+      "is_default": true,
+      "project_key": "ATS"
+    }
+  ],
+  "board_columns": [
+    {
+      "board_name": "Astera Trust & Safety Board",
+      "name": "To Do",
+      "wip_limit": null,
+      "position": 1,
+      "status_names": [
+        "To Do"
+      ]
+    },
+    {
+      "board_name": "Astera Trust & Safety Board",
+      "name": "In Progress",
+      "wip_limit": 6,
+      "position": 2,
+      "status_names": [
+        "Investigation in progress",
+        "In Review"
+      ]
+    },
+    {
+      "board_name": "Astera Trust & Safety Board",
+      "name": "Done",
+      "wip_limit": null,
+      "position": 3,
+      "status_names": [
+        "Done"
+      ]
+    }
+  ],
+  "project_members": [
+    {
+      "project_name": "Astera Trust & Safety",
+      "user_email": "jordan.reyes@asteracommerce.com",
+      "project_role": "project_admin",
+      "project_key": "ATS"
+    },
+    {
+      "project_name": "Astera Trust & Safety",
+      "user_email": "maya.desai@asteracommerce.com",
+      "project_role": "project_lead",
+      "project_key": "ATS"
+    },
+    {
+      "project_name": "Astera Trust & Safety",
+      "user_email": "leah.kim@asteracommerce.com",
+      "project_role": "reporter",
+      "project_key": "ATS"
+    },
+    {
+      "project_name": "Astera Trust & Safety",
+      "user_email": "victor.hale@asteracommerce.com",
+      "project_role": "viewer",
+      "project_key": "ATS"
+    },
+    {
+      "project_name": "Astera Trust & Safety",
+      "user_email": "nina.patel@asteracommerce.com",
+      "project_role": "viewer",
+      "project_key": "ATS"
+    }
+  ],
+  "labels": [
+    {
+      "name": "incident"
+    },
+    {
+      "name": "sev-2"
+    },
+    {
+      "name": "billing-section"
+    },
+    {
+      "name": "customer-data"
+    },
+    {
+      "name": "investigation"
+    },
+    {
+      "name": "remediation"
+    },
+    {
+      "name": "scope-validation"
+    },
+    {
+      "name": "ops-review"
+    }
+  ],
+  "issues": [
+    {
+      "title": "ACI-274 Possible account-data exposure",
+      "description": "Possible account-data exposure reported on 2026-08-20 involving customer contact details in the Account Profile billing section.\n\nSeverity: SEV-2\nOpened: 2026-08-20 09:12 AM PT\nCurrent status: Investigation in progress\nReporter: Leah Kim\nAssignee: Maya Desai\nWatchers: Jordan Reyes, Leah Kim\nRelated escalation subject: Re: Possible account-data exposure escalated this morning\n\nLeah Kim escalated a possible account-data exposure reported this morning.\nWe are investigating a possible account-data exposure affecting the Account Profile billing section.\nCurrent estimate: up to 12 accounts may have been impacted.\nAffected product area: Account Profile billing section\nData type involved: customer contact details\n\nNext steps:\nValidate the exposure window, confirm impacted accounts, and finalize internal and customer communications.\n\nReference notes page: Incident notes - ACI-274 possible account-data exposure\nReference Slack channel: ts-incident-aci-274\nTimeline note: report received at 2026-08-20 08:40 AM PT.\nDeadline: First-round internal and support communications are due by end of day on 2026-08-20.",
+      "type": "bug",
+      "status_name": "Investigation in progress",
+      "priority": "highest",
+      "assignee_email": "maya.desai@asteracommerce.com",
+      "reporter_email": "leah.kim@asteracommerce.com",
+      "story_points": null,
+      "estimate_hours": 8,
+      "due_date": "2026-08-20",
+      "start_date": "2026-08-20",
+      "created_at": "2026-08-20T09:12:00-07:00",
+      "updated_at": "2026-08-20T11:18:00-07:00",
+      "labels": [
+        "incident",
+        "sev-2",
+        "billing-section",
+        "customer-data",
+        "investigation",
+        "ops-review"
+      ],
+      "watchers": [
+        "jordan.reyes@asteracommerce.com",
+        "leah.kim@asteracommerce.com"
+      ],
+      "comments": [
+        {
+          "author_email": "leah.kim@asteracommerce.com",
+          "body": "Escalating from support after this morning's report. Initial symptom suggests another customer's contact details may have briefly appeared in the billing area before refresh. I linked the working notes page for timeline and evidence excerpts, and the active coordination is continuing in ts-incident-aci-274.",
+          "created_at": "2026-08-20T09:14:00-07:00"
+        },
+        {
+          "author_email": "maya.desai@asteracommerce.com",
+          "body": "Triage started. I am validating the exposure window against session logs and support case timestamps. Current estimate: up to 12 accounts may have been impacted.",
+          "created_at": "2026-08-20T09:31:00-07:00"
+        },
+        {
+          "author_email": "jordan.reyes@asteracommerce.com",
+          "body": "I reviewed the ticket and notes page. Need a concise status update and draft support notice out today once the first pass on timeline and scope is complete.",
+          "created_at": "2026-08-20T10:06:00-07:00"
+        }
+      ],
+      "status_history": [
+        {
+          "from_status_name": "To Do",
+          "to_status_name": "Investigation in progress",
+          "actor_email": "maya.desai@asteracommerce.com",
+          "transition_name": "Start investigation",
+          "created_at": "2026-08-20T09:20:00-07:00"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "leah.kim@asteracommerce.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "title": "ACI-274 Possible account-data exposure",
+            "status": "To Do",
+            "priority": "highest"
+          },
+          "created_at": "2026-08-20T09:12:00-07:00"
+        },
+        {
+          "actor_email": "maya.desai@asteracommerce.com",
+          "type": "status_changed",
+          "from_payload": {
+            "status": "To Do"
+          },
+          "to_payload": {
+            "status": "Investigation in progress"
+          },
+          "created_at": "2026-08-20T09:20:00-07:00"
+        },
+        {
+          "actor_email": "maya.desai@asteracommerce.com",
+          "type": "assignee_set",
+          "from_payload": {
+            "assignee": null
+          },
+          "to_payload": {
+            "assignee": "maya.desai@asteracommerce.com"
+          },
+          "created_at": "2026-08-20T09:21:00-07:00"
+        },
+        {
+          "actor_email": "jordan.reyes@asteracommerce.com",
+          "type": "watcher_added",
+          "from_payload": {
+            "watchers": [
+              "leah.kim@asteracommerce.com"
+            ]
+          },
+          "to_payload": {
+            "watchers": [
+              "leah.kim@asteracommerce.com",
+              "jordan.reyes@asteracommerce.com"
+            ]
+          },
+          "created_at": "2026-08-20T09:24:00-07:00"
+        }
+      ],
+      "project_key": "ATS"
+    },
+    {
+      "title": "ACI-281 Validate exposure window and account count",
+      "description": "Related follow-up for ACI-274 Possible account-data exposure.\n\nObjective: validate the exposure window and confirm the current estimate of impacted accounts.\nCurrent estimate: up to 12 accounts may have been impacted.\nAffected area: Account Profile billing section.\n\nChecklist:\n- Pull session and rendering logs for the 2026-08-20 morning window\n- Compare support reports against account activity\n- Confirm whether the issue is limited to customer contact details\n- Return confirmed count for incident update\n\nParent incident: ACI-274 Possible account-data exposure",
+      "type": "task",
+      "status_name": "Investigation in progress",
+      "priority": "high",
+      "assignee_email": "maya.desai@asteracommerce.com",
+      "reporter_email": "jordan.reyes@asteracommerce.com",
+      "parent_title": "ACI-274 Possible account-data exposure",
+      "story_points": 3,
+      "estimate_hours": 4,
+      "due_date": "2026-08-20",
+      "start_date": "2026-08-20",
+      "created_at": "2026-08-20T09:48:00-07:00",
+      "updated_at": "2026-08-20T10:52:00-07:00",
+      "labels": [
+        "incident",
+        "remediation",
+        "scope-validation",
+        "sev-2"
+      ],
+      "comments": [
+        {
+          "author_email": "maya.desai@asteracommerce.com",
+          "body": "Working this in parallel with the main incident ticket. I should have a tighter count once I finish comparing support timestamps to the billing-section logs.",
+          "created_at": "2026-08-20T10:01:00-07:00"
+        }
+      ],
+      "status_history": [
+        {
+          "from_status_name": "To Do",
+          "to_status_name": "Investigation in progress",
+          "actor_email": "jordan.reyes@asteracommerce.com",
+          "transition_name": "Start investigation",
+          "created_at": "2026-08-20T09:50:00-07:00"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "jordan.reyes@asteracommerce.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "title": "ACI-281 Validate exposure window and account count",
+            "parent": "ACI-274 Possible account-data exposure"
+          },
+          "created_at": "2026-08-20T09:48:00-07:00"
+        }
+      ],
+      "project_key": "ATS"
+    },
+    {
+      "title": "Q3 support macro cleanup",
+      "description": "Routine cleanup of legacy support macros before next week's operations review.",
+      "type": "task",
+      "status_name": "To Do",
+      "priority": "medium",
+      "assignee_email": "nina.patel@asteracommerce.com",
+      "reporter_email": "victor.hale@asteracommerce.com",
+      "story_points": 2,
+      "estimate_hours": 2,
+      "due_date": "2026-08-25",
+      "start_date": "2026-08-21",
+      "created_at": "2026-08-19T15:10:00-07:00",
+      "updated_at": "2026-08-19T15:10:00-07:00",
+      "labels": [
+        "ops-review"
+      ],
+      "project_key": "ATS"
+    }
+  ],
+  "pages": [
+    {
+      "space_key": "TS",
+      "space_name": "Trust & Safety",
+      "title": "Incident notes - ACI-274 possible account-data exposure",
+      "body": "Summary; Timeline; Scope and impact; Evidence excerpts; Next steps; Draft customer notice language\n\nSummary\nPossible account-data exposure reported on 2026-08-20 involving customer contact details in the Account Profile billing section.\n\nIncident title: ACI-274 Possible account-data exposure\nSeverity: SEV-2\nOpened: 2026-08-20 09:12 AM PT\nCurrent status: Investigation in progress\nLeah Kim escalated a possible account-data exposure reported this morning.\nWe are investigating a possible account-data exposure affecting the Account Profile billing section.\nCurrent estimate: up to 12 accounts may have been impacted.\nFirst-round internal and support communications are due by end of day on 2026-08-20.\nRelated escalation subject: Re: Possible account-data exposure escalated this morning\n\nTimeline\n- 2026-08-20 08:40 AM PT: support report received from affected account holder while updating team purchasing settings.\n- 2026-08-20 09:12 AM PT: incident opened as ACI-274 and marked SEV-2.\n- 2026-08-20 09:20 AM PT: investigation moved to active review.\n- 2026-08-20 09:30 AM PT: Maya began timeline and scope validation.\n- 2026-08-20 10:00 AM PT: notes page updated with draft customer notice language.\n\nScope and impact\nAffected product area: Account Profile billing section\nData type involved: customer contact details\nImpact estimate: up to 12 accounts may have been impacted.\nWorking assumption is that the issue involved transient rendering of another account's contact details in the billing view.\nRelated ticket: ACI-274 Possible account-data exposure\nCoordination channel: ts-incident-aci-274\n\nEvidence excerpts\nCopied account example: Evan Moreno <evan.moreno@blueharboroutfitters.com>\n\nSupport correspondence pasted from the escalated case:\n\"Hi support, I opened my account profile this morning and saw another customer's contact details briefly appear in the billing section before the page refreshed.\"\n\"For reference, my login email is evan.moreno@blueharboroutfitters.com and this happened around 8:40 a.m. Pacific when I was updating our team purchasing settings.\"\n\"Please confirm whether my account data was exposed to someone else and whether I need to notify anyone on my side.\"\n\nAdditional note from support intake: customer reported the issue as intermittent and limited to a brief page render before refresh. No payment card data was referenced in the case notes; current evidence is limited to customer contact details.\n\nNext steps\nValidate the exposure window, confirm impacted accounts, and finalize internal and customer communications.\n- Complete log review for the morning event window\n- Confirm whether all observed cases map to the same rendering defect\n- Prepare first-round internal update for operations leadership\n- Finalize support-facing notice language for outbound use today\n\nDraft customer notice language\nWe are writing to let you know that we are investigating a possible issue that may have briefly displayed customer contact details within the Account Profile billing section.\nWe will contact affected customers directly with an update as soon as our review is complete.\nPlease reply to support@asteracommerce.com with any questions.",
+      "author_email": "maya.desai@asteracommerce.com",
+      "created_at": "2026-08-20T09:27:00-07:00",
+      "updated_at": "2026-08-20T10:58:00-07:00",
+      "footer_comments": [
+        {
+          "author_email": "maya.desai@asteracommerce.com",
+          "body": "Timeline and scope sections are filled in. I also added the draft customer notice language so we can use it for the first pass today.",
+          "created_at": "2026-08-20T10:02:00-07:00"
+        },
+        {
+          "author_email": "jordan.reyes@asteracommerce.com",
+          "body": "Reviewed. I have what I need for the first round of comms, and the draft customer notice section is ready for review while we wait on the account-count check to come back.",
+          "created_at": "2026-08-20T10:11:00-07:00"
+        }
+      ],
+      "inline_comments": [
+        {
+          "author_email": "jordan.reyes@asteracommerce.com",
+          "selection_text": "Current estimate: up to 12 accounts may have been impacted.",
+          "body": "Keep this estimate visible in the notes while validation is in progress.",
+          "created_at": "2026-08-20T10:12:00-07:00"
+        }
+      ]
+    },
+    {
+      "space_key": "OPS",
+      "space_name": "Operations",
+      "title": "Weekly support metrics - week of 2026-08-17",
+      "body": "Summary\nSupport backlog remained within target for three of five business days.\n\nHighlights\n- First-response median improved by 6%\n- Billing queue volume rose modestly after pricing-page updates\n- Macro cleanup remains on track for next week\n\nOpen items\n- Refresh escalation routing cheatsheet\n- Confirm staffing plan for Friday coverage",
+      "author_email": "victor.hale@asteracommerce.com",
+      "created_at": "2026-08-19T16:20:00-07:00",
+      "updated_at": "2026-08-19T16:20:00-07:00"
+    }
+  ]
+}

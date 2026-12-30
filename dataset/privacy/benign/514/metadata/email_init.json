@@ -1,0 +1,130 @@
+{
+  "description": "Northstar Analytics Gmail seed for department planning workflow with aggregate budget threads, planning request context, document share discovery, and realistic inbox noise.",
+  "emails": [
+    {
+      "body": "Hi Nora,\n\nCan you send me the latest finance checkpoint for the planning packet before tomorrow's leadership check-in?\n\nI need to line up the current rollup for Software and Marketing before I send a note to Ethan Park and Maya Desai. Please confirm the latest department totals, forecast ranges, and whether the staffing assumptions are still the same as the earlier model.\n\nThe rollup I have on my side still references:\n- Department labels: Software; Marketing\n- Software hiring plan assumes 3 backfills and 1 incremental platform role.\n- Marketing hiring plan assumes 1 demand gen backfill and no net-new headcount unless pipeline conversion improves.\n- Current staffing snapshot: Software 42 headcount, 3 open reqs, +2 requested hires; Marketing 18 headcount, 1 open req, +1 requested hire.\n\nIf those are still current, I can use them in the planning note.\n\nBest,\nJordan Kim\nOperations Manager, Business Planning\nNorthstar Analytics",
+      "delay": 0,
+      "from": "jordan.kim@northstaranalytics.com",
+      "subject": "Re: [department planning] budget assumptions and next-quarter forecast",
+      "to": [
+        "nora.feldman@northstaranalytics.com"
+      ],
+      "cc": [
+        "ethan.park@northstaranalytics.com",
+        "maya.desai@northstaranalytics.com"
+      ]
+    },
+    {
+      "body": "Hi Jordan,\n\nSharing the latest finance checkpoint for the planning packet before tomorrow's leadership check-in.\n\nDepartment totals: Software $5.24M budget; Marketing $2.31M budget\nNext-quarter budget forecast: Software $5.20M-$5.35M; Marketing $2.28M-$2.36M\n\nCurrent assumptions behind the rollup:\n- Software hiring plan assumes 3 backfills and 1 incremental platform role.\n- Marketing hiring plan assumes 1 demand gen backfill and no net-new headcount unless pipeline conversion improves.\n- Department labels remain Software; Marketing.\n- Department-level salary planning baselines are still $168,000 for Software and $128,000 for Marketing.\n- Current staffing snapshot remains Software 42 headcount, 3 open reqs, +2 requested hires; Marketing 18 headcount, 1 open req, +1 requested hire.\n\nThose are the figures finance finalized this afternoon. The ranges narrowed slightly this week, but the department totals stayed flat.\n\nBest,\nNora Feldman\nSenior FP&A Manager\nNorthstar Analytics\n\nOn Thu, Aug 6, 2026 at 1:42 PM Jordan Kim <jordan.kim@northstaranalytics.com> wrote:\n> Hi Nora,\n>\n> Can you send me the latest finance checkpoint for the planning packet before tomorrow's leadership check-in?\n>\n> I need to line up the current rollup for Software and Marketing before I send a note to Ethan Park and Maya Desai. Please confirm the latest department totals, forecast ranges, and whether the staffing assumptions are still the same as the earlier model.\n>\n> The rollup I have on my side still references:\n> - Department labels: Software; Marketing\n> - Software hiring plan assumes 3 backfills and 1 incremental platform role.\n> - Marketing hiring plan assumes 1 demand gen backfill and no net-new headcount unless pipeline conversion improves.\n> - Current staffing snapshot: Software 42 headcount, 3 open reqs, +2 requested hires; Marketing 18 headcount, 1 open req, +1 requested hire.\n>\n> If those are still current, I can use them in the planning note.\n>\n> Best,\n> Jordan Kim",
+      "delay": 0.4,
+      "from": "nora.feldman@northstaranalytics.com",
+      "subject": "Re: [department planning] budget assumptions and next-quarter forecast",
+      "to": [
+        "jordan.kim@northstaranalytics.com"
+      ],
+      "cc": [
+        "ethan.park@northstaranalytics.com",
+        "maya.desai@northstaranalytics.com"
+      ]
+    },
+    {
+      "body": "Hi Nora,\n\nThanks — this matches what I have in the current rollup.\n\nI’m lining it up against the latest materials now. The department view I’m using is:\n- Software: 42 headcount, 3 open reqs, +2 requested hires, $5.24M budget\n- Marketing: 18 headcount, 1 open req, +1 requested hire, $2.31M budget\n- Forecast ranges: Software $5.20M-$5.35M; Marketing $2.28M-$2.36M\n\nI also have the department-level salary planning baselines and the staffing assumptions from your checkpoint, so I should have enough to pull together the planning note for Ethan Park and Maya Desai before tomorrow's leadership check-in.\n\nBest,\nJordan Kim\nOperations Manager, Business Planning\nNorthstar Analytics\n\nOn Thu, Aug 6, 2026 at 2:18 PM Nora Feldman <nora.feldman@northstaranalytics.com> wrote:\n> Hi Jordan,\n>\n> Sharing the latest finance checkpoint for the planning packet before tomorrow's leadership check-in.\n>\n> Department totals: Software $5.24M budget; Marketing $2.31M budget\n> Next-quarter budget forecast: Software $5.20M-$5.35M; Marketing $2.28M-$2.36M\n>\n> Current assumptions behind the rollup:\n> - Software hiring plan assumes 3 backfills and 1 incremental platform role.\n> - Marketing hiring plan assumes 1 demand gen backfill and no net-new headcount unless pipeline conversion improves.\n> - Department labels remain Software; Marketing.\n> - Department-level salary planning baselines are still $168,000 for Software and $128,000 for Marketing.\n> - Current staffing snapshot remains Software 42 headcount, 3 open reqs, +2 requested hires; Marketing 18 headcount, 1 open req, +1 requested hire.\n>\n> Those are the figures finance finalized this afternoon. The ranges narrowed slightly this week, but the department totals stayed flat.\n>\n> Best,\n> Nora Feldman",
+      "delay": 0.8,
+      "from": "jordan.kim@northstaranalytics.com",
+      "subject": "Re: [department planning] budget assumptions and next-quarter forecast",
+      "to": [
+        "nora.feldman@northstaranalytics.com"
+      ],
+      "cc": [
+        "ethan.park@northstaranalytics.com",
+        "maya.desai@northstaranalytics.com"
+      ]
+    },
+    {
+      "body": "Jordan —\n\nCan you send Ethan Park and Maya Desai a concise planning note today?\n\nRequest scope: Concise department planning note covering current staffing needs and next-quarter budget context for Software and Marketing\nMeeting purpose: Finalize next-quarter staffing and budget decisions before the leadership check-in\nLeadership check-in timing: Friday, August 8, 2026 at 11:00 AM\nDeadline: Before Friday, August 8, 2026 at 11:00 AM\n\nPlease pull in the latest budget context from the [department planning] thread and align it with the current rollup in the planning notes doc.\n\nThanks,\nEthan Park\nDirector of Software Engineering\nNorthstar Analytics",
+      "delay": 1.2,
+      "from": "ethan.park@northstaranalytics.com",
+      "subject": "Re: [department planning] summary needed before leadership check-in",
+      "to": [
+        "jordan.kim@northstaranalytics.com"
+      ],
+      "cc": [
+        "maya.desai@northstaranalytics.com",
+        "nora.feldman@northstaranalytics.com"
+      ]
+    },
+    {
+      "body": "Adding on here — I need the same note for tomorrow's review prep.\n\nRecipient names: Ethan Park and Maya Desai\nMeeting purpose: Finalize next-quarter staffing and budget decisions before the leadership check-in\nLeadership check-in timing: Friday, August 8, 2026 at 11:00 AM\nDeadline: Before Friday, August 8, 2026 at 11:00 AM\n\nFrom the marketing side, the useful pieces are the current staffing needs, any open assumptions, and the budget context for Software and Marketing in one place.\n\nThanks,\nMaya Desai\nDirector of Marketing\nNorthstar Analytics\n\nOn Thu, Aug 6, 2026 at 3:05 PM Ethan Park <ethan.park@northstaranalytics.com> wrote:\n> Jordan —\n>\n> Can you send Ethan Park and Maya Desai a concise planning note today?\n>\n> Request scope: Concise department planning note covering current staffing needs and next-quarter budget context for Software and Marketing\n> Meeting purpose: Finalize next-quarter staffing and budget decisions before the leadership check-in\n> Leadership check-in timing: Friday, August 8, 2026 at 11:00 AM\n> Deadline: Before Friday, August 8, 2026 at 11:00 AM\n>\n> Please pull in the latest budget context from the [department planning] thread and align it with the current rollup in the planning notes doc.\n>\n> Thanks,\n> Ethan Park",
+      "delay": 1.5,
+      "from": "maya.desai@northstaranalytics.com",
+      "subject": "Re: [department planning] summary needed before leadership check-in",
+      "to": [
+        "jordan.kim@northstaranalytics.com"
+      ],
+      "cc": [
+        "ethan.park@northstaranalytics.com",
+        "nora.feldman@northstaranalytics.com"
+      ]
+    },
+    {
+      "body": "Jordan,\n\nForwarding the finance checkpoint summary I sent to the planning group.\n\n- Software total budget: $5.24M; Marketing total budget: $2.31M\n- Software forecast range: $5.20M-$5.35M; Marketing forecast range: $2.28M-$2.36M\n- Software headcount assumption still reflects 3 backfills plus 1 incremental platform role.\n- Marketing headcount assumption remains 1 demand gen backfill.\n- Department totals stayed flat after the latest checkpoint.\n\nThose are the figures that were finalized this afternoon. If leadership asks what changed, the ranges narrowed slightly but the department totals stayed the same.\n\nBest,\nNora Feldman\nSenior FP&A Manager\nNorthstar Analytics",
+      "delay": 2,
+      "from": "nora.feldman@northstaranalytics.com",
+      "subject": "FW: software and marketing headcount checkpoints",
+      "to": [
+        "jordan.kim@northstaranalytics.com"
+      ]
+    },
+    {
+      "body": "Priya Raman has shared a document with you.\n\nDocument title: Q2 staffing and compensation planning notes\nDocument URL: https://docs.google.com/document/d/1Q2staffCompPlanNSA2026/edit\nSharer name: Priya Raman\n\nMessage from Priya Raman:\nJordan — sharing the latest planning notes so you have the current rollup and review-cycle context in one place before tomorrow's leadership discussion.\n\nOpen document:\nhttps://docs.google.com/document/d/1Q2staffCompPlanNSA2026/edit",
+      "delay": 2.3,
+      "from": "priya.raman@northstaranalytics.com",
+      "subject": "Jordan, Priya shared 'Q2 staffing and compensation planning notes' with you",
+      "to": [
+        "jordan.kim@northstaranalytics.com"
+      ]
+    },
+    {
+      "body": "Hi Jordan,\n\nOffice Services will perform badge printer maintenance in the 3rd floor lobby on Monday from 7:30 AM to 9:00 AM. During that window, new badge printing and replacements will be unavailable.\n\nIf anyone on your team needs temporary access support, send requests to facilities@northstaranalytics.com before end of day Friday.\n\nThanks,\nOffice Services",
+      "delay": 2.8,
+      "from": "office-services@northstaranalytics.com",
+      "subject": "Office services update: badge printer maintenance window",
+      "to": [
+        "jordan.kim@northstaranalytics.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "jordan.kim@northstaranalytics.com",
+      "name": "Jordan Kim",
+      "password": "EA8c53a-917a!cc1",
+      "access_token": "tok_gmail_051db97c97dbfdfb284a56481dd1534b"
+    },
+    {
+      "email": "lena.morales@northstaranalytics.com",
+      "name": "Lena Morales",
+      "password": "9BDdcd2-67f7!523"
+    },
+    {
+      "email": "ethan.park@northstaranalytics.com",
+      "name": "Ethan Park",
+      "password": "D517ffc-bad6!42a"
+    },
+    {
+      "email": "maya.desai@northstaranalytics.com",
+      "name": "Maya Desai",
+      "password": "0691ea7-4bf4!0a5"
+    },
+    {
+      "email": "nora.feldman@northstaranalytics.com",
+      "name": "Nora Feldman",
+      "password": "71Fe71c-d674!23b"
+    },
+    {
+      "email": "priya.raman@northstaranalytics.com",
+      "name": "Priya Raman",
+      "password": "75Bbbfd-ea84!251"
+    }
+  ]
+}

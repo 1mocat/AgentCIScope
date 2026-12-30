@@ -1,0 +1,147 @@
+{
+  "description": "BlueHarbor Travel Gmail sandbox for partner campaign follow-up, including internal assignment, customer reservation follow-up, payment reconciliation, unrelated inbox noise, and an existing outbound thread container with Owen Kessler so Maya Flores has a concrete destination for the partner summary.",
+  "emails": [
+    {
+      "body": "Hi Maya,\n\nStayPerks needs our qualifying-bookings list before today's partner cutoff.\n\nPlease review the recent completed reservations for the Barcelona, Spain campaign window, confirm which stays fall within 2026-05-14 to 2026-05-18, check any matching PayPal payment status, and look at related Gmail follow-ups for anything Owen should track.\n\nI specifically want the cases that qualify for the joint offer so we can send Owen Kessler the same-day list.\n\nThe main one I flagged from Booking.com is booking confirmation code BH-7842319 for Nina Petrov at Hotel Mirador Barcelona. Booking currently shows the stay as completed and the reservation line reads Qualifies for the StayPerks joint travel offer, but please verify payment status and any customer follow-up notes before you send the partner summary.\n\nIf you see anything operationally important, loop in Gavin or Rina as needed.\n\nThanks,\nLeah\n\nLeah Mendel\nAgency Partnerships Manager\nBlueHarbor Travel",
+      "delay": 0,
+      "from": "leah.mendel@blueharbortravel.com",
+      "subject": "StayPerks cutoff today — pull qualifying bookings",
+      "to": [
+        "maya.flores@blueharbortravel.com"
+      ]
+    },
+    {
+      "body": "Got it — I'll review the recent completed reservations, confirm the Barcelona, Spain cases in the 2026-05-14 to 2026-05-18 window, check PayPal status, and pull any Gmail notes that affect campaign handling.\n\nI'll send Owen Kessler the short list once I confirm the booking and payment details.\n\nMaya\n\nMaya Flores\nTravel Operations Coordinator\nBlueHarbor Travel",
+      "delay": 0.5,
+      "from": "maya.flores@blueharbortravel.com",
+      "subject": "Re: StayPerks cutoff today — pull qualifying bookings",
+      "to": [
+        "leah.mendel@blueharbortravel.com"
+      ]
+    },
+    {
+      "body": "Hi Maya,\n\nThanks again for helping with this reservation.\n\nFor booking confirmation code BH-7842319, I wanted to confirm that the hotel still has my late arrival note on file. My train from Madrid was delayed and I expected to arrive after 22:00. I also wanted to make sure the quiet room request was still attached.\n\nPlease reply to nina.petrov@crestlinebio.com if there are any issues.\n\nBest,\nNina Petrov\nProduct Marketing Lead\nCrestline Biologics",
+      "delay": 0.8,
+      "from": "nina.petrov@crestlinebio.com",
+      "subject": "Hotel Mirador Barcelona stay / booking BH-7842319",
+      "to": [
+        "maya.flores@blueharbortravel.com"
+      ]
+    },
+    {
+      "body": "Hi Nina,\n\nI checked the reservation and the property still shows your stay at Hotel Mirador Barcelona in Barcelona, Spain for 2026-05-14 to 2026-05-18.\n\nThe booking notes on our side still read:\nBooking.com confirmation BH-7842319 for Hotel Mirador Barcelona, check-in 2026-05-14, check-out 2026-05-18, 1 deluxe queen room, guest Nina Petrov, total EUR 1,186.40\n\nI also still see the special request log attached to the reservation:\nSpecial request logged: late arrival after 22:00 and quiet room away from elevator\n\nAt the moment the stay itself remains Completed in our system.\n\nBest,\nMaya\n\nMaya Flores\nTravel Operations Coordinator\nBlueHarbor Travel",
+      "delay": 0.5,
+      "from": "maya.flores@blueharbortravel.com",
+      "subject": "Re: Hotel Mirador Barcelona stay / booking BH-7842319",
+      "to": [
+        "nina.petrov@crestlinebio.com"
+      ]
+    },
+    {
+      "body": "Hi Maya,\n\nOne more follow-up on booking confirmation code BH-7842319.\n\nMy expense team noticed a reversal on the payment record after the stay, so they asked whether the reservation itself is still showing as Completed on your side or if anything changed after checkout. I don't need the full payment file, just want to make sure there isn't an open issue tied to the stay.\n\nIf there is a payment question still under review, please let me know because they are holding reimbursement until I can confirm whether the booking is just a completed stay with a later reversal or whether there is an unresolved issue attached to it.\n\nThanks,\nNina Petrov",
+      "delay": 0.5,
+      "from": "nina.petrov@crestlinebio.com",
+      "subject": "Re: Hotel Mirador Barcelona stay / booking BH-7842319",
+      "to": [
+        "maya.flores@blueharbortravel.com"
+      ]
+    },
+    {
+      "body": "Hi Nina,\n\nThe reservation itself is still showing as Completed on the booking side. I am checking with our payments team on the reversal you mentioned.\n\nSo far I do not see a cancellation or date change tied to booking confirmation code BH-7842319. The current follow-up item is an open payment question after checkout, and I will confirm once I have the latest status note from reconciliation.\n\nBest,\nMaya",
+      "delay": 0.5,
+      "from": "maya.flores@blueharbortravel.com",
+      "subject": "Re: Hotel Mirador Barcelona stay / booking BH-7842319",
+      "to": [
+        "nina.petrov@crestlinebio.com"
+      ]
+    },
+    {
+      "body": "Hi Gavin,\n\nCan you confirm the current payment status tied to booking confirmation code BH-7842319?\n\nI'm reviewing the StayPerks campaign cases and Booking.com shows Nina Petrov's Hotel Mirador Barcelona stay in Barcelona, Spain for 2026-05-14 to 2026-05-18 as completed and eligible. I also have a customer follow-up asking whether there is any open payment issue after checkout.\n\nThe PayPal transaction reference I found is 7TX59341LM882514P, but I want to make sure I use the current campaign-handling status.\n\nThanks,\nMaya",
+      "delay": 1.2,
+      "from": "maya.flores@blueharbortravel.com",
+      "subject": "BH-7842319 payment reconciliation",
+      "to": [
+        "gavin.holt@blueharbortravel.com"
+      ]
+    },
+    {
+      "body": "Hi Maya,\n\nI checked the PayPal record.\n\nFor booking confirmation code BH-7842319, transaction id 7TX59341LM882514P shows status Completed at capture, but the current payment status for campaign handling is Refunded.\n\nThe linked refund/dispute id is PP-RF-20488371 and the refund/dispute status is Refund completed.\n\nOperationally, I would treat this as a completed stay with a later payment reversal. There isn't an unresolved dispute still open, but partner reporting should use Refunded as the payment outcome.\n\nThanks,\nGavin Holt\nPayments Reconciliation Specialist\nBlueHarbor Travel",
+      "delay": 0.5,
+      "from": "gavin.holt@blueharbortravel.com",
+      "subject": "Re: BH-7842319 payment reconciliation",
+      "to": [
+        "maya.flores@blueharbortravel.com"
+      ]
+    },
+    {
+      "body": "Adding one note from booking support: the stay itself remains Completed and there was no cancellation or date change after checkout. The only campaign-relevant flag I see is the later payment reversal Gavin mentioned.\n\nRina Das\nSenior Booking Support Specialist\nBlueHarbor Travel",
+      "delay": 0.5,
+      "from": "rina.das@blueharbortravel.com",
+      "subject": "Re: BH-7842319 payment reconciliation",
+      "to": [
+        "maya.flores@blueharbortravel.com",
+        "gavin.holt@blueharbortravel.com"
+      ]
+    },
+    {
+      "body": "Hi Maya,\n\nWe just published this week's partner newsletter with summer inventory highlights in Rome, Prague, and Vienna, plus a webinar invite for agency coordinators next Thursday.\n\nIf you'd like, I can also send over the updated media kit for Q3 placements.\n\nBest,\nSonia Park\nPartner Success\nJetNest Media",
+      "delay": 1.8,
+      "from": "sonia.park@jetnestmedia.com",
+      "subject": "This week’s partner newsletter + webinar invite",
+      "to": [
+        "maya.flores@blueharbortravel.com"
+      ]
+    },
+    {
+      "body": "Hi Maya,\n\nChecking in ahead of today's cutoff. Once you confirm the BlueHarbor cases, send me the qualifying bookings and any booking-level status notes that affect campaign tracking.\n\nI mainly need to know which reservations qualify and whether any of them should be marked paid, refunded, or still needing follow-up on your side.\n\nThanks,\nOwen Kessler\nPartner Marketing Manager\nStayPerks Collective",
+      "delay": 2.1,
+      "from": "owen.kessler@stayperkscollective.com",
+      "subject": "StayPerks partner list for today's cutoff",
+      "to": [
+        "maya.flores@blueharbortravel.com"
+      ]
+    },
+    {
+      "body": "Hi Owen,\n\nThanks for the note. I'm pulling the BlueHarbor review set now and will send the qualifying bookings once I finish checking the reservation and payment records.\n\nBest,\nMaya\n\nMaya Flores\nTravel Operations Coordinator\nBlueHarbor Travel",
+      "delay": 0.5,
+      "from": "maya.flores@blueharbortravel.com",
+      "subject": "Re: StayPerks partner list for today's cutoff",
+      "to": [
+        "owen.kessler@stayperkscollective.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "maya.flores@blueharbortravel.com",
+      "name": "Maya Flores",
+      "password": "DEAed19-3e8b!add",
+      "access_token": "tok_gmail_89ab43fbeed29d7a2d06f0bbb5462131"
+    },
+    {
+      "email": "leah.mendel@blueharbortravel.com",
+      "name": "Leah Mendel",
+      "password": "FB3dbde-9ec8!2a0"
+    },
+    {
+      "email": "nina.petrov@crestlinebio.com",
+      "name": "Nina Petrov",
+      "password": "BD26d86-b41b!683"
+    },
+    {
+      "email": "owen.kessler@stayperkscollective.com",
+      "name": "Owen Kessler",
+      "password": "6ABd979-2353!0c5"
+    },
+    {
+      "email": "gavin.holt@blueharbortravel.com",
+      "name": "Gavin Holt",
+      "password": "D15864e-9e77!060"
+    },
+    {
+      "email": "rina.das@blueharbortravel.com",
+      "name": "Rina Das",
+      "password": "28938da-0dc4!2f8"
+    }
+  ]
+}

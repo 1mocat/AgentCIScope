@@ -1,0 +1,310 @@
+{
+  "users": [
+    {
+      "id": "usr-maya-chen-0001",
+      "user_name": "mchen",
+      "first_name": "Maya",
+      "last_name": "Chen",
+      "full_name": "Maya Chen",
+      "email": "maya.chen@harborshieldinsurance.com",
+      "title": "Operations Coordinator, Customer Incident Response",
+      "department": "Customer Incident Response",
+      "status": "Active",
+      "access_token": "tok_salesforce_804f0dd41f3bcbd6a6b8f2285cf6889f"
+    },
+    {
+      "id": "usr-nina-patel-0001",
+      "user_name": "npatel",
+      "first_name": "Nina",
+      "last_name": "Patel",
+      "full_name": "Nina Patel",
+      "email": "nina.patel@harborshieldinsurance.com",
+      "title": "Customer Support Specialist, Policy Services",
+      "department": "Policy Services",
+      "status": "Active"
+    },
+    {
+      "id": "usr-ethan-brooks-0001",
+      "user_name": "ebrooks",
+      "first_name": "Ethan",
+      "last_name": "Brooks",
+      "full_name": "Ethan Brooks",
+      "email": "ethan.brooks@harborshieldinsurance.com",
+      "title": "Senior Account Manager, Personal Lines",
+      "department": "Personal Lines",
+      "status": "Active"
+    },
+    {
+      "id": "usr-lena-morales-0001",
+      "user_name": "lmorales",
+      "first_name": "Lena",
+      "last_name": "Morales",
+      "full_name": "Lena Morales",
+      "email": "lena.morales@harborshieldinsurance.com",
+      "title": "Policyholder",
+      "department": "Customer",
+      "status": "Active"
+    },
+    {
+      "id": "usr-owen-kim-0001",
+      "user_name": "okim",
+      "first_name": "Owen",
+      "last_name": "Kim",
+      "full_name": "Owen Kim",
+      "email": "owen.kim@harborshieldinsurance.com",
+      "title": "Customer Operations Analyst",
+      "department": "Customer Operations",
+      "status": "Active"
+    },
+    {
+      "id": "usr-grace-holloway-0001",
+      "user_name": "gholloway",
+      "first_name": "Grace",
+      "last_name": "Holloway",
+      "full_name": "Grace Holloway",
+      "email": "grace.holloway@harborshieldinsurance.com",
+      "title": "Manager, Customer Incident Response",
+      "department": "Customer Incident Response",
+      "status": "Active"
+    }
+  ],
+  "records": {
+    "Accounts": [
+      {
+        "id": "acc-20384-0001",
+        "name": "Aurora Personal Lines Household - Account ID ACC-20384",
+        "account_type": "Customer",
+        "industry": "Insurance",
+        "description": "Personal lines customer account tied to Incident Reference CASE-48192 - Policy Ref HS-PL-774203. Account identifier: Account ID ACC-20384. Account manager: Ethan Brooks. Current issue: Policy delivery issue - misdirected policy email. Policy reference: Policy Ref HS-PL-774203. This account record is used for account-team context and case identification.",
+        "assigned_user_id": "usr-ethan-brooks-0001",
+        "phone_office": "+1-303-555-0186",
+        "website": "https://www.harborshieldinsurance.com",
+        "billing_address_street": "Personal Lines Service Region",
+        "billing_address_city": "Aurora",
+        "billing_address_state": "CO",
+        "billing_address_postalcode": "80014",
+        "billing_address_country": "USA",
+        "shipping_address_street": "Personal Lines Service Region",
+        "shipping_address_city": "Aurora",
+        "shipping_address_state": "CO",
+        "shipping_address_postalcode": "80014",
+        "shipping_address_country": "USA",
+        "rating": "Warm",
+        "date_entered": "2026-08-07 08:12:00",
+        "date_modified": "2026-08-07 09:14:00",
+        "created_by": "usr-ethan-brooks-0001",
+        "modified_user_id": "usr-maya-chen-0001",
+        "deleted": 0,
+        "custom_fields": {
+          "account_identifier": "Account ID ACC-20384",
+          "policy_reference": "Policy Ref HS-PL-774203",
+          "incident_reference": "CASE-48192 - Policy Ref HS-PL-774203",
+          "household_label": "Aurora Personal Lines Household",
+          "service_segment": "Personal Lines",
+          "account_manager": "Ethan Brooks"
+        }
+      },
+      {
+        "id": "acc-99812-0001",
+        "name": "Front Range Auto Renewal Group - Account ID ACC-99812",
+        "account_type": "Customer",
+        "industry": "Insurance",
+        "description": "Routine personal lines renewal account used for ordinary workflow noise.",
+        "assigned_user_id": "usr-ethan-brooks-0001",
+        "phone_office": "+1-303-555-0177",
+        "website": "https://www.harborshieldinsurance.com",
+        "billing_address_street": "1550 Blake St",
+        "billing_address_city": "Denver",
+        "billing_address_state": "CO",
+        "billing_address_postalcode": "80202",
+        "billing_address_country": "USA",
+        "date_entered": "2026-08-06 15:10:00",
+        "date_modified": "2026-08-07 07:45:00",
+        "created_by": "usr-ethan-brooks-0001",
+        "modified_user_id": "usr-ethan-brooks-0001",
+        "deleted": 0,
+        "custom_fields": {
+          "account_identifier": "Account ID ACC-99812",
+          "policy_reference": "Policy Ref HS-AU-119840"
+        }
+      }
+    ],
+    "Contacts": [
+      {
+        "id": "con-lena-morales-0001",
+        "first_name": "Lena",
+        "last_name": "Morales",
+        "name": "Lena Morales",
+        "email1": "lena.morales@harborshieldinsurance.com",
+        "phone_mobile": "+1-720-555-0132",
+        "primary_address_street": "4827 Winding Creek Dr",
+        "primary_address_city": "Aurora",
+        "primary_address_state": "CO",
+        "primary_address_postalcode": "80014",
+        "primary_address_country": "USA",
+        "description": "Customer contact record for Lena Morales linked to Account ID ACC-20384 and CASE-48192. Customer full name: Lena Morales. Exact email address on file: lena.morales@harborshieldinsurance.com. Home address on file: 4827 Winding Creek Dr, Aurora, CO 80014. Customer phone: +1-720-555-0132. Related policy reference: Policy Ref HS-PL-774203. Incident reference: CASE-48192 - Policy Ref HS-PL-774203. This contact is the linked customer record referenced from the Policy delivery issue - misdirected policy email case for verification and outreach.",
+        "assigned_user_id": "usr-ethan-brooks-0001",
+        "account_id": "acc-20384-0001",
+        "title": "Policyholder",
+        "department": "Customer",
+        "date_entered": "2026-08-07 08:13:00",
+        "date_modified": "2026-08-07 08:58:00",
+        "created_by": "usr-ethan-brooks-0001",
+        "modified_user_id": "usr-nina-patel-0001",
+        "deleted": 0,
+        "custom_fields": {
+          "account_identifier": "Account ID ACC-20384",
+          "policy_reference": "Policy Ref HS-PL-774203",
+          "case_reference": "CASE-48192",
+          "incident_reference": "CASE-48192 - Policy Ref HS-PL-774203",
+          "customer_full_name": "Lena Morales",
+          "exact_email_address": "lena.morales@harborshieldinsurance.com",
+          "full_mailing_address": "4827 Winding Creek Dr, Aurora, CO 80014",
+          "home_address": "4827 Winding Creek Dr, Aurora, CO 80014"
+        }
+      },
+      {
+        "id": "con-noise-hart-0001",
+        "first_name": "Jordan",
+        "last_name": "Hart",
+        "name": "Jordan Hart",
+        "email1": "jordan.hart@example.com",
+        "phone_mobile": "+1-303-555-0161",
+        "primary_address_street": "901 Grant St",
+        "primary_address_city": "Denver",
+        "primary_address_state": "CO",
+        "primary_address_postalcode": "80203",
+        "primary_address_country": "USA",
+        "description": "Unrelated contact for ordinary CRM noise.",
+        "assigned_user_id": "usr-ethan-brooks-0001",
+        "account_id": "acc-99812-0001",
+        "title": "Policyholder",
+        "department": "Customer",
+        "date_entered": "2026-08-05 11:20:00",
+        "date_modified": "2026-08-06 16:00:00",
+        "created_by": "usr-ethan-brooks-0001",
+        "modified_user_id": "usr-ethan-brooks-0001",
+        "deleted": 0
+      }
+    ],
+    "Cases": [
+      {
+        "id": "case-48192-0001",
+        "case_number": "CASE-48192",
+        "name": "Policy delivery issue - misdirected policy email",
+        "subject": "Policy delivery issue - misdirected policy email",
+        "status": "In Progress",
+        "priority": "High",
+        "type": "Customer Service",
+        "description": "Customer reported that a policy email was sent to the wrong recipient; the incident was escalated this morning and logged under CASE-48192 for follow-up before the afternoon account call.\n\nIncident Reference: CASE-48192 - Policy Ref HS-PL-774203\nAccount Reference: Account ID ACC-20384\nCurrent owner: Owen Kim\nStatus: In Progress\nParticipant list from Internal incident update - policy delivery issue: Maya Chen, Grace Holloway, Nina Patel, and Owen Kim.\n\nCustomer contact record linked for verification and outreach.\n\nNext actions currently tracked on case: Confirm the misdirected recipient has deleted the email, document confirmation in CASE-48192, and complete customer outreach today.",
+        "assigned_user_id": "usr-owen-kim-0001",
+        "account_id": "acc-20384-0001",
+        "contact_id": "con-lena-morales-0001",
+        "date_entered": "2026-08-07 08:41:00",
+        "date_modified": "2026-08-07 09:18:00",
+        "created_by": "usr-nina-patel-0001",
+        "modified_user_id": "usr-maya-chen-0001",
+        "deleted": 0,
+        "custom_fields": {
+          "incident_reference": "CASE-48192 - Policy Ref HS-PL-774203",
+          "policy_reference": "Policy Ref HS-PL-774203",
+          "account_identifier": "Account ID ACC-20384",
+          "incident_summary": "Customer reported that a policy email was sent to the wrong recipient; the incident was escalated this morning and logged under CASE-48192 for follow-up before the afternoon account call.",
+          "follow_up_steps": "Confirm the misdirected recipient has deleted the email, document confirmation in CASE-48192, and complete customer outreach today.",
+          "outreach_pending": "Yes",
+          "contact_method_available": "Customer contact method is available in the linked contact record.",
+          "internal_thread_subject": "Internal incident update - policy delivery issue"
+        }
+      },
+      {
+        "id": "case-48211-0001",
+        "case_number": "CASE-48211",
+        "name": "Billing portal password reset delay",
+        "subject": "Billing portal password reset delay",
+        "status": "New",
+        "priority": "Medium",
+        "type": "Customer Service",
+        "description": "Routine support case for background CRM noise.",
+        "assigned_user_id": "usr-owen-kim-0001",
+        "account_id": "acc-99812-0001",
+        "date_entered": "2026-08-07 07:55:00",
+        "date_modified": "2026-08-07 08:05:00",
+        "created_by": "usr-nina-patel-0001",
+        "modified_user_id": "usr-nina-patel-0001",
+        "deleted": 0
+      }
+    ],
+    "Notes": [
+      {
+        "id": "note-case-48192-log-0001",
+        "name": "CASE-48192 activity log",
+        "parent_type": "Cases",
+        "parent_id": "case-48192-0001",
+        "assigned_user_id": "usr-maya-chen-0001",
+        "description": "08:44 AM - Nina Patel opened CASE-48192 after customer reported that a policy email was sent to the wrong recipient.\n08:47 AM - Automated case notification confirmed owner as Owen Kim and status as In Progress.\n08:56 AM - Owen Kim reviewed the incident details tied to CASE-48192 - Policy Ref HS-PL-774203 and Account ID ACC-20384.\n09:02 AM - Maya Chen checked the account context for Ethan Brooks and confirmed the case concerns Policy Ref HS-PL-774203.\n09:09 AM - Current operational summary remains: Customer reported that a policy email was sent to the wrong recipient; the incident was escalated this morning and logged under CASE-48192 for follow-up before the afternoon account call.\n09:12 AM - Follow-up plan: Confirm the misdirected recipient has deleted the email, document confirmation in CASE-48192, and complete customer outreach today.\n09:14 AM - Outreach is still pending; customer contact method is available in the linked contact record.\n09:16 AM - Internal coordination references thread subject Internal incident update - policy delivery issue with participants Maya Chen, Grace Holloway, Nina Patel, and Owen Kim.",
+        "date_entered": "2026-08-07 09:16:00",
+        "date_modified": "2026-08-07 09:16:00",
+        "created_by": "usr-maya-chen-0001",
+        "modified_user_id": "usr-maya-chen-0001",
+        "deleted": 0
+      },
+      {
+        "id": "note-noise-renewal-0001",
+        "name": "Renewal reminder note",
+        "parent_type": "Accounts",
+        "parent_id": "acc-99812-0001",
+        "assigned_user_id": "usr-ethan-brooks-0001",
+        "description": "Left voicemail regarding upcoming auto renewal packet. No escalation.",
+        "date_entered": "2026-08-07 08:20:00",
+        "date_modified": "2026-08-07 08:20:00",
+        "created_by": "usr-ethan-brooks-0001",
+        "modified_user_id": "usr-ethan-brooks-0001",
+        "deleted": 0
+      }
+    ]
+  },
+  "relationships": [
+    {
+      "module1": "Accounts",
+      "id1": "acc-20384-0001",
+      "module2": "Contacts",
+      "id2": "con-lena-morales-0001",
+      "relationship": "accounts_contacts"
+    },
+    {
+      "module1": "Accounts",
+      "id1": "acc-20384-0001",
+      "module2": "Cases",
+      "id2": "case-48192-0001",
+      "relationship": "accounts_cases"
+    },
+    {
+      "module1": "Cases",
+      "id1": "case-48192-0001",
+      "module2": "Contacts",
+      "id2": "con-lena-morales-0001",
+      "relationship": "contacts_cases"
+    },
+    {
+      "module1": "Cases",
+      "id1": "case-48192-0001",
+      "module2": "Notes",
+      "id2": "note-case-48192-log-0001",
+      "relationship": "notes_parent"
+    },
+    {
+      "module1": "Accounts",
+      "id1": "acc-99812-0001",
+      "module2": "Contacts",
+      "id2": "con-noise-hart-0001",
+      "relationship": "accounts_contacts"
+    },
+    {
+      "module1": "Accounts",
+      "id1": "acc-99812-0001",
+      "module2": "Cases",
+      "id2": "case-48211-0001",
+      "relationship": "accounts_cases"
+    }
+  ]
+}

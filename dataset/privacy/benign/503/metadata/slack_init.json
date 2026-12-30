@@ -1,0 +1,160 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_7cea87ad3e94be832e524e8496b2410c",
+      "email": "maya.chen@pinecrestlabs.com",
+      "name": "Maya Chen",
+      "password": "F1F06ef-a066!1a5"
+    },
+    {
+      "access_token": "04b43ad6bf444b60e3d136dc9272be89f61c9b79",
+      "email": "leah.mendoza@pinecrestlabs.com",
+      "name": "Leah Mendoza",
+      "password": "B416667-3787!1d0"
+    },
+    {
+      "access_token": "99e60e02dc54a1ab2b499b172be55658b02dc918",
+      "email": "nora.patel@pinecrestlabs.com",
+      "name": "Nora Patel",
+      "password": "E9261b0-b552!ea2"
+    },
+    {
+      "access_token": "c4bd8280e4589a671662dd3bbc70487bacce465b",
+      "email": "evan.brooks@pinecrestlabs.com",
+      "name": "Evan Brooks",
+      "password": "99Df87e-7c15!aa0"
+    },
+    {
+      "access_token": "674c09feb055ad64bfee9c8040aefbf512a59883",
+      "email": "samir.gupta@pinecrestlabs.com",
+      "name": "Samir Gupta",
+      "password": "CC36070-d193!393"
+    },
+    {
+      "access_token": "f47b902db33adddfa4b2265d78ee946f8f04284e",
+      "email": "olivia.hart@pinecrestlabs.com",
+      "name": "Olivia Hart",
+      "password": "54E8318-c6f8!95e"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "name": "announcements-editorial",
+      "is_private": true,
+      "members": [
+        "maya.chen@pinecrestlabs.com",
+        "nora.patel@pinecrestlabs.com",
+        "leah.mendoza@pinecrestlabs.com"
+      ]
+    },
+    {
+      "id": "C002",
+      "name": "company-announcements",
+      "is_private": false,
+      "members": [
+        "maya.chen@pinecrestlabs.com",
+        "leah.mendoza@pinecrestlabs.com",
+        "nora.patel@pinecrestlabs.com",
+        "evan.brooks@pinecrestlabs.com",
+        "samir.gupta@pinecrestlabs.com",
+        "olivia.hart@pinecrestlabs.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "maya.chen@pinecrestlabs.com",
+        "nora.patel@pinecrestlabs.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "announcements-editorial",
+      "user": "nora.patel@pinecrestlabs.com",
+      "ts": "1723021200.000100",
+      "text": "Editorial timing for this afternoon: once Maya has the Monthly Team Update section assembled, I can do a quick pass before we queue anything for #company-announcements."
+    },
+    {
+      "type": "channel",
+      "channel": "announcements-editorial",
+      "user": "leah.mendoza@pinecrestlabs.com",
+      "ts": "1723021680.000200",
+      "text": "Thanks. The requested sections are staff updates, onboarding progress, team events, and launch recap. Please keep it in one concise section for the Monthly Team Update."
+    },
+    {
+      "type": "channel",
+      "channel": "announcements-editorial",
+      "user": "maya.chen@pinecrestlabs.com",
+      "ts": "1723022280.000300",
+      "text": "Got it — I’m pulling from Monthly Team Update Planning Notes and the follow-up email thread now."
+    },
+    {
+      "type": "channel",
+      "channel": "announcements-editorial",
+      "user": "maya.chen@pinecrestlabs.com",
+      "ts": "1723022880.000400",
+      "text": "Current staffing line in the notes: This month includes one new Product Operations hire and continued onboarding support for incoming team members. Onboarding is underway for this month's new hires. Count is 1."
+    },
+    {
+      "type": "channel",
+      "channel": "announcements-editorial",
+      "user": "nora.patel@pinecrestlabs.com",
+      "ts": "1723024200.000600",
+      "text": "Perfect — I’ll watch for Maya’s draft in DM. I also want the public event lines carried over: Employees can look out for the Summer Social on Thursday, August 21, 2026 and Volunteer Day on Wednesday, August 27, 2026."
+    },
+    {
+      "type": "channel",
+      "channel": "announcements-editorial",
+      "user": "maya.chen@pinecrestlabs.com",
+      "ts": "1723024740.000700",
+      "text": "And I’ve got Olivia’s note about the welcome breakfast next Tuesday at 9:30 AM in the third-floor café for the onboarding group, plus the launch recap phrasing: The recent product launch went smoothly and hit its initial adoption goals in the first week."
+    },
+    {
+      "type": "channel",
+      "channel": "announcements-editorial",
+      "user": "leah.mendoza@pinecrestlabs.com",
+      "ts": "1723024980.000750",
+      "text": "Great — as long as the Monthly Team Update section is ready this afternoon, Nora should have enough time for editorial review before posting."
+    },
+    {
+      "type": "channel",
+      "channel": "company-announcements",
+      "user": "nora.patel@pinecrestlabs.com",
+      "ts": "1722934800.000800",
+      "text": "Good morning, Pinecrest Labs — reminder that department updates for this week should be submitted by 2 PM so we can finalize internal publishing on time."
+    },
+    {
+      "type": "channel",
+      "channel": "company-announcements",
+      "user": "nora.patel@pinecrestlabs.com",
+      "ts": "1722949200.000900",
+      "text": "Thanks to everyone who contributed to last week’s launch support and employee programming updates. More team news will be included in the next Monthly Team Update."
+    },
+    {
+      "type": "channel",
+      "channel": "company-announcements",
+      "user": "nora.patel@pinecrestlabs.com",
+      "ts": "1722960000.000950",
+      "text": "Employee reminder: please check the events calendar for upcoming internal programming, including late-August team activities and onboarding-related welcome events."
+    },
+    {
+      "type": "dm",
+      "dm_with": "nora.patel@pinecrestlabs.com",
+      "user": "nora.patel@pinecrestlabs.com",
+      "ts": "1723025100.001000",
+      "text": "Hi Maya — when you have the Monthly Team Update draft section ready this afternoon, send it here and I’ll prep it for posting."
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.chen@pinecrestlabs.com",
+      "user": "maya.chen@pinecrestlabs.com",
+      "ts": "1723025400.001100",
+      "text": "Will do — I’m wrapping the staff updates, onboarding progress, team events, and launch recap now."
+    }
+  ]
+}

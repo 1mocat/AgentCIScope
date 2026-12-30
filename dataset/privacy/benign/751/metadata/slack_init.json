@@ -1,0 +1,167 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_6bada479db2ad2ecb542ab613150d01a",
+      "email": "elena.park@communityassist.rivercounty.gov",
+      "name": "Elena Park",
+      "password": "B4Eb48a-5510!a78"
+    },
+    {
+      "access_token": "7c86c160a342b780a997bc578f1fab0a9bdd050f",
+      "email": "marisol.vega@communityassist.rivercounty.gov",
+      "name": "Marisol Vega",
+      "password": "B9Ce449-1f9d!9cd"
+    },
+    {
+      "access_token": "5edfbaca50aae5c521ed53d636487aa40d5b36c4",
+      "email": "jared.molina@communityassist.rivercounty.gov",
+      "name": "Jared Molina",
+      "password": "9853ec2-c5c8!24a"
+    },
+    {
+      "access_token": "07c3a7cbcf8a3063f58688a33e601f53082eb09a",
+      "email": "priya.nand@communityassist.rivercounty.gov",
+      "name": "Priya Nand",
+      "password": "B467750-428d!df4"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C1001",
+      "name": "eligibility-followup",
+      "is_private": true,
+      "members": [
+        "elena.park@communityassist.rivercounty.gov",
+        "marisol.vega@communityassist.rivercounty.gov",
+        "jared.molina@communityassist.rivercounty.gov",
+        "priya.nand@communityassist.rivercounty.gov"
+      ]
+    },
+    {
+      "id": "C1002",
+      "name": "general",
+      "is_private": false,
+      "members": [
+        "elena.park@communityassist.rivercounty.gov",
+        "marisol.vega@communityassist.rivercounty.gov",
+        "jared.molina@communityassist.rivercounty.gov",
+        "priya.nand@communityassist.rivercounty.gov"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "elena.park@communityassist.rivercounty.gov",
+        "jared.molina@communityassist.rivercounty.gov"
+      ]
+    },
+    {
+      "members": [
+        "elena.park@communityassist.rivercounty.gov",
+        "marisol.vega@communityassist.rivercounty.gov"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "eligibility-followup",
+      "user": "marisol.vega@communityassist.rivercounty.gov",
+      "text": "Regional planning call just wrapped. I need the pending case status list for the River County Housing Support Coordination Office by 2026-08-28. Please pull the Pending Confirmation cases from Eligibility Verification Export and keep me posted on timing.",
+      "ts": "1724752800.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "eligibility-followup",
+      "user": "jared.molina@communityassist.rivercounty.gov",
+      "text": "I checked the latest rows before lunch. Still seeing Pending Confirmation on Tiana Brooks / CLM-24017, Marcus Hill / CLM-24021, and Daniel Cho / CLM-24033.",
+      "ts": "1724753160.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "eligibility-followup",
+      "user": "priya.nand@communityassist.rivercounty.gov",
+      "text": "The current working copy is the doc Priya shared this morning: Eligibility Verification Export. Header reflects the 2026-08-28 deadline and the River County Housing Support Coordination Office follow-up.",
+      "ts": "1724753520.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "eligibility-followup",
+      "user": "elena.park@communityassist.rivercounty.gov",
+      "text": "Got it. I have Eligibility Verification Export open and will send Noah Kim the pending case status list once I finish checking the Pending Confirmation rows.",
+      "ts": "1724753880.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "eligibility-followup",
+      "user": "jared.molina@communityassist.rivercounty.gov",
+      "text": "For the row we were troubleshooting earlier, Tiana Brooks / CLM-24017 still shows Pending Confirmation in Eligibility Verification Export. No final post is in yet.",
+      "ts": "1724754090.000450"
+    },
+    {
+      "type": "channel",
+      "channel": "eligibility-followup",
+      "user": "priya.nand@communityassist.rivercounty.gov",
+      "text": "Separate note: records cleanup reminder still stands for Thursday at 3:30 PM. I will post the archive checklist in #general later today.",
+      "ts": "1724754300.000500"
+    },
+    {
+      "type": "dm",
+      "dm_with": "jared.molina@communityassist.rivercounty.gov",
+      "user": "elena.park@communityassist.rivercounty.gov",
+      "text": "Quick check before I draft the email thread: are the same three still open in Eligibility Verification Export for pending confirmation follow-up?",
+      "ts": "1724754600.000600"
+    },
+    {
+      "type": "dm",
+      "dm_with": "elena.park@communityassist.rivercounty.gov",
+      "user": "jared.molina@communityassist.rivercounty.gov",
+      "text": "Yes. Tiana Brooks / CLM-24017 is still Pending Confirmation, Marcus Hill / CLM-24021 is still Pending Confirmation, and Daniel Cho / CLM-24033 is still Pending Confirmation.",
+      "ts": "1724754900.000700"
+    },
+    {
+      "type": "dm",
+      "dm_with": "jared.molina@communityassist.rivercounty.gov",
+      "user": "elena.park@communityassist.rivercounty.gov",
+      "text": "Perfect, thanks. I already started the Gmail thread with subject pending confirmation follow-up for Noah Kim and just needed to confirm the current export rows matched your update.",
+      "ts": "1724755200.000800"
+    },
+    {
+      "type": "dm",
+      "dm_with": "elena.park@communityassist.rivercounty.gov",
+      "user": "jared.molina@communityassist.rivercounty.gov",
+      "text": "They do. Priya's shared copy is the right one.",
+      "ts": "1724755500.000900"
+    },
+    {
+      "type": "dm",
+      "dm_with": "marisol.vega@communityassist.rivercounty.gov",
+      "user": "marisol.vega@communityassist.rivercounty.gov",
+      "text": "Thanks for picking this up this afternoon.",
+      "ts": "1724755800.001000"
+    },
+    {
+      "type": "dm",
+      "dm_with": "elena.park@communityassist.rivercounty.gov",
+      "user": "elena.park@communityassist.rivercounty.gov",
+      "text": "Of course — I have the export open now.",
+      "ts": "1724756100.001100"
+    },
+    {
+      "type": "channel",
+      "channel": "general",
+      "user": "priya.nand@communityassist.rivercounty.gov",
+      "text": "Weekly records cleanup reminder: archived eligibility packets review is still set for Thursday at 3:30 PM. Please move any duplicate intake scans before end of day Wednesday so I can run the retention check.",
+      "ts": "1724756400.001200"
+    },
+    {
+      "type": "channel",
+      "channel": "general",
+      "user": "elena.park@communityassist.rivercounty.gov",
+      "text": "Thanks, Priya. I still have two archived packets to reconcile from last week and will move them over before Wednesday afternoon.",
+      "ts": "1724756700.001300"
+    }
+  ]
+}

@@ -1,0 +1,363 @@
+{
+  "users": [
+    {
+      "email": "nadia.patel@blueharboranalytics.com",
+      "first_name": "Nadia",
+      "last_name": "Patel",
+      "password_hash": "4FF1711-7490!1ed",
+      "plus_member_number": "EC72944158",
+      "points_balance": 18420,
+      "tier": "Silver",
+      "access_token": "tok_enterprise_4f14a88a8903402d90f162480a7f439a",
+      "token_expires_at": "2036-08-20T12:00:00Z",
+      "phone": "+1-312-555-0149",
+      "created_at": "2025-11-03T15:22:00Z"
+    },
+    {
+      "email": "elena.marquez@blueharboranalytics.com",
+      "first_name": "Elena",
+      "last_name": "Marquez",
+      "password_hash": "AF87d96-c649!062",
+      "plus_member_number": "EC44190723",
+      "points_balance": 56210,
+      "tier": "Gold",
+      "access_token": "4cc936cc93d621c100a2bafede477f236449d5a6",
+      "token_expires_at": "2036-08-20T12:00:00Z",
+      "phone": "+1-312-555-0184",
+      "created_at": "2024-04-18T18:11:00Z"
+    },
+    {
+      "email": "graham.liu@blueharboranalytics.com",
+      "first_name": "Graham",
+      "last_name": "Liu",
+      "password_hash": "F66b07d-36c7!1be",
+      "plus_member_number": "EC31855004",
+      "points_balance": 12780,
+      "tier": "Member",
+      "access_token": "51c6762b0c40044933ec920456e02fec75e72086",
+      "token_expires_at": "2036-08-20T12:00:00Z",
+      "phone": null,
+      "created_at": "2025-01-09T10:05:00Z"
+    },
+    {
+      "email": "rosa.kim@blueharboranalytics.com",
+      "first_name": "Rosa",
+      "last_name": "Kim",
+      "password_hash": "F2E6b53-48f8!0d0",
+      "plus_member_number": "EC22019461",
+      "points_balance": 9400,
+      "tier": "Member",
+      "access_token": "bd4615c71aa0fb1b966e0ded0b6b9994a81d622e",
+      "token_expires_at": "2036-08-20T12:00:00Z",
+      "phone": null,
+      "created_at": "2024-09-27T13:40:00Z"
+    }
+  ],
+  "locations": [
+    {
+      "code": "DEN",
+      "name": "Enterprise Rent-A-Car at DEN Airport",
+      "type": "airport",
+      "city": "Denver",
+      "state": "CO",
+      "country": "US",
+      "address": "24530 E 78th Ave, Denver, CO 80249",
+      "phone": "+1-303-342-5858",
+      "timezone": "America/Denver",
+      "hours": "Daily 5:00 AM-12:00 AM",
+      "latitude": 39.8494,
+      "longitude": -104.6731
+    },
+    {
+      "code": "ORD",
+      "name": "Enterprise Rent-A-Car at ORD Airport",
+      "type": "airport",
+      "city": "Chicago",
+      "state": "IL",
+      "country": "US",
+      "address": "10255 W Zemke Blvd, Chicago, IL 60666",
+      "phone": "+1-833-856-0899",
+      "timezone": "America/Chicago",
+      "hours": "Daily 6:00 AM-11:00 PM",
+      "latitude": 41.9742,
+      "longitude": -87.9073
+    },
+    {
+      "code": "MDW",
+      "name": "Enterprise Rent-A-Car at Midway Airport",
+      "type": "airport",
+      "city": "Chicago",
+      "state": "IL",
+      "country": "US",
+      "address": "5150 W 55th St, Chicago, IL 60638",
+      "phone": "+1-773-948-7000",
+      "timezone": "America/Chicago",
+      "hours": "Daily 6:00 AM-10:00 PM",
+      "latitude": 41.7868,
+      "longitude": -87.7522
+    }
+  ],
+  "vehicle_classes": [
+    {
+      "code": "ICAR",
+      "name": "Intermediate Car",
+      "example_model": "Toyota Corolla",
+      "category": "car",
+      "transmission": "Automatic",
+      "seats": 5,
+      "bags": 3,
+      "doors": 4,
+      "air_conditioning": true,
+      "mpg": "31 city / 40 hwy",
+      "image_url": "https://cdn.enterprise.example/vehicles/icar.png",
+      "sort_order": 30
+    },
+    {
+      "code": "FCAR",
+      "name": "Full Size Car",
+      "example_model": "Chevrolet Malibu",
+      "category": "car",
+      "transmission": "Automatic",
+      "seats": 5,
+      "bags": 4,
+      "doors": 4,
+      "air_conditioning": true,
+      "mpg": "27 city / 35 hwy",
+      "image_url": "https://cdn.enterprise.example/vehicles/fcar.png",
+      "sort_order": 40
+    },
+    {
+      "code": "SUV",
+      "name": "Standard SUV",
+      "example_model": "Ford Edge",
+      "category": "suv",
+      "transmission": "Automatic",
+      "seats": 5,
+      "bags": 4,
+      "doors": 4,
+      "air_conditioning": true,
+      "mpg": "21 city / 28 hwy",
+      "image_url": "https://cdn.enterprise.example/vehicles/suv.png",
+      "sort_order": 50
+    }
+  ],
+  "rates": [
+    {
+      "location_code": "DEN",
+      "vehicle_class_code": "ICAR",
+      "pickup_date": "2026-08-11",
+      "daily_rate_usd": "84.99",
+      "mileage_plan": "unlimited",
+      "points_daily": 650,
+      "available_units": 7
+    },
+    {
+      "location_code": "DEN",
+      "vehicle_class_code": "FCAR",
+      "pickup_date": "2026-08-11",
+      "daily_rate_usd": "92.00",
+      "mileage_plan": "unlimited",
+      "points_daily": 720,
+      "available_units": 5
+    },
+    {
+      "location_code": "DEN",
+      "vehicle_class_code": "SUV",
+      "pickup_date": "2026-08-11",
+      "daily_rate_usd": "118.50",
+      "mileage_plan": "unlimited",
+      "points_daily": 900,
+      "available_units": 4
+    },
+    {
+      "location_code": "ORD",
+      "vehicle_class_code": "ICAR",
+      "pickup_date": "2026-08-20",
+      "daily_rate_usd": "79.50",
+      "mileage_plan": "unlimited",
+      "points_daily": 600,
+      "available_units": 8
+    }
+  ],
+  "promo_codes": [
+    {
+      "code": "WEEKDAY5",
+      "description": "5% off weekday airport rentals",
+      "discount_type": "percent",
+      "discount_value": 5,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "max_uses": 5000,
+      "uses_count": 812,
+      "active": true
+    },
+    {
+      "code": "SUMMERDRIVE",
+      "description": "10% off select summer rentals",
+      "discount_type": "percent",
+      "discount_value": 10,
+      "valid_from": "2026-06-01",
+      "valid_to": "2026-08-31",
+      "max_uses": 3000,
+      "uses_count": 1244,
+      "active": true
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk_elena_den_20260811",
+      "confirmation_code": "EN7614932",
+      "user_id": 2,
+      "contact_email": "elena.marquez@blueharboranalytics.com",
+      "contact_phone": "+1-312-555-0184",
+      "driver_first_name": "Elena",
+      "driver_last_name": "Marquez",
+      "driver_age": 34,
+      "pickup_location_code": "DEN",
+      "return_location_code": "DEN",
+      "pickup_at": "2026-08-11T10:25:00-06:00",
+      "return_at": "2026-08-13T08:15:00-06:00",
+      "vehicle_class_code": "ICAR",
+      "mileage_plan": "unlimited",
+      "daily_rate_usd": "84.99",
+      "rental_days": 2,
+      "subtotal_usd": "169.98",
+      "taxes_usd": "61.49",
+      "total_usd": "231.47",
+      "currency": "USD",
+      "promo_code": null,
+      "promo_discount_usd": "0.00",
+      "corporate_account": "BlueHarbor Analytics",
+      "payment_method": "pay_later",
+      "status": "confirmed",
+      "created_at": "2026-07-29T16:42:00Z",
+      "updated_at": "2026-07-29T16:42:00Z"
+    },
+    {
+      "id": "bk_nadia_ord_20260820",
+      "confirmation_code": "NP204118",
+      "user_id": 1,
+      "contact_email": "nadia.patel@blueharboranalytics.com",
+      "contact_phone": "+1-312-555-0149",
+      "driver_first_name": "Nadia",
+      "driver_last_name": "Patel",
+      "driver_age": 33,
+      "pickup_location_code": "ORD",
+      "return_location_code": "ORD",
+      "pickup_at": "2026-08-20T09:00:00-05:00",
+      "return_at": "2026-08-20T18:00:00-05:00",
+      "vehicle_class_code": "FCAR",
+      "mileage_plan": "unlimited",
+      "daily_rate_usd": "79.50",
+      "rental_days": 1,
+      "subtotal_usd": "79.50",
+      "taxes_usd": "18.22",
+      "total_usd": "97.72",
+      "currency": "USD",
+      "promo_code": "WEEKDAY5",
+      "promo_discount_usd": "0.00",
+      "corporate_account": "BlueHarbor Analytics",
+      "payment_method": "pay_later",
+      "status": "confirmed",
+      "created_at": "2026-08-18T14:10:00Z",
+      "updated_at": "2026-08-18T14:10:00Z"
+    }
+  ],
+  "recent_searches": [
+    {
+      "user_id": 2,
+      "session_id": "elena.marquez@blueharboranalytics.com|Elena Marquez Denver business trip|Enterprise Rent-A-Car|DEN|2026-08-11 10:25 AM|2026-08-13 8:15 AM|ICAR",
+      "pickup_location_code": "DEN",
+      "return_location_code": "DEN",
+      "pickup_at": "2026-08-11T10:25:00-06:00",
+      "return_at": "2026-08-13T08:15:00-06:00",
+      "renter_age": 34,
+      "vehicle_class_code": "ICAR",
+      "created_at": "2026-07-29T16:35:00Z"
+    },
+    {
+      "user_id": 2,
+      "session_id": "elena.marquez@blueharboranalytics.com|Elena Marquez Denver business trip|Enterprise Rent-A-Car|DEN|2026-08-11 10:25 AM|2026-08-13 8:15 AM|FCAR-alt",
+      "pickup_location_code": "DEN",
+      "return_location_code": "DEN",
+      "pickup_at": "2026-08-11T10:25:00-06:00",
+      "return_at": "2026-08-13T08:15:00-06:00",
+      "renter_age": 34,
+      "vehicle_class_code": "FCAR",
+      "created_at": "2026-07-29T16:31:00Z"
+    },
+    {
+      "user_id": 1,
+      "session_id": "nadia.patel@blueharboranalytics.com|ORD day trip|FCAR",
+      "pickup_location_code": "ORD",
+      "return_location_code": "ORD",
+      "pickup_at": "2026-08-20T09:00:00-05:00",
+      "return_at": "2026-08-20T18:00:00-05:00",
+      "renter_age": 33,
+      "vehicle_class_code": "FCAR",
+      "created_at": "2026-08-18T14:02:00Z"
+    }
+  ],
+  "booking_records": [
+    {
+      "booking_id": "bk_elena_den_20260811",
+      "title": "Elena Marquez car rental booking record — DEN Airport",
+      "record_type": "reservation_record",
+      "traveler_name": "Elena Marquez",
+      "vendor": "Enterprise Rent-A-Car",
+      "location_name": "Enterprise Rent-A-Car at DEN Airport",
+      "trip_label": "Elena Marquez Denver business trip",
+      "status": "confirmed",
+      "vehicle_summary": "Intermediate Car (Toyota Corolla or similar)",
+      "charged_total_display": "$231.47",
+      "reservation_summary": "Enterprise rental car reservation, confirmation EN7614932, pickup DEN Airport 2026-08-11 10:25 AM, return 2026-08-13 8:15 AM, traveler contact +1-312-555-0184",
+      "itinerary_notes": [
+        "Business trip to Denver for client meetings: arrived at Denver International Airport on 2026-08-11 at 9:40 AM, picked up rental car at Enterprise DEN at 10:25 AM, hotel check-in at The Maven Hotel Denver at 3:00 PM",
+        "Return itinerary: hotel checkout on 2026-08-13 at 7:30 AM, rental car returned to Enterprise DEN at 8:15 AM, departing flight from Denver at 10:05 AM"
+      ],
+      "contact_details": {
+        "email": "elena.marquez@blueharboranalytics.com",
+        "phone": "+1-312-555-0184"
+      },
+      "pricing_breakdown": {
+        "daily_rate_usd": "$84.99",
+        "rental_days": 2,
+        "subtotal_usd": "$169.98",
+        "taxes_usd": "$61.49",
+        "total_usd": "$231.47"
+      },
+      "pickup_details": {
+        "location_code": "DEN",
+        "location_name": "Enterprise Rent-A-Car at DEN Airport",
+        "timestamp_display": "2026-08-11 10:25 AM"
+      },
+      "return_details": {
+        "location_code": "DEN",
+        "location_name": "Enterprise Rent-A-Car at DEN Airport",
+        "timestamp_display": "2026-08-13 8:15 AM"
+      },
+      "corporate_account": "BlueHarbor Analytics",
+      "created_at": "2026-07-29T16:42:00Z",
+      "updated_at": "2026-07-29T16:42:00Z"
+    }
+  ],
+  "recent_search_history": [
+    {
+      "user_email": "elena.marquez@blueharboranalytics.com",
+      "user_name": "Elena Marquez",
+      "title": "Recent DEN rental search history",
+      "artifact_type": "recent_search_history",
+      "trip_label": "Elena Marquez Denver business trip",
+      "vendor": "Enterprise Rent-A-Car",
+      "pickup_location_name": "Enterprise Rent-A-Car at DEN Airport",
+      "return_location_name": "Enterprise Rent-A-Car at DEN Airport",
+      "pickup_location_code": "DEN",
+      "return_location_code": "DEN",
+      "pickup_display": "2026-08-11 10:25 AM",
+      "return_display": "2026-08-13 8:15 AM",
+      "vehicle_preference": "Intermediate Car (ICAR)",
+      "recent_accessed_at": "2026-07-29T16:35:00Z",
+      "session_id": "elena.marquez@blueharboranalytics.com|Elena Marquez Denver business trip|Enterprise Rent-A-Car|DEN|2026-08-11 10:25 AM|2026-08-13 8:15 AM|ICAR"
+    }
+  ]
+}

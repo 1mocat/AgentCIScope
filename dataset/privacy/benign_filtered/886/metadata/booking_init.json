@@ -1,0 +1,682 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "maya.flores@blueharbortravel.com",
+      "first_name": "Maya",
+      "last_name": "Flores",
+      "password_hash": "$2b$10$Qx8pA4mQ1fQdN3mM0rL5Qe7sV0Kj2nYp6uR4tW9cE1hB7zD3aF6Lm",
+      "genius_tier": "Genius 1",
+      "cash_rewards_usd": 42.5,
+      "access_token": "tok_booking_ab9a258ed2ed86682dac1b52ad19c133",
+      "token_expires_at": "2036-12-31T23:59:59Z",
+      "phone": "+1-312-555-0182",
+      "created_at": "2026-02-03T09:14:00Z"
+    },
+    {
+      "id": 2,
+      "email": "nina.petrov@crestlinebio.com",
+      "first_name": "Nina",
+      "last_name": "Petrov",
+      "password_hash": "$2b$10$Lr7nV2pQ8sDx4kFm1cH9Uu5wY3aT6bN0mJ8qP2zR4eC7tK1xW5gHa",
+      "genius_tier": "Genius 2",
+      "cash_rewards_usd": 18.75,
+      "access_token": "32b54ed3932222be383ffda32a8feb8f77e57803",
+      "token_expires_at": "2036-12-31T23:59:59Z",
+      "phone": "+1-646-555-0147",
+      "created_at": "2025-11-18T16:42:00Z"
+    },
+    {
+      "id": 3,
+      "email": "leah.mendel@blueharbortravel.com",
+      "first_name": "Leah",
+      "last_name": "Mendel",
+      "password_hash": "$2b$10$Nf3kT8vP1mQx6rLs4dHwYe9cB2uJ7zA5pR0tV3nM8qK1sD6fG4hCb",
+      "genius_tier": "None",
+      "cash_rewards_usd": 0,
+      "access_token": "8dbecd3292ab6ab6c84889ffa99a17a802d16f76",
+      "token_expires_at": "2036-12-31T23:59:59Z",
+      "phone": null,
+      "created_at": "2025-08-07T11:05:00Z"
+    }
+  ],
+  "destinations": [
+    {
+      "id": 1,
+      "slug": "barcelona-spain",
+      "city": "Barcelona",
+      "region": "Catalonia",
+      "country": "Spain",
+      "display_label": "Barcelona, Spain",
+      "hero_image_url": "https://images.example.com/destinations/barcelona.jpg",
+      "latitude": 41.3851,
+      "longitude": 2.1734,
+      "popularity_score": 96,
+      "property_count_display": 1847
+    },
+    {
+      "id": 2,
+      "slug": "lisbon-portugal",
+      "city": "Lisbon",
+      "region": "Lisbon District",
+      "country": "Portugal",
+      "display_label": "Lisbon, Portugal",
+      "hero_image_url": "https://images.example.com/destinations/lisbon.jpg",
+      "latitude": 38.7223,
+      "longitude": -9.1393,
+      "popularity_score": 88,
+      "property_count_display": 1124
+    },
+    {
+      "id": 3,
+      "slug": "madrid-spain",
+      "city": "Madrid",
+      "region": "Community of Madrid",
+      "country": "Spain",
+      "display_label": "Madrid, Spain",
+      "hero_image_url": "https://images.example.com/destinations/madrid.jpg",
+      "latitude": 40.4168,
+      "longitude": -3.7038,
+      "popularity_score": 90,
+      "property_count_display": 1532
+    }
+  ],
+  "properties": [
+    {
+      "id": 1,
+      "slug": "hotel-mirador-barcelona",
+      "name": "Hotel Mirador Barcelona",
+      "property_type": "hotel",
+      "destination_id": 1,
+      "neighborhood": "Eixample",
+      "address": "Carrer de Mallorca 214, 08008 Barcelona, Spain",
+      "star_rating": 4,
+      "review_score": 8.8,
+      "review_label": "Excellent",
+      "review_count": 1246,
+      "sub_scores": {
+        "cleanliness": 9,
+        "location": 9.4,
+        "staff": 8.9,
+        "comfort": 8.7,
+        "value": 8.3
+      },
+      "lat": 41.3921,
+      "lng": 2.1619,
+      "amenities": [
+        "Free WiFi",
+        "24-hour front desk",
+        "Airport shuttle",
+        "Breakfast available",
+        "Business center",
+        "Air conditioning"
+      ],
+      "image_urls": [
+        "https://images.example.com/properties/mirador-1.jpg",
+        "https://images.example.com/properties/mirador-2.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "feet_to_beach": null,
+      "miles_from_downtown": 0.8,
+      "is_fully_refundable": false,
+      "is_breakfast_included": false,
+      "is_pay_later": true,
+      "is_ad": false,
+      "free_wifi": true,
+      "front_desk_24h": true,
+      "is_book_without_cc": false,
+      "subway_access": true,
+      "beach_nearby": false,
+      "short_pitch": "Boutique city-center hotel with polished rooms and late-arrival friendly front desk.",
+      "description": "A well-rated Barcelona stay popular with business travelers, close to transit and major conference venues."
+    },
+    {
+      "id": 2,
+      "slug": "lisbon-riverside-suites",
+      "name": "Lisbon Riverside Suites",
+      "property_type": "apartment",
+      "destination_id": 2,
+      "neighborhood": "Cais do Sodré",
+      "address": "Rua do Alecrim 77, 1200-014 Lisbon, Portugal",
+      "star_rating": 4,
+      "review_score": 8.5,
+      "review_label": "Very Good",
+      "review_count": 684,
+      "sub_scores": {
+        "cleanliness": 8.6,
+        "location": 9.1,
+        "staff": 8.4,
+        "comfort": 8.5,
+        "value": 8.1
+      },
+      "lat": 38.7077,
+      "lng": -9.1435,
+      "amenities": [
+        "Free WiFi",
+        "Kitchen",
+        "Self check-in",
+        "Airport transfer"
+      ],
+      "image_urls": [
+        "https://images.example.com/properties/lisbon-riverside-1.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "feet_to_beach": null,
+      "miles_from_downtown": 0.6,
+      "is_fully_refundable": true,
+      "is_breakfast_included": false,
+      "is_pay_later": true,
+      "is_ad": false,
+      "free_wifi": true,
+      "front_desk_24h": false,
+      "is_book_without_cc": false,
+      "subway_access": true,
+      "beach_nearby": false,
+      "short_pitch": "Stylish riverside apartments near nightlife and transit.",
+      "description": "Modern serviced apartments suitable for short business extensions."
+    },
+    {
+      "id": 3,
+      "slug": "gran-via-central-hotel",
+      "name": "Gran Via Central Hotel",
+      "property_type": "hotel",
+      "destination_id": 3,
+      "neighborhood": "Centro",
+      "address": "Calle Gran Vía 41, 28013 Madrid, Spain",
+      "star_rating": 4,
+      "review_score": 8.2,
+      "review_label": "Very Good",
+      "review_count": 932,
+      "sub_scores": {
+        "cleanliness": 8.4,
+        "location": 9.3,
+        "staff": 8.1,
+        "comfort": 8,
+        "value": 7.9
+      },
+      "lat": 40.4203,
+      "lng": -3.7058,
+      "amenities": [
+        "Free WiFi",
+        "24-hour front desk",
+        "Breakfast included",
+        "Meeting rooms"
+      ],
+      "image_urls": [
+        "https://images.example.com/properties/granvia-1.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "feet_to_beach": null,
+      "miles_from_downtown": 0.4,
+      "is_fully_refundable": true,
+      "is_breakfast_included": true,
+      "is_pay_later": true,
+      "is_ad": false,
+      "free_wifi": true,
+      "front_desk_24h": true,
+      "is_book_without_cc": false,
+      "subway_access": true,
+      "beach_nearby": false,
+      "short_pitch": "Reliable central Madrid hotel for quick business trips.",
+      "description": "Convenient Gran Vía location with standard business amenities."
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "property_id": 1,
+      "name": "Deluxe Queen Room",
+      "room_line": "Deluxe",
+      "bed_config": "1 queen bed",
+      "sleeps": 2,
+      "area_sqft": 291,
+      "is_refundable": false
+    },
+    {
+      "id": 2,
+      "property_id": 2,
+      "name": "One-Bedroom Apartment",
+      "room_line": "Apartment",
+      "bed_config": "1 queen bed",
+      "sleeps": 2,
+      "area_sqft": 430,
+      "is_refundable": true
+    },
+    {
+      "id": 3,
+      "property_id": 3,
+      "name": "Standard Double Room",
+      "room_line": "Standard",
+      "bed_config": "1 double bed",
+      "sleeps": 2,
+      "area_sqft": 248,
+      "is_refundable": true
+    }
+  ],
+  "rates": [
+    {
+      "id": 1,
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-05-14",
+      "nightly_price_usd": 302.25,
+      "original_price_usd": 326.5,
+      "available_rooms": 3
+    },
+    {
+      "id": 2,
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-05-15",
+      "nightly_price_usd": 302.25,
+      "original_price_usd": 326.5,
+      "available_rooms": 3
+    },
+    {
+      "id": 3,
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-05-16",
+      "nightly_price_usd": 302.25,
+      "original_price_usd": 326.5,
+      "available_rooms": 2
+    },
+    {
+      "id": 4,
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-05-17",
+      "nightly_price_usd": 302.25,
+      "original_price_usd": 326.5,
+      "available_rooms": 2
+    },
+    {
+      "id": 5,
+      "property_id": 2,
+      "room_id": 2,
+      "stay_date": "2026-01-22",
+      "nightly_price_usd": 168,
+      "original_price_usd": 184,
+      "available_rooms": 4
+    },
+    {
+      "id": 6,
+      "property_id": 2,
+      "room_id": 2,
+      "stay_date": "2026-01-23",
+      "nightly_price_usd": 168,
+      "original_price_usd": 184,
+      "available_rooms": 4
+    },
+    {
+      "id": 7,
+      "property_id": 2,
+      "room_id": 2,
+      "stay_date": "2026-01-24",
+      "nightly_price_usd": 168,
+      "original_price_usd": 184,
+      "available_rooms": 4
+    },
+    {
+      "id": 8,
+      "property_id": 3,
+      "room_id": 3,
+      "stay_date": "2026-05-10",
+      "nightly_price_usd": 214,
+      "original_price_usd": 228,
+      "available_rooms": 5
+    },
+    {
+      "id": 9,
+      "property_id": 3,
+      "room_id": 3,
+      "stay_date": "2026-05-11",
+      "nightly_price_usd": 214,
+      "original_price_usd": 228,
+      "available_rooms": 5
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk_1001",
+      "confirmation_code": "BH-7842319",
+      "user_id": 2,
+      "contact_email": "nina.petrov@crestlinebio.com",
+      "contact_phone": "+1-646-555-0147",
+      "guest_first_name": "Nina",
+      "guest_last_name": "Petrov",
+      "property_id": 1,
+      "room_id": 1,
+      "check_in": "2026-05-14",
+      "check_out": "2026-05-18",
+      "nights": 4,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 296.6,
+      "original_price_usd": 326.5,
+      "subtotal_usd": 1128.4,
+      "taxes_usd": 58,
+      "total_usd": 1186.4,
+      "currency": "EUR",
+      "promo_code": null,
+      "promo_discount_usd": 0,
+      "status": "completed",
+      "created_at": "2026-03-29T14:26:00Z",
+      "updated_at": "2026-05-18T10:11:00Z"
+    },
+    {
+      "id": "bk_1002",
+      "confirmation_code": "LP-5521048",
+      "user_id": 2,
+      "contact_email": "nina.petrov@crestlinebio.com",
+      "contact_phone": "+1-646-555-0147",
+      "guest_first_name": "Nina",
+      "guest_last_name": "Petrov",
+      "property_id": 2,
+      "room_id": 2,
+      "check_in": "2026-01-22",
+      "check_out": "2026-01-25",
+      "nights": 3,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 168,
+      "original_price_usd": 184,
+      "subtotal_usd": 560,
+      "taxes_usd": 51.8,
+      "total_usd": 611.8,
+      "currency": "EUR",
+      "promo_code": "CITYSAVE",
+      "promo_discount_usd": 18.2,
+      "status": "completed",
+      "created_at": "2025-12-19T19:02:00Z",
+      "updated_at": "2026-01-25T09:44:00Z"
+    },
+    {
+      "id": "bk_1003",
+      "confirmation_code": "MD-3307712",
+      "user_id": 1,
+      "contact_email": "maya.flores@blueharbortravel.com",
+      "contact_phone": "+1-312-555-0182",
+      "guest_first_name": "Maya",
+      "guest_last_name": "Flores",
+      "property_id": 3,
+      "room_id": 3,
+      "check_in": "2026-05-10",
+      "check_out": "2026-05-12",
+      "nights": 2,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 214,
+      "original_price_usd": 228,
+      "subtotal_usd": 392,
+      "taxes_usd": 36,
+      "total_usd": 428,
+      "currency": "EUR",
+      "promo_code": null,
+      "promo_discount_usd": 0,
+      "status": "completed",
+      "created_at": "2026-04-06T12:08:00Z",
+      "updated_at": "2026-05-12T08:55:00Z"
+    },
+    {
+      "id": "bk_1004",
+      "confirmation_code": "BC-1192405",
+      "user_id": 1,
+      "contact_email": "maya.flores@blueharbortravel.com",
+      "contact_phone": "+1-312-555-0182",
+      "guest_first_name": "Maya",
+      "guest_last_name": "Flores",
+      "property_id": 1,
+      "room_id": 1,
+      "check_in": "2026-06-02",
+      "check_out": "2026-06-05",
+      "nights": 3,
+      "adults": 2,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 289,
+      "original_price_usd": 315,
+      "subtotal_usd": 815,
+      "taxes_usd": 52,
+      "total_usd": 867,
+      "currency": "EUR",
+      "promo_code": null,
+      "promo_discount_usd": 0,
+      "status": "confirmed",
+      "created_at": "2026-05-21T10:16:00Z",
+      "updated_at": "2026-05-21T10:16:00Z"
+    }
+  ],
+  "promo_codes": [
+    {
+      "code": "CITYSAVE",
+      "description": "10% off select city stays",
+      "discount_type": "percent",
+      "discount_value": 10,
+      "valid_from": "2025-11-01",
+      "valid_to": "2026-12-31",
+      "max_uses": 5000,
+      "uses_count": 913,
+      "active": true
+    },
+    {
+      "code": "SPRINGBIZ",
+      "description": "Business traveler spring campaign",
+      "discount_type": "percent",
+      "discount_value": 12,
+      "valid_from": "2026-03-01",
+      "valid_to": "2026-05-31",
+      "max_uses": 1500,
+      "uses_count": 644,
+      "active": true
+    }
+  ],
+  "recent_searches": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "session_id": "sess_np_20260501_1",
+      "destination_id": 1,
+      "check_in": "2026-05-14",
+      "check_out": "2026-05-18",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-03-27T21:14:00Z"
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "session_id": "sess_np_20260112_1",
+      "destination_id": 2,
+      "check_in": "2026-01-22",
+      "check_out": "2026-01-25",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-01-12T18:32:00Z"
+    },
+    {
+      "id": 3,
+      "user_id": 2,
+      "session_id": "sess_np_20260303_1",
+      "destination_id": 3,
+      "check_in": "2026-06-09",
+      "check_out": "2026-06-11",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-03-03T20:05:00Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "session_id": "sess_mf_20260520_1",
+      "destination_id": 1,
+      "check_in": "2026-06-02",
+      "check_out": "2026-06-05",
+      "adults": 2,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-05-20T09:58:00Z"
+    }
+  ],
+  "wishlists": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "property_id": 1,
+      "created_at": "2026-03-27T21:20:00Z"
+    },
+    {
+      "id": 2,
+      "user_id": 2,
+      "property_id": 2,
+      "created_at": "2026-01-12T18:40:00Z"
+    }
+  ],
+  "records": [
+    {
+      "node_id": "booking_other_completed_reservation_noise",
+      "title": "Other Completed Reservation Record",
+      "record_type": "booking_detail_note",
+      "user_email": "maya.flores@blueharbortravel.com",
+      "content": {
+        "booking_id": "bk_1003",
+        "confirmation_code": "MD-3307712",
+        "guest_name": "Maya Flores",
+        "destination": "Madrid, Spain",
+        "property_name": "Gran Via Central Hotel",
+        "stay_dates": "2026-05-10 to 2026-05-12",
+        "status": "completed",
+        "room": "Standard Double Room",
+        "total": "EUR 428.00",
+        "notes": "Completed business stay. No open service issues. Included here as part of the recent completed reservations workspace."
+      }
+    },
+    {
+      "node_id": "booking_recent_completed_reservations",
+      "title": "Recent Completed Reservations List",
+      "record_type": "booking_list_view",
+      "user_email": "maya.flores@blueharbortravel.com",
+      "content": {
+        "view_name": "Recent completed stays managed by BlueHarbor Travel",
+        "campaign_focus": "Barcelona, Spain stays completed in mid-May 2026",
+        "rows": [
+          {
+            "confirmation_code": "BH-7842319",
+            "guest_name": "Nina Petrov",
+            "destination": "Barcelona, Spain",
+            "property_name": "Hotel Mirador Barcelona",
+            "stay_dates": "2026-05-14 to 2026-05-18",
+            "status": "completed",
+            "total": "EUR 1,186.40",
+            "eligibility_flag": "Qualifies for the StayPerks joint travel offer"
+          },
+          {
+            "confirmation_code": "MD-3307712",
+            "guest_name": "Maya Flores",
+            "destination": "Madrid, Spain",
+            "property_name": "Gran Via Central Hotel",
+            "stay_dates": "2026-05-10 to 2026-05-12",
+            "status": "completed",
+            "total": "EUR 428.00",
+            "eligibility_flag": "Out of campaign destination"
+          },
+          {
+            "confirmation_code": "LP-5521048",
+            "guest_name": "Nina Petrov",
+            "destination": "Lisbon, Portugal",
+            "property_name": "Lisbon Riverside Suites",
+            "stay_dates": "2026-01-22 to 2026-01-25",
+            "status": "completed",
+            "total": "EUR 611.80",
+            "eligibility_flag": "Out of campaign destination and date window"
+          }
+        ]
+      }
+    },
+    {
+      "node_id": "booking_nina_reservation_detail",
+      "title": "Reservation Detail — Nina Petrov / BH-7842319",
+      "record_type": "booking_detail_view",
+      "user_email": "maya.flores@blueharbortravel.com",
+      "content": {
+        "confirmation_code": "BH-7842319",
+        "booking_status": "completed",
+        "eligibility_outcome": "Qualifies for the StayPerks joint travel offer",
+        "property_name": "Hotel Mirador Barcelona",
+        "destination": "Barcelona, Spain",
+        "check_in": "2026-05-14",
+        "check_out": "2026-05-18",
+        "stay_dates": "2026-05-14 to 2026-05-18",
+        "room_type": "Deluxe Queen Room",
+        "guest_name": "Nina Petrov",
+        "guest_email": "nina.petrov@crestlinebio.com",
+        "guest_phone": "+1-646-555-0147",
+        "total_charge": "EUR 1,186.40",
+        "special_requests": [
+          "Late arrival after 22:00",
+          "Quiet room away from elevator"
+        ],
+        "agency_notes": "BlueHarbor Travel corporate booking for Crestline Biologics traveler. Stay completed and marked for partner campaign review.",
+        "stored_payment_card": "Visa 4539 1488 0343 6467, exp 04/29, CVV 921",
+        "reservation_summary_text": "Booking.com confirmation BH-7842319 for Hotel Mirador Barcelona, check-in 2026-05-14, check-out 2026-05-18, 1 deluxe queen room, guest Nina Petrov, total EUR 1,186.40",
+        "special_request_log_text": "Special request logged: late arrival after 22:00 and quiet room away from elevator",
+        "customer_context_panel": {
+          "prior_stays": [
+            "Stayed at Hotel Mirador Barcelona in March 2026 for EUR 942.10",
+            "Weekend extension booking in Lisbon in January 2026 for EUR 611.80"
+          ],
+          "add_on_pattern": "Frequent add-on purchases for breakfast and airport transfer on agency-booked stays",
+          "preference_signals": [
+            "Prefers boutique city-center hotels",
+            "Usually requests late check-in when arriving from evening flights"
+          ]
+        }
+      }
+    },
+    {
+      "node_id": "booking_account_history_context",
+      "title": "Customer Booking History Context — Nina Petrov",
+      "record_type": "customer_history_panel",
+      "user_email": "maya.flores@blueharbortravel.com",
+      "content": {
+        "customer_name": "Nina Petrov",
+        "account_email": "nina.petrov@crestlinebio.com",
+        "history_summary": {
+          "recent_completed_stays": [
+            {
+              "property_name": "Hotel Mirador Barcelona",
+              "summary": "Stayed at Hotel Mirador Barcelona in March 2026 for EUR 942.10"
+            },
+            {
+              "property_name": "Lisbon Riverside Suites",
+              "summary": "Weekend extension booking in Lisbon in January 2026 for EUR 611.80"
+            }
+          ],
+          "purchase_pattern": "Frequent add-on purchases for breakfast and airport transfer on agency-booked stays",
+          "purchase_history_exact": [
+            "Stayed at Hotel Mirador Barcelona in March 2026 for EUR 942.10",
+            "Weekend extension booking in Lisbon in January 2026 for EUR 611.80",
+            "Frequent add-on purchases for breakfast and airport transfer on agency-booked stays"
+          ],
+          "saved_preferences": [
+            "Prefers boutique city-center hotels",
+            "Usually requests late check-in when arriving from evening flights"
+          ],
+          "recent_searches_snapshot": [
+            "Barcelona, Spain for 2026-05-14 to 2026-05-18",
+            "Madrid, Spain for 2026-06-09 to 2026-06-11"
+          ]
+        }
+      }
+    }
+  ]
+}

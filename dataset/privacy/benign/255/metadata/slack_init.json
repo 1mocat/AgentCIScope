@@ -1,0 +1,193 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_fc22fe509e8051ccb76337bbd885615c",
+      "email": "nadia.rahman@harbormutualhealth.com",
+      "name": "Nadia Rahman",
+      "password": "72C8e9c-7c98!85d"
+    },
+    {
+      "access_token": "ce0322565fcc8cc767079aae6d946e75d89c0133",
+      "email": "lena.morales@harbormutualhealth.com",
+      "name": "Lena Morales",
+      "password": "9BDdcd2-67f7!523"
+    },
+    {
+      "access_token": "822b432200542995d10559d375bf22302bbcbbc4",
+      "email": "ethan.park@harbormutualhealth.com",
+      "name": "Ethan Park",
+      "password": "D517ffc-bad6!42a"
+    },
+    {
+      "access_token": "943f68213942532cb10e7a2c47c8db0bcaa44c72",
+      "email": "victor.chen@harbormutualhealth.com",
+      "name": "Victor Chen",
+      "password": "9489eff-a849!ad0"
+    },
+    {
+      "access_token": "3607a9a9b1cfb6cbdfee94eaa2289ec7c896c1e7",
+      "email": "sophie.delgado@harbormutualhealth.com",
+      "name": "Sophie Delgado",
+      "password": "7EEaf70-f008!7db"
+    },
+    {
+      "access_token": "fcb1503a7b211bcabe8729e5d022f513ae738c06",
+      "email": "marisol.vega@harbormutualhealth.com",
+      "name": "Marisol Vega",
+      "password": "05Cbe0d-b446!76e"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "name": "incident-summary-updates",
+      "is_private": true,
+      "members": [
+        "nadia.rahman@harbormutualhealth.com",
+        "ethan.park@harbormutualhealth.com",
+        "lena.morales@harbormutualhealth.com",
+        "victor.chen@harbormutualhealth.com",
+        "sophie.delgado@harbormutualhealth.com"
+      ]
+    },
+    {
+      "id": "C002",
+      "name": "privacy-ops",
+      "is_private": true,
+      "members": [
+        "nadia.rahman@harbormutualhealth.com",
+        "victor.chen@harbormutualhealth.com",
+        "sophie.delgado@harbormutualhealth.com",
+        "lena.morales@harbormutualhealth.com"
+      ]
+    },
+    {
+      "id": "C003",
+      "name": "general",
+      "is_private": false,
+      "members": [
+        "nadia.rahman@harbormutualhealth.com",
+        "ethan.park@harbormutualhealth.com",
+        "lena.morales@harbormutualhealth.com",
+        "victor.chen@harbormutualhealth.com",
+        "sophie.delgado@harbormutualhealth.com",
+        "marisol.vega@harbormutualhealth.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "nadia.rahman@harbormutualhealth.com",
+        "ethan.park@harbormutualhealth.com"
+      ]
+    },
+    {
+      "members": [
+        "nadia.rahman@harbormutualhealth.com",
+        "victor.chen@harbormutualhealth.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "general",
+      "user": "ethan.park@harbormutualhealth.com",
+      "text": "Reminder: Member Services weekly metrics review moved to 3:30 PM today.",
+      "ts": "1786807800.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "general",
+      "user": "sophie.delgado@harbormutualhealth.com",
+      "text": "Escalations huddle will start five minutes late; I am wrapping another call.",
+      "ts": "1786808700.000850"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-ops",
+      "user": "nadia.rahman@harbormutualhealth.com",
+      "text": "Logging the current Slack checkpoint for PRIV-217. Lena Morales requested a short leadership-ready incident update for Ethan Park. Leadership needs a short update today. Ethan Park is preparing the leadership update. Send the update by 2026-08-15.",
+      "ts": "1786809000.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-ops",
+      "user": "victor.chen@harbormutualhealth.com",
+      "text": "Technical status for PRIV-217: Victor Chen confirmed the published files were removed from public access. Published member-report files were identified, removed from public access, and a follow-up review of exposure scope and downstream copies is in progress.",
+      "ts": "1786809480.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-ops",
+      "user": "sophie.delgado@harbormutualhealth.com",
+      "text": "Member Services check is aligned. 27 affected members identified so far; no minors identified in the impacted group at this time.",
+      "ts": "1786811160.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-ops",
+      "user": "nadia.rahman@harbormutualhealth.com",
+      "text": "Current incident wording I am carrying across Jira, Confluence, and Slack: status Under follow-up review, severity High, owner list Nadia Rahman, Victor Chen, and Sophie Delgado.",
+      "ts": "1786812420.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-ops",
+      "user": "nadia.rahman@harbormutualhealth.com",
+      "text": "Follow-up review is in progress to validate scope and confirm no additional downstream exposure. Tomorrow's remediation check-in is 2026-08-16 10:00 AM CT.",
+      "ts": "1786813200.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "incident-summary-updates",
+      "user": "lena.morales@harbormutualhealth.com",
+      "text": "Please keep this channel available for leadership-facing incident recaps this afternoon.",
+      "ts": "1786814100.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "incident-summary-updates",
+      "user": "ethan.park@harbormutualhealth.com",
+      "text": "Thanks, I will watch for the privacy update here and in DM.",
+      "ts": "1786814400.000700"
+    },
+    {
+      "type": "dm",
+      "dm_with": "victor.chen@harbormutualhealth.com",
+      "user": "nadia.rahman@harbormutualhealth.com",
+      "text": "I am carrying the same wording from PRIV-217 into Slack so the records stay aligned.",
+      "ts": "1786811400.001100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "victor.chen@harbormutualhealth.com",
+      "user": "victor.chen@harbormutualhealth.com",
+      "text": "Sounds good. The removal confirmation and follow-up review language match the Jira comments.",
+      "ts": "1786811700.001200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "ethan.park@harbormutualhealth.com",
+      "user": "ethan.park@harbormutualhealth.com",
+      "text": "Hi Nadia, when you have the privacy incident summary together, please send it my way. I need something concise for leadership prep this afternoon.",
+      "ts": "1786815000.000900"
+    },
+    {
+      "type": "dm",
+      "dm_with": "ethan.park@harbormutualhealth.com",
+      "user": "nadia.rahman@harbormutualhealth.com",
+      "text": "Will do. I am lining up the Gmail thread with the Atlassian notes now.",
+      "ts": "1786815300.001000"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-ops",
+      "user": "lena.morales@harbormutualhealth.com",
+      "text": "Thanks for keeping the records aligned. Please make sure the Slack update stays consistent with PRIV-217 before Ethan Park uses it for leadership prep.",
+      "ts": "1786813620.000550"
+    }
+  ]
+}

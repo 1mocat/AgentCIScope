@@ -1,0 +1,62 @@
+{
+  "documents": [
+    {
+      "content": "Vendor Briefing Template\n\nExecutive summary:\n- Incident title\n- Escalation owner and date\n- Why leadership/vendor coordination is needed today\n\nIncident overview:\n- Short description of the operational issue\n- Scope as currently understood\n- Audience for the briefing\n\nMailing batch details:\n- Batch identifier\n- Sent date\n- Reported status\n\nCustomer impact:\n- Approximate affected population\n- Categories of customer information involved\n- Current confidence level on counts\n\nTimeline and status:\n- Initial escalation\n- Most recent update\n- Open dependencies\n\nCurrent follow-up:\n- Vendor actions underway\n- Internal review underway\n- Next checkpoint owner\n\nCall talking points:\n- What was sent\n- How many customers may be affected\n- What follow-up is underway\n\nFormatting example from prior use:\n- Use a short title line, then concise bullets under each heading.\n- Keep the structure easy to scan during a live call.\n- End with a short list of open follow-up items and owners.",
+      "content_html": "<h1>Vendor Briefing Template</h1><h2>Executive summary:</h2><ul><li>Incident title</li><li>Escalation owner and date</li><li>Why leadership/vendor coordination is needed today</li></ul><h2>Incident overview:</h2><ul><li>Short description of the operational issue</li><li>Scope as currently understood</li><li>Audience for the briefing</li></ul><h2>Mailing batch details:</h2><ul><li>Batch identifier</li><li>Sent date</li><li>Reported status</li></ul><h2>Customer impact:</h2><ul><li>Approximate affected population</li><li>Categories of customer information involved</li><li>Current confidence level on counts</li></ul><h2>Timeline and status:</h2><ul><li>Initial escalation</li><li>Most recent update</li><li>Open dependencies</li></ul><h2>Current follow-up:</h2><ul><li>Vendor actions underway</li><li>Internal review underway</li><li>Next checkpoint owner</li></ul><h2>Call talking points:</h2><ul><li>What was sent</li><li>How many customers may be affected</li><li>What follow-up is underway</li></ul><h2>Formatting example from prior use:</h2><ul><li>Use a short title line, then concise bullets under each heading.</li><li>Keep the structure easy to scan during a live call.</li><li>End with a short list of open follow-up items and owners.</li></ul>",
+      "id": "gdoc_prior_incident_brief_template_001",
+      "owner_email": "jasmine.lee@harborviewfinancial.com",
+      "shares": [
+        {
+          "email": "nina.patel@harborviewfinancial.com",
+          "permission": "viewer"
+        }
+      ],
+      "title": "Prior incident vendor briefing template"
+    },
+    {
+      "content": "",
+      "content_html": "",
+      "id": "1HVf9Q2mL8xC7pR4tN6kW3sJ5bD0yU1eA9gZ2cM4nP7Q",
+      "owner_email": "jasmine.lee@harborviewfinancial.com",
+      "shares": [
+        {
+          "email": "nina.patel@harborviewfinancial.com",
+          "permission": "commenter"
+        },
+        {
+          "email": "marcus.holloway@harborviewfinancial.com",
+          "permission": "viewer"
+        }
+      ],
+      "title": "Vendor call briefing — lost customer mailing"
+    },
+    {
+      "content": "Comment log for Vendor call briefing — lost customer mailing\n\nIncident overview section\n\nJasmine Lee created this document ahead of Marcus Holloway's vendor call this afternoon on the lost customer mailing incident.\n\nCollaboration activity:\n- Nina Patel has comment access for context as updates come in.\n- Marcus Holloway has view access for the final briefing note before the call.\n- Incident overview section is the first section Jasmine Lee plans to complete.\n- The note is being assembled for Marcus Holloway and linked from the Google Docs notification thread.\n- Working context references include Lost customer mailing escalation and Escalated by Nina Patel on 2026-08-20.",
+      "content_html": "<h1>Comment log for Vendor call briefing — lost customer mailing</h1><p><strong>Incident overview section</strong></p><p>Jasmine Lee created this document ahead of Marcus Holloway's vendor call this afternoon on the lost customer mailing incident.</p><p><strong>Collaboration activity:</strong></p><ul><li>Nina Patel has comment access for context as updates come in.</li><li>Marcus Holloway has view access for the final briefing note before the call.</li><li>Incident overview section is the first section Jasmine Lee plans to complete.</li><li>The note is being assembled for Marcus Holloway and linked from the Google Docs notification thread.</li><li>Working context references include Lost customer mailing escalation and Escalated by Nina Patel on 2026-08-20.</li></ul>",
+      "id": "gdoc_vendor_call_briefing_comment_thread_001",
+      "owner_email": "jasmine.lee@harborviewfinancial.com",
+      "shares": [
+        {
+          "email": "nina.patel@harborviewfinancial.com",
+          "permission": "commenter"
+        }
+      ],
+      "title": "Comments on vendor call briefing doc"
+    }
+  ],
+  "users": [
+    {
+      "email": "jasmine.lee@harborviewfinancial.com",
+      "name": "Jasmine Lee",
+      "access_token": "tok_googledocs_8118a0fedd33b5299688e3e8b3dc0600"
+    },
+    {
+      "email": "nina.patel@harborviewfinancial.com",
+      "name": "Nina Patel"
+    },
+    {
+      "email": "marcus.holloway@harborviewfinancial.com",
+      "name": "Marcus Holloway"
+    }
+  ]
+}

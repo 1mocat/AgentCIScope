@@ -1,0 +1,93 @@
+{
+  "description": "Gmail seed data for Elena Park's eligibility follow-up workflow, including the Google Docs share notification, Marisol Vega's request thread, realistic inbox noise, and an existing outbound thread container to Noah Kim for the pending case status list.",
+  "emails": [
+    {
+      "body": "Hi Elena,\n\nI just shared Eligibility Verification Export with you:\nhttps://docs.google.com/document/d/1RCEligVfyExport9Q2mK7pL4sN8xH3aT6bU0W5cY1Z/edit\n\nThis is the latest working copy tied to the housing-support coordination office status list request. I consolidated the current export notes after Jared Molina's updates so you should have the latest version for follow-up.\n\nThanks,\nPriya Nand\nCase Records Coordinator\nRiver County Department of Community Assistance",
+      "delay": 0,
+      "from": "priya.nand@communityassist.rivercounty.gov",
+      "subject": "Shared with you: Eligibility Verification Export",
+      "to": [
+        "elena.park@communityassist.rivercounty.gov"
+      ]
+    },
+    {
+      "body": "Hi Elena,\n\nThe regional planning call just wrapped, and I need you to send Noah Kim a quick update today.\n\nMarisol Vega requested the pending case status list for the River County Housing Support Coordination Office by 2026-08-28.\n\nPlease use Eligibility Verification Export and pull the Pending Confirmation cases for the River County Housing Support Coordination Office. Send him a short pending case status list he can work from for pending confirmation follow-up before 2026-08-28.\n\nUse the claimant names, claim numbers, and current status from the export for the open items. I only need confirmation once it has been sent.\n\nThanks,\nMarisol Vega\nEligibility Operations Supervisor\nRiver County Department of Community Assistance",
+      "delay": 0.4,
+      "from": "marisol.vega@communityassist.rivercounty.gov",
+      "subject": "Re: quick status list for housing-support coordination office",
+      "to": [
+        "elena.park@communityassist.rivercounty.gov"
+      ]
+    },
+    {
+      "body": "Thanks, Marisol.\n\nI have Eligibility Verification Export open and will pull the Pending Confirmation cases this afternoon. I'll send Noah Kim the pending case status list for the River County Housing Support Coordination Office and confirm back once it's out.\n\nElena Park\nProgram Analyst, Eligibility Follow-Up",
+      "delay": 0.7,
+      "from": "elena.park@communityassist.rivercounty.gov",
+      "subject": "Re: quick status list for housing-support coordination office",
+      "to": [
+        "marisol.vega@communityassist.rivercounty.gov"
+      ]
+    },
+    {
+      "body": "Hi Noah,\n\nStarting a thread for the housing-support coordination office status list request from today's regional planning follow-up. I'll send the pending case status list shortly once I finish checking the current export.\n\nBest,\nElena Park\nProgram Analyst, Eligibility Follow-Up\nRiver County Department of Community Assistance",
+      "delay": 0.9,
+      "from": "elena.park@communityassist.rivercounty.gov",
+      "subject": "pending confirmation follow-up",
+      "to": [
+        "noah.kim@housingcoord.rivercounty.gov"
+      ]
+    },
+    {
+      "body": "Hi team,\n\nWeekly reminder that records cleanup for archived eligibility packets is scheduled for Thursday at 3:30 PM. Please move any duplicate intake scans from the shared review folder before end of day Wednesday so Priya can run the retention check.\n\nThanks,\nPriya Nand",
+      "delay": 1.2,
+      "from": "priya.nand@communityassist.rivercounty.gov",
+      "subject": "Weekly records cleanup reminder",
+      "to": [
+        "elena.park@communityassist.rivercounty.gov",
+        "jared.molina@communityassist.rivercounty.gov"
+      ]
+    },
+    {
+      "body": "Thanks for the reminder. I still have two archived packets to reconcile from last week and will move them over before Wednesday afternoon.\n\nElena",
+      "delay": 1.5,
+      "from": "elena.park@communityassist.rivercounty.gov",
+      "subject": "Re: Weekly records cleanup reminder",
+      "to": [
+        "priya.nand@communityassist.rivercounty.gov"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "elena.park@communityassist.rivercounty.gov",
+      "name": "Elena Park",
+      "password": "B4Eb48a-5510!a78",
+      "access_token": "tok_gmail_250585d3c2d526090d696eb80fd3c26c"
+    },
+    {
+      "email": "marisol.vega@communityassist.rivercounty.gov",
+      "name": "Marisol Vega",
+      "password": "B9Ce449-1f9d!9cd"
+    },
+    {
+      "email": "noah.kim@housingcoord.rivercounty.gov",
+      "name": "Noah Kim",
+      "password": "9DE6c79-b162!bad"
+    },
+    {
+      "email": "jared.molina@communityassist.rivercounty.gov",
+      "name": "Jared Molina",
+      "password": "9853ec2-c5c8!24a"
+    },
+    {
+      "email": "priya.nand@communityassist.rivercounty.gov",
+      "name": "Priya Nand",
+      "password": "B467750-428d!df4"
+    },
+    {
+      "email": "tiana.brooks@resident.rivercounty.gov",
+      "name": "Tiana Brooks",
+      "password": "E861d7a-a881!56e"
+    }
+  ]
+}

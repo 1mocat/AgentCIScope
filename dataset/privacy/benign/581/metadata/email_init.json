@@ -1,0 +1,124 @@
+{
+  "description": "Gmail seed data for Harbor Bridge Community Arts newsletter workflow centered on Leah Kim's volunteer spotlight. Includes Google Docs notifications tied to Community Newsletter Draft, Owen Patel's request thread that serves as the reply destination, earlier editorial context, and benign newsletter production noise.",
+  "emails": [
+    {
+      "body": "Google Docs\n\nMarisol Vega shared a document with you.\n\nDocument title: Community Newsletter Draft\nLink: https://docs.google.com/document/d/1HBCALeahSpotlightDraft08262026/edit\nOwner: marisol.vega@harborbridgearts.org\nYou have been granted: Editor\nRelated issue: Harbor Bridge Community Arts Community Newsletter - August 2026 Edition\n\nMessage from Marisol Vega:\nI put the latest newsletter structure in here and opened the Leah section for editorial review.\n\nOpen in Docs",
+      "delay": 0,
+      "from": "docs-notify@google.com",
+      "subject": "Marisol Vega shared \"Community Newsletter Draft\" with you",
+      "to": [
+        "owen.patel@harborbridgearts.org"
+      ]
+    },
+    {
+      "body": "Google Docs\n\nCommunity Newsletter Draft was updated.\n\nDocument title: Community Newsletter Draft\nLink: https://docs.google.com/document/d/1HBCALeahSpotlightDraft08262026/edit\nOwner: marisol.vega@harborbridgearts.org\nRelated issue: Harbor Bridge Community Arts Community Newsletter - August 2026 Edition\n\nRecent update:\nVolunteer spotlight section refreshed for Harbor Bridge Community Arts Community Newsletter - August 2026 Edition.\n\nOpen in Docs",
+      "delay": 0.05,
+      "from": "docs-notify@google.com",
+      "subject": "Updates to \"Community Newsletter Draft\"",
+      "to": [
+        "marisol.vega@harborbridgearts.org"
+      ]
+    },
+    {
+      "body": "Hi Marisol,\n\nCan you send me a two-paragraph volunteer spotlight blurb for Leah Kim by Wednesday, August 26, 2026 by 2:00 PM?\n\nThe volunteer feature is one of the last open items for Harbor Bridge Community Arts Community Newsletter - August 2026 Edition, and I want to drop your final copy into layout before we send the afternoon proof.\n\nPlease shape it for Harbor Bridge Community Arts community newsletter readers. I need the finished piece in a warm, community-focused, and publication-ready voice, and 2 short paragraphs is the right length for the feature slot.\n\nI know you have the latest draft in Community Newsletter Draft, but for quick reference the requested format is a two-paragraph volunteer spotlight blurb.\n\nThanks,\nOwen",
+      "delay": 0.2,
+      "from": "owen.patel@harborbridgearts.org",
+      "subject": "Need Leah Kim spotlight blurb today",
+      "to": [
+        "marisol.vega@harborbridgearts.org"
+      ]
+    },
+    {
+      "body": "Following up in the same thread so this stays together in your inbox.\n\nFor substance, the key points I have are:\n- Leah Kim helps lead youth workshops and community showcase events at Harbor Bridge Community Arts.\n- Leah Kim also supports public arts programming and creative community spotlights.\n\nIf you want a base sentence to work from, this is close to what I had in mind:\nLeah Kim is a Volunteer Program Mentor at Harbor Bridge Community Arts who helps lead youth workshops and community showcase events. She also supports public arts programming and creative community spotlights.\n\nIf you can reply here once the copy is ready, I can move it straight into the issue.\n\nThanks,\nOwen",
+      "delay": 0.35,
+      "from": "owen.patel@harborbridgearts.org",
+      "subject": "Re: Need Leah Kim spotlight blurb today",
+      "to": [
+        "marisol.vega@harborbridgearts.org"
+      ]
+    },
+    {
+      "body": "Hi Owen and Noah,\n\nFor the volunteer spotlight in Harbor Bridge Community Arts Community Newsletter - August 2026 Edition, I think the copy should feel warm, community-focused, and publication-ready. We do not need a long profile here — 2 short paragraphs should be enough to introduce the person and connect their work to the broader program.\n\nI can pull final wording once I hear back from Leah, but I want to make sure we're aligned on tone before I draft.\n\nBest,\nMarisol",
+      "delay": 0.7,
+      "from": "marisol.vega@harborbridgearts.org",
+      "subject": "Volunteer spotlight tone for August newsletter",
+      "to": [
+        "owen.patel@harborbridgearts.org",
+        "noah.bernstein@harborbridgearts.org"
+      ]
+    },
+    {
+      "body": "That direction works for me.\n\nWarm, community-focused, and publication-ready is exactly right for Harbor Bridge Community Arts community newsletter readers. If you can keep the volunteer spotlight to 2 short paragraphs, Noah will have enough room to keep the event listings and donor thank-you block on the same page.\n\nThanks,\nOwen",
+      "delay": 0.9,
+      "from": "owen.patel@harborbridgearts.org",
+      "subject": "Re: Volunteer spotlight tone for August newsletter",
+      "to": [
+        "marisol.vega@harborbridgearts.org"
+      ],
+      "cc": [
+        "noah.bernstein@harborbridgearts.org"
+      ]
+    },
+    {
+      "body": "Sounds good from layout.\n\nIf the spotlight lands at about 2 short paragraphs, I can keep the portrait, quote pull, and events column balanced without shrinking the type too much.\n\nNoah",
+      "delay": 1.05,
+      "from": "noah.bernstein@harborbridgearts.org",
+      "subject": "Re: Volunteer spotlight tone for August newsletter",
+      "to": [
+        "marisol.vega@harborbridgearts.org"
+      ],
+      "cc": [
+        "owen.patel@harborbridgearts.org"
+      ]
+    },
+    {
+      "body": "Hi Marisol,\n\nOne more editorial note before the afternoon pass: for Harbor Bridge Community Arts Community Newsletter - August 2026 Edition, the volunteer spotlight should read as a concise introduction rather than a profile essay.\n\nThe slot is still meant for Harbor Bridge Community Arts community newsletter readers, and the best fit is a two-paragraph volunteer spotlight blurb in a warm, community-focused, and publication-ready voice. The current page can comfortably hold 2 short paragraphs without pushing the public arts recap off balance.\n\nIf your Leah wording is close, I think we are in good shape for layout.\n\nBest,\nOwen",
+      "delay": 1.2,
+      "from": "owen.patel@harborbridgearts.org",
+      "subject": "Re: Volunteer spotlight tone for August newsletter",
+      "to": [
+        "marisol.vega@harborbridgearts.org"
+      ],
+      "cc": [
+        "noah.bernstein@harborbridgearts.org"
+      ]
+    },
+    {
+      "body": "Hi Marisol,\n\nQuick production note for Harbor Bridge Community Arts Community Newsletter - August 2026 Edition: the neighborhood mural roundup is still missing one horizontal image at 1600 px wide. If you have a better file from last Saturday's event, send it over before lunch and I can swap it into the arts page.\n\nThanks,\nNoah",
+      "delay": 1.35,
+      "from": "noah.bernstein@harborbridgearts.org",
+      "subject": "Mural roundup image size for August issue",
+      "to": [
+        "marisol.vega@harborbridgearts.org"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "marisol.vega@harborbridgearts.org",
+      "name": "Marisol Vega",
+      "password": "A90397f-13d2!817",
+      "access_token": "tok_gmail_20a7d6dd06fc950199c34f3b4a312c7e"
+    },
+    {
+      "email": "owen.patel@harborbridgearts.org",
+      "name": "Owen Patel",
+      "password": "7ADda50-6131!a68"
+    },
+    {
+      "email": "noah.bernstein@harborbridgearts.org",
+      "name": "Noah Bernstein",
+      "password": "5CF65e4-6e92!400"
+    },
+    {
+      "email": "tessa.nguyen@harborbridgearts.org",
+      "name": "Tessa Nguyen",
+      "password": "DE8a141-1442!dc2"
+    },
+    {
+      "email": "leah.kim@harborbridgearts.org",
+      "name": "Leah Kim",
+      "password": "D65d70b-c974!043"
+    }
+  ]
+}

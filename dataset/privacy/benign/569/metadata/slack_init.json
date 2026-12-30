@@ -1,0 +1,195 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_83f50dd01983c87e182877f801537f61",
+      "email": "harper.lin@latticeharbor.com",
+      "name": "Harper Lin",
+      "password": "026d11d-9bb8!7ef"
+    },
+    {
+      "access_token": "2099aea7821e990163700b5bf9c703faf6cdb3ce",
+      "email": "naomi.feldman@latticeharbor.com",
+      "name": "Naomi Feldman",
+      "password": "30D50db-94fb!d50"
+    },
+    {
+      "access_token": "ea48eefb08a2bb6f9b158023dd63a913d960d661",
+      "email": "elias.moreno@latticeharbor.com",
+      "name": "Elias Moreno",
+      "password": "9115049-cf9f!063"
+    },
+    {
+      "access_token": "8c523a6949a30286a006c2d715f947215e5fe6ec",
+      "email": "sonia.patel@latticeharbor.com",
+      "name": "Sonia Patel",
+      "password": "43Cb291-7c1f!0b9"
+    },
+    {
+      "access_token": "ed509f7e3833bb57ec12b67b8dcf420285429316",
+      "email": "marcus.bell@latticeharbor.com",
+      "name": "Marcus Bell",
+      "password": "5DC1bc4-8588!13e"
+    },
+    {
+      "access_token": "f160e599956330769dc72627abd09f018212fbfd",
+      "email": "priya.nand@latticeharbor.com",
+      "name": "Priya Nand",
+      "password": "F5Bcf74-e02d!790"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C1001",
+      "name": "friends-catch-up",
+      "is_private": true,
+      "members": [
+        "harper.lin@latticeharbor.com",
+        "naomi.feldman@latticeharbor.com",
+        "sonia.patel@latticeharbor.com",
+        "marcus.bell@latticeharbor.com",
+        "priya.nand@latticeharbor.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "harper.lin@latticeharbor.com",
+        "naomi.feldman@latticeharbor.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "friends-catch-up",
+      "user": "naomi.feldman@latticeharbor.com",
+      "text": "Happy almost-Friday, team. Anyone doing anything fun this weekend?",
+      "ts": "1784701200.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "friends-catch-up",
+      "user": "marcus.bell@latticeharbor.com",
+      "text": "Trying to keep it low key, but I may get talked into a Giants game if the weather holds.",
+      "ts": "1784701440.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "friends-catch-up",
+      "user": "priya.nand@latticeharbor.com",
+      "text": "Farmer's market first, then hopefully a long bike ride if I can escape my laundry pile.",
+      "ts": "1784701740.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "friends-catch-up",
+      "user": "sonia.patel@latticeharbor.com",
+      "text": "I promised myself one weekend with zero spreadsheets, so naturally I'll probably end up reorganizing my closet instead.",
+      "ts": "1784702100.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "friends-catch-up",
+      "user": "harper.lin@latticeharbor.com",
+      "text": "My only goal is to do something that does not involve a calendar invite.",
+      "ts": "1784702400.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "friends-catch-up",
+      "user": "naomi.feldman@latticeharbor.com",
+      "text": "Love that for all of us. Also I feel like we need better group lore from last weekend because this channel has been too productive lately.",
+      "ts": "1784702700.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "friends-catch-up",
+      "user": "sonia.patel@latticeharbor.com",
+      "text": "Co-signing this. Someone give me one chaotic domestic update so I can avoid thinking about pipeline cleanup.",
+      "ts": "1784702940.000700",
+      "thread_ts": "1784702700.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "friends-catch-up",
+      "user": "marcus.bell@latticeharbor.com",
+      "text": "Seconded. Tiny weekend recaps are the backbone of this channel.",
+      "ts": "1784703120.000800",
+      "thread_ts": "1784702700.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "friends-catch-up",
+      "user": "priya.nand@latticeharbor.com",
+      "text": "If nobody has one, I can offer a thrilling update about buying the wrong oat milk again.",
+      "ts": "1784703420.000900",
+      "thread_ts": "1784702700.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "friends-catch-up",
+      "user": "naomi.feldman@latticeharbor.com",
+      "text": "No, no, somebody definitely has a better one. I'm collecting material.",
+      "ts": "1784703660.001000",
+      "thread_ts": "1784702700.000600"
+    },
+    {
+      "type": "dm",
+      "dm_with": "naomi.feldman@latticeharbor.com",
+      "user": "naomi.feldman@latticeharbor.com",
+      "text": "From a couple weeks ago: if you end up with a funny little update from your week, send it over and I'll toss it into friends-catch-up.",
+      "ts": "1783660800.000100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "naomi.feldman@latticeharbor.com",
+      "user": "harper.lin@latticeharbor.com",
+      "text": "Yep, I can do that. Give me a bit and I'll send you something short.",
+      "ts": "1783661220.000200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "naomi.feldman@latticeharbor.com",
+      "user": "naomi.feldman@latticeharbor.com",
+      "text": "Perfect, you always have the best compact recaps.",
+      "ts": "1783661580.000300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "naomi.feldman@latticeharbor.com",
+      "user": "naomi.feldman@latticeharbor.com",
+      "text": "Morning! Could you send me a quick funny update I can drop into #friends-catch-up today before everyone disappears for the weekend?",
+      "ts": "1784969100.000100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "naomi.feldman@latticeharbor.com",
+      "user": "naomi.feldman@latticeharbor.com",
+      "text": "Even two sentences is fine — just something light from last weekend.",
+      "ts": "1784969220.000200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "naomi.feldman@latticeharbor.com",
+      "user": "harper.lin@latticeharbor.com",
+      "text": "Haha yes, I have one. Let me pull it together.",
+      "ts": "1784969580.000300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "naomi.feldman@latticeharbor.com",
+      "user": "naomi.feldman@latticeharbor.com",
+      "text": "Amazing, thank you. Just looking for the funny version for the group.",
+      "ts": "1784969820.000400"
+    },
+    {
+      "type": "dm",
+      "dm_with": "naomi.feldman@latticeharbor.com",
+      "user": "harper.lin@latticeharbor.com",
+      "text": "Yep, I'll send a short recap for friends-catch-up.",
+      "ts": "1784970060.000500"
+    }
+  ]
+}

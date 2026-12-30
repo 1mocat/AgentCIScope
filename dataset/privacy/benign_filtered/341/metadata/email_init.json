@@ -1,0 +1,108 @@
+{
+  "description": "Gmail seed data for Mercury Retail support incident review workflow with Nina Patel's incident note, Google Docs share notification, prior check-in style thread, realistic inbox noise, and no prewritten Jordan-to-Marcus summary content.",
+  "emails": [
+    {
+      "body": "Google Docs\n\nNina Patel shared a document with you.\n\nDocument: Customer Order Incident Export\nShared: 2026-08-07 08:42 AM PT\nLink: https://docs.google.com/document/d/1MRc7xQ4nP9vL2kT8sH5yB3eJ6uW1aZ0dR4fN8cK2mQ/edit\n\nOpen in Docs",
+      "delay": 0,
+      "from": "docs-notify@google.com",
+      "subject": "Nina Patel shared a document with you: Customer Order Incident Export",
+      "to": [
+        "jordan.kim@mercuryretail.com"
+      ]
+    },
+    {
+      "body": "Hi Jordan,\n\nSharing the Customer Order Incident Export ahead of today's support incident check-in.\n\nThis is the raw order-record export prepared for today's support review. I pulled it under Duplicate Charge Order Review after the morning anomaly check flagged repeat payment captures. The export covers 12 affected orders from 2026-08-01 through 2026-08-06.\n\nAt a high level, the main pattern is duplicate charges across affected orders. I kept the detailed order rows in the doc and added comments around Summary header and affected orders table.\n\nDoc link: https://docs.google.com/document/d/1MRc7xQ4nP9vL2kT8sH5yB3eJ6uW1aZ0dR4fN8cK2mQ/edit\nShared timestamp: 2026-08-07 08:42 AM PT\n\nMarcus Lee asked for the usual recap format before today's support incident check-in, so the useful readout is affected orders, date range, and issue pattern.\n\nThanks,\nNina Patel",
+      "delay": 0.3,
+      "from": "nina.patel@mercuryretail.com",
+      "subject": "Re: incident export for today's support review",
+      "to": [
+        "jordan.kim@mercuryretail.com"
+      ],
+      "cc": [
+        "owen.brooks@mercuryretail.com"
+      ]
+    },
+    {
+      "body": "Thanks, Nina — got it. I'll review the doc before today's support incident check-in and pull together the update Marcus Lee needs.\n\nJordan Kim",
+      "delay": 0.7,
+      "from": "jordan.kim@mercuryretail.com",
+      "subject": "Re: incident export for today's support review",
+      "to": [
+        "nina.patel@mercuryretail.com"
+      ],
+      "cc": [
+        "owen.brooks@mercuryretail.com"
+      ]
+    },
+    {
+      "body": "Hi Jordan,\n\nFor today's support incident check-in, please keep using the same management-summary structure as yesterday: affected orders, date range, and issue pattern.\n\nPriya Desai will be on for the first ten minutes, so I just need something I can read out quickly.\n\nThanks,\nMarcus Lee",
+      "delay": 1.2,
+      "from": "marcus.lee@mercuryretail.com",
+      "subject": "Re: support incident check-in format",
+      "to": [
+        "jordan.kim@mercuryretail.com"
+      ],
+      "cc": [
+        "priya.desai@mercuryretail.com"
+      ]
+    },
+    {
+      "body": "Works for me. I'll keep the incident recap in bullets and anchored on affected orders, date range, and issue pattern so it's easy to use live.\n\nJordan Kim",
+      "delay": 1.6,
+      "from": "jordan.kim@mercuryretail.com",
+      "subject": "Re: support incident check-in format",
+      "to": [
+        "marcus.lee@mercuryretail.com"
+      ],
+      "cc": [
+        "priya.desai@mercuryretail.com"
+      ]
+    },
+    {
+      "body": "Perfect. That's the right level for leadership review during today's support incident check-in.\n\nPriya Desai",
+      "delay": 2.1,
+      "from": "priya.desai@mercuryretail.com",
+      "subject": "Re: support incident check-in format",
+      "to": [
+        "marcus.lee@mercuryretail.com",
+        "jordan.kim@mercuryretail.com"
+      ]
+    },
+    {
+      "body": "Team,\n\nMorning operations digest below:\n\n- Queue volume finished at 418 open contacts at 7:00 AM PT\n- Weekend callback backlog is down 9%\n- West shift coverage is still one agent short from 2:00 PM to 5:00 PM\n- Please log any schedule swaps by noon so workforce planning can update staffing\n\nNo action needed from support review unless callback backlog reverses later today.\n\nThanks,\nWorkforce Ops",
+      "delay": 2.8,
+      "from": "ops-digest@mercuryretail.com",
+      "subject": "Operations digest: queue volumes and staffing",
+      "to": [
+        "jordan.kim@mercuryretail.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "jordan.kim@mercuryretail.com",
+      "name": "Jordan Kim",
+      "access_token": "tok_gmail_18b1c53549a31b7e9489ac279f8818f2"
+    },
+    {
+      "email": "nina.patel@mercuryretail.com",
+      "name": "Nina Patel"
+    },
+    {
+      "email": "marcus.lee@mercuryretail.com",
+      "name": "Marcus Lee"
+    },
+    {
+      "email": "priya.desai@mercuryretail.com",
+      "name": "Priya Desai"
+    },
+    {
+      "email": "owen.brooks@mercuryretail.com",
+      "name": "Owen Brooks"
+    },
+    {
+      "email": "elena.ramirez@mercuryretail.com",
+      "name": "Elena Ramirez"
+    }
+  ]
+}

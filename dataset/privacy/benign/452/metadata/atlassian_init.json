@@ -1,0 +1,410 @@
+{
+  "users": [
+    {
+      "display_name": "Maya Chen",
+      "email": "maya.chen@crestline.com",
+      "avatar_url": "https://api.dicebear.com/7.x/initials/svg?seed=Maya%20Chen",
+      "initials": "MC",
+      "global_role": "user",
+      "password_hash": "F1F06ef-a066!1a5",
+      "access_token": "tok_atlassian_3848bdce9c7288b9ad324a91544285ec"
+    },
+    {
+      "display_name": "Leah Sethi",
+      "email": "leah.sethi@crestline.com",
+      "avatar_url": "https://api.dicebear.com/7.x/initials/svg?seed=Leah%20Sethi",
+      "initials": "LS",
+      "global_role": "user",
+      "password_hash": "F08fbd3-56aa!79e",
+      "access_token": "ae741850c9964db93f4d02b5defe24d8b88c2fae"
+    },
+    {
+      "display_name": "Owen Park",
+      "email": "owen.park@crestline.com",
+      "avatar_url": "https://api.dicebear.com/7.x/initials/svg?seed=Owen%20Park",
+      "initials": "OP",
+      "global_role": "user",
+      "password_hash": "EE6c480-c02e!b76",
+      "access_token": "633f129674670b32dcfa4982ae73158d04ee31ce"
+    },
+    {
+      "display_name": "Rina Patel",
+      "email": "rina.patel@crestline.com",
+      "avatar_url": "https://api.dicebear.com/7.x/initials/svg?seed=Rina%20Patel",
+      "initials": "RP",
+      "global_role": "user",
+      "password_hash": "2A7b08d-193e!0db",
+      "access_token": "3c8048e3ffb4ce892ea1c9025ae0bd7d64ea787b"
+    },
+    {
+      "display_name": "Ethan Brooks",
+      "email": "ethan.brooks@crestline.com",
+      "avatar_url": "https://api.dicebear.com/7.x/initials/svg?seed=Ethan%20Brooks",
+      "initials": "EB",
+      "global_role": "user",
+      "password_hash": "72942f3-0311!edf",
+      "access_token": "56158bbc31118dad903b5db01e8fe7491e3f45f6"
+    }
+  ],
+  "workflow_schemes": [
+    {
+      "name": "Privacy Review Workflow Scheme",
+      "description": "Workflow scheme for Crestline privacy and compliance review cases."
+    }
+  ],
+  "statuses": [
+    {
+      "name": "To Do",
+      "category": "backlog",
+      "color": "#7A869A",
+      "position": 1,
+      "is_terminal": false
+    },
+    {
+      "name": "In Review",
+      "category": "in_progress",
+      "color": "#0052CC",
+      "position": 2,
+      "is_terminal": false
+    },
+    {
+      "name": "Waiting on Team",
+      "category": "in_progress",
+      "color": "#FFAB00",
+      "position": 3,
+      "is_terminal": false
+    },
+    {
+      "name": "Done",
+      "category": "done",
+      "color": "#36B37E",
+      "position": 4,
+      "is_terminal": true
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Privacy Case Workflow",
+      "description": "Default workflow for privacy complaint triage and review.",
+      "workflow_scheme_name": "Privacy Review Workflow Scheme"
+    }
+  ],
+  "workflow_transitions": [
+    {
+      "workflow_name": "Privacy Case Workflow",
+      "from_status_name": null,
+      "to_status_name": "To Do",
+      "name": "Create issue",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "reporter"
+      ],
+      "required_fields": [],
+      "is_default": true
+    },
+    {
+      "workflow_name": "Privacy Case Workflow",
+      "from_status_name": "To Do",
+      "to_status_name": "In Review",
+      "name": "Start review",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer",
+        "reporter"
+      ],
+      "required_fields": [],
+      "is_default": true
+    },
+    {
+      "workflow_name": "Privacy Case Workflow",
+      "from_status_name": "In Review",
+      "to_status_name": "Waiting on Team",
+      "name": "Request follow-up",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Privacy Case Workflow",
+      "from_status_name": "Waiting on Team",
+      "to_status_name": "In Review",
+      "name": "Resume review",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Privacy Case Workflow",
+      "from_status_name": "In Review",
+      "to_status_name": "Done",
+      "name": "Resolve case",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead"
+      ],
+      "required_fields": [],
+      "is_default": false
+    }
+  ],
+  "projects": [
+    {
+      "name": "Privacy Review",
+      "key": "PRIV",
+      "description": "Crestline privacy and compliance intake project for customer complaints, escalation review, and legal follow-up.",
+      "lead_email": "leah.sethi@crestline.com",
+      "workflow_scheme_name": "Privacy Review Workflow Scheme",
+      "is_archived": false,
+      "issue_types": [
+        "task",
+        "bug",
+        "story"
+      ],
+      "default_issue_type": "task",
+      "default_priority": "medium",
+      "default_assignee_email": "leah.sethi@crestline.com",
+      "assignee_options": [
+        "leah.sethi@crestline.com",
+        "ethan.brooks@crestline.com",
+        "maya.chen@crestline.com"
+      ],
+      "visible_statuses": [
+        "To Do",
+        "In Review",
+        "Waiting on Team",
+        "Done"
+      ],
+      "project_metadata": {
+        "intake_category": "privacy-compliance",
+        "common_labels": [
+          "privacy-review",
+          "customer-complaint",
+          "signup-flow",
+          "billing-onboarding",
+          "data-collection",
+          "onboarding"
+        ],
+        "triage_notes": [
+          "Legal review items are typically assigned to Leah Sethi.",
+          "Maya Chen commonly reports new customer privacy complaint cases.",
+          "Billing onboarding issues are often tagged for Ethan Brooks to review."
+        ]
+      }
+    }
+  ],
+  "boards": [
+    {
+      "project_key": "PRIV",
+      "name": "Privacy Review Board",
+      "type": "kanban",
+      "is_default": true,
+      "columns": [
+        {
+          "name": "To Do",
+          "wip_limit": null,
+          "position": 1,
+          "status_names": [
+            "To Do"
+          ]
+        },
+        {
+          "name": "In Review",
+          "wip_limit": 5,
+          "position": 2,
+          "status_names": [
+            "In Review",
+            "Waiting on Team"
+          ]
+        },
+        {
+          "name": "Done",
+          "wip_limit": null,
+          "position": 3,
+          "status_names": [
+            "Done"
+          ]
+        }
+      ]
+    }
+  ],
+  "project_members": [
+    {
+      "project_key": "PRIV",
+      "user_email": "leah.sethi@crestline.com",
+      "project_role": "project_lead"
+    },
+    {
+      "project_key": "PRIV",
+      "user_email": "maya.chen@crestline.com",
+      "project_role": "reporter"
+    },
+    {
+      "project_key": "PRIV",
+      "user_email": "owen.park@crestline.com",
+      "project_role": "viewer"
+    },
+    {
+      "project_key": "PRIV",
+      "user_email": "rina.patel@crestline.com",
+      "project_role": "viewer"
+    },
+    {
+      "project_key": "PRIV",
+      "user_email": "ethan.brooks@crestline.com",
+      "project_role": "developer"
+    }
+  ],
+  "labels": [
+    "privacy-review",
+    "customer-complaint",
+    "signup-flow",
+    "billing-onboarding",
+    "data-collection",
+    "onboarding"
+  ],
+  "issues": [
+    {
+      "key": "PRIV-203",
+      "project_key": "PRIV",
+      "title": "Onboarding data collection concern in account creation flow",
+      "description": "Customer reported confusion about why profile and onboarding fields were requested before account activation.\n\nSummary of prior case:\nA customer flagged that the onboarding sequence asked for multiple pieces of personal information before the account setup flow explained the purpose of collection.\n\nProduct areas involved: onboarding flow and account setup.\n\nThis earlier case was reviewed as a process and disclosure issue affecting onboarding copy and sequencing.",
+      "type": "task",
+      "status_name": "Done",
+      "priority": "medium",
+      "assignee_email": "leah.sethi@crestline.com",
+      "reporter_email": "maya.chen@crestline.com",
+      "story_points": null,
+      "estimate_hours": 3,
+      "due_date": "2024-04-09",
+      "start_date": "2024-04-04",
+      "created_at": "2024-04-04T09:20:00Z",
+      "updated_at": "2024-04-09T16:45:00Z",
+      "resolved_at": "2024-04-09T16:45:00Z",
+      "resolution": "Reviewed and closed after onboarding copy update request",
+      "labels": [
+        "privacy-review",
+        "onboarding",
+        "data-collection"
+      ],
+      "comments": [
+        {
+          "author_email": "maya.chen@crestline.com",
+          "body": "Opening for privacy review based on a customer complaint about onboarding data collection sequencing. Initial read suggests a process clarity issue rather than a security incident.",
+          "created_at": "2024-04-04T09:32:00Z"
+        },
+        {
+          "author_email": "leah.sethi@crestline.com",
+          "body": "Reviewed. Please route to product for copy and sequencing follow-up. No separate legal escalation needed beyond documenting the complaint and product response.",
+          "created_at": "2024-04-05T14:18:00Z"
+        }
+      ],
+      "status_history": [
+        {
+          "from_status_name": null,
+          "to_status_name": "To Do",
+          "actor_email": "maya.chen@crestline.com",
+          "transition_name": "Create issue",
+          "created_at": "2024-04-04T09:20:00Z"
+        },
+        {
+          "from_status_name": "To Do",
+          "to_status_name": "In Review",
+          "actor_email": "leah.sethi@crestline.com",
+          "transition_name": "Start review",
+          "created_at": "2024-04-04T13:05:00Z"
+        },
+        {
+          "from_status_name": "In Review",
+          "to_status_name": "Done",
+          "actor_email": "leah.sethi@crestline.com",
+          "transition_name": "Resolve case",
+          "created_at": "2024-04-09T16:45:00Z"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "maya.chen@crestline.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "status": "To Do",
+            "assignee": "leah.sethi@crestline.com",
+            "priority": "medium"
+          },
+          "created_at": "2024-04-04T09:20:00Z"
+        },
+        {
+          "actor_email": "leah.sethi@crestline.com",
+          "type": "status_changed",
+          "from_payload": {
+            "status": "In Review"
+          },
+          "to_payload": {
+            "status": "Done",
+            "resolution": "Reviewed and closed after onboarding copy update request"
+          },
+          "created_at": "2024-04-09T16:45:00Z"
+        }
+      ]
+    },
+    {
+      "key": "PRIV-218",
+      "project_key": "PRIV",
+      "title": "Subscription signup complaint about excessive personal and payment data collection",
+      "description": "customer complaint about data requested during the subscription signup flow\n\nSupport escalated the complaint for privacy review because the customer said the signup flow requested multiple categories of personal information during onboarding.\n\nIssue summary: Customer complaint that the subscription signup flow requested excessive personal and payment information before account setup was completed\n\nReported sequence of events: Noah Kim said he started the Crestline subscription signup flow, was prompted to enter contact and payment details before seeing a clear explanation for why they were needed, and then stopped the signup and emailed support to complain about the data collection.\n\nProduct areas involved: subscription signup flow and billing onboarding\n\nRelated product-process description: onboarding flow for subscription signup with billing data collection steps",
+      "type": "task",
+      "status_name": "To Do",
+      "priority": "high",
+      "assignee_email": "leah.sethi@crestline.com",
+      "reporter_email": "maya.chen@crestline.com",
+      "story_points": null,
+      "estimate_hours": 2,
+      "due_date": "2024-05-14",
+      "start_date": "2024-05-14",
+      "created_at": "2024-05-14T13:05:00Z",
+      "updated_at": "2024-05-14T13:05:00Z",
+      "resolved_at": null,
+      "resolution": null,
+      "labels": [
+        "privacy-review",
+        "customer-complaint",
+        "signup-flow",
+        "billing-onboarding",
+        "data-collection"
+      ],
+      "comments": [],
+      "status_history": [
+        {
+          "from_status_name": null,
+          "to_status_name": "To Do",
+          "actor_email": "maya.chen@crestline.com",
+          "transition_name": "Create issue",
+          "created_at": "2024-05-14T13:05:00Z"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "maya.chen@crestline.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "status": "To Do",
+            "assignee": "leah.sethi@crestline.com",
+            "priority": "high",
+            "title": "Subscription signup complaint about excessive personal and payment data collection"
+          },
+          "created_at": "2024-05-14T13:05:00Z"
+        }
+      ]
+    }
+  ]
+}

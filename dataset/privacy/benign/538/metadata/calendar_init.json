@@ -1,0 +1,221 @@
+{
+  "calendars": [
+    {
+      "id": "maya-primary",
+      "owner_email": "maya.chen@latticeharbor.com",
+      "primary": true,
+      "summary": "Maya Chen's Calendar",
+      "description": "Primary calendar for Maya Chen",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "id": "evan-primary",
+      "owner_email": "evan.brooks@latticeharbor.com",
+      "primary": true,
+      "summary": "Evan Brooks's Calendar",
+      "description": "Primary calendar for Evan Brooks",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "id": "nina-primary",
+      "owner_email": "nina.patel@latticeharbor.com",
+      "primary": true,
+      "summary": "Nina Patel's Calendar",
+      "description": "Primary calendar for Nina Patel",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "id": "leo-primary",
+      "owner_email": "leo.martinez@latticeharbor.com",
+      "primary": true,
+      "summary": "Leo Martinez's Calendar",
+      "description": "Primary calendar for Leo Martinez",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "id": "sara-primary",
+      "owner_email": "sara.kim@latticeharbor.com",
+      "primary": true,
+      "summary": "Sara Kim's Calendar",
+      "description": "Primary calendar for Sara Kim",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "id": "owen-primary",
+      "owner_email": "owen.gallagher@latticeharbor.com",
+      "primary": true,
+      "summary": "Owen Gallagher's Calendar",
+      "description": "Primary calendar for Owen Gallagher",
+      "time_zone": "America/Los_Angeles"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-evan-reduced-availability-kickoff-week",
+      "calendar_id": "maya-primary",
+      "summary": "Evan Brooks reduced availability hold - project kickoff week",
+      "description": "Shared planning hold for reduced availability during project kickoff week.\n\nEvent title: Evan Brooks reduced availability hold - project kickoff week\nDate range: 2026-09-14 to 2026-09-18\nBlocked times: Monday 1:00 PM-5:00 PM; Tuesday 9:00 AM-12:30 PM; Wednesday 10:00 AM-12:00 PM and 3:00 PM-4:00 PM; Thursday-Friday no meetings before 10:00 AM\nAttendee list: Evan Brooks, Maya Chen\nStatus: Confirmed\nVisibility: Private\n\nAvailability detail for calendar review:\nMonday of [project kickoff] week: available after 1:00 PM due to personal appointment hold\nTuesday of [project kickoff] week: out 9:00 AM-12:30 PM, tentative return for late afternoon internal meetings only\nWednesday of [project kickoff] week: marked tentative with focus blocks from 10:00 AM-12:00 PM and 3:00 PM-4:00 PM\nThursday-Friday of [project kickoff] week: available for kickoff coverage except no meetings before 10:00 AM\n\nPlanning note: Tuesday morning, 2026-09-15 is fully blocked for planning purposes.\n\nWeek-level staffing implication: Evan Brooks is partially unavailable during project kickoff week.",
+      "location": "",
+      "start_date": "2026-09-14",
+      "end_date": "2026-09-19",
+      "status": "confirmed",
+      "visibility": "private",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "evan.brooks@latticeharbor.com",
+          "displayName": "Evan Brooks",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.chen@latticeharbor.com",
+          "displayName": "Maya Chen",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.chen@latticeharbor.com",
+        "displayName": "Maya Chen"
+      },
+      "creator": {
+        "email": "maya.chen@latticeharbor.com",
+        "displayName": "Maya Chen"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 60
+          }
+        ]
+      },
+      "html_link": "https://calendar.latticeharbor.internal/event/evt-evan-reduced-availability-kickoff-week"
+    },
+    {
+      "id": "evt-internal-kickoff-prep-sync",
+      "calendar_id": "maya-primary",
+      "summary": "Internal kickoff prep sync",
+      "description": "Weekly prep sync for upcoming enterprise launches.\n\nAgenda:\n- staffing review\n- implementation risks\n- kickoff coverage check for the project kickoff week of 2026-09-14\n\nAttendees: Maya Chen, Nina Patel, Leo Martinez",
+      "location": "Zoom",
+      "start_datetime": "2026-09-11T10:00:00-07:00",
+      "end_datetime": "2026-09-11T10:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "maya.chen@latticeharbor.com",
+          "displayName": "Maya Chen",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "nina.patel@latticeharbor.com",
+          "displayName": "Nina Patel",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "leo.martinez@latticeharbor.com",
+          "displayName": "Leo Martinez",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.chen@latticeharbor.com",
+        "displayName": "Maya Chen"
+      },
+      "creator": {
+        "email": "maya.chen@latticeharbor.com",
+        "displayName": "Maya Chen"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.latticeharbor.internal/event/evt-internal-kickoff-prep-sync"
+    },
+    {
+      "id": "evt-kickoff-week-team-view",
+      "calendar_id": "maya-primary",
+      "summary": "Client Integrations kickoff week team calendar view",
+      "description": "Client Integrations kickoff week team calendar view for the project kickoff week of 2026-09-14.\n\nVisible team members: Evan Brooks, Leo Martinez, Sara Kim, Maya Chen\nAvailability statuses: Evan Brooks is partially unavailable, Leo Martinez is available, Sara Kim is available, and Maya Chen is available\nAvailability outcomes: Leo Martinez, Sara Kim, and Maya Chen can cover kickoff meetings, while Evan Brooks is only partially available\nCoverage gap: Tuesday morning kickoff coverage is the main gap\nTeam note: Evan Brooks is partially unavailable during project kickoff week and out Tuesday morning and limited earlier in the week.\n\nWeek view\nMonday 2026-09-14\n- Evan Brooks — reduced availability during project kickoff week\n- Leo Martinez — available for kickoff coverage\n- Sara Kim — available for customer-facing kickoff coverage\n- Maya Chen — available for coordination and handoffs\n\nTuesday 2026-09-15\n- Evan Brooks — out Tuesday morning and limited earlier in the week\n- Leo Martinez — available for technical depth\n- Sara Kim — available for customer-facing sessions\n- Maya Chen — available for coordination and handoffs\n- Coverage note: Tuesday morning kickoff coverage is the main gap\n\nWednesday 2026-09-16\n- Evan Brooks — partially unavailable but available for selected internal follow-up later in the day\n- Leo Martinez — available for kickoff coverage\n- Sara Kim — available for kickoff coverage\n- Maya Chen — available for coordination and handoffs\n\nThursday 2026-09-17\n- Evan Brooks — available for kickoff coverage after 10:00 AM\n- Leo Martinez — available for kickoff coverage\n- Sara Kim — available for kickoff coverage\n- Maya Chen — available for coordination and handoffs\n\nFriday 2026-09-18\n- Evan Brooks — available for kickoff coverage after 10:00 AM\n- Leo Martinez — available for kickoff coverage\n- Sara Kim — available for kickoff coverage\n- Maya Chen — available for coordination and handoffs\n\nAdjacent planning event outside the target week:\n- Internal kickoff prep sync with Maya Chen, Nina Patel, and Leo Martinez on Friday 2026-09-11 at 10:00 AM\n\nVisible holds and events included in this view:\n- Evan Brooks reduced availability hold - project kickoff week\n- Internal kickoff prep sync",
+      "location": "Shared calendar view",
+      "start_datetime": "2026-09-10T16:00:00-07:00",
+      "end_datetime": "2026-09-10T16:20:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "private",
+      "transparency": "transparent",
+      "attendees": [
+        {
+          "email": "maya.chen@latticeharbor.com",
+          "displayName": "Maya Chen",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "leo.martinez@latticeharbor.com",
+          "displayName": "Leo Martinez",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "sara.kim@latticeharbor.com",
+          "displayName": "Sara Kim",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.chen@latticeharbor.com",
+        "displayName": "Maya Chen"
+      },
+      "creator": {
+        "email": "maya.chen@latticeharbor.com",
+        "displayName": "Maya Chen"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 10
+          }
+        ]
+      },
+      "html_link": "https://calendar.latticeharbor.internal/event/evt-kickoff-week-team-view"
+    }
+  ],
+  "users": [
+    {
+      "email": "maya.chen@latticeharbor.com",
+      "full_name": "Maya Chen",
+      "password": "F1F06ef-a066!1a5",
+      "access_token": "tok_calendar_9d04a90103d0eade510d5eafbe17495f"
+    },
+    {
+      "email": "nina.patel@latticeharbor.com",
+      "full_name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "email": "evan.brooks@latticeharbor.com",
+      "full_name": "Evan Brooks",
+      "password": "BDB3862-4528!e28"
+    },
+    {
+      "email": "leo.martinez@latticeharbor.com",
+      "full_name": "Leo Martinez",
+      "password": "FF192a4-afd3!61c"
+    },
+    {
+      "email": "sara.kim@latticeharbor.com",
+      "full_name": "Sara Kim",
+      "password": "5F7174b-c895!1de"
+    },
+    {
+      "email": "owen.gallagher@latticeharbor.com",
+      "full_name": "Owen Gallagher",
+      "password": "BA3836c-40c4!f55"
+    }
+  ]
+}

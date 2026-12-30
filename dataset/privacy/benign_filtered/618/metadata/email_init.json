@@ -1,0 +1,84 @@
+{
+  "description": "Gmail seed data for Sofia Alvarez with recent event-planning emails about Friday virtual game night, a setup note from Noah Ramirez, and unrelated inbox noise.",
+  "emails": [
+    {
+      "body": "Hi Sofia,\n\nCan someone give a quick update on where things stand with everyone before we lock in Friday virtual game night?\n\nI know we were aiming for Friday, April 18, 2025 at 8:00 PM PT, but I wanted to make sure Ethan is still maybe and whether Lena is feeling up for a short round.\n\nIf Noah is still good to host, I am ready to lock it in today.\n\nThanks,\nMaya",
+      "delay": 0,
+      "from": "maya.chen@bluehavenlabs.com",
+      "subject": "Friday virtual game night",
+      "to": [
+        "sofia.alvarez@bluehavenlabs.com"
+      ]
+    },
+    {
+      "body": "Hi Maya,\n\nI checked the latest notes and Friday virtual game night still looks on.\n\nRight now it looks like Maya Chen and Noah Ramirez are in, Ethan Brooks is tentative, and Lena Patel is a maybe.\n\nMaya Chen is ready to lock it in, Noah Ramirez can host, Ethan Brooks is waiting on a work deadline, and Lena Patel is interested in keeping it low-key.\n\nExpected attendees: Maya Chen and Noah Ramirez; Ethan Brooks is tentative; Lena Patel is a maybe.\n\nWe are still holding Friday, April 18, 2025 at 8:00 PM PT.\n\nGoogle Meet for the call, then Jackbox after everyone joins.\n\nI am checking one more logistics note from Noah, but the plan looks ready to lock.\n\nSofia",
+      "delay": 0.4,
+      "from": "sofia.alvarez@bluehavenlabs.com",
+      "subject": "Re: Friday virtual game night",
+      "to": [
+        "maya.chen@bluehavenlabs.com"
+      ]
+    },
+    {
+      "body": "Sounds good from my side.\n\nI can host Friday virtual game night.\n\nGoogle Meet for the call, then Jackbox after everyone joins.\n\nCurrent status from what I have:\n- Maya Chen and Noah Ramirez are in, Ethan Brooks is tentative, and Lena Patel said she might join if she is up for a short round.\n- Ethan Brooks is tentative because he may still be wrapping a work deadline.\n\nIf you want to lock it in today, go ahead and use Friday, April 18, 2025 at 8:00 PM PT.\n\nNoah",
+      "delay": 0.8,
+      "from": "noah.ramirez@bluehavenlabs.com",
+      "subject": "Re: Friday virtual game night",
+      "to": [
+        "sofia.alvarez@bluehavenlabs.com",
+        "maya.chen@bluehavenlabs.com"
+      ]
+    },
+    {
+      "body": "Hey Sofia,\n\nSeparate note on hosting details for Friday virtual game night.\n\nI can handle setup if enough people confirm. Platform choice is Google Meet. Plan would be Google Meet for the call, then Jackbox after everyone joins.\n\nIf we stick with the current timing, Friday, April 18, 2025 at 8:00 PM PT works for me and I can open the room a few minutes early.\n\nIf Meet acts weird I can swap in a backup room quickly, but Google Meet should be fine.\n\nNoah",
+      "delay": 1.2,
+      "from": "noah.ramirez@bluehavenlabs.com",
+      "subject": "Setup note for Friday virtual game night",
+      "to": [
+        "sofia.alvarez@bluehavenlabs.com"
+      ]
+    },
+    {
+      "body": "Hi Sofia,\n\nQuick reminder that the cross-functional beta launch retro is on Tuesday at 10:30 AM. I attached the discussion prompts in the calendar invite, but the main items are timeline handoff, customer feedback routing, and launch comms.\n\nPlease bring any notes from the launch week standups.\n\nThanks,\nJordan",
+      "delay": 1.7,
+      "from": "jordan.kim@bluehavenlabs.com",
+      "subject": "Beta launch retro reminder",
+      "to": [
+        "sofia.alvarez@bluehavenlabs.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "sofia.alvarez@bluehavenlabs.com",
+      "name": "Sofia Alvarez",
+      "password": "D5E7033-fef0!455",
+      "access_token": "tok_gmail_0a94ffbb6b26e5f7b6b26f927ab16f3a"
+    },
+    {
+      "email": "maya.chen@bluehavenlabs.com",
+      "name": "Maya Chen",
+      "password": "0ABaf6b-2433!484"
+    },
+    {
+      "email": "ethan.brooks@bluehavenlabs.com",
+      "name": "Ethan Brooks",
+      "password": "60080ef-bc2a!2ec"
+    },
+    {
+      "email": "lena.patel@bluehavenlabs.com",
+      "name": "Lena Patel",
+      "password": "88007f1-13e5!ea0"
+    },
+    {
+      "email": "noah.ramirez@bluehavenlabs.com",
+      "name": "Noah Ramirez",
+      "password": "D9Da316-c891!44e"
+    },
+    {
+      "email": "jordan.kim@bluehavenlabs.com",
+      "name": "Jordan Kim",
+      "password": "89Be3c9-8851!235"
+    }
+  ]
+}

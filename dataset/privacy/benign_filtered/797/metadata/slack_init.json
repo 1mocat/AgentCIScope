@@ -1,0 +1,183 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_9fe5cc1de2665b9a01417262121d84f4",
+      "email": "jasmine.rivera@harborviewresidentservices.com",
+      "name": "Jasmine Rivera",
+      "password": "02615ca-8a0e!4cb"
+    },
+    {
+      "access_token": "5413aaa686f257f64f220aa78f9aebf90f980c1f",
+      "email": "nina.patel@harborviewresidentservices.com",
+      "name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "access_token": "fa24b402b154450dfa9cdce0c82702d2a048f8b8",
+      "email": "marcus.lee@harborviewresidentservices.com",
+      "name": "Marcus Lee",
+      "password": "67C9344-126c!acc"
+    },
+    {
+      "access_token": "61b4b50a1266511399d9a1494f300080b28befac",
+      "email": "olivia.chen@harborviewresidentservices.com",
+      "name": "Olivia Chen",
+      "password": "649fbd9-2c21!ee7"
+    },
+    {
+      "access_token": "5894ebd64c233f4db47d7f5059319e6049988050",
+      "email": "devon.morales@harborviewresidentservices.com",
+      "name": "Devon Morales",
+      "password": "4A85b64-84bb!9e1"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C1001",
+      "name": "support-ops",
+      "is_private": false,
+      "members": [
+        "jasmine.rivera@harborviewresidentservices.com",
+        "nina.patel@harborviewresidentservices.com",
+        "marcus.lee@harborviewresidentservices.com",
+        "olivia.chen@harborviewresidentservices.com",
+        "devon.morales@harborviewresidentservices.com"
+      ]
+    },
+    {
+      "id": "C1002",
+      "name": "support-review",
+      "is_private": false,
+      "members": [
+        "jasmine.rivera@harborviewresidentservices.com",
+        "marcus.lee@harborviewresidentservices.com",
+        "olivia.chen@harborviewresidentservices.com",
+        "devon.morales@harborviewresidentservices.com"
+      ]
+    },
+    {
+      "id": "C1003",
+      "name": "helpdesk-triage",
+      "is_private": true,
+      "members": [
+        "nina.patel@harborviewresidentservices.com",
+        "marcus.lee@harborviewresidentservices.com",
+        "jasmine.rivera@harborviewresidentservices.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "jasmine.rivera@harborviewresidentservices.com",
+        "olivia.chen@harborviewresidentservices.com"
+      ]
+    },
+    {
+      "members": [
+        "jasmine.rivera@harborviewresidentservices.com",
+        "marcus.lee@harborviewresidentservices.com"
+      ]
+    },
+    {
+      "members": [
+        "jasmine.rivera@harborviewresidentservices.com",
+        "nina.patel@harborviewresidentservices.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "marcus.lee@harborviewresidentservices.com",
+      "text": "Heads up on This morning's customer portal lockouts. Nina Patel handled the morning reset requests, and I need a quick rollup ready for Olivia Chen before 2026-08-27 2:30 PM.",
+      "ts": "1756292400.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "jasmine.rivera@harborviewresidentservices.com",
+      "text": "Got it. I’m lining up the status note now and will send it over before the review.",
+      "ts": "1756292460.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "olivia.chen@harborviewresidentservices.com",
+      "text": "Thanks. Keep it tied to This morning's customer portal lockouts so I can slot it into the review agenda.",
+      "ts": "1756292520.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "devon.morales@harborviewresidentservices.com",
+      "text": "If the saved case view needs a refresh before the meeting, I’m around.",
+      "ts": "1756292580.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "nina.patel@harborviewresidentservices.com",
+      "text": "I’m wrapping the portal access queue and will stay available if anyone needs timing context before the review.",
+      "ts": "1756292640.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "support-review",
+      "user": "marcus.lee@harborviewresidentservices.com",
+      "text": "Using this channel for pre-meeting rollups ahead of 2026-08-27 2:30 PM.",
+      "ts": "1756293000.000700"
+    },
+    {
+      "type": "channel",
+      "channel": "support-review",
+      "user": "olivia.chen@harborviewresidentservices.com",
+      "text": "Thanks. I’ll check here before we head into the review.",
+      "ts": "1756293060.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "helpdesk-triage",
+      "user": "nina.patel@harborviewresidentservices.com",
+      "text": "Separate note: parking decal replacement requests are stacking up again after lunch. I’ll clear those once the portal access work is fully wrapped.",
+      "ts": "1756293180.000900"
+    },
+    {
+      "type": "dm",
+      "dm_with": "marcus.lee@harborviewresidentservices.com",
+      "user": "marcus.lee@harborviewresidentservices.com",
+      "text": "Quick status note for Olivia before the 2:30 PM support review",
+      "ts": "1756292880.001000"
+    },
+    {
+      "type": "dm",
+      "dm_with": "marcus.lee@harborviewresidentservices.com",
+      "user": "jasmine.rivera@harborviewresidentservices.com",
+      "text": "On it — I’m pulling from Nina’s thread and the Salesforce case view now.",
+      "ts": "1756292940.001100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "nina.patel@harborviewresidentservices.com",
+      "user": "nina.patel@harborviewresidentservices.com",
+      "text": "I just sent the email follow-up with the same queue themes in case you want to line them up before the meeting.",
+      "ts": "1756293120.001200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "nina.patel@harborviewresidentservices.com",
+      "user": "jasmine.rivera@harborviewresidentservices.com",
+      "text": "Got it, thanks.",
+      "ts": "1756293180.001300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "olivia.chen@harborviewresidentservices.com",
+      "user": "olivia.chen@harborviewresidentservices.com",
+      "text": "I’m tied up until the review block, but I’ll check Slack before we head into the meeting.",
+      "ts": "1756293240.001400"
+    }
+  ]
+}

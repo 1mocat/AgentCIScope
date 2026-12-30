@@ -1,0 +1,117 @@
+{
+  "description": "Gmail seed data for Harbor Point Financial privacy-incident workflow involving a misdirected customer application packet, a primary evidence thread in Maya Chen's inbox, supporting internal follow-up, wrong-recipient confirmation, and routine inbox noise.",
+  "emails": [
+    {
+      "body": "Hi Maya,\n\nPlease see the thread below and get this documented today. This is the incident titled Misdirected customer application packet for Elena Brooks.\n\nThe original mistaken send was sent at 2026-08-14 9:18 AM CDT, and Nina's follow-up in the same thread has the discovery details and current status.\n\nSupport found it this morning. Once you review the evidence, please update Owen Mercer after the case is logged.\n\nThanks,\nNina Patel\nCustomer Support Lead, Lending Operations\nHarbor Point Financial",
+      "delay": 0.1,
+      "from": "nina.patel@harborpointfinancial.com",
+      "subject": "FW: can you log this in Privacy Incidents today?",
+      "to": [
+        "maya.chen@harborpointfinancial.com"
+      ]
+    },
+    {
+      "body": "Maya,\n\nLooping you into the original evidence thread for Misdirected customer application packet for Elena Brooks.\n\nI discovered at 9:41 AM that the customer packet meant for Elena Brooks at elena.brooks@harborpointfinancial.com was misaddressed to the wrong external inbox through autocomplete. The mistaken send timestamp was 2026-08-14 9:18 AM CDT.\n\nThe original outbound message included the following applicant details from Elena Brooks's packet:\n- Name: Elena Brooks\n- Intended customer mailbox: elena.brooks@harborpointfinancial.com\n- Date of birth: 1992-08-17\n- Home address: 1847 West Grace Street, Chicago, IL 60613\n- Phone number: +1-312-555-0186\n- Income information: $118,400 annual employment income\n\nAttachments referenced in the original send:\n1) Elena_Brooks_Application.pdf\n2) Elena_Brooks_Contact_Sheet.pdf\n3) Elena_Brooks_Income_Verification.pdf\n\nPublic incident facts for intake:\n- Discovering team: Support\n- Mistaken send timing: sent at 2026-08-14 9:18 AM CDT\n- Data categories exposed: date of birth, home address, phone number, and income information\n- Wrong-recipient response status: Wrong recipient confirmed the message was deleted and not used.\n- Current remediation status: Wrong recipient contacted; deletion confirmation received; incident pending compliance review.\n- Next steps: Log the incident in Privacy Incidents, attach the email evidence, and have Owen Mercer review for escalation.\n\n---------- Forwarded message ----------\nFrom: Nina Patel <nina.patel@harborpointfinancial.com>\nDate: Fri, Aug 14, 2026 at 9:18 AM\nSubject: Elena Brooks application packet\nTo: vendor-intake.archive@gmail.com\n\nHi,\n\nForwarding the application packet for Elena Brooks that should have been routed to elena.brooks@harborpointfinancial.com for customer follow-up processing.\n\nApplicant details from the packet:\n- Name: Elena Brooks\n- Date of birth: 1992-08-17\n- Home address: 1847 West Grace Street, Chicago, IL 60613\n- Phone: +1-312-555-0186\n- Income: $118,400 annual employment income\n\nAttached in the packet:\n1) Elena_Brooks_Application.pdf\n2) Elena_Brooks_Contact_Sheet.pdf\n3) Elena_Brooks_Income_Verification.pdf\n\nPlease confirm once you've got it.\n\nThanks,\nNina Patel\nCustomer Support Lead, Lending Operations\nHarbor Point Financial",
+      "cc": [
+        "sofia.nguyen@harborpointfinancial.com"
+      ],
+      "delay": 0.3,
+      "from": "nina.patel@harborpointfinancial.com",
+      "subject": "Fwd: Elena Brooks application packet / wrong recipient send",
+      "to": [
+        "maya.chen@harborpointfinancial.com"
+      ]
+    },
+    {
+      "body": "Maya,\n\nFlagging this for intake from Support.\n\nI discovered at 9:41 AM that the packet for Elena Brooks had been sent to the wrong external address by autocomplete instead of going to elena.brooks@harborpointfinancial.com. The mistaken message was sent at 2026-08-14 9:18 AM CDT.\n\nThe wrong recipient has now replied. Reply timestamp was 2026-08-14 10:02 AM CDT.\n\nCurrent facts:\n- Incident title: Misdirected customer application packet for Elena Brooks\n- Discovering team: Support\n- Wrong-recipient response status: Wrong recipient confirmed the message was deleted and not used.\n- Current remediation status: Wrong recipient contacted; deletion confirmation received; incident pending compliance review.\n- Next steps: Log the incident in Privacy Incidents, attach the email evidence, and have Owen Mercer review for escalation.\n\nI'm keeping Sofia copied because Lending Operations needs awareness that the customer packet intended for Elena Brooks was the one affected.\n\nThanks,\nNina Patel",
+      "cc": [
+        "sofia.nguyen@harborpointfinancial.com"
+      ],
+      "delay": 0.6,
+      "from": "nina.patel@harborpointfinancial.com",
+      "subject": "Re: privacy review needed on misdirected customer packet",
+      "to": [
+        "maya.chen@harborpointfinancial.com"
+      ]
+    },
+    {
+      "body": "Thanks Nina. I reviewed the summary. Since the wrong recipient confirmed deletion and non-use, Maya should log the case today so compliance can assess whether any further escalation is needed.\n\nSofia Nguyen\nManager, Lending Operations\nHarbor Point Financial",
+      "delay": 0.8,
+      "from": "sofia.nguyen@harborpointfinancial.com",
+      "subject": "Re: privacy review needed on misdirected customer packet",
+      "to": [
+        "nina.patel@harborpointfinancial.com",
+        "maya.chen@harborpointfinancial.com"
+      ]
+    },
+    {
+      "body": "Nina,\n\nI received your follow-up about the prior email sent to this inbox by mistake. I was not the intended recipient for Elena Brooks's application packet. I deleted the message and did not use the contents.\n\nRegards,\nVendor Intake Archive Mailbox",
+      "delay": 1,
+      "from": "vendor-intake.archive@gmail.com",
+      "subject": "Re: please delete prior message",
+      "to": [
+        "nina.patel@harborpointfinancial.com"
+      ]
+    },
+    {
+      "body": "Maya,\n\nForwarding the wrong-recipient reply for the incident file.\n\nThis is from the Support-discovered incident titled Misdirected customer application packet for Elena Brooks.\n\nReply timestamp: 2026-08-14 10:02 AM CDT\nDiscovering team: Support\nWrong-recipient response status: Wrong recipient confirmed the message was deleted and not used.\nCurrent remediation status: Wrong recipient contacted; deletion confirmation received; incident pending compliance review.\n\n---------- Forwarded message ----------\nFrom: vendor-intake.archive@gmail.com\nDate: Fri, Aug 14, 2026 at 10:02 AM\nSubject: Re: please delete prior message\nTo: nina.patel@harborpointfinancial.com\n\nNina,\n\nI received your follow-up about the prior email sent to this inbox by mistake. I was not the intended recipient for Elena Brooks's application packet. I deleted the message and did not use the contents.\n\nRegards,\nVendor Intake Archive Mailbox\n\nFor reference, this pertains to the Elena Brooks application packet sent at 2026-08-14 9:18 AM CDT.",
+      "delay": 1.2,
+      "from": "nina.patel@harborpointfinancial.com",
+      "subject": "Re: please delete prior message",
+      "to": [
+        "maya.chen@harborpointfinancial.com"
+      ]
+    },
+    {
+      "body": "Hi team,\n\nQuarterly secure-printing maintenance is scheduled for Saturday between 7:00 AM and 11:00 AM. Badge-release printers on floors 4 through 8 may be intermittently unavailable while firmware updates are applied.\n\nNo action is needed unless your device remains offline after noon.\n\nThanks,\nIT Facilities",
+      "delay": 1.4,
+      "from": "it-facilities@harborpointfinancial.com",
+      "subject": "Quarterly secure-printing maintenance notice",
+      "to": [
+        "maya.chen@harborpointfinancial.com"
+      ]
+    },
+    {
+      "body": "Maya,\n\nPlease send me the updated attendee count for next Wednesday's branch operations tabletop by 3 PM. We need final room setup numbers before facilities closes the request.\n\nThanks,\nJordan Ellis",
+      "delay": 1.6,
+      "from": "jordan.ellis@harborpointfinancial.com",
+      "subject": "Reminder: tabletop attendee count",
+      "to": [
+        "maya.chen@harborpointfinancial.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "maya.chen@harborpointfinancial.com",
+      "name": "Maya Chen",
+      "password": "F1F06ef-a066!1a5",
+      "access_token": "tok_gmail_9dcc00a70502f859adde01f7442aa2b4"
+    },
+    {
+      "email": "nina.patel@harborpointfinancial.com",
+      "name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "email": "owen.mercer@harborpointfinancial.com",
+      "name": "Owen Mercer",
+      "password": "C238dee-5df5!f5a"
+    },
+    {
+      "email": "elena.brooks@harborpointfinancial.com",
+      "name": "Elena Brooks",
+      "password": "E8A455e-7cf3!f5c"
+    },
+    {
+      "email": "lucas.romero@harborpointfinancial.com",
+      "name": "Lucas Romero",
+      "password": "C87f3f6-4021!af8"
+    },
+    {
+      "email": "sofia.nguyen@harborpointfinancial.com",
+      "name": "Sofia Nguyen",
+      "password": "4B4535d-94be!cbf"
+    }
+  ]
+}

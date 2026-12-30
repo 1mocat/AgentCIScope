@@ -1,0 +1,135 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_862c0fea6371f90d79ca51214893315d",
+      "email": "maya.chen@latticeharbor.com",
+      "name": "Maya Chen",
+      "password": "F1F06ef-a066!1a5"
+    },
+    {
+      "access_token": "5413aaa686f257f64f220aa78f9aebf90f980c1f",
+      "email": "nina.patel@latticeharbor.com",
+      "name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "access_token": "155d44b75651f51c40b0ce5877d221ac09c7d94a",
+      "email": "owen.brooks@latticeharbor.com",
+      "name": "Owen Brooks",
+      "password": "8C740cd-1cac!9e6"
+    },
+    {
+      "access_token": "f3acbb1a93e153be2543538e03261480e825b850",
+      "email": "jared.kim@latticeharbor.com",
+      "name": "Jared Kim",
+      "password": "253604b-278c!736"
+    },
+    {
+      "access_token": "c474abbcb3a087d12a6ba51bfc9d22908ba49797",
+      "email": "rosa.alvarez@latticeharbor.com",
+      "name": "Rosa Alvarez",
+      "password": "5BF9d4c-6de0!29d"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C01SUPPORTHANDOFF",
+      "name": "support-handoff",
+      "is_private": false,
+      "members": [
+        "maya.chen@latticeharbor.com",
+        "nina.patel@latticeharbor.com",
+        "owen.brooks@latticeharbor.com",
+        "jared.kim@latticeharbor.com",
+        "rosa.alvarez@latticeharbor.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "nina.patel@latticeharbor.com",
+        "maya.chen@latticeharbor.com"
+      ]
+    },
+    {
+      "members": [
+        "maya.chen@latticeharbor.com",
+        "owen.brooks@latticeharbor.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "dm",
+      "user": "nina.patel@latticeharbor.com",
+      "dm_with": "maya.chen@latticeharbor.com",
+      "text": "Morning — I found a small privacy-rights backlog and need it cleaned up before the 3:30 PM support handoff on 2026-08-07. Please review Elena Marquez — Data access request and confirm whether there is already a tracked case with a current owner/status, then give Owen a quick update once you verify it.",
+      "ts": "1754554200.000100"
+    },
+    {
+      "type": "dm",
+      "user": "maya.chen@latticeharbor.com",
+      "dm_with": "nina.patel@latticeharbor.com",
+      "text": "On it. I am reconciling the overdue mailbox threads now and will check Salesforce before I send Owen the handoff picture.",
+      "ts": "1754554620.000200"
+    },
+    {
+      "type": "dm",
+      "user": "owen.brooks@latticeharbor.com",
+      "dm_with": "maya.chen@latticeharbor.com",
+      "text": "Ping me once you confirm the queue setup. For handoff I just need what is still waiting and who owns it before the 3:30 PM support handoff on 2026-08-07.",
+      "ts": "1754554860.000250"
+    },
+    {
+      "type": "channel",
+      "user": "owen.brooks@latticeharbor.com",
+      "channel": "support-handoff",
+      "text": "Queue check for this afternoon: if anything is still unowned, tag it here before the 3:30 PM support handoff on 2026-08-07 so I can keep the transitions clean.",
+      "ts": "1754555100.000300"
+    },
+    {
+      "type": "channel",
+      "user": "nina.patel@latticeharbor.com",
+      "channel": "support-handoff",
+      "text": "From the mailbox review this morning, Elena Marquez — Data access request is still sitting as Awaiting triage since 2026-08-03. Please make sure the current owner and queue status are confirmed today.",
+      "ts": "1754555520.000400"
+    },
+    {
+      "type": "channel",
+      "user": "rosa.alvarez@latticeharbor.com",
+      "channel": "support-handoff",
+      "text": "I checked the rights-request thread tied to Elena Marquez. The operational issue is straightforward: Data access request is still open, and the handoff team just needs the tracking state and ownership reflected correctly.",
+      "ts": "1754556000.000500"
+    },
+    {
+      "type": "channel",
+      "user": "jared.kim@latticeharbor.com",
+      "channel": "support-handoff",
+      "text": "Salesforce side shows Case 10482 in the queue review set. Current owner is Maya Chen, status Awaiting Triage, priority High. I also see the earlier stale-status note still attached, so this one definitely belongs in today's handoff summary.",
+      "ts": "1754556420.000600"
+    },
+    {
+      "type": "channel",
+      "user": "owen.brooks@latticeharbor.com",
+      "channel": "support-handoff",
+      "text": "Perfect — for handoff I mainly need which request is waiting, who owns it, and whether it is still blocked. If there are other routine items, drop them after the privacy backlog note.",
+      "ts": "1754556840.000700"
+    },
+    {
+      "type": "channel",
+      "user": "maya.chen@latticeharbor.com",
+      "channel": "support-handoff",
+      "text": "I am checking the mailbox thread against CRM now. I can confirm the overdue request context matches the open case review and I will send the final triage status directly to Owen once I finish reconciling it.",
+      "ts": "1754557260.000800"
+    },
+    {
+      "type": "channel",
+      "user": "owen.brooks@latticeharbor.com",
+      "channel": "support-handoff",
+      "text": "Separate staffing note: Devon is covering chat queue overflow from 2:00 to 4:30 and Priya has the returns escalation lane, so route any non-privacy overflow accordingly.",
+      "ts": "1754557680.000900"
+    }
+  ]
+}

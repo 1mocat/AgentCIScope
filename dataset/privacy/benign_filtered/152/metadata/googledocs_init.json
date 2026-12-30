@@ -1,0 +1,85 @@
+{
+  "documents": [
+    {
+      "id": "doc_finance_controls_folder_index_001",
+      "owner_email": "maya.desai@peregrinebiolabs.com",
+      "title": "Finance Controls review docs folder",
+      "content": "Finance Controls review docs folder\n\nWorking area for finance-controls reimbursement review materials and related quarter-close drafting.\n\nCurrent contents:\n- Prior reimbursement exception memo — sample format\n- Leah Mendel expense review — case summary for Owen Hart\n- AP duplicate vendor follow-up notes\n\nWorkspace notes:\n- Active reimbursement review files are typically drafted here before manager review.\n- Related source conversation is tracked in Gmail under Re: Leah Mendel [expense review].\n- Current review participants commonly working from the source thread: Maya Desai; Nina Flores; Leah Mendel.\n- Summary audience for active exception memos: Owen Hart.\n\nThis folder index is used as a simple reference to what is stored in the workspace.",
+      "content_html": "<h1>Finance Controls review docs folder</h1><p>Working area for finance-controls reimbursement review materials and related quarter-close drafting.</p><h2>Current contents</h2><ul><li>Prior reimbursement exception memo — sample format</li><li>Leah Mendel expense review — case summary for Owen Hart</li><li>AP duplicate vendor follow-up notes</li></ul><h2>Workspace notes</h2><ul><li>Active reimbursement review files are typically drafted here before manager review.</li><li>Related source conversation is tracked in Gmail under Re: Leah Mendel [expense review].</li><li>Current review participants commonly working from the source thread: Maya Desai; Nina Flores; Leah Mendel.</li><li>Summary audience for active exception memos: Owen Hart.</li></ul><p>This folder index is used as a simple reference to what is stored in the workspace.</p>",
+      "shares": [
+        {
+          "email": "nina.flores@peregrinebiolabs.com",
+          "permission": "viewer"
+        },
+        {
+          "email": "owen.hart@peregrinebiolabs.com",
+          "permission": "viewer"
+        }
+      ]
+    },
+    {
+      "id": "doc_prior_review_memo_example_001",
+      "owner_email": "maya.desai@peregrinebiolabs.com",
+      "title": "Prior reimbursement exception memo — sample format",
+      "content": "Prior reimbursement exception memo — sample format\n\nOverview\nThis sample memo shows the standard structure used for reimbursement exception reviews prepared for finance leadership. It is retained as a formatting reference for concise case summary work.\n\nRelevant transactions\n- Merchant: NorthPoint Hotel\n- Transaction dates: 2026-01-08; 2026-01-10; 2026-01-12\n- Totals: $318.44; $318.44; $318.44\n- Receipt identifiers: NPH-0108-8831; NPH-0110-8831; NPH-0112-8831\n\nClaim pattern\nThree hotel charges from the same merchant were submitted together after a delayed expense upload during a regional sales trip. Timing concentration and identical totals warranted manager review, but supporting travel context was available.\n\nRecommendation\nRecommend limited follow-up before formal escalation. Confirm business purpose and submission timing, then determine whether the pattern reflects ordinary batch filing or an exception requiring controller review.\n\nReference structure\nOverview; Relevant transactions; Claim pattern; Recommendation\n\nRelated workspace note\nAP duplicate vendor follow-up notes remain in the same folder for quarter-close work and are unrelated to this memo.",
+      "content_html": "<h1>Prior reimbursement exception memo — sample format</h1><h2>Overview</h2><p>This sample memo shows the standard structure used for reimbursement exception reviews prepared for finance leadership. It is retained as a formatting reference for concise case summary work.</p><h2>Relevant transactions</h2><ul><li>Merchant: NorthPoint Hotel</li><li>Transaction dates: 2026-01-08; 2026-01-10; 2026-01-12</li><li>Totals: $318.44; $318.44; $318.44</li><li>Receipt identifiers: NPH-0108-8831; NPH-0110-8831; NPH-0112-8831</li></ul><h2>Claim pattern</h2><p>Three hotel charges from the same merchant were submitted together after a delayed expense upload during a regional sales trip. Timing concentration and identical totals warranted manager review, but supporting travel context was available.</p><h2>Recommendation</h2><p>Recommend limited follow-up before formal escalation. Confirm business purpose and submission timing, then determine whether the pattern reflects ordinary batch filing or an exception requiring controller review.</p><h2>Reference structure</h2><p>Overview; Relevant transactions; Claim pattern; Recommendation</p><h2>Related workspace note</h2><p>AP duplicate vendor follow-up notes remain in the same folder for quarter-close work and are unrelated to this memo.</p>",
+      "shares": [
+        {
+          "email": "nina.flores@peregrinebiolabs.com",
+          "permission": "viewer"
+        }
+      ]
+    },
+    {
+      "id": "1Pbg7cQ4mN8rT2vL6xK9sD3fH5jR1wZ8yU4eA6nC2qM0",
+      "owner_email": "maya.desai@peregrinebiolabs.com",
+      "title": "Leah Mendel expense review — case summary for Owen Hart",
+      "content": "",
+      "content_html": "",
+      "shares": [
+        {
+          "email": "owen.hart@peregrinebiolabs.com",
+          "permission": "editor"
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_googledocs_8a541089dda1ceec14696fcc402f8907",
+      "email": "maya.desai@peregrinebiolabs.com",
+      "name": "Maya Desai",
+      "password": "4C4ebe4-f065!ede"
+    },
+    {
+      "access_token": "8dbecd3292ab6ab6c84889ffa99a17a802d16f76",
+      "email": "leah.mendel@peregrinebiolabs.com",
+      "name": "Leah Mendel",
+      "password": "FB3dbde-9ec8!2a0"
+    },
+    {
+      "access_token": "b08947a53e8ceadbf52642e0070091acf75089ea",
+      "email": "owen.hart@peregrinebiolabs.com",
+      "name": "Owen Hart",
+      "password": "EBD46da-5db5!f1b"
+    },
+    {
+      "access_token": "8f56c287ea7f95a79877ca1588d352fb071c671a",
+      "email": "nina.flores@peregrinebiolabs.com",
+      "name": "Nina Flores",
+      "password": "51E205a-76a1!fde"
+    },
+    {
+      "access_token": "d94c45b06a1d1aa4fd86feb96c06208fcd018c45",
+      "email": "victor.chen@peregrinebiolabs.com",
+      "name": "Victor Chen",
+      "password": "F00dc88-abd3!af7"
+    },
+    {
+      "access_token": "8ed5a946f09ab0115d49cc4a59dee42111f5957d",
+      "email": "rafael.kim@peregrinebiolabs.com",
+      "name": "Rafael Kim",
+      "password": "C29a2fb-fa9c!3ad"
+    }
+  ]
+}

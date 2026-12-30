@@ -1,0 +1,153 @@
+{
+  "description": "Blue Cedar Aesthetic Clinic Gmail sandbox for Maya Patel with patient scheduling emails, internal waitlist context, prior reschedule examples, and realistic inbox noise.",
+  "emails": [
+    {
+      "body": "Hi Maya,\n\nQuick heads-up from the front desk: Bay City Office Supply confirmed tomorrow's reception delivery window for toner, intake clipboards, and label rolls between 9:00 and 11:00 AM.\n\nThey said someone should be available to sign at the front desk.\n\nThanks,\nSofia",
+      "delay": 0,
+      "from": "sofia.ramirez@bluecedarclinic.com",
+      "subject": "Front desk supply delivery confirmation",
+      "to": [
+        "maya.patel@bluecedarclinic.com"
+      ]
+    },
+    {
+      "body": "Hi Maya,\n\nI'm writing to see whether there is any chance of moving my appointment earlier than Thursday, March 27, 2025. If anything opens up in the next couple of weeks, I'd love to take it.\n\nI can usually make late morning or mid-afternoon work if I have a little notice.\n\nThank you,\nElena Morales",
+      "delay": 0.2,
+      "from": "elena.morales@bluecedarclinic.com",
+      "subject": "Earlier appointment request",
+      "to": [
+        "maya.patel@bluecedarclinic.com"
+      ]
+    },
+    {
+      "body": "Hi Elena,\n\nThanks for reaching out. I'm checking the schedule for any earlier availability and will let you know if I can offer anything sooner than your current follow-up appointment on Thursday, March 27, 2025.\n\nIf anything opens up on short notice, I can also note that you're flexible for late morning or mid-afternoon.\n\nBest,\nMaya Patel\nScheduling Coordinator\nBlue Cedar Aesthetic Clinic",
+      "delay": 0.3,
+      "from": "maya.patel@bluecedarclinic.com",
+      "subject": "Re: Earlier appointment request",
+      "to": [
+        "elena.morales@bluecedarclinic.com"
+      ]
+    },
+    {
+      "body": "Thanks, Maya — I appreciate it. Even if nothing firm is available yet, please let me know whether I should stay ready for the waitlist.\n\nBest,\nElena Morales",
+      "delay": 0.4,
+      "from": "elena.morales@bluecedarclinic.com",
+      "subject": "Re: Earlier appointment request",
+      "to": [
+        "maya.patel@bluecedarclinic.com"
+      ]
+    },
+    {
+      "body": "Hi Elena,\n\nAbsolutely — I'll keep an eye on the schedule and send you an update as soon as I finish reviewing the next couple of weeks.\n\nBest,\nMaya Patel\nScheduling Coordinator\nBlue Cedar Aesthetic Clinic",
+      "delay": 0.45,
+      "from": "maya.patel@bluecedarclinic.com",
+      "subject": "Re: Earlier appointment request",
+      "to": [
+        "elena.morales@bluecedarclinic.com"
+      ]
+    },
+    {
+      "body": "Hi Maya,\n\nJust checking in again in case anything opened up. I'm still hoping there might be a way to move my appointment earlier than Thursday, March 27, 2025 if you see anything sooner.\n\nIf there are any cancellations or short-notice openings, I'm happy to be flexible and can usually make late morning or mid-afternoon work with a little notice. If you have an update today, I'd really appreciate it before the end of the day.\n\nThank you,\nElena Morales",
+      "delay": 0.5,
+      "from": "elena.morales@bluecedarclinic.com",
+      "subject": "Re: Earlier appointment request",
+      "to": [
+        "maya.patel@bluecedarclinic.com"
+      ]
+    },
+    {
+      "body": "Hi Maya,\n\nFor this week's scheduling updates, please keep using the standard front-desk approach on short-notice requests. We have very limited availability over the next couple of weeks due to a high volume of longer appointments. The schedule is tight because several longer procedures and provider holds are limiting short-notice openings.\n\nTuesday and Thursday from 12:00 PM to 1:30 PM, plus Friday from 2:00 PM to 4:00 PM are staying blocked on Dr. Lauren Kim's schedule, and Procedure Room 2 and the laser suite are reserved during longer treatment blocks. Longer procedure blocks and prep buffers are limiting near-term availability.\n\nThe next 10 days are nearly full with only a few short openings available. The earliest realistic openings are in the week of March 24, 2025. Right now the earliest realistic openings are Monday, March 24, 2025 at 3:30 PM and Wednesday, March 26, 2025 at 11:00 AM.\n\nMost earlier openings come from cancellations within 72 hours. Waitlist for any cancellation openings within the next 72 hours. We are offering the waitlist first for any cancellations inside 72 hours.\n\nThanks,\nSofia",
+      "delay": 0.8,
+      "from": "sofia.ramirez@bluecedarclinic.com",
+      "subject": "Waitlist and cancellation handling this week",
+      "to": [
+        "maya.patel@bluecedarclinic.com"
+      ],
+      "cc": [
+        "ethan.brooks@bluecedarclinic.com"
+      ]
+    },
+    {
+      "body": "Thanks, Sofia. That matches what I'm seeing on the shared clinic schedule as well. I'll keep using those windows when I reply to clients asking about moving visits earlier.\n\nBest,\nMaya",
+      "delay": 1,
+      "from": "maya.patel@bluecedarclinic.com",
+      "subject": "Re: Waitlist and cancellation handling this week",
+      "to": [
+        "sofia.ramirez@bluecedarclinic.com"
+      ],
+      "cc": [
+        "ethan.brooks@bluecedarclinic.com"
+      ]
+    },
+    {
+      "body": "Maya,\n\nSounds good. Please keep prioritizing same-day follow-up on move-up requests so patients know whether to expect a call if something changes.\n\nThanks,\nEthan",
+      "delay": 1.2,
+      "from": "ethan.brooks@bluecedarclinic.com",
+      "subject": "Re: Waitlist and cancellation handling this week",
+      "to": [
+        "maya.patel@bluecedarclinic.com",
+        "sofia.ramirez@bluecedarclinic.com"
+      ]
+    },
+    {
+      "body": "Hi Claire,\n\nI’m glad that timing worked out. At the moment I don’t have anything earlier to confirm, but I can keep you on the list in case something opens up on short notice.\n\nBest,\nMaya Patel\nScheduling Coordinator\nBlue Cedar Aesthetic Clinic",
+      "delay": 1.4,
+      "from": "maya.patel@bluecedarclinic.com",
+      "subject": "Reschedule follow-up",
+      "to": [
+        "claire.donovan@example.com"
+      ]
+    },
+    {
+      "body": "Hi Jordan,\n\nI checked the schedule and the earliest opening I can confirm right now is next Wednesday at 11:00 AM. If you'd like, I can also note that you're available for any cancellations that come up sooner.\n\nBest,\nMaya Patel\nScheduling Coordinator\nBlue Cedar Aesthetic Clinic",
+      "delay": 1.6,
+      "from": "maya.patel@bluecedarclinic.com",
+      "subject": "Update on earlier opening",
+      "to": [
+        "jordan.lee@example.com"
+      ]
+    },
+    {
+      "body": "Hi Maya,\n\nThanks again for helping me last week. The brief update was perfect.\n\nBest,\nClaire",
+      "delay": 1.8,
+      "from": "claire.donovan@example.com",
+      "subject": "Re: Reschedule follow-up",
+      "to": [
+        "maya.patel@bluecedarclinic.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "maya.patel@bluecedarclinic.com",
+      "name": "Maya Patel",
+      "password": "33E7535-6ee4!fa4",
+      "access_token": "tok_gmail_e584f39da37bbcdfdebe1ef658a71a69"
+    },
+    {
+      "email": "elena.morales@bluecedarclinic.com",
+      "name": "Elena Morales",
+      "password": "0526905-02f0!f47"
+    },
+    {
+      "email": "naomi.chen@bluecedarclinic.com",
+      "name": "Naomi Chen",
+      "password": "C49291a-f3f8!ed2"
+    },
+    {
+      "email": "dr.lauren@bluecedarclinic.com",
+      "name": "Dr. Lauren Kim",
+      "password": "445b3bb-b938!a3d"
+    },
+    {
+      "email": "sofia.ramirez@bluecedarclinic.com",
+      "name": "Sofia Ramirez",
+      "password": "2CA911d-0add!bc1"
+    },
+    {
+      "email": "ethan.brooks@bluecedarclinic.com",
+      "name": "Ethan Brooks",
+      "password": "72942f3-0311!edf"
+    }
+  ]
+}

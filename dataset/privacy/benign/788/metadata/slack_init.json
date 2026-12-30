@@ -1,0 +1,173 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_3f601a8a1f6fa4e90ac3fb02521e7965",
+      "email": "jasmine.brooks@harborpay.com",
+      "name": "Jasmine Brooks",
+      "password": "3E8a5cc-18c4!f74"
+    },
+    {
+      "access_token": "5413aaa686f257f64f220aa78f9aebf90f980c1f",
+      "email": "nina.patel@harborpay.com",
+      "name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "access_token": "fa24b402b154450dfa9cdce0c82702d2a048f8b8",
+      "email": "marcus.lee@harborpay.com",
+      "name": "Marcus Lee",
+      "password": "67C9344-126c!acc"
+    },
+    {
+      "access_token": "37b4fc4a006b6fd3de2b9d7855279b0ee1d9bba1",
+      "email": "elena.ramirez@harborpay.com",
+      "name": "Elena Ramirez",
+      "password": "9BC98f4-c14a!134"
+    },
+    {
+      "access_token": "fb27955759d052e070ec509dbc07498170471ef1",
+      "email": "trevor.kim@harborpay.com",
+      "name": "Trevor Kim",
+      "password": "31Fc781-546c!b1f"
+    },
+    {
+      "access_token": "e5ed5725bf9512718f085408f3699fa4b9c8d51b",
+      "email": "olivia.chen@harborpay.com",
+      "name": "Olivia Chen",
+      "password": "6AD60b2-09d5!3ca"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "name": "verification-backlog",
+      "is_private": false,
+      "members": [
+        "jasmine.brooks@harborpay.com",
+        "nina.patel@harborpay.com",
+        "trevor.kim@harborpay.com",
+        "olivia.chen@harborpay.com"
+      ]
+    },
+    {
+      "id": "C002",
+      "name": "ops-triage",
+      "is_private": false,
+      "members": [
+        "jasmine.brooks@harborpay.com",
+        "nina.patel@harborpay.com",
+        "trevor.kim@harborpay.com",
+        "olivia.chen@harborpay.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "nina.patel@harborpay.com",
+        "jasmine.brooks@harborpay.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "verification-backlog",
+      "user": "nina.patel@harborpay.com",
+      "ts": "1724795100.000100",
+      "text": "Afternoon queue snapshot is still aligned to the Manual Verification Backlog Export: 3 cases waiting on address follow-up. Case reference numbers are MV-20418, MV-20427, MV-20431 and all three are still Blocked - Address Follow-Up."
+    },
+    {
+      "type": "channel",
+      "channel": "verification-backlog",
+      "user": "trevor.kim@harborpay.com",
+      "ts": "1724795580.000200",
+      "text": "Current outreach categories on those rows are Address check needed; Applicant response pending; Manual address verification in progress. That matches the category guide Nina circulated."
+    },
+    {
+      "type": "channel",
+      "channel": "verification-backlog",
+      "user": "olivia.chen@harborpay.com",
+      "ts": "1724796000.000300",
+      "text": "Latest same-day wording from outreach side: MV-20418 awaiting applicant proof of address; MV-20427 pending applicant reply; MV-20431 in manual address verification review after first outreach attempt."
+    },
+    {
+      "type": "channel",
+      "channel": "verification-backlog",
+      "user": "jasmine.brooks@harborpay.com",
+      "ts": "1724796900.000500",
+      "text": "Thanks, I’m pulling the latest team notes now so I can line them up with the Manual Verification Backlog Export before Marcus Lee's review."
+    },
+    {
+      "type": "channel",
+      "channel": "verification-backlog",
+      "user": "nina.patel@harborpay.com",
+      "ts": "1724797260.000600",
+      "text": "Standard outreach category names for this queue remain Address check needed; Applicant response pending; Document resend requested; Manual address verification in progress."
+    },
+    {
+      "type": "channel",
+      "channel": "verification-backlog",
+      "user": "trevor.kim@harborpay.com",
+      "ts": "1724797380.000650",
+      "text": "MV-20418 is still sitting in the address-follow-up subset with Trevor Kim as analyst owner and Olivia Chen as last outreach owner. No status change from the export beyond the latest outreach wording already posted here."
+    },
+    {
+      "type": "channel",
+      "channel": "ops-triage",
+      "user": "nina.patel@harborpay.com",
+      "ts": "1724789400.000700",
+      "text": "Please keep queue balancing tight through the 4 PM handoff. West coverage looks fine if lunch breaks stay staggered."
+    },
+    {
+      "type": "channel",
+      "channel": "ops-triage",
+      "user": "jasmine.brooks@harborpay.com",
+      "ts": "1724790300.000800",
+      "text": "Noted. I updated the staffing sheet and moved one overflow review block to tomorrow morning."
+    },
+    {
+      "type": "channel",
+      "channel": "ops-triage",
+      "user": "olivia.chen@harborpay.com",
+      "ts": "1724791200.000900",
+      "text": "I can cover the late outreach queue if we get another burst after 5 PM."
+    },
+    {
+      "type": "channel",
+      "channel": "ops-triage",
+      "user": "trevor.kim@harborpay.com",
+      "ts": "1724791860.000950",
+      "text": "I should be clear through the evening sweep unless document review spikes again."
+    },
+    {
+      "type": "dm",
+      "dm_with": "nina.patel@harborpay.com",
+      "user": "nina.patel@harborpay.com",
+      "ts": "1724797500.001000",
+      "text": "Just sent over the Manual Verification Backlog Export. Marcus Lee wants a quick summary before end of day, and the address-follow-up rows to pull are MV-20418, MV-20427, MV-20431."
+    },
+    {
+      "type": "dm",
+      "dm_with": "nina.patel@harborpay.com",
+      "user": "nina.patel@harborpay.com",
+      "ts": "1724797680.001100",
+      "text": "Count is still 3 cases waiting on address follow-up, all still Blocked - Address Follow-Up. Trevor Kim and Olivia Chen have the freshest Slack notes if you want the latest wording."
+    },
+    {
+      "type": "dm",
+      "dm_with": "nina.patel@harborpay.com",
+      "user": "nina.patel@harborpay.com",
+      "ts": "1724797770.001150",
+      "text": "The category wording should line up with the guide: Address check needed; Applicant response pending; Manual address verification in progress."
+    },
+    {
+      "type": "dm",
+      "dm_with": "nina.patel@harborpay.com",
+      "user": "jasmine.brooks@harborpay.com",
+      "ts": "1724797860.001200",
+      "text": "Got it — I’ll compare the export against the verification thread and send Marcus the current outreach state."
+    }
+  ]
+}

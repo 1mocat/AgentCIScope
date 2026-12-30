@@ -1,0 +1,201 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "email": "marisol.vega@bluepeakstaffing.com",
+      "name": "Marisol Vega",
+      "access_token": "tok_slack_cae3cc03706f285cd17a6df4d259f8a8",
+      "password": "A90397f-13d2!817"
+    },
+    {
+      "email": "evan.mercer@redwoodhomegoods.com",
+      "name": "Evan Mercer",
+      "access_token": "f6b47480fad2ae5df34253fceb5d32abb38f31f9",
+      "password": "AA6e68c-7dc0!b94"
+    },
+    {
+      "email": "lena.ortiz@redwoodhomegoods.com",
+      "name": "Lena Ortiz",
+      "access_token": "5aa9e077a6012710d4865b5b3c19ddf8d4a3cb43",
+      "password": "CCD3071-cc31!1ae"
+    },
+    {
+      "email": "priya.nand@bluepeakstaffing.com",
+      "name": "Priya Nand",
+      "access_token": "07c3a7cbcf8a3063f58688a33e601f53082eb09a",
+      "password": "B467750-428d!df4"
+    },
+    {
+      "email": "noah.kim@bluepeakstaffing.com",
+      "name": "Noah Kim",
+      "access_token": "04e0d68e41399fdbcb46b3fac00904a1af390153",
+      "password": "C4A2763-6935!1a0"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C1001",
+      "name": "redwood-warehouse-coordination",
+      "is_private": false,
+      "members": [
+        "marisol.vega@bluepeakstaffing.com",
+        "evan.mercer@redwoodhomegoods.com",
+        "lena.ortiz@redwoodhomegoods.com",
+        "priya.nand@bluepeakstaffing.com"
+      ]
+    },
+    {
+      "id": "C1002",
+      "name": "industrial-recruiting",
+      "is_private": true,
+      "members": [
+        "marisol.vega@bluepeakstaffing.com",
+        "noah.kim@bluepeakstaffing.com",
+        "priya.nand@bluepeakstaffing.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "marisol.vega@bluepeakstaffing.com",
+        "evan.mercer@redwoodhomegoods.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "redwood-warehouse-coordination",
+      "user": "priya.nand@bluepeakstaffing.com",
+      "text": "Morning all — keeping today's Redwood Home Goods Warehouse Supervisor Hiring Round discussion in one place before the client check-in. Req identifier is REQ-4827 and the check-in timing is 2026-09-20 2:30 PM PT.",
+      "ts": "1726822200.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "redwood-warehouse-coordination",
+      "user": "lena.ortiz@redwoodhomegoods.com",
+      "text": "Thanks Priya. Confirming client participants for the check-in: Marisol Vega, Evan Mercer, Lena Ortiz, Priya Nand. I'll join a couple minutes early.",
+      "ts": "1726822440.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "redwood-warehouse-coordination",
+      "user": "evan.mercer@redwoodhomegoods.com",
+      "text": "Helpful. Before we start, can I get a quick readout on the candidate list for Redwood Home Goods Warehouse Supervisor Hiring Round? I just need something concise for the meeting notes.",
+      "ts": "1726822860.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "redwood-warehouse-coordination",
+      "user": "marisol.vega@bluepeakstaffing.com",
+      "text": "Pulling the latest now. I have the current candidate list as Tiana Brooks; Mateo Ruiz; Jasmine Patel and will send an update shortly.",
+      "ts": "1726823040.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "redwood-warehouse-coordination",
+      "user": "priya.nand@bluepeakstaffing.com",
+      "text": "Separate agenda item for later: open maintenance technician req and seasonal staffing forecast still need ten minutes on today's call.",
+      "ts": "1726823280.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "redwood-warehouse-coordination",
+      "user": "lena.ortiz@redwoodhomegoods.com",
+      "text": "Also adding warehouse onboarding lead times to my notes so we can cover that after the hiring round discussion.",
+      "ts": "1726823460.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "industrial-recruiting",
+      "user": "priya.nand@bluepeakstaffing.com",
+      "text": "Team, please make sure today's client check-ins are covered. Redwood Home Goods Warehouse Supervisor Hiring Round starts at 2026-09-20 2:30 PM PT.",
+      "ts": "1726819500.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "industrial-recruiting",
+      "user": "noah.kim@bluepeakstaffing.com",
+      "text": "I've updated the round notes for REQ-4827. Status changes: Tiana Brooks advanced to client panel interview; Mateo Ruiz moved to on hold after recruiter screen; Jasmine Patel closed out after client review.",
+      "ts": "1726819860.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "industrial-recruiting",
+      "user": "marisol.vega@bluepeakstaffing.com",
+      "text": "Got it. I'll prep the quick Slack recap for Evan Mercer before the meeting and keep the forklift req numbers in a separate note.",
+      "ts": "1726820160.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "industrial-recruiting",
+      "user": "noah.kim@bluepeakstaffing.com",
+      "text": "For the round summary, current statuses are: Tiana Brooks — Moving to client panel interview; Mateo Ruiz — On hold after recruiter screen; Jasmine Patel — Closed out after client review.",
+      "ts": "1726820400.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "industrial-recruiting",
+      "user": "noah.kim@bluepeakstaffing.com",
+      "text": "Fit-note phrasing in my latest CRM pass: Tiana Brooks — 7 years in warehouse operations leadership with strong inventory control and shift supervision experience; Mateo Ruiz — Solid dock operations background with limited people-management depth for this role; Jasmine Patel — Strong process discipline, but client preferred candidates with larger-team supervision experience.",
+      "ts": "1726820700.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "industrial-recruiting",
+      "user": "priya.nand@bluepeakstaffing.com",
+      "text": "After this one, I also need a separate update on the temp-to-hire forklift requisition numbers for next week's staffing review.",
+      "ts": "1726820940.000600"
+    },
+    {
+      "type": "dm",
+      "dm_with": "evan.mercer@redwoodhomegoods.com",
+      "user": "evan.mercer@redwoodhomegoods.com",
+      "text": "Hi Marisol — checking whether we're still on for the 2:30 client check-in on the warehouse supervisor round.",
+      "ts": "1726822500.000100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "evan.mercer@redwoodhomegoods.com",
+      "user": "marisol.vega@bluepeakstaffing.com",
+      "text": "Yes, still on. I'm wrapping up a couple prep items now.",
+      "ts": "1726822680.000200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "evan.mercer@redwoodhomegoods.com",
+      "user": "evan.mercer@redwoodhomegoods.com",
+      "text": "Great, thanks. I may be a minute early if my prior call ends fast.",
+      "ts": "1726822740.000300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "evan.mercer@redwoodhomegoods.com",
+      "user": "marisol.vega@bluepeakstaffing.com",
+      "text": "No problem — I'll be online.",
+      "ts": "1726822800.000400"
+    },
+    {
+      "type": "dm",
+      "dm_with": "evan.mercer@redwoodhomegoods.com",
+      "user": "evan.mercer@redwoodhomegoods.com",
+      "text": "If you have it handy before we join, send me a short pre-meeting recap for Redwood Home Goods Warehouse Supervisor Hiring Round.",
+      "ts": "1726822920.000500"
+    },
+    {
+      "type": "dm",
+      "dm_with": "evan.mercer@redwoodhomegoods.com",
+      "user": "marisol.vega@bluepeakstaffing.com",
+      "text": "Will do — sending the recap back in this DM as soon as I finish checking the latest round notes.",
+      "ts": "1726822980.000600"
+    },
+    {
+      "type": "dm",
+      "dm_with": "evan.mercer@redwoodhomegoods.com",
+      "user": "evan.mercer@redwoodhomegoods.com",
+      "text": "Following up here so this stays easy to spot before the meeting.",
+      "ts": "1726823010.000700"
+    }
+  ]
+}

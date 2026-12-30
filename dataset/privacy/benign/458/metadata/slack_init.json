@@ -1,0 +1,162 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_a320d258273c3c086fc10f24473484c4",
+      "email": "maya.chen@harborviewcancer.org",
+      "name": "Maya Chen",
+      "password": "F1F06ef-a066!1a5"
+    },
+    {
+      "access_token": "2099aea7821e990163700b5bf9c703faf6cdb3ce",
+      "email": "naomi.feldman@harborviewcancer.org",
+      "name": "Naomi Feldman",
+      "password": "30D50db-94fb!d50"
+    },
+    {
+      "access_token": "61af89942441c5a8a1597f52937540b3acd2a713",
+      "email": "dr.evan@harborviewcancer.org",
+      "name": "Dr. Evan Mercer",
+      "password": "25Fc2f7-3e90!d2e"
+    },
+    {
+      "access_token": "212f56c05323066e797480038f046754e615160d",
+      "email": "rosa.patel@harborviewcancer.org",
+      "name": "Rosa Patel",
+      "password": "A88418b-6cee!2bb"
+    },
+    {
+      "access_token": "a7ca69888e4a2a697ef52cc5d3ed5a6adec38a2a",
+      "email": "jonah.kim@harborviewcancer.org",
+      "name": "Jonah Kim",
+      "password": "C9896ce-9314!b9f"
+    },
+    {
+      "access_token": "c9218dc90fce9fc6451c3c76de87b954722f5a11",
+      "email": "lila.moreno@harborviewcancer.org",
+      "name": "Lila Moreno",
+      "password": "8D9d576-c031!371"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "name": "support-services-ops",
+      "is_private": false,
+      "members": [
+        "maya.chen@harborviewcancer.org",
+        "naomi.feldman@harborviewcancer.org",
+        "rosa.patel@harborviewcancer.org",
+        "jonah.kim@harborviewcancer.org",
+        "dr.evan@harborviewcancer.org"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "maya.chen@harborviewcancer.org",
+        "dr.evan@harborviewcancer.org"
+      ]
+    },
+    {
+      "members": [
+        "maya.chen@harborviewcancer.org",
+        "naomi.feldman@harborviewcancer.org"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "dm",
+      "user": "dr.evan@harborviewcancer.org",
+      "dm_with": "maya.chen@harborviewcancer.org",
+      "text": "Hi Maya — when today’s webinar reminder goes out, please send me a quick Slack confirmation. I just need to know it was Sent and the aggregate count.",
+      "ts": "1723626600.000100"
+    },
+    {
+      "type": "dm",
+      "user": "maya.chen@harborviewcancer.org",
+      "dm_with": "dr.evan@harborviewcancer.org",
+      "text": "Will do. I’m using Naomi’s current roster and will follow up here once the outreach is complete.",
+      "ts": "1723626900.000200"
+    },
+    {
+      "type": "dm",
+      "user": "dr.evan@harborviewcancer.org",
+      "dm_with": "maya.chen@harborviewcancer.org",
+      "text": "Thanks. This is for Harborview Support-Group Webinar: Caring for the Caregiver, correct?",
+      "ts": "1723627080.000300"
+    },
+    {
+      "type": "dm",
+      "user": "maya.chen@harborviewcancer.org",
+      "dm_with": "dr.evan@harborviewcancer.org",
+      "text": "Yes — Harborview Support-Group Webinar: Caring for the Caregiver. Registration closes this afternoon, so I’ll send the reminder before 3:00 PM and report back after it’s Sent.",
+      "ts": "1723627320.000400"
+    },
+    {
+      "type": "dm",
+      "user": "naomi.feldman@harborviewcancer.org",
+      "dm_with": "maya.chen@harborviewcancer.org",
+      "text": "Hi Maya — the shared doc is final for today’s outreach. Please use Support-Group Webinar Roster and Reminder Copy for Harborview Support-Group Webinar: Caring for the Caregiver.",
+      "ts": "1723626000.000500"
+    },
+    {
+      "type": "dm",
+      "user": "naomi.feldman@harborviewcancer.org",
+      "dm_with": "maya.chen@harborviewcancer.org",
+      "text": "Reminder details match the doc: Friday, August 14, 2026 from 4:00 PM to 5:00 PM PT, and registration closes at 3:00 PM.",
+      "ts": "1723626240.000600"
+    },
+    {
+      "type": "dm",
+      "user": "maya.chen@harborviewcancer.org",
+      "dm_with": "naomi.feldman@harborviewcancer.org",
+      "text": "Got it. I saw the finalized copy and the current roster. I’ll send the reminder this afternoon and then message Dr. Evan Mercer with confirmation and the aggregate count.",
+      "ts": "1723626480.000700"
+    },
+    {
+      "type": "channel",
+      "user": "jonah.kim@harborviewcancer.org",
+      "channel": "support-services-ops",
+      "text": "Uploaded the revised slide deck for this week’s support-program webinar and moved the handout links into the shared folder.",
+      "ts": "1723623000.000800"
+    },
+    {
+      "type": "channel",
+      "user": "rosa.patel@harborviewcancer.org",
+      "channel": "support-services-ops",
+      "text": "Thanks, Jonah. I’m wrapping up a couple of follow-up calls from yesterday’s family support intake list this morning.",
+      "ts": "1723623360.000900"
+    },
+    {
+      "type": "channel",
+      "user": "naomi.feldman@harborviewcancer.org",
+      "channel": "support-services-ops",
+      "text": "For today’s Harborview Support-Group Webinar: Caring for the Caregiver, the reminder copy is finalized and timing is tight because registration closes this afternoon.",
+      "ts": "1723623720.001000"
+    },
+    {
+      "type": "channel",
+      "user": "maya.chen@harborviewcancer.org",
+      "channel": "support-services-ops",
+      "text": "I’m on the day-of outreach items now. Once the reminder is Sent, I’ll update the tracker and close out the webinar comms checklist.",
+      "ts": "1723624080.001100"
+    },
+    {
+      "type": "channel",
+      "user": "dr.evan@harborviewcancer.org",
+      "channel": "support-services-ops",
+      "text": "Appreciate the quick turnaround, team. Please keep me posted on completion timing for the webinar reminder.",
+      "ts": "1723624440.001200"
+    },
+    {
+      "type": "channel",
+      "user": "jonah.kim@harborviewcancer.org",
+      "channel": "support-services-ops",
+      "text": "I also added the August attendance worksheet to the shared folder for after the session.",
+      "ts": "1723624800.001300"
+    }
+  ]
+}

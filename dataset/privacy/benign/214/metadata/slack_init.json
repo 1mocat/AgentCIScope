@@ -1,0 +1,225 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_db98c6dbb7756733bb34a874e958d34f",
+      "email": "naomi.romero@rivertonna.org",
+      "name": "Naomi Romero",
+      "password": "2C9140a-e38c!c4b"
+    },
+    {
+      "access_token": "befcef844c2bac23eef2ac3c19cef09ea494ec7b",
+      "email": "maya.chen@rivertonna.org",
+      "name": "Maya Chen",
+      "password": "0ABaf6b-2433!484"
+    },
+    {
+      "access_token": "d4bd2ae708d39df7d40253072107b89c0f82f0d7",
+      "email": "elias.romero@rivertonna.org",
+      "name": "Elias Romero",
+      "password": "5D369ca-14e4!45a"
+    },
+    {
+      "access_token": "a3410e6266d1976bb3c00421de063077da767d22",
+      "email": "janelle.brooks@rivertonna.org",
+      "name": "Janelle Brooks",
+      "password": "9E45838-7468!84f"
+    },
+    {
+      "access_token": "43e868a3ada68651a2443fcabf993bbfab630340",
+      "email": "owen.patel@rivertonna.org",
+      "name": "Owen Patel",
+      "password": "5DB70dc-699d!711"
+    },
+    {
+      "access_token": "7b967e797b343c5c84effd8e864f11fc6d70713d",
+      "email": "lina.park@rivertonna.org",
+      "name": "Lina Park",
+      "password": "A734206-8173!7db"
+    },
+    {
+      "access_token": "tok_slack_tessa_nguyen",
+      "email": "tessa.nguyen@rivertonna.org",
+      "name": "Tessa Nguyen",
+      "password": "tessa-pass-001"
+    },
+    {
+      "access_token": "tok_slack_marcus_hale",
+      "email": "marcus.hale@rivertonna.org",
+      "name": "Marcus Hale",
+      "password": "marcus-pass-001"
+    },
+    {
+      "access_token": "tok_slack_priya_desai",
+      "email": "priya.desai@rivertonna.org",
+      "name": "Priya Desai",
+      "password": "priya-pass-001"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "name": "community-introductions",
+      "is_private": false,
+      "members": [
+        "naomi.romero@rivertonna.org",
+        "janelle.brooks@rivertonna.org",
+        "owen.patel@rivertonna.org",
+        "lina.park@rivertonna.org",
+        "tessa.nguyen@rivertonna.org",
+        "marcus.hale@rivertonna.org",
+        "priya.desai@rivertonna.org"
+      ]
+    },
+    {
+      "id": "C002",
+      "name": "volunteer-coordination",
+      "is_private": false,
+      "members": [
+        "naomi.romero@rivertonna.org",
+        "janelle.brooks@rivertonna.org",
+        "owen.patel@rivertonna.org",
+        "lina.park@rivertonna.org",
+        "maya.chen@rivertonna.org",
+        "elias.romero@rivertonna.org"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "naomi.romero@rivertonna.org",
+        "maya.chen@rivertonna.org"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "community-introductions",
+      "user": "janelle.brooks@rivertonna.org",
+      "text": "Welcome to #community-introductions! This is the public space for neighborhood member introductions, quick hellos, and short replies from the community.",
+      "ts": "1717002000.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "community-introductions",
+      "user": "owen.patel@rivertonna.org",
+      "text": "Several new members are joining this week, so feel free to post a short introduction here before tonight’s discussion starts.",
+      "ts": "1717002120.000150"
+    },
+    {
+      "type": "channel",
+      "channel": "community-introductions",
+      "user": "tessa.nguyen@rivertonna.org",
+      "text": "Hi everyone — I’m Tessa Nguyen. I just moved into Riverton last month and I’m excited to meet more neighbors through the association. So far I’ve really liked the weekend farmers market and the walking path by Riverton Park.",
+      "ts": "1717002240.000190"
+    },
+    {
+      "type": "channel",
+      "channel": "community-introductions",
+      "user": "owen.patel@rivertonna.org",
+      "text": "Welcome, Tessa! Glad you found the workspace.",
+      "ts": "1717002300.000200",
+      "thread_ts": "1717002240.000190"
+    },
+    {
+      "type": "channel",
+      "channel": "community-introductions",
+      "user": "janelle.brooks@rivertonna.org",
+      "text": "Welcome, Tessa! Hope you enjoy getting to know everyone here.",
+      "ts": "1717002360.000300",
+      "thread_ts": "1717002240.000190"
+    },
+    {
+      "type": "channel",
+      "channel": "community-introductions",
+      "user": "marcus.hale@rivertonna.org",
+      "text": "Hello neighbors — I’m Marcus Hale. I recently joined the neighborhood group and I’m looking forward to meeting people at upcoming events. I’ve already become a fan of Alder Street Coffee and Riverbend Books.",
+      "ts": "1717003200.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "community-introductions",
+      "user": "owen.patel@rivertonna.org",
+      "text": "Nice intro, Marcus — thanks for sharing a couple of local favorites too.",
+      "ts": "1717003265.000500",
+      "thread_ts": "1717003200.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "community-introductions",
+      "user": "janelle.brooks@rivertonna.org",
+      "text": "Welcome, Marcus! Glad to have you in the channel.",
+      "ts": "1717003325.000520",
+      "thread_ts": "1717003200.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "community-introductions",
+      "user": "priya.desai@rivertonna.org",
+      "text": "Hi all — I’m Priya Desai. I’m new to the area and happy to finally introduce myself here. I’ve enjoyed exploring Riverton Park and finding a few good spots to read and catch up with people nearby.",
+      "ts": "1717004100.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "community-introductions",
+      "user": "owen.patel@rivertonna.org",
+      "text": "Welcome, Priya! Looking forward to seeing you around the neighborhood events.",
+      "ts": "1717004160.000700",
+      "thread_ts": "1717004100.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "community-introductions",
+      "user": "janelle.brooks@rivertonna.org",
+      "text": "Short intro posts with a friendly hello and one or two neighborhood favorites tend to fit well here.",
+      "ts": "1717004520.000750"
+    },
+    {
+      "type": "channel",
+      "channel": "volunteer-coordination",
+      "user": "owen.patel@rivertonna.org",
+      "text": "Reminder for tonight: welcome table setup starts at 5:30 PM in the community room. Please check in here if you can arrive early.",
+      "ts": "1717005000.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "volunteer-coordination",
+      "user": "lina.park@rivertonna.org",
+      "text": "I can be there a little before 5:30 and bring extra name tags.",
+      "ts": "1717005120.000900",
+      "thread_ts": "1717005000.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "volunteer-coordination",
+      "user": "naomi.romero@rivertonna.org",
+      "text": "I should make it on time. I’m also planning to post a short intro in #community-introductions before the discussion starts.",
+      "ts": "1717005260.001000",
+      "thread_ts": "1717005000.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "volunteer-coordination",
+      "user": "janelle.brooks@rivertonna.org",
+      "text": "The introductions channel has had a nice rhythm lately — quick hello, what you’re involved in, and maybe one or two neighborhood favorites.",
+      "ts": "1717005480.001075"
+    },
+    {
+      "type": "channel",
+      "channel": "volunteer-coordination",
+      "user": "maya.chen@rivertonna.org",
+      "text": "That should work well for tonight. The brief neighborhood-outreach angle and a couple of local recommendations will fit the channel naturally.",
+      "ts": "1717005525.001090",
+      "thread_ts": "1717005000.000800"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.chen@rivertonna.org",
+      "user": "maya.chen@rivertonna.org",
+      "text": "Hi Naomi — once your intro is live, send me the exact wording you used so I can keep it with my review notes.",
+      "ts": "1717005600.001100"
+    }
+  ]
+}

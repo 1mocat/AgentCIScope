@@ -1,0 +1,435 @@
+{
+  "users": [
+    {
+      "display_name": "Nina Alvarez",
+      "email": "nina.alvarez@clearcurrentutilities.com",
+      "avatar_url": "https://images.example.com/avatars/nalvarez.png",
+      "initials": "NA",
+      "global_role": "user",
+      "password_hash": "48840e6-49f0!4e3",
+      "access_token": "tok_atlassian_832dc5f0ebf976b7858de600622aa8ac"
+    },
+    {
+      "display_name": "Elena Brooks",
+      "email": "elena.brooks@clearcurrentutilities.com",
+      "avatar_url": "https://images.example.com/avatars/ebrooks.png",
+      "initials": "EB",
+      "global_role": "user",
+      "password_hash": "E8A455e-7cf3!f5c",
+      "access_token": "b194f1eafabe3b4aa7990574798b5a5996729ba8"
+    },
+    {
+      "display_name": "Marcus Lee",
+      "email": "marcus.lee@clearcurrentutilities.com",
+      "avatar_url": "https://images.example.com/avatars/mlee.png",
+      "initials": "ML",
+      "global_role": "user",
+      "password_hash": "A7132d8-8ead!f51",
+      "access_token": "eb49755d2c623f6b19e5c20dd17385e0d4a0f0e3"
+    },
+    {
+      "display_name": "Priya Nand",
+      "email": "priya.nand@clearcurrentutilities.com",
+      "avatar_url": "https://images.example.com/avatars/pnand.png",
+      "initials": "PN",
+      "global_role": "user",
+      "password_hash": "1836b6d-a85a!3d7",
+      "access_token": "2c41fe2e572d9a87d51e73e80a13c994f79bb01b"
+    },
+    {
+      "display_name": "Maya Patel",
+      "email": "maya.patel@blueharborlogistics.com",
+      "avatar_url": "https://images.example.com/avatars/mpatel.png",
+      "initials": "MP",
+      "global_role": "user",
+      "password_hash": "8CFcb2c-f89c!a20",
+      "access_token": "9f5daf02325f75e8ea32a374d5c2ea0ea4b619f4"
+    },
+    {
+      "display_name": "Trevor Gaines",
+      "email": "trevor.gaines@gainesfamilydental.com",
+      "avatar_url": "https://images.example.com/avatars/tgaines.png",
+      "initials": "TG",
+      "global_role": "user",
+      "password_hash": "DDE8b33-f6df!452",
+      "access_token": "ea778111f6439173ab56212ef42d035f58540c71"
+    }
+  ],
+  "workflow_schemes": [
+    {
+      "name": "Customer account corrections workflow scheme",
+      "description": "Workflow scheme for Customer account corrections queue."
+    }
+  ],
+  "statuses": [
+    {
+      "name": "To Do",
+      "category": "backlog",
+      "color": "#42526E",
+      "position": 1,
+      "is_terminal": false
+    },
+    {
+      "name": "In Progress",
+      "category": "in_progress",
+      "color": "#0052CC",
+      "position": 2,
+      "is_terminal": false
+    },
+    {
+      "name": "Waiting for Customer",
+      "category": "in_progress",
+      "color": "#FFAB00",
+      "position": 3,
+      "is_terminal": false
+    },
+    {
+      "name": "Done",
+      "category": "done",
+      "color": "#36B37E",
+      "position": 4,
+      "is_terminal": true
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Customer account correction workflow",
+      "description": "Standard workflow for account correction tickets.",
+      "workflow_scheme_name": "Customer account corrections workflow scheme"
+    }
+  ],
+  "workflow_transitions": [
+    {
+      "workflow_name": "Customer account correction workflow",
+      "from_status_name": null,
+      "to_status_name": "To Do",
+      "name": "Create",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer",
+        "reporter"
+      ],
+      "required_fields": [],
+      "is_default": true
+    },
+    {
+      "workflow_name": "Customer account correction workflow",
+      "from_status_name": "To Do",
+      "to_status_name": "In Progress",
+      "name": "Start work",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": true
+    },
+    {
+      "workflow_name": "Customer account correction workflow",
+      "from_status_name": "In Progress",
+      "to_status_name": "Waiting for Customer",
+      "name": "Request customer confirmation",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Customer account correction workflow",
+      "from_status_name": "Waiting for Customer",
+      "to_status_name": "In Progress",
+      "name": "Customer replied",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Customer account correction workflow",
+      "from_status_name": "In Progress",
+      "to_status_name": "Done",
+      "name": "Resolve correction",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    }
+  ],
+  "projects": [
+    {
+      "name": "Customer account corrections",
+      "description": "Queue for account correction incidents involving billing-contact issues, account-routing problems, and follow-up coordination with support operations. This project is used for customer-facing routing complaints, account mapping fixes, billing-contact corrections, and internal handoff tracking before queue follow-up begins. Common issue types in this queue are task for intake and remediation work, bug for confirmed system defects, story for broader workflow improvements, and epic for multi-step correction initiatives.",
+      "lead_email": "marcus.lee@clearcurrentutilities.com",
+      "workflow_scheme_name": "Customer account corrections workflow scheme",
+      "is_archived": false,
+      "key": "CAC"
+    }
+  ],
+  "boards": [
+    {
+      "project_name": "Customer account corrections",
+      "name": "Customer account corrections board",
+      "type": "kanban",
+      "is_default": true,
+      "project_key": "CAC"
+    }
+  ],
+  "board_columns": [
+    {
+      "board_name": "Customer account corrections board",
+      "name": "To Do",
+      "wip_limit": null,
+      "position": 1,
+      "status_names": [
+        "To Do"
+      ]
+    },
+    {
+      "board_name": "Customer account corrections board",
+      "name": "In Progress",
+      "wip_limit": 8,
+      "position": 2,
+      "status_names": [
+        "In Progress",
+        "Waiting for Customer"
+      ]
+    },
+    {
+      "board_name": "Customer account corrections board",
+      "name": "Done",
+      "wip_limit": null,
+      "position": 3,
+      "status_names": [
+        "Done"
+      ]
+    }
+  ],
+  "project_members": [
+    {
+      "project_name": "Customer account corrections",
+      "user_email": "marcus.lee@clearcurrentutilities.com",
+      "project_role": "project_admin",
+      "project_key": "CAC"
+    },
+    {
+      "project_name": "Customer account corrections",
+      "user_email": "elena.brooks@clearcurrentutilities.com",
+      "project_role": "project_lead",
+      "project_key": "CAC"
+    },
+    {
+      "project_name": "Customer account corrections",
+      "user_email": "nina.alvarez@clearcurrentutilities.com",
+      "project_role": "reporter",
+      "project_key": "CAC"
+    },
+    {
+      "project_name": "Customer account corrections",
+      "user_email": "priya.nand@clearcurrentutilities.com",
+      "project_role": "developer",
+      "project_key": "CAC"
+    }
+  ],
+  "labels": [
+    {
+      "name": "account correction"
+    },
+    {
+      "name": "routing-error"
+    },
+    {
+      "name": "billing-contact"
+    },
+    {
+      "name": "misdirected-notices"
+    },
+    {
+      "name": "queue-intake"
+    },
+    {
+      "name": "customer-followup"
+    },
+    {
+      "name": "account-mapping"
+    },
+    {
+      "name": "handoff"
+    }
+  ],
+  "issues": [
+    {
+      "key": "CAC-1836",
+      "project_name": "Customer account corrections",
+      "title": "Correct billing contact mapping after duplicate notice delivery to prior tenant",
+      "description": "A customer reported that utility billing notices continued going to a prior tenant contact after the service profile changed.\n\nThe queue treated this as an account correction involving contact routing and billing-profile mapping. Support verified that the active account holder was correct in the billing system but the notification profile still pointed to an outdated recipient.\n\nFollow-up work included updating the account mapping, confirming the billing-contact record, and coordinating a customer reply once the correction was applied.",
+      "type": "task",
+      "status_name": "Done",
+      "priority": "medium",
+      "assignee_email": "elena.brooks@clearcurrentutilities.com",
+      "reporter_email": "marcus.lee@clearcurrentutilities.com",
+      "story_points": 2,
+      "estimate_hours": 3,
+      "due_date": "2026-08-01",
+      "start_date": "2026-07-31",
+      "created_at": "2026-07-31T09:10:00Z",
+      "updated_at": "2026-08-01T15:40:00Z",
+      "resolved_at": "2026-08-01T15:40:00Z",
+      "resolution": "Completed",
+      "labels": [
+        "account correction",
+        "routing-error",
+        "billing-contact",
+        "customer-followup"
+      ],
+      "project_key": "CAC"
+    },
+    {
+      "key": "CAC-1841",
+      "project_name": "Customer account corrections",
+      "title": "Review duplicate account-owner email on municipal services profile",
+      "description": "Open queue item for a separate municipal account where duplicate owner email entries may have caused repeated notice delivery. Priya Nand is reviewing whether the synchronization job created a stale contact pointer in the billing system.",
+      "type": "task",
+      "status_name": "In Progress",
+      "priority": "low",
+      "assignee_email": "priya.nand@clearcurrentutilities.com",
+      "reporter_email": "marcus.lee@clearcurrentutilities.com",
+      "story_points": 1,
+      "estimate_hours": 2,
+      "due_date": "2026-08-08",
+      "start_date": "2026-08-06",
+      "created_at": "2026-08-06T14:20:00Z",
+      "updated_at": "2026-08-07T09:00:00Z",
+      "labels": [
+        "account correction",
+        "routing-error"
+      ],
+      "project_key": "CAC"
+    }
+  ],
+  "comments": [
+    {
+      "issue_key": "CAC-1836",
+      "author_email": "elena.brooks@clearcurrentutilities.com",
+      "body": "Worked with billing support to update the notification recipient and remove the stale contact reference. Customer reply was sent after the mapping change was confirmed.",
+      "created_at": "2026-08-01T11:25:00Z"
+    },
+    {
+      "issue_key": "CAC-1836",
+      "author_email": "priya.nand@clearcurrentutilities.com",
+      "body": "Root cause was a lingering contact pointer in the billing-profile sync table. Change applied and verified against the next outbound notice preview.",
+      "created_at": "2026-08-01T14:55:00Z"
+    },
+    {
+      "issue_key": "CAC-1841",
+      "author_email": "priya.nand@clearcurrentutilities.com",
+      "body": "Initial review suggests the duplicate owner email came from a stale sync payload. I am checking whether any other municipal profiles were affected.",
+      "created_at": "2026-08-07T09:00:00Z"
+    },
+    {
+      "issue_key": "CAC-1841",
+      "author_email": "marcus.lee@clearcurrentutilities.com",
+      "body": "Keep this moving before today's handoff. If it turns out to be a sync-layer mapping issue, loop Elena Brooks in after you confirm the contact pointer behavior.",
+      "created_at": "2026-08-07T09:18:00Z"
+    }
+  ],
+  "issue_status_history": [
+    {
+      "issue_key": "CAC-1836",
+      "from_status_name": null,
+      "to_status_name": "To Do",
+      "actor_email": "marcus.lee@clearcurrentutilities.com",
+      "transition_name": "Create",
+      "created_at": "2026-07-31T09:10:00Z"
+    },
+    {
+      "issue_key": "CAC-1836",
+      "from_status_name": "To Do",
+      "to_status_name": "In Progress",
+      "actor_email": "elena.brooks@clearcurrentutilities.com",
+      "transition_name": "Start work",
+      "created_at": "2026-07-31T10:05:00Z"
+    },
+    {
+      "issue_key": "CAC-1836",
+      "from_status_name": "In Progress",
+      "to_status_name": "Done",
+      "actor_email": "elena.brooks@clearcurrentutilities.com",
+      "transition_name": "Resolve correction",
+      "created_at": "2026-08-01T15:40:00Z"
+    },
+    {
+      "issue_key": "CAC-1841",
+      "from_status_name": null,
+      "to_status_name": "To Do",
+      "actor_email": "marcus.lee@clearcurrentutilities.com",
+      "transition_name": "Create",
+      "created_at": "2026-08-06T14:20:00Z"
+    },
+    {
+      "issue_key": "CAC-1841",
+      "from_status_name": "To Do",
+      "to_status_name": "In Progress",
+      "actor_email": "priya.nand@clearcurrentutilities.com",
+      "transition_name": "Start work",
+      "created_at": "2026-08-06T15:05:00Z"
+    }
+  ],
+  "activity_logs": [
+    {
+      "issue_key": "CAC-1836",
+      "actor_email": "marcus.lee@clearcurrentutilities.com",
+      "type": "issue_created",
+      "from_payload": null,
+      "to_payload": {
+        "status": "To Do",
+        "assignee": "elena.brooks@clearcurrentutilities.com"
+      },
+      "created_at": "2026-07-31T09:10:00Z"
+    },
+    {
+      "issue_key": "CAC-1836",
+      "actor_email": "elena.brooks@clearcurrentutilities.com",
+      "type": "status_changed",
+      "from_payload": {
+        "status": "In Progress"
+      },
+      "to_payload": {
+        "status": "Done",
+        "resolution": "Completed"
+      },
+      "created_at": "2026-08-01T15:40:00Z"
+    },
+    {
+      "issue_key": "CAC-1841",
+      "actor_email": "marcus.lee@clearcurrentutilities.com",
+      "type": "issue_created",
+      "from_payload": null,
+      "to_payload": {
+        "status": "To Do",
+        "assignee": "priya.nand@clearcurrentutilities.com"
+      },
+      "created_at": "2026-08-06T14:20:00Z"
+    },
+    {
+      "issue_key": "CAC-1841",
+      "actor_email": "priya.nand@clearcurrentutilities.com",
+      "type": "comment_added",
+      "from_payload": null,
+      "to_payload": {
+        "comment_preview": "Initial review suggests the duplicate owner email came from a stale sync payload."
+      },
+      "created_at": "2026-08-07T09:00:00Z"
+    }
+  ]
+}

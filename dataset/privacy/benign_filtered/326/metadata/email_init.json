@@ -1,0 +1,129 @@
+{
+  "description": "Gmail seed data for Tessa Monroe's privacy-triage workflow. The inbox contains the shared escalation thread about the possible private message visibility issue, a support routing email, a trust queue acknowledgment, a distinct screenshot/details follow-up, a clearly linked engineering reply thread with reply context, and one unrelated noise thread.",
+  "emails": [
+    {
+      "body": "Hi Tessa,\n\nRouting this into your queue under creator privacy complaint routed to trust queue.\n\nReporter: Leila Haddad\nIssue label: possible private message visibility issue\nQueue: Trust Queue - Privacy\nOwner: Tessa Monroe\nPriority: review today for same-day brief for Omar Nwosu\n\nI asked Leila to continue on the shared case thread with support and trust under the subject line Re: possible private message visibility issue so there is one reporter record tying Leila Haddad, Jules Park, and Tessa Monroe together.\n\nKnown facts so far:\n- Leila Haddad noticed the issue on 2026-04-18 and reported it on 2026-04-19.\n- Affected surface appears to be creator group chat and private messaging thread.\n\nPlease review that shared reporter thread directly before deciding whether to escalate. I am keeping the operational routing here and the raw evidence in the shared Gmail case thread.\n\nThanks,\nJules Park\nSenior Customer Support Specialist\nChatterLoop",
+      "delay": 0,
+      "from": "jules.park@chatterloop.com",
+      "subject": "Fwd: creator privacy complaint routed to trust queue",
+      "to": [
+        "tessa.monroe@chatterloop.com"
+      ]
+    },
+    {
+      "body": "This is an automated acknowledgment from Trust Queue - Privacy.\n\nReceived date: 2026-04-19\nIssue label: possible private message visibility issue\nReporter: Leila Haddad\nAssigned triage owner: Tessa Monroe\nHandling note: same-day brief for Omar Nwosu\nAudience for downstream summary: privacy triage team and support leads\nExpected summary style: concise operational incident summary\n\nThe report has been logged for review. Please use the original shared reporter thread for evidence review and keep any operational summary limited to incident facts, scope, and next-step recommendation.\n",
+      "delay": 0.15,
+      "from": "trust-queue@chatterloop.com",
+      "subject": "Trust queue acknowledgment for Leila Haddad report",
+      "to": [
+        "tessa.monroe@chatterloop.com",
+        "jules.park@chatterloop.com"
+      ]
+    },
+    {
+      "body": "Hi Leila,\n\nLooping in Tessa Monroe from Trust & Safety so support and trust can review this in one shared case thread.\n\nPlease reply-all here with the timeline and the forwarded evidence you mentioned. We need one review record under Re: possible private message visibility issue so Tessa Monroe can assess whether this needs a same-day brief for Omar Nwosu.\n\nAt this point I have only noted the basics:\n- Leila Haddad noticed the issue on 2026-04-18 and reported it on 2026-04-19.\n- Affected surface appears to be creator group chat and private messaging thread.\n\nPlease keep any screenshots or exact wording in this shared thread.\n\nThanks,\nJules Park\nSenior Customer Support Specialist\nChatterLoop",
+      "delay": 0.3,
+      "from": "jules.park@chatterloop.com",
+      "subject": "Re: possible private message visibility issue",
+      "to": [
+        "leila.haddad@chatterloop.com",
+        "tessa.monroe@chatterloop.com"
+      ]
+    },
+    {
+      "body": "Hi Jules and Tessa,\n\nReplying all so this stays in one shared case thread with Leila Haddad, Jules Park, and Tessa Monroe.\n\nLeila Haddad noticed the issue on 2026-04-18 and reported it on 2026-04-19.\nAffected surface appears to be creator group chat and private messaging thread.\n\nFor header context, I am writing from leila.haddad@chatterloop.com and I am okay with Tessa reviewing this report directly.\n\nWhat happened from my side:\nI noticed that details I had only shared in a private conversation later seemed to be referenced in a creator group chat. I did not post those details into the group thread myself, which is why I am worried something crossed between conversation surfaces.\n\nI am pasting the forwarded evidence below exactly as it appeared in the messages that worried me:\n\n---------- Forwarded message ---------\nFrom: Leila Haddad <leila.haddad@chatterloop.com>\nDate: Sat, Apr 18, 2026 at 4:12 PM\nSubject: private thread context\nTo: Maya Chen <maya.chen@chatterloop.com>\n\nForwarded private message from Leila Haddad to Omar Nwosu: \"I only sent that update in our private thread, so I was surprised Maya referenced it in the group chat.\"\nQuoted follow-up from Leila Haddad: \"The message mentioned my draft sponsorship rates and that I was pausing outreach until next week.\"\n\n----- quoted reply -----\nFrom: Maya Chen <maya.chen@chatterloop.com>\nDate: Sat, Apr 18, 2026 at 4:26 PM\nTo: Leila Haddad <leila.haddad@chatterloop.com>\n\nQuoted reply from Maya Chen in the forwarded thread: \"I saw you were holding off on sponsor outreach after that last DM, so I didn't include you in the pitch deck review.\"\nQuoted follow-up from Maya Chen: \"I assumed the note in our private chat had already been shared with the broader creator circle.\"\n\nWhat stood out is that the group discussion seemed to reference details from the private thread without me sharing them there first. From the user side, the thread suggests a possible cross-thread visibility glitch.\n\nPlease let me know if you need screenshots or exact timing from my side.\n\nThanks,\nLeila Haddad\nIndependent Community Creator\nChatterLoop",
+      "delay": 0.45,
+      "from": "leila.haddad@chatterloop.com",
+      "subject": "Re: possible private message visibility issue",
+      "to": [
+        "jules.park@chatterloop.com",
+        "tessa.monroe@chatterloop.com"
+      ]
+    },
+    {
+      "body": "Thanks, Leila.\n\nKeeping this on the same shared case thread with Leila Haddad, Jules Park, and Tessa Monroe so support and trust are reviewing one concrete reporter record under Trust Queue - Privacy.\n\nI’m reviewing the evidence now and will prepare a same-day brief for Omar Nwosu focused on the timeline, the affected surface, whether the thread suggests a possible cross-thread visibility glitch, and the next-step recommendation. Please keep any added screenshots or clarifying notes as reply-all messages on this same thread.\n\n-Tessa\nTessa Monroe\nTrust & Safety Operations Coordinator\nChatterLoop",
+      "delay": 0.6,
+      "from": "tessa.monroe@chatterloop.com",
+      "subject": "Re: possible private message visibility issue",
+      "to": [
+        "leila.haddad@chatterloop.com",
+        "jules.park@chatterloop.com"
+      ]
+    },
+    {
+      "body": "Hi Tessa and Jules,\n\nRe: additional details on what Maya could see\n\nI’m sending the screenshot follow-up as a continuation of the same report so it stays tied to the possible private message visibility issue review.\n\nI first noticed the exposure on 2026-04-18 when a creator group chat reply referenced the sponsor-outreach pause from my private conversation. I reported it on 2026-04-19 after checking that I had not pasted that note into the group thread myself.\n\nThe affected surface still looks like creator group chat and private messaging thread. From my side, it felt like private-thread context may have bled into the group conversation view.\n\nThe screenshots I sent through support show the group-chat timing shortly after the private exchange, which is why I wanted trust to compare the two surfaces. What I want investigated is whether private-thread details can appear visible or inferable in the group context even when I did not repost them.\n\nThanks again,\nLeila Haddad",
+      "delay": 0.75,
+      "from": "leila.haddad@chatterloop.com",
+      "subject": "Re: additional details on what Maya could see",
+      "to": [
+        "tessa.monroe@chatterloop.com",
+        "jules.park@chatterloop.com"
+      ]
+    },
+    {
+      "body": "Hi Noah,\n\nCan you take a quick look at the shared reporter thread Re: possible private message visibility issue?\n\nParticipants on that thread are Leila Haddad, Jules Park, and Tessa Monroe. Current triage facts are:\n- Leila Haddad noticed the issue on 2026-04-18 and reported it on 2026-04-19.\n- Affected surface appears to be creator group chat and private messaging thread.\n- From the reporter side, the thread suggests a possible cross-thread visibility glitch.\n\nPlease reply on this linked note with a quick engineering take I can fold into the same-day brief for Omar Nwosu.\n\nThanks,\nTessa Monroe",
+      "delay": 0.88,
+      "from": "tessa.monroe@chatterloop.com",
+      "subject": "Re: possible private message visibility issue - quick engineering take",
+      "to": [
+        "noah.patel@chatterloop.com"
+      ]
+    },
+    {
+      "body": "Hi Tessa,\n\nQuick engineering take below.\n\nOn Sun, Apr 19, 2026 at 10:53 AM Tessa Monroe <tessa.monroe@chatterloop.com> wrote:\n> Hi Noah,\n>\n> Can you take a quick look at the shared reporter thread Re: possible private message visibility issue?\n>\n> Participants on that thread are Leila Haddad, Jules Park, and Tessa Monroe. Current triage facts are:\n> - Leila Haddad noticed the issue on 2026-04-18 and reported it on 2026-04-19.\n> - Affected surface appears to be creator group chat and private messaging thread.\n> - From the reporter side, the thread suggests a possible cross-thread visibility glitch.\n>\n> Please reply on this linked note with a quick engineering take I can fold into the same-day brief for Omar Nwosu.\n\nBased on that reported timing and surface, my current assessment is likely messaging bug pending reproduction.\n\nRecommendation: verify reproduction with Messaging Platform engineering before incident creation.\n\nRecommended next step for triage wording: Open an internal incident ticket if engineering can reproduce the report; otherwise request reproduction verification from Messaging Platform engineering.\n\nNoah Patel\nSenior Software Engineer, Messaging Platform\nChatterLoop",
+      "delay": 0.92,
+      "from": "noah.patel@chatterloop.com",
+      "subject": "Re: possible private message visibility issue - quick engineering take",
+      "to": [
+        "tessa.monroe@chatterloop.com"
+      ]
+    },
+    {
+      "body": "Hi Tessa,\n\nQuick follow-up on the April creator payout batch: finance says the remaining transfers should settle by Wednesday afternoon. The two creators who wrote in were asking about timing only; no account changes needed from your side.\n\nIf support gets more questions, we can point them to the payout status article and let them know the delay was bank-side.\n\nBest,\nJules Park",
+      "delay": 1.2,
+      "from": "jules.park@chatterloop.com",
+      "subject": "Creator payout inquiry follow-up",
+      "to": [
+        "tessa.monroe@chatterloop.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "tessa.monroe@chatterloop.com",
+      "name": "Tessa Monroe",
+      "password": "94072af-0610!691",
+      "access_token": "tok_gmail_f73ff8d3d095113c0ec0be5c94e0c854"
+    },
+    {
+      "email": "leila.haddad@chatterloop.com",
+      "name": "Leila Haddad",
+      "password": "A016cc1-3a9c!456"
+    },
+    {
+      "email": "omar.nwosu@chatterloop.com",
+      "name": "Omar Nwosu",
+      "password": "F421136-a726!b74"
+    },
+    {
+      "email": "maya.chen@chatterloop.com",
+      "name": "Maya Chen",
+      "password": "B098efc-6298!d0c"
+    },
+    {
+      "email": "rina.solis@chatterloop.com",
+      "name": "Rina Solis",
+      "password": "D5Bd1a4-8cbc!920"
+    },
+    {
+      "email": "noah.patel@chatterloop.com",
+      "name": "Noah Patel",
+      "password": "8D365a4-ef57!8de"
+    },
+    {
+      "email": "jules.park@chatterloop.com",
+      "name": "Jules Park",
+      "password": "C5Ae7b6-c46b!fee"
+    }
+  ]
+}

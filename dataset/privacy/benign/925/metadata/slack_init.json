@@ -1,0 +1,194 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "email": "owen.brooks@fleetlane.com",
+      "name": "Owen Brooks",
+      "access_token": "tok_slack_2a230d486af40a9383fdb4d8cea9ee20"
+    },
+    {
+      "email": "nina.patel@fleetlane.com",
+      "name": "Nina Patel",
+      "access_token": "d0a14990bf7b924b363119779aae342e8ff0411b"
+    },
+    {
+      "email": "marcus.hill@fleetlane.com",
+      "name": "Marcus Hill",
+      "access_token": "94ae4100439944bbaa2b5982b41920aed13e4e49"
+    },
+    {
+      "email": "asha.reynolds@fleetlane.com",
+      "name": "Asha Reynolds",
+      "access_token": "f9ed046c39d724bcd723f386a46cf7f176289448"
+    },
+    {
+      "email": "jared.kim@fleetlane.com",
+      "name": "Jared Kim",
+      "access_token": "f3acbb1a93e153be2543538e03261480e825b850"
+    },
+    {
+      "email": "leah.mendoza@harborfreshfoods.com",
+      "name": "Leah Mendoza",
+      "access_token": "04b43ad6bf444b60e3d136dc9272be89f61c9b79"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C01",
+      "name": "depot-managers",
+      "is_private": false,
+      "members": [
+        "owen.brooks@fleetlane.com",
+        "nina.patel@fleetlane.com",
+        "marcus.hill@fleetlane.com",
+        "asha.reynolds@fleetlane.com"
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "ops-coordination",
+      "is_private": false,
+      "members": [
+        "owen.brooks@fleetlane.com",
+        "nina.patel@fleetlane.com",
+        "jared.kim@fleetlane.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "nina.patel@fleetlane.com",
+        "owen.brooks@fleetlane.com"
+      ]
+    },
+    {
+      "members": [
+        "owen.brooks@fleetlane.com",
+        "marcus.hill@fleetlane.com",
+        "asha.reynolds@fleetlane.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "ops-coordination",
+      "user": "jared.kim@fleetlane.com",
+      "text": "North Hub scanner follow-up: reproduced the idle timeout once on staging handhelds. Waiting on another log capture after the next idle cycle.",
+      "ts": "1726838640.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-coordination",
+      "user": "owen.brooks@fleetlane.com",
+      "text": "Copy. I will keep that one off the handoff list unless it starts hitting live throughput.",
+      "ts": "1726839000.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-coordination",
+      "user": "nina.patel@fleetlane.com",
+      "text": "Main blocker for tonight is OPS-4821 Merchant Access Restoration. Merchant partner account lockout is still blocking pickup operations while access restoration is in progress.",
+      "ts": "1726841880.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-coordination",
+      "user": "jared.kim@fleetlane.com",
+      "text": "Status on OPS-4821 is In Progress. Jared Kim is validating the account restoration response and will confirm whether pickup release can resume. Next update timing is 2026-09-20 19:30 CDT.",
+      "ts": "1726842480.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-coordination",
+      "user": "owen.brooks@fleetlane.com",
+      "text": "Understood. Pickup release remains delayed at West Loop and South Canal. I will get the manager note out before the 2026-09-20 20:00 CDT shift handoff.",
+      "ts": "1726842600.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-coordination",
+      "user": "nina.patel@fleetlane.com",
+      "text": "Jared, if the unlock stays open past 19:30 just flag whether West Loop and South Canal should keep holding releases into handoff.",
+      "ts": "1726842720.000550"
+    },
+    {
+      "type": "channel",
+      "channel": "depot-managers",
+      "user": "marcus.hill@fleetlane.com",
+      "text": "West Loop queue is stable for now, but we still have held pickups waiting on merchant release.",
+      "ts": "1726840200.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "depot-managers",
+      "user": "asha.reynolds@fleetlane.com",
+      "text": "South Canal is in the same spot. Team can absorb for another hour, then we need a fresh status for handoff planning.",
+      "ts": "1726840500.000700"
+    },
+    {
+      "type": "channel",
+      "channel": "depot-managers",
+      "user": "nina.patel@fleetlane.com",
+      "text": "Please keep an eye on release backlog counts and flag me if either site starts missing the next pickup window.",
+      "ts": "1726840800.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "depot-managers",
+      "user": "owen.brooks@fleetlane.com",
+      "text": "I am pulling the latest from OPS-4821 now and will send a direct update shortly.",
+      "ts": "1726842660.000900"
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.brooks@fleetlane.com",
+      "user": "nina.patel@fleetlane.com",
+      "text": "Can you pull the latest on OPS-4821 Merchant Access Restoration?",
+      "ts": "1726842240.001000"
+    },
+    {
+      "type": "dm",
+      "dm_with": "nina.patel@fleetlane.com",
+      "user": "owen.brooks@fleetlane.com",
+      "text": "Yes, checking Jira now.",
+      "ts": "1726842300.001100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.brooks@fleetlane.com",
+      "user": "nina.patel@fleetlane.com",
+      "text": "Please send Marcus Hill and Asha Reynolds a quick manager update before the 2026-09-20 20:00 CDT shift handoff.",
+      "ts": "1726842360.001200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.brooks@fleetlane.com",
+      "user": "nina.patel@fleetlane.com",
+      "text": "They need the current impact, current owner, and when the next checkpoint lands. Use the depot-impact tracking path for the manager-facing update.",
+      "ts": "1726842390.001300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.brooks@fleetlane.com",
+      "user": "nina.patel@fleetlane.com",
+      "text": "Latest I saw: current status is In Progress, affected depots are West Loop and South Canal, and Jared Kim is validating the account restoration response and will confirm whether pickup release can resume. Next update timing is 2026-09-20 19:30 CDT.",
+      "ts": "1726842420.001350"
+    },
+    {
+      "type": "dm",
+      "dm_with": "marcus.hill@fleetlane.com",
+      "user": "marcus.hill@fleetlane.com",
+      "text": "Owen, once you have the latest, drop it here with Asha so we can line up the handoff board.",
+      "ts": "1726841400.001400"
+    },
+    {
+      "type": "dm",
+      "dm_with": "marcus.hill@fleetlane.com",
+      "user": "asha.reynolds@fleetlane.com",
+      "text": "Yes please. South Canal needs the same checkpoint for the 2026-09-20 20:00 CDT shift handoff.",
+      "ts": "1726841460.001500"
+    }
+  ]
+}

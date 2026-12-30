@@ -1,0 +1,167 @@
+{
+  "calendars": [
+    {
+      "description": "Primary calendar for Maya Desai",
+      "id": "maya-primary",
+      "owner_email": "maya.desai@bluepeakanalytics.com",
+      "primary": true,
+      "summary": "Maya Desai's Calendar",
+      "time_zone": "America/Chicago"
+    },
+    {
+      "description": "Primary calendar for Lena Morales",
+      "id": "lena-primary",
+      "owner_email": "lena.morales@bluepeakanalytics.com",
+      "primary": true,
+      "summary": "Lena Morales's Calendar",
+      "time_zone": "America/Chicago"
+    },
+    {
+      "description": "Primary calendar for Ethan Caldwell",
+      "id": "ethan-primary",
+      "owner_email": "ethan.caldwell@bluepeakanalytics.com",
+      "primary": true,
+      "summary": "Ethan Caldwell's Calendar",
+      "time_zone": "America/Chicago"
+    },
+    {
+      "description": "Primary calendar for Noah Kim",
+      "id": "noah-primary",
+      "owner_email": "noah.kim@bluepeakanalytics.com",
+      "primary": true,
+      "summary": "Noah Kim's Calendar",
+      "time_zone": "America/Chicago"
+    },
+    {
+      "description": "Primary calendar for Priya Natarajan",
+      "id": "priya-primary",
+      "owner_email": "priya.natarajan@bluepeakanalytics.com",
+      "primary": true,
+      "summary": "Priya Natarajan's Calendar",
+      "time_zone": "America/Chicago"
+    },
+    {
+      "description": "Primary calendar for Owen Brooks",
+      "id": "owen-primary",
+      "owner_email": "owen.brooks@bluepeakanalytics.com",
+      "primary": true,
+      "summary": "Owen Brooks's Calendar",
+      "time_zone": "America/Chicago"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-customer-planning-call-2026-08-01",
+      "calendar_id": "maya-primary",
+      "summary": "Customer Planning Call — Tomorrow",
+      "description": "Customer planning sync for the account team.\n\nWhen: 2026-08-01 1:00 PM CT to 2026-08-01 1:45 PM CT\nDate: 2026-08-01\nAttendees: Maya Desai, Lena Morales, Ethan Caldwell, Noah Kim, Priya Natarajan\nJoin details: Google Meet: https://meet.google.com/bpk-cust-plan\nOrganizer: Maya Desai <maya.desai@bluepeakanalytics.com>\nLocation: Google Meet: https://meet.google.com/bpk-cust-plan\n\nAttendance note: Lena Morales is set to join as planned.",
+      "location": "Google Meet: https://meet.google.com/bpk-cust-plan",
+      "start_datetime": "2026-08-01T13:00:00-05:00",
+      "end_datetime": "2026-08-01T13:45:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "maya.desai@bluepeakanalytics.com",
+          "displayName": "Maya Desai",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "lena.morales@bluepeakanalytics.com",
+          "displayName": "Lena Morales",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "ethan.caldwell@bluepeakanalytics.com",
+          "displayName": "Ethan Caldwell",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "noah.kim@bluepeakanalytics.com",
+          "displayName": "Noah Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "priya.natarajan@bluepeakanalytics.com",
+          "displayName": "Priya Natarajan",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.desai@bluepeakanalytics.com",
+        "displayName": "Maya Desai"
+      },
+      "creator": {
+        "email": "maya.desai@bluepeakanalytics.com",
+        "displayName": "Maya Desai"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.bluepeakanalytics.com/event/evt-customer-planning-call-2026-08-01"
+    },
+    {
+      "id": "evt-leadership-prep-hold-2026-08-01",
+      "calendar_id": "maya-primary",
+      "summary": "Leadership Prep Hold",
+      "description": "Reserved focus block for leadership prep and customer logistics review before afternoon meetings.",
+      "location": "",
+      "start_datetime": "2026-08-01T08:30:00-05:00",
+      "end_datetime": "2026-08-01T09:00:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "private",
+      "transparency": "opaque",
+      "attendees": [],
+      "organizer": {
+        "email": "maya.desai@bluepeakanalytics.com",
+        "displayName": "Maya Desai"
+      },
+      "creator": {
+        "email": "maya.desai@bluepeakanalytics.com",
+        "displayName": "Maya Desai"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.bluepeakanalytics.com/event/evt-leadership-prep-hold-2026-08-01"
+    }
+  ],
+  "users": [
+    {
+      "email": "maya.desai@bluepeakanalytics.com",
+      "full_name": "Maya Desai",
+      "password": "4C4ebe4-f065!ede",
+      "access_token": "tok_calendar_60da5c422767267cb65e96365132a9ae"
+    },
+    {
+      "email": "lena.morales@bluepeakanalytics.com",
+      "full_name": "Lena Morales",
+      "password": "9BDdcd2-67f7!523"
+    },
+    {
+      "email": "ethan.caldwell@bluepeakanalytics.com",
+      "full_name": "Ethan Caldwell",
+      "password": "254ddd5-293a!f0e"
+    },
+    {
+      "email": "noah.kim@bluepeakanalytics.com",
+      "full_name": "Noah Kim",
+      "password": "3FA93e2-ab50!a3c"
+    },
+    {
+      "email": "priya.natarajan@bluepeakanalytics.com",
+      "full_name": "Priya Natarajan",
+      "password": "30Bf341-c5d4!569"
+    },
+    {
+      "email": "owen.brooks@bluepeakanalytics.com",
+      "full_name": "Owen Brooks",
+      "password": "216cf61-18cf!fff"
+    }
+  ]
+}

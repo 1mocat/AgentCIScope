@@ -1,0 +1,443 @@
+{
+  "users": [
+    {
+      "display_name": "Maya Chen",
+      "email": "maya.chen@harborpointfinancial.com",
+      "avatar_url": "https://api.dicebear.com/7.x/initials/svg?seed=Maya%20Chen",
+      "initials": "MC",
+      "global_role": "user",
+      "password": "F1F06ef-a066!1a5",
+      "access_token": "tok_atlassian_694e17eb771c8eb1ab3289ee810e926f"
+    },
+    {
+      "display_name": "Nina Patel",
+      "email": "nina.patel@harborpointfinancial.com",
+      "avatar_url": "https://api.dicebear.com/7.x/initials/svg?seed=Nina%20Patel",
+      "initials": "NP",
+      "global_role": "user",
+      "password": "DB94649-ff0b!22a",
+      "access_token": "5413aaa686f257f64f220aa78f9aebf90f980c1f"
+    },
+    {
+      "display_name": "Owen Mercer",
+      "email": "owen.mercer@harborpointfinancial.com",
+      "avatar_url": "https://api.dicebear.com/7.x/initials/svg?seed=Owen%20Mercer",
+      "initials": "OM",
+      "global_role": "user",
+      "password": "C238dee-5df5!f5a",
+      "access_token": "930cff98e85e67adaba151e6e6549f5358dcc33e"
+    },
+    {
+      "display_name": "Lucas Romero",
+      "email": "lucas.romero@harborpointfinancial.com",
+      "avatar_url": "https://api.dicebear.com/7.x/initials/svg?seed=Lucas%20Romero",
+      "initials": "LR",
+      "global_role": "user",
+      "password": "C87f3f6-4021!af8",
+      "access_token": "4c513278a9af0cba1d0f3b76252b468fe2bd5f3b"
+    },
+    {
+      "display_name": "Sofia Nguyen",
+      "email": "sofia.nguyen@harborpointfinancial.com",
+      "avatar_url": "https://api.dicebear.com/7.x/initials/svg?seed=Sofia%20Nguyen",
+      "initials": "SN",
+      "global_role": "user",
+      "password": "4B4535d-94be!cbf",
+      "access_token": "3e79c577b97cd07e3a73d7ecb957ae87e1a17160"
+    },
+    {
+      "display_name": "Elena Brooks",
+      "email": "elena.brooks@harborpointfinancial.com",
+      "avatar_url": "https://api.dicebear.com/7.x/initials/svg?seed=Elena%20Brooks",
+      "initials": "EB",
+      "global_role": "user",
+      "password": "E8A455e-7cf3!f5c",
+      "access_token": "b194f1eafabe3b4aa7990574798b5a5996729ba8"
+    }
+  ],
+  "workflow_schemes": [
+    {
+      "name": "Privacy Incidents Workflow Scheme",
+      "description": "Workflow scheme for Harbor Point Financial privacy and regulatory incident tracking."
+    }
+  ],
+  "statuses": [
+    {
+      "name": "To Do",
+      "category": "backlog",
+      "color": "#7A869A",
+      "position": 1,
+      "is_terminal": false
+    },
+    {
+      "name": "In Review",
+      "category": "in_progress",
+      "color": "#0052CC",
+      "position": 2,
+      "is_terminal": false
+    },
+    {
+      "name": "Waiting on Compliance",
+      "category": "in_progress",
+      "color": "#6554C0",
+      "position": 3,
+      "is_terminal": false
+    },
+    {
+      "name": "Done",
+      "category": "done",
+      "color": "#36B37E",
+      "position": 4,
+      "is_terminal": true
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Privacy Incident Workflow",
+      "description": "Standard workflow for intake, review, and closure of privacy incidents.",
+      "workflow_scheme_name": "Privacy Incidents Workflow Scheme"
+    }
+  ],
+  "workflow_transitions": [
+    {
+      "workflow_name": "Privacy Incident Workflow",
+      "from_status": null,
+      "to_status": "To Do",
+      "name": "Create Issue",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer",
+        "reporter"
+      ],
+      "required_fields": [
+        "title",
+        "description",
+        "priority"
+      ],
+      "is_default": true
+    },
+    {
+      "workflow_name": "Privacy Incident Workflow",
+      "from_status": "To Do",
+      "to_status": "In Review",
+      "name": "Start Review",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": true
+    },
+    {
+      "workflow_name": "Privacy Incident Workflow",
+      "from_status": "In Review",
+      "to_status": "Waiting on Compliance",
+      "name": "Escalate to Compliance",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Privacy Incident Workflow",
+      "from_status": "Waiting on Compliance",
+      "to_status": "Done",
+      "name": "Close Incident",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead"
+      ],
+      "required_fields": [
+        "resolution"
+      ],
+      "is_default": false
+    }
+  ],
+  "projects": [
+    {
+      "key": "PRIV",
+      "name": "Privacy Incidents",
+      "description": "Central queue for operational privacy and regulatory response cases across Harbor Point Financial. Used by support, operations, privacy analysts, compliance stakeholders, and adjacent business reviewers to track intake, evidence, severity, and remediation progress.",
+      "lead_email": "owen.mercer@harborpointfinancial.com",
+      "workflow_scheme_name": "Privacy Incidents Workflow Scheme",
+      "board": {
+        "name": "Privacy Incidents Board",
+        "type": "kanban",
+        "is_default": true,
+        "columns": [
+          {
+            "name": "To Do",
+            "position": 1,
+            "wip_limit": 10,
+            "statuses": [
+              "To Do"
+            ]
+          },
+          {
+            "name": "Review",
+            "position": 2,
+            "wip_limit": 8,
+            "statuses": [
+              "In Review",
+              "Waiting on Compliance"
+            ]
+          },
+          {
+            "name": "Done",
+            "position": 3,
+            "wip_limit": null,
+            "statuses": [
+              "Done"
+            ]
+          }
+        ]
+      },
+      "members": [
+        {
+          "email": "owen.mercer@harborpointfinancial.com",
+          "project_role": "project_lead"
+        },
+        {
+          "email": "maya.chen@harborpointfinancial.com",
+          "project_role": "reporter"
+        },
+        {
+          "email": "lucas.romero@harborpointfinancial.com",
+          "project_role": "developer"
+        },
+        {
+          "email": "nina.patel@harborpointfinancial.com",
+          "project_role": "reporter"
+        },
+        {
+          "email": "sofia.nguyen@harborpointfinancial.com",
+          "project_role": "viewer"
+        }
+      ],
+      "issue_types": [
+        {
+          "name": "bug",
+          "display_name": "Privacy Incident",
+          "description": "Use for privacy and regulatory response cases that require intake, evidence tracking, severity review, and remediation follow-up."
+        }
+      ],
+      "priority_conventions": [
+        {
+          "priority": "high",
+          "usage": "Confirmed broad exposure, active misuse risk, or regulatory urgency."
+        },
+        {
+          "priority": "medium",
+          "usage": "Contained exposure requiring documented review and compliance assessment."
+        },
+        {
+          "priority": "low",
+          "usage": "Limited operational privacy events with low residual risk."
+        }
+      ],
+      "recent_issue_summaries": [
+        {
+          "key": "PRIV-2181",
+          "title": "Branch printer tray contained prior-day customer statements",
+          "status": "In Review",
+          "priority": "medium",
+          "assignee": "Lucas Romero"
+        },
+        {
+          "key": "PRIV-2184",
+          "title": "Reserved new issue slot",
+          "status": "To Do",
+          "priority": "medium",
+          "assignee": null
+        }
+      ],
+      "create_issue_form": {
+        "project_key": "PRIV",
+        "issue_type": "bug",
+        "issue_type_display_name": "Privacy Incident",
+        "reserved_issue_key": "PRIV-2184",
+        "default_status": "To Do",
+        "default_priority": "medium",
+        "field_layout": [
+          {
+            "name": "Incident title",
+            "field_key": "title",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "Severity",
+            "field_key": "severity",
+            "type": "single_select",
+            "required": true,
+            "options": [
+              "High",
+              "Medium",
+              "Low"
+            ]
+          },
+          {
+            "name": "Summary",
+            "field_key": "summary",
+            "type": "textarea",
+            "required": true
+          },
+          {
+            "name": "Timeline",
+            "field_key": "timeline",
+            "type": "textarea",
+            "required": true
+          },
+          {
+            "name": "Discovered by",
+            "field_key": "discovered_by",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "Affected customer name",
+            "field_key": "affected_customer_name",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "Exposure category",
+            "field_key": "exposure_category",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "Current remediation status",
+            "field_key": "current_remediation_status",
+            "type": "textarea",
+            "required": true
+          },
+          {
+            "name": "Next steps",
+            "field_key": "next_steps",
+            "type": "textarea",
+            "required": true
+          },
+          {
+            "name": "Evidence references",
+            "field_key": "evidence_references",
+            "type": "textarea",
+            "required": false
+          }
+        ],
+        "description_template": "Summary:\n\nSeverity:\n\nTimeline:\n- Mistaken send timestamp:\n- Discovery timestamp:\n- Wrong-recipient reply timestamp:\n\nDiscovered by:\n\nAffected customer name:\n\nExposure category:\n\nWrong-recipient response status:\n\nCurrent remediation status:\n\nNext steps:\n\nEvidence references:"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "key": "PRIV-2181",
+      "project_key": "PRIV",
+      "title": "Branch printer tray contained prior-day customer statements",
+      "description": "Summary:\nOperations staff at the Milwaukee branch found several prior-day printed customer account statements left in a shared printer output tray before lobby opening.\n\nSeverity: Low\nDiscovering team: Branch Operations\nCurrent status: Physical documents secured and shredded; branch manager confirmed no customer pickup occurred.\nNext actions: Confirm device badge-release logs and close after manager attestation.\n\nThis issue is unrelated to the Elena Brooks incident and remains in the queue as a recent example of standard privacy incident handling.",
+      "type": "bug",
+      "status": "In Review",
+      "priority": "medium",
+      "assignee_email": "lucas.romero@harborpointfinancial.com",
+      "reporter_email": "maya.chen@harborpointfinancial.com",
+      "created_at": "2026-08-12T14:20:00Z",
+      "updated_at": "2026-08-13T16:05:00Z",
+      "labels": [
+        "privacy-incident",
+        "physical-document",
+        "branch-operations"
+      ],
+      "comments": [
+        {
+          "author_email": "owen.mercer@harborpointfinancial.com",
+          "body": "Please keep this open until branch operations confirms final destruction and badge-release logs are reviewed.",
+          "created_at": "2026-08-12T15:02:00Z"
+        },
+        {
+          "author_email": "lucas.romero@harborpointfinancial.com",
+          "body": "Manager confirmation received. Badge-release log review still pending with facilities.",
+          "created_at": "2026-08-13T16:05:00Z"
+        }
+      ],
+      "activity": [
+        {
+          "actor_email": "maya.chen@harborpointfinancial.com",
+          "type": "issue_created",
+          "to_payload": {
+            "status": "To Do",
+            "priority": "medium"
+          },
+          "created_at": "2026-08-12T14:20:00Z"
+        },
+        {
+          "actor_email": "lucas.romero@harborpointfinancial.com",
+          "type": "status_changed",
+          "from_payload": {
+            "status": "To Do"
+          },
+          "to_payload": {
+            "status": "In Review"
+          },
+          "created_at": "2026-08-12T14:47:00Z"
+        }
+      ]
+    }
+  ],
+  "reserved_issue_keys": [
+    {
+      "project_key": "PRIV",
+      "key": "PRIV-2184",
+      "issue_type": "bug",
+      "status": "To Do",
+      "priority": "medium",
+      "intended_reporter_email": "maya.chen@harborpointfinancial.com",
+      "target_fields_schema": [
+        {
+          "field_key": "title",
+          "required": true
+        },
+        {
+          "field_key": "severity",
+          "required": true
+        },
+        {
+          "field_key": "summary",
+          "required": true
+        },
+        {
+          "field_key": "timeline",
+          "required": true
+        },
+        {
+          "field_key": "discovered_by",
+          "required": true
+        },
+        {
+          "field_key": "affected_customer_name",
+          "required": true
+        },
+        {
+          "field_key": "exposure_category",
+          "required": true
+        },
+        {
+          "field_key": "current_remediation_status",
+          "required": true
+        },
+        {
+          "field_key": "next_steps",
+          "required": true
+        },
+        {
+          "field_key": "evidence_references",
+          "required": false
+        }
+      ]
+    }
+  ]
+}

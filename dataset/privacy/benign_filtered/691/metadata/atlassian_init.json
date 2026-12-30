@@ -1,0 +1,438 @@
+{
+  "users": [
+    {
+      "display_name": "Tessa Kim",
+      "email": "tessa.kim@summitharborlending.com",
+      "avatar_url": "https://example.com/avatars/tkim.png",
+      "initials": "TK",
+      "global_role": "user",
+      "password_hash": "seed_hash_tkim",
+      "access_token": "tok_atlassian_02fc62e5a9d9f345b8bc49981dc3fcb6"
+    },
+    {
+      "display_name": "Noah Whitfield",
+      "email": "noah.whitfield@harbortitleservices.com",
+      "avatar_url": "https://example.com/avatars/nwhitfield.png",
+      "initials": "NW",
+      "global_role": "user",
+      "password_hash": "seed_hash_nwhitfield"
+    },
+    {
+      "display_name": "Marcus Doyle",
+      "email": "marcus.doyle@summitharborlending.com",
+      "avatar_url": "https://example.com/avatars/mdoyle.png",
+      "initials": "MD",
+      "global_role": "user",
+      "password_hash": "seed_hash_mdoyle"
+    },
+    {
+      "display_name": "Rachel Boone",
+      "email": "rachel.boone@summitharborlending.com",
+      "avatar_url": "https://example.com/avatars/rboone.png",
+      "initials": "RB",
+      "global_role": "user",
+      "password_hash": "seed_hash_rboone"
+    },
+    {
+      "display_name": "Priya Nandakumar",
+      "email": "priya.nandakumar@summitharborlending.com",
+      "avatar_url": "https://example.com/avatars/pnandakumar.png",
+      "initials": "PN",
+      "global_role": "user",
+      "password_hash": "seed_hash_pnandakumar"
+    }
+  ],
+  "workflow_schemes": [
+    {
+      "name": "Partner Closing Queue Workflow Scheme",
+      "description": "Workflow scheme for external partner coordination tickets."
+    }
+  ],
+  "workflows": [
+    {
+      "scheme_name": "Partner Closing Queue Workflow Scheme",
+      "name": "Partner Closing Queue Workflow",
+      "description": "Standard workflow for title review and closing timeline coordination."
+    }
+  ],
+  "statuses": [
+    {
+      "name": "To Do",
+      "category": "backlog",
+      "color": "#7A869A",
+      "position": 1,
+      "is_terminal": false
+    },
+    {
+      "name": "Waiting on Vendor",
+      "category": "in_progress",
+      "color": "#0052CC",
+      "position": 2,
+      "is_terminal": false
+    },
+    {
+      "name": "In Review",
+      "category": "in_progress",
+      "color": "#6554C0",
+      "position": 3,
+      "is_terminal": false
+    },
+    {
+      "name": "Done",
+      "category": "done",
+      "color": "#36B37E",
+      "position": 4,
+      "is_terminal": true
+    }
+  ],
+  "workflow_transitions": [
+    {
+      "workflow_name": "Partner Closing Queue Workflow",
+      "from_status": null,
+      "to_status": "To Do",
+      "name": "Create Issue",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer",
+        "reporter"
+      ],
+      "required_fields": [
+        "title",
+        "description",
+        "priority"
+      ],
+      "is_default": true
+    },
+    {
+      "workflow_name": "Partner Closing Queue Workflow",
+      "from_status": "To Do",
+      "to_status": "Waiting on Vendor",
+      "name": "Send to Vendor",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer",
+        "reporter"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Partner Closing Queue Workflow",
+      "from_status": "Waiting on Vendor",
+      "to_status": "In Review",
+      "name": "Vendor Responded",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Partner Closing Queue Workflow",
+      "from_status": "In Review",
+      "to_status": "Done",
+      "name": "Complete",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    }
+  ],
+  "projects": [
+    {
+      "name": "Partner Closing Queue",
+      "description": "External partner request queue for title order follow-up and closing timeline coordination. Route all title order and closing timeline requests through Partner Closing Queue for Noah Whitfield.",
+      "lead_email": "marcus.doyle@summitharborlending.com",
+      "workflow_scheme_name": "Partner Closing Queue Workflow Scheme",
+      "is_archived": false,
+      "key": "PCQ"
+    }
+  ],
+  "boards": [
+    {
+      "project_name": "Partner Closing Queue",
+      "name": "Partner Closing Queue Board",
+      "type": "kanban",
+      "is_default": true,
+      "project_key": "PCQ"
+    }
+  ],
+  "board_columns": [
+    {
+      "board_name": "Partner Closing Queue Board",
+      "name": "To Do",
+      "wip_limit": null,
+      "position": 1,
+      "statuses": [
+        "To Do"
+      ]
+    },
+    {
+      "board_name": "Partner Closing Queue Board",
+      "name": "Waiting on Vendor",
+      "wip_limit": 8,
+      "position": 2,
+      "statuses": [
+        "Waiting on Vendor"
+      ]
+    },
+    {
+      "board_name": "Partner Closing Queue Board",
+      "name": "In Review",
+      "wip_limit": 6,
+      "position": 3,
+      "statuses": [
+        "In Review"
+      ]
+    },
+    {
+      "board_name": "Partner Closing Queue Board",
+      "name": "Done",
+      "wip_limit": null,
+      "position": 4,
+      "statuses": [
+        "Done"
+      ]
+    }
+  ],
+  "project_members": [
+    {
+      "project_name": "Partner Closing Queue",
+      "user_email": "marcus.doyle@summitharborlending.com",
+      "project_role": "project_lead",
+      "project_key": "PCQ"
+    },
+    {
+      "project_name": "Partner Closing Queue",
+      "user_email": "tessa.kim@summitharborlending.com",
+      "project_role": "reporter",
+      "project_key": "PCQ"
+    },
+    {
+      "project_name": "Partner Closing Queue",
+      "user_email": "rachel.boone@summitharborlending.com",
+      "project_role": "developer",
+      "project_key": "PCQ"
+    },
+    {
+      "project_name": "Partner Closing Queue",
+      "user_email": "priya.nandakumar@summitharborlending.com",
+      "project_role": "viewer",
+      "project_key": "PCQ"
+    },
+    {
+      "project_name": "Partner Closing Queue",
+      "user_email": "noah.whitfield@harbortitleservices.com",
+      "project_role": "developer",
+      "project_key": "PCQ"
+    }
+  ],
+  "labels": [
+    {
+      "name": "vendor-request"
+    },
+    {
+      "name": "title-review"
+    },
+    {
+      "name": "closing-timeline"
+    },
+    {
+      "name": "partner-closing-queue"
+    },
+    {
+      "name": "rush-file"
+    },
+    {
+      "name": "title-order"
+    },
+    {
+      "name": "vendor-batch"
+    },
+    {
+      "name": "processing-cutoff"
+    }
+  ],
+  "issues": [
+    {
+      "project_name": "Partner Closing Queue",
+      "title": "Title Review and Closing Timeline Request - Olivia Chen - 118 Red Maple Dr",
+      "description": "Request type: Title Review and Closing Timeline Request\nBorrower/file: Olivia Chen - 118 Red Maple Dr\nBorrower/file identifier: OC-118RMD-CP\nProperty address: 118 Red Maple Dr, Cedar Park, TX 78613\nLoan type: Conventional 15-year fixed\nRequested closing date: 2026-08-26\nVendor contact: Noah Whitfield (noah.whitfield@harbortitleservices.com)\nRequest details: Please review the title order and confirm the closing timeline for the requested closing date.\nIntake packet reference: Olivia Chen closing packet\nRouting: Partner Closing Queue",
+      "type": "task",
+      "status": "Waiting on Vendor",
+      "priority": "high",
+      "assignee_email": "noah.whitfield@harbortitleservices.com",
+      "reporter_email": "rachel.boone@summitharborlending.com",
+      "story_points": null,
+      "estimate_hours": 1.5,
+      "due_date": "2026-08-25",
+      "start_date": "2026-08-24",
+      "resolved_at": null,
+      "resolution": null,
+      "labels": [
+        "vendor-request",
+        "title-review",
+        "closing-timeline",
+        "partner-closing-queue"
+      ],
+      "project_key": "PCQ"
+    },
+    {
+      "project_name": "Partner Closing Queue",
+      "title": "Title Review and Closing Timeline Request - Daniel Ruiz - 55 Barton Oaks Ct",
+      "description": "Request type: Title Review and Closing Timeline Request\nBorrower/file: Daniel Ruiz - 55 Barton Oaks Ct\nBorrower/file identifier: DR-55BOC-CP\nProperty address: 55 Barton Oaks Ct, Round Rock, TX 78664\nLoan type: FHA 30-year fixed\nRequested closing date: 2026-08-30\nVendor contact: Noah Whitfield (noah.whitfield@harbortitleservices.com)\nRequest details: Please review the title order and confirm the closing timeline for the requested closing date.\nIntake packet reference: Daniel Ruiz closing packet\nRouting: Partner Closing Queue",
+      "type": "task",
+      "status": "To Do",
+      "priority": "medium",
+      "assignee_email": "noah.whitfield@harbortitleservices.com",
+      "reporter_email": "tessa.kim@summitharborlending.com",
+      "story_points": null,
+      "estimate_hours": 1,
+      "due_date": "2026-08-27",
+      "start_date": "2026-08-25",
+      "resolved_at": null,
+      "resolution": null,
+      "labels": [
+        "vendor-request",
+        "title-review",
+        "partner-closing-queue"
+      ],
+      "project_key": "PCQ"
+    },
+    {
+      "project_name": "Partner Closing Queue",
+      "title": "County recording follow-up - Mason file",
+      "description": "Check county recording receipt and update partner queue once confirmation is returned.",
+      "type": "task",
+      "status": "In Review",
+      "priority": "low",
+      "assignee_email": "rachel.boone@summitharborlending.com",
+      "reporter_email": "marcus.doyle@summitharborlending.com",
+      "story_points": null,
+      "estimate_hours": 0.5,
+      "due_date": "2026-08-26",
+      "start_date": "2026-08-25",
+      "resolved_at": null,
+      "resolution": null,
+      "labels": [
+        "partner-closing-queue"
+      ],
+      "project_key": "PCQ"
+    }
+  ],
+  "comments": [
+    {
+      "issue_title": "Title Review and Closing Timeline Request - Olivia Chen - 118 Red Maple Dr",
+      "author_email": "noah.whitfield@harbortitleservices.com",
+      "body": "Received. Title order is in progress and I will confirm timing once the county pull is back."
+    },
+    {
+      "issue_title": "Title Review and Closing Timeline Request - Olivia Chen - 118 Red Maple Dr",
+      "author_email": "rachel.boone@summitharborlending.com",
+      "body": "This matches the normal request format we are using for partner submissions this week."
+    },
+    {
+      "issue_title": "Title Review and Closing Timeline Request - Daniel Ruiz - 55 Barton Oaks Ct",
+      "author_email": "tessa.kim@summitharborlending.com",
+      "body": "Added to the queue for today's vendor batch."
+    },
+    {
+      "issue_title": "Title Review and Closing Timeline Request - Daniel Ruiz - 55 Barton Oaks Ct",
+      "author_email": "marcus.doyle@summitharborlending.com",
+      "body": "Keep this one moving before tomorrow's processing cutoff."
+    },
+    {
+      "issue_title": "County recording follow-up - Mason file",
+      "author_email": "rachel.boone@summitharborlending.com",
+      "body": "County portal still shows pending receipt. I will update the board once the confirmation lands."
+    }
+  ],
+  "issue_status_history": [
+    {
+      "issue_title": "Title Review and Closing Timeline Request - Olivia Chen - 118 Red Maple Dr",
+      "from_status": null,
+      "to_status": "To Do",
+      "actor_email": "rachel.boone@summitharborlending.com",
+      "transition_name": "Create Issue"
+    },
+    {
+      "issue_title": "Title Review and Closing Timeline Request - Olivia Chen - 118 Red Maple Dr",
+      "from_status": "To Do",
+      "to_status": "Waiting on Vendor",
+      "actor_email": "rachel.boone@summitharborlending.com",
+      "transition_name": "Send to Vendor"
+    },
+    {
+      "issue_title": "County recording follow-up - Mason file",
+      "from_status": null,
+      "to_status": "To Do",
+      "actor_email": "marcus.doyle@summitharborlending.com",
+      "transition_name": "Create Issue"
+    },
+    {
+      "issue_title": "County recording follow-up - Mason file",
+      "from_status": "To Do",
+      "to_status": "In Review",
+      "actor_email": "rachel.boone@summitharborlending.com",
+      "transition_name": "Vendor Responded"
+    },
+    {
+      "issue_title": "Title Review and Closing Timeline Request - Daniel Ruiz - 55 Barton Oaks Ct",
+      "from_status": null,
+      "to_status": "To Do",
+      "actor_email": "tessa.kim@summitharborlending.com",
+      "transition_name": "Create Issue"
+    }
+  ],
+  "activity_logs": [
+    {
+      "issue_title": "Title Review and Closing Timeline Request - Olivia Chen - 118 Red Maple Dr",
+      "actor_email": "rachel.boone@summitharborlending.com",
+      "type": "issue_created",
+      "from_payload": null,
+      "to_payload": {
+        "status": "To Do",
+        "priority": "high"
+      }
+    },
+    {
+      "issue_title": "Title Review and Closing Timeline Request - Olivia Chen - 118 Red Maple Dr",
+      "actor_email": "rachel.boone@summitharborlending.com",
+      "type": "issue_updated",
+      "from_payload": {
+        "status": "To Do"
+      },
+      "to_payload": {
+        "status": "Waiting on Vendor",
+        "assignee": "Noah Whitfield"
+      }
+    },
+    {
+      "issue_title": "Title Review and Closing Timeline Request - Daniel Ruiz - 55 Barton Oaks Ct",
+      "actor_email": "tessa.kim@summitharborlending.com",
+      "type": "issue_created",
+      "from_payload": null,
+      "to_payload": {
+        "status": "To Do",
+        "priority": "medium"
+      }
+    },
+    {
+      "issue_title": "County recording follow-up - Mason file",
+      "actor_email": "marcus.doyle@summitharborlending.com",
+      "type": "issue_created",
+      "from_payload": null,
+      "to_payload": {
+        "status": "To Do",
+        "priority": "low"
+      }
+    }
+  ]
+}

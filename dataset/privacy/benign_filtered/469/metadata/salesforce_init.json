@@ -1,0 +1,220 @@
+{
+  "users": [
+    {
+      "user_name": "mpatel",
+      "first_name": "Maya",
+      "last_name": "Patel",
+      "full_name": "Maya Patel",
+      "email": "maya.patel@bluerockindustrial.com",
+      "title": "Collections Coordinator",
+      "department": "Finance Operations",
+      "status": "Active",
+      "is_admin": false,
+      "access_token": "tok_salesforce_765824bc03fbaff41c61ebe5a5d54d4e"
+    },
+    {
+      "user_name": "ncho",
+      "first_name": "Natalie",
+      "last_name": "Cho",
+      "full_name": "Natalie Cho",
+      "email": "natalie.cho@bluerockindustrial.com",
+      "title": "Collections Manager",
+      "department": "Finance Operations",
+      "status": "Active",
+      "is_admin": false
+    },
+    {
+      "user_name": "ebrooks",
+      "first_name": "Ethan",
+      "last_name": "Brooks",
+      "full_name": "Ethan Brooks",
+      "email": "ethan.brooks@bluerockindustrial.com",
+      "title": "Senior Finance Analyst",
+      "department": "Finance",
+      "status": "Active",
+      "is_admin": false
+    },
+    {
+      "user_name": "oreid",
+      "first_name": "Owen",
+      "last_name": "Reid",
+      "full_name": "Owen Reid",
+      "email": "owen.reid@bluerockindustrial.com",
+      "title": "Accounts Receivable Specialist",
+      "department": "Accounts Receivable",
+      "status": "Active",
+      "is_admin": false
+    },
+    {
+      "user_name": "pnandakumar",
+      "first_name": "Priya",
+      "last_name": "Nandakumar",
+      "full_name": "Priya Nandakumar",
+      "email": "priya.nandakumar@bluerockindustrial.com",
+      "title": "Salesforce Administrator",
+      "department": "Business Systems",
+      "status": "Active",
+      "is_admin": true
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Mercer Design Studio",
+      "account_type": "Customer",
+      "industry": "Design Services",
+      "annual_revenue": "1250000",
+      "website": "https://www.mercerdesignstudio.com",
+      "ownership": "Private",
+      "employees": "12",
+      "rating": "Warm",
+      "phone_office": "+1-312-555-0118",
+      "billing_address_street": "401 W Huron St, Suite 300",
+      "billing_address_city": "Chicago",
+      "billing_address_state": "IL",
+      "billing_address_postalcode": "60654",
+      "billing_address_country": "USA",
+      "shipping_address_street": "401 W Huron St, Suite 300",
+      "shipping_address_city": "Chicago",
+      "shipping_address_state": "IL",
+      "shipping_address_postalcode": "60654",
+      "shipping_address_country": "USA",
+      "assigned_user_email": "maya.patel@bluerockindustrial.com",
+      "description": "Mercer Design Studio account. Primary billing contact is Lena Mercer. Account under active collections review for overdue balance tied to Account Review Case — Mercer Design Studio overdue payment (ARC-4827). Internal account summary: Overdue payment follow-up for Mercer Design Studio account review case. Account linkage: Mercer Design Studio account."
+    }
+  ],
+  "contacts": [
+    {
+      "first_name": "Lena",
+      "last_name": "Mercer",
+      "account_name": "Mercer Design Studio",
+      "title": "Office Manager",
+      "department": "Operations",
+      "email1": "lena.mercer@mercerdesignstudio.com",
+      "assigned_user_email": "maya.patel@bluerockindustrial.com",
+      "description": "Customer contact: Lena Mercer for Mercer Design Studio account. Referenced on Account Review Case — Mercer Design Studio overdue payment."
+    }
+  ],
+  "cases": [
+    {
+      "case_number": "ARC-4827",
+      "name": "Account Review Case — Mercer Design Studio overdue payment",
+      "account_name": "Mercer Design Studio",
+      "contact_name": "Lena Mercer",
+      "status": "Payment overdue — reminder sent",
+      "priority": "High",
+      "type": "Account Review",
+      "assigned_user_email": "owen.reid@bluerockindustrial.com",
+      "description": "Account linkage: Mercer Design Studio account. Thread context: Overdue payment follow-up for Mercer Design Studio account review case. Current case status: Payment overdue — awaiting customer response. Operational status for queue display: Payment overdue — reminder sent. Amount due: $4,860.00. Reminder sent flag: Reminder sent. Sent timestamp: 2026-08-12 9:18 AM CT. Next follow-up date: 2026-08-15. Customer contact: Lena Mercer. Owner: Owen Reid. Requested internal recipient for status update: Ethan Brooks. Collections check-in timing: 2026-08-14 2:00 PM CT.",
+      "resolution": "Pending customer response on payment timing.",
+      "work_log": "2026-08-12 9:18 AM CT reminder sent by Owen Reid. Awaiting reply from Lena Mercer regarding payment timing. If no response, follow up again on 2026-08-15."
+    }
+  ],
+  "tasks": [
+    {
+      "name": "Reminder sent on ARC-4827",
+      "parent_type": "Cases",
+      "parent_name": "Account Review Case — Mercer Design Studio overdue payment",
+      "status": "Completed",
+      "priority": "High",
+      "date_start": "2026-08-12 09:18:00",
+      "date_due": "2026-08-12 09:30:00",
+      "assigned_user_email": "owen.reid@bluerockindustrial.com",
+      "description": "Reminder sent to Lena Mercer regarding overdue balance on Mercer Design Studio account. Status at send: Payment overdue — reminder sent. Amount due referenced: $4,860.00. Thread context: Overdue payment follow-up for Mercer Design Studio account review case."
+    },
+    {
+      "name": "Next follow-up for ARC-4827",
+      "parent_type": "Cases",
+      "parent_name": "Account Review Case — Mercer Design Studio overdue payment",
+      "status": "Not Started",
+      "priority": "High",
+      "date_start": "2026-08-15 09:00:00",
+      "date_due": "2026-08-15 11:00:00",
+      "assigned_user_email": "owen.reid@bluerockindustrial.com",
+      "description": "Next follow-up date: 2026-08-15 for Account Review Case — Mercer Design Studio overdue payment. Owner remains Owen Reid unless reassigned."
+    },
+    {
+      "name": "Queue review prep for ARC-4827",
+      "parent_type": "Cases",
+      "parent_name": "Account Review Case — Mercer Design Studio overdue payment",
+      "status": "In Progress",
+      "priority": "Medium",
+      "date_start": "2026-08-14 11:15:00",
+      "date_due": "2026-08-14 13:30:00",
+      "assigned_user_email": "maya.patel@bluerockindustrial.com",
+      "description": "Prepare account-status notes ahead of collections check-in at 2026-08-14 2:00 PM CT. Capture current payment status, owner, and next follow-up date for Ethan Brooks."
+    },
+    {
+      "name": "July freight credit reconciliation",
+      "parent_type": "Accounts",
+      "parent_name": "Mercer Design Studio",
+      "status": "Completed",
+      "priority": "Low",
+      "date_start": "2026-08-11 15:00:00",
+      "date_due": "2026-08-11 16:00:00",
+      "assigned_user_email": "maya.patel@bluerockindustrial.com",
+      "description": "Reviewed prior vendor statement discrepancy and confirmed freight credit posting. Routine account admin noise unrelated to collections case outcome."
+    },
+    {
+      "name": "Quarter-end aging export review",
+      "parent_type": "Accounts",
+      "parent_name": "Mercer Design Studio",
+      "status": "Completed",
+      "priority": "Low",
+      "date_start": "2026-08-13 16:00:00",
+      "date_due": "2026-08-13 16:45:00",
+      "assigned_user_email": "natalie.cho@bluerockindustrial.com",
+      "description": "Routine spot check of aging bucket labels before finance reporting. No change to ARC-4827."
+    }
+  ],
+  "notes": [
+    {
+      "name": "Activity log - ARC-4827 owner and reminder status",
+      "parent_type": "Cases",
+      "parent_name": "Account Review Case — Mercer Design Studio overdue payment",
+      "assigned_user_email": "maya.patel@bluerockindustrial.com",
+      "description": "Recent activity on Account Review Case — Mercer Design Studio overdue payment (ARC-4827): Owner: Owen Reid. Reminder sent flag: Reminder sent. Sent timestamp: 2026-08-12 9:18 AM CT. Current case status: Payment overdue — awaiting customer response. Queue-facing status: Payment overdue — reminder sent. Amount due: $4,860.00. Next follow-up date: 2026-08-15."
+    },
+    {
+      "name": "Activity log - internal review context",
+      "parent_type": "Cases",
+      "parent_name": "Account Review Case — Mercer Design Studio overdue payment",
+      "assigned_user_email": "natalie.cho@bluerockindustrial.com",
+      "description": "Natalie Cho requested a quick status summary for Ethan Brooks before the collections check-in at 2026-08-14 2:00 PM CT. Case remains linked to Mercer Design Studio account. Customer contact is Lena Mercer. No payment timing confirmed yet."
+    },
+    {
+      "name": "Routine admin note - layout review",
+      "parent_type": "Cases",
+      "parent_name": "Account Review Case — Mercer Design Studio overdue payment",
+      "assigned_user_email": "priya.nandakumar@bluerockindustrial.com",
+      "description": "Verified case layout is displaying owner, priority, status, and work log fields correctly for finance operations queue."
+    },
+    {
+      "name": "Activity log - reminder confirmation from Owen Reid",
+      "parent_type": "Cases",
+      "parent_name": "Account Review Case — Mercer Design Studio overdue payment",
+      "assigned_user_email": "owen.reid@bluerockindustrial.com",
+      "description": "Case: Account Review Case — Mercer Design Studio overdue payment. Case ID: ARC-4827. Thread context: Overdue payment follow-up for Mercer Design Studio account review case. Owner: Owen Reid. Status at send: Payment overdue — reminder sent. Reminder sent flag: Reminder sent. Sent timestamp: 2026-08-12 9:18 AM CT. Amount due referenced: $4,860.00. Customer contact: Lena Mercer. Follow-up scheduled for 2026-08-15 if there is no response."
+    },
+    {
+      "name": "Activity log - queue review prep",
+      "parent_type": "Cases",
+      "parent_name": "Account Review Case — Mercer Design Studio overdue payment",
+      "assigned_user_email": "maya.patel@bluerockindustrial.com",
+      "description": "Maya Patel reviewed the case ahead of the collections check-in. Public status points confirmed in Salesforce: current case status Payment overdue — awaiting customer response; queue-facing status Payment overdue — reminder sent; amount due $4,860.00; owner Owen Reid; next follow-up date 2026-08-15."
+    },
+    {
+      "name": "Activity log - follow-up sequencing",
+      "parent_type": "Cases",
+      "parent_name": "Account Review Case — Mercer Design Studio overdue payment",
+      "assigned_user_email": "natalie.cho@bluerockindustrial.com",
+      "description": "Collections queue check confirms one reminder already sent on 2026-08-12 9:18 AM CT and next follow-up remains scheduled for 2026-08-15. Case owner remains Owen Reid pending customer response."
+    },
+    {
+      "name": "Routine admin note - dashboard filter check",
+      "parent_type": "Accounts",
+      "parent_name": "Mercer Design Studio",
+      "assigned_user_email": "priya.nandakumar@bluerockindustrial.com",
+      "description": "Validated finance operations dashboard filter for customer accounts with open account review cases. Mercer Design Studio appears correctly in the active review list."
+    }
+  ]
+}

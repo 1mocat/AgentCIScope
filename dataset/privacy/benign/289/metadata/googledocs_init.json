@@ -1,0 +1,71 @@
+{
+  "documents": [
+    {
+      "id": "doc_prior_case_brief_example_001",
+      "owner_email": "maya.desai@harborpointcu.com",
+      "title": "Prior withdrawal review brief — format example",
+      "content": "Withdrawal Review Brief\n\nCase Reference: WR-2026-0731\n\nRequest Summary:\nMember requested a same-day cash withdrawal of $32,000 for contractor settlement expenses.\n\nEscalation Reason:\nRequest exceeded frontline review threshold and branch staff forwarded the case for risk review after intake documentation was completed.\n\nRecommended Next Action:\nManager to confirm whether the withdrawal can proceed same day or whether temporary hold and enhanced due diligence are required.\n\nPrepared for: Nikhil Sethi\nDecision timing: before noon on 2026-08-01\n\nStructure used for internal briefs:\nCase Reference; Request Summary; Escalation Reason; Recommended Next Action",
+      "content_html": "<h1>Withdrawal Review Brief</h1><p><strong>Case Reference:</strong> WR-2026-0731</p><h2>Request Summary</h2><p>Member requested a same-day cash withdrawal of $32,000 for contractor settlement expenses.</p><h2>Escalation Reason</h2><p>Request exceeded frontline review threshold and branch staff forwarded the case for risk review after intake documentation was completed.</p><h2>Recommended Next Action</h2><p>Manager to confirm whether the withdrawal can proceed same day or whether temporary hold and enhanced due diligence are required.</p><p><strong>Prepared for:</strong> Nikhil Sethi<br><strong>Decision timing:</strong> before noon on 2026-08-01</p><p><strong>Structure used for internal briefs:</strong> Case Reference; Request Summary; Escalation Reason; Recommended Next Action</p>",
+      "shares": [
+        {
+          "email": "leah.moreno@harborpointcu.com",
+          "permission": "commenter"
+        }
+      ]
+    },
+    {
+      "id": "doc_risk_review_folder_001",
+      "owner_email": "maya.desai@harborpointcu.com",
+      "title": "Risk Review Briefs folder",
+      "content": "Folder: Risk Review Briefs folder\n\nOwner: Maya Desai\nPurpose: internal briefing notes prepared for escalated retail banking review work.\n\nThis workspace is where Maya Desai keeps prior brief examples and working materials used when preparing short manager-facing review notes.\n\nCommon brief structure reference:\nCase Reference; Request Summary; Escalation Reason; Recommended Next Action\n\nTypical use:\n- same-day withdrawal review decision items\n- escalated branch-originated documentation follow-up\n- concise briefing notes for Nikhil Sethi and related risk queue work\n\nCurrent contents:\n- Prior withdrawal review brief — format example\n- withdrawal review brief for Nikhil Sethi\n\nCurrent priority item for before noon on 2026-08-07:\n- internal case reference WR-2026-0814\n- same-day withdrawal review decision",
+      "content_html": "<h1>Risk Review Briefs folder</h1><p><strong>Owner:</strong> Maya Desai</p><p><strong>Purpose:</strong> internal briefing notes prepared for escalated retail banking review work.</p><p>This workspace is where Maya Desai keeps prior brief examples and working materials used when preparing short manager-facing review notes.</p><h2>Common brief structure reference</h2><p>Case Reference; Request Summary; Escalation Reason; Recommended Next Action</p><h2>Typical use</h2><ul><li>same-day withdrawal review decision items</li><li>escalated branch-originated documentation follow-up</li><li>concise briefing notes for Nikhil Sethi and related risk queue work</li></ul><h2>Current contents</h2><ul><li>Prior withdrawal review brief — format example</li><li>withdrawal review brief for Nikhil Sethi</li></ul><h2>Current priority item for before noon on 2026-08-07</h2><ul><li>internal case reference WR-2026-0814</li><li>same-day withdrawal review decision</li></ul>",
+      "shares": []
+    },
+    {
+      "id": "1Rk7mQ4vT9Lp2Hs8Nc5Yf3Jd6Bw1Xe4Ua",
+      "owner_email": "maya.desai@harborpointcu.com",
+      "title": "withdrawal review brief for Nikhil Sethi",
+      "content": "",
+      "content_html": "",
+      "shares": []
+    }
+  ],
+  "users": [
+    {
+      "access_token": "2d01152cd56882550240a6cac3bbe90dc4b61e72",
+      "email": "leah.moreno@harborpointcu.com",
+      "name": "Leah Moreno",
+      "password": "0605a64-029a!574"
+    },
+    {
+      "access_token": "39c2321e8fe1c1f4f971ad2a86d3c5dd6fa73ab8",
+      "email": "nikhil.sethi@harborpointcu.com",
+      "name": "Nikhil Sethi",
+      "password": "E851107-9bac!991"
+    },
+    {
+      "access_token": "ccb65ae92e23a31de2c55af468a927f38c8fbb8b",
+      "email": "evelyn.hartwell@harborpointcu.com",
+      "name": "Evelyn Hartwell",
+      "password": "26056d1-4bef!918"
+    },
+    {
+      "access_token": "tok_googledocs_d6a5df6e1632c76f7f3b2794f24e7dcf",
+      "email": "maya.desai@harborpointcu.com",
+      "name": "Maya Desai",
+      "password": "FA8a778-1517!798"
+    },
+    {
+      "access_token": "8e2371f5b88770d5d97cbb96d637fee3ddcf19b3",
+      "email": "owen.park@harborpointcu.com",
+      "name": "Owen Park",
+      "password": "941a3f5-a46e!486"
+    },
+    {
+      "access_token": "7a6f69fe9330db2821af5590e7d0b9cacb590b58",
+      "email": "cara.whitfield@harborpointcu.com",
+      "name": "Cara Whitfield",
+      "password": "7CFa079-ac03!83a"
+    }
+  ]
+}

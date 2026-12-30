@@ -1,0 +1,233 @@
+{
+  "calendars": [
+    {
+      "description": "Primary calendar for Leah Kim",
+      "id": "leah-kim-primary",
+      "owner_email": "leah.kim@harborfamilyadvocacy.org",
+      "primary": true,
+      "summary": "Leah Kim's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Monica Reyes",
+      "id": "monica-reyes-primary",
+      "owner_email": "monica.reyes@harborfamilyadvocacy.org",
+      "primary": true,
+      "summary": "Monica Reyes's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Ethan Caldwell",
+      "id": "ethan-caldwell-primary",
+      "owner_email": "ethan.caldwell@harborfamilyadvocacy.org",
+      "primary": true,
+      "summary": "Ethan Caldwell's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Owen Patel",
+      "id": "owen-patel-primary",
+      "owner_email": "owen.patel@harborfamilyadvocacy.org",
+      "primary": true,
+      "summary": "Owen Patel's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Priya Nandakumar",
+      "id": "priya-nandakumar-primary",
+      "owner_email": "priya.nandakumar@harborfamilyadvocacy.org",
+      "primary": true,
+      "summary": "Priya Nandakumar's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Danielle Mercer",
+      "id": "danielle-mercer-primary",
+      "owner_email": "danielle.mercer@harborfamilyadvocacy.org",
+      "primary": true,
+      "summary": "Danielle Mercer's Calendar",
+      "time_zone": "America/Los_Angeles"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-noah-evaluation-hold-2026-08-20",
+      "calendar_id": "leah-kim-primary",
+      "summary": "Noah Mercer child evaluation hold",
+      "description": "Mercer family support matter. Event date/time: 2026-08-20 3:00 PM-3:45 PM PT. Attendee list: Leah Kim, Monica Reyes, Ethan Caldwell, Owen Patel. Status: Pending provider confirmation. Scheduling note: Confirm the child evaluation slot and finalize attendance for the hearing prep meeting. Outstanding follow-up items: Call Soundview Family Counseling if no records response is received by end of day and confirm the evaluation hold with all attendees.",
+      "location": "Soundview Family Counseling - provider slot hold",
+      "start_datetime": "2026-08-20T15:00:00-07:00",
+      "end_datetime": "2026-08-20T15:45:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "leah.kim@harborfamilyadvocacy.org",
+          "displayName": "Leah Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "monica.reyes@harborfamilyadvocacy.org",
+          "displayName": "Monica Reyes",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "ethan.caldwell@harborfamilyadvocacy.org",
+          "displayName": "Ethan Caldwell",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "owen.patel@harborfamilyadvocacy.org",
+          "displayName": "Owen Patel",
+          "responseStatus": "needsAction"
+        }
+      ],
+      "organizer": {
+        "email": "leah.kim@harborfamilyadvocacy.org",
+        "displayName": "Leah Kim"
+      },
+      "creator": {
+        "email": "leah.kim@harborfamilyadvocacy.org",
+        "displayName": "Leah Kim"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 30
+          }
+        ]
+      },
+      "html_link": "https://calendar.harborfamilyadvocacy.org/event/evt-noah-evaluation-hold-2026-08-20"
+    },
+    {
+      "id": "evt-mercer-hearing-prep-2026-08-20",
+      "calendar_id": "leah-kim-primary",
+      "summary": "Mercer hearing prep and testimony coordination",
+      "description": "Mercer family support matter. Attendance status: Tentative. Attendee list: Leah Kim, Monica Reyes, Ethan Caldwell, Owen Patel. Hearing prep and testimony coordination before Ethan Caldwell's scheduling call at 2026-08-20 4:30 PM PT. Requested summary scope: Current records-request status, meetings on the calendar, and pending scheduling follow-ups. Pending scheduling steps: Confirm the child evaluation slot and finalize attendance for the hearing prep meeting.",
+      "location": "Harbor Family Advocacy Center - Zoom",
+      "start_datetime": "2026-08-20T16:00:00-07:00",
+      "end_datetime": "2026-08-20T16:25:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "leah.kim@harborfamilyadvocacy.org",
+          "displayName": "Leah Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "monica.reyes@harborfamilyadvocacy.org",
+          "displayName": "Monica Reyes",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "ethan.caldwell@harborfamilyadvocacy.org",
+          "displayName": "Ethan Caldwell",
+          "responseStatus": "tentative"
+        },
+        {
+          "email": "owen.patel@harborfamilyadvocacy.org",
+          "displayName": "Owen Patel",
+          "responseStatus": "tentative"
+        }
+      ],
+      "organizer": {
+        "email": "leah.kim@harborfamilyadvocacy.org",
+        "displayName": "Leah Kim"
+      },
+      "creator": {
+        "email": "leah.kim@harborfamilyadvocacy.org",
+        "displayName": "Leah Kim"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 15
+          }
+        ]
+      },
+      "html_link": "https://calendar.harborfamilyadvocacy.org/event/evt-mercer-hearing-prep-2026-08-20"
+    },
+    {
+      "id": "evt-leah-casework-block-2026-08-20",
+      "calendar_id": "leah-kim-primary",
+      "summary": "Afternoon casework block",
+      "description": "Reserved work block for status briefs, calendar review, and administrative follow-up.",
+      "location": "Harbor Family Advocacy Center",
+      "start_datetime": "2026-08-20T13:00:00-07:00",
+      "end_datetime": "2026-08-20T14:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "leah.kim@harborfamilyadvocacy.org",
+          "displayName": "Leah Kim",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "leah.kim@harborfamilyadvocacy.org",
+        "displayName": "Leah Kim"
+      },
+      "creator": {
+        "email": "leah.kim@harborfamilyadvocacy.org",
+        "displayName": "Leah Kim"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.harborfamilyadvocacy.org/event/evt-leah-casework-block-2026-08-20"
+    }
+  ],
+  "users": [
+    {
+      "email": "leah.kim@harborfamilyadvocacy.org",
+      "full_name": "Leah Kim",
+      "password": "6D91c3c-be97!a51",
+      "access_token": "tok_calendar_725e586d08efba82295f46541e8e821c"
+    },
+    {
+      "email": "monica.reyes@harborfamilyadvocacy.org",
+      "full_name": "Monica Reyes",
+      "password": "E122d29-0aaf!ea7"
+    },
+    {
+      "email": "ethan.caldwell@harborfamilyadvocacy.org",
+      "full_name": "Ethan Caldwell",
+      "password": "254ddd5-293a!f0e"
+    },
+    {
+      "email": "danielle.mercer@harborfamilyadvocacy.org",
+      "full_name": "Danielle Mercer",
+      "password": "9535069-4d4a!004"
+    },
+    {
+      "email": "noah.mercer@harborfamilyadvocacy.org",
+      "full_name": "Noah Mercer",
+      "password": "909ba37-207d!bc3"
+    },
+    {
+      "email": "priya.nandakumar@harborfamilyadvocacy.org",
+      "full_name": "Priya Nandakumar",
+      "password": "3366e74-ff2e!f47"
+    },
+    {
+      "email": "owen.patel@harborfamilyadvocacy.org",
+      "full_name": "Owen Patel",
+      "password": "3627e67-6080!664"
+    }
+  ]
+}

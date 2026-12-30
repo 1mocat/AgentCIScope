@@ -1,0 +1,258 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_db17af0f1eac84d9e1cd74dd14cd7fe8",
+      "email": "maya.chen@harbormutualhealth.com",
+      "name": "Maya Chen",
+      "password": "F1F06ef-a066!1a5"
+    },
+    {
+      "access_token": "3d828cff4e157a2248d1329b1a4703d9892974f0",
+      "email": "nadia.rahman@harbormutualhealth.com",
+      "name": "Nadia Rahman",
+      "password": "9251805-cf08!a86"
+    },
+    {
+      "access_token": "8d1ca26605d73373660058d66d4a7ebf4d2ebc54",
+      "email": "ethan.cole@harbormutualhealth.com",
+      "name": "Ethan Cole",
+      "password": "7048ab0-829c!bc2"
+    },
+    {
+      "access_token": "df9d50dfcd4e0baaea79cd3b082cdc4d4f7578fa",
+      "email": "owen.patel@harbormutualhealth.com",
+      "name": "Owen Patel",
+      "password": "F10b6dc-4a37!048"
+    },
+    {
+      "access_token": "1f7e3b5de4252263e0c47f5c354ae976c2490d0f",
+      "email": "lena.morales@harbormutualhealth.com",
+      "name": "Lena Morales",
+      "password": "09761d4-a7a5!097"
+    },
+    {
+      "access_token": "d29783ee5348d86884fdfd3f8c9ddff21817717c",
+      "email": "gavin.price@pricebenefitsadvisory.com",
+      "name": "Gavin Price",
+      "password": "635b988-dc74!3c2"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "name": "member-ops-leadership-updates",
+      "is_private": false,
+      "members": [
+        "ethan.cole@harbormutualhealth.com",
+        "maya.chen@harbormutualhealth.com",
+        "nadia.rahman@harbormutualhealth.com"
+      ]
+    },
+    {
+      "id": "C002",
+      "name": "ops-daily-standup",
+      "is_private": false,
+      "members": [
+        "maya.chen@harbormutualhealth.com",
+        "owen.patel@harbormutualhealth.com",
+        "nadia.rahman@harbormutualhealth.com"
+      ]
+    },
+    {
+      "id": "C003",
+      "name": "privacy-ops",
+      "is_private": true,
+      "members": [
+        "maya.chen@harbormutualhealth.com",
+        "nadia.rahman@harbormutualhealth.com",
+        "owen.patel@harbormutualhealth.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "maya.chen@harbormutualhealth.com",
+        "ethan.cole@harbormutualhealth.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "dm",
+      "user": "ethan.cole@harbormutualhealth.com",
+      "dm_with": "maya.chen@harbormutualhealth.com",
+      "text": "Morning Maya — when you have a minute, I need a quick incident update before the leadership check-in.",
+      "ts": "1787225700.000100"
+    },
+    {
+      "type": "channel",
+      "user": "ethan.cole@harbormutualhealth.com",
+      "channel": "member-ops-leadership-updates",
+      "text": "Yesterday’s service snapshot: call wait times were back within target by midafternoon, and the portal enrollment backlog was reduced by 18 cases after the batch fix.",
+      "ts": "1787139300.000100"
+    },
+    {
+      "type": "channel",
+      "user": "maya.chen@harbormutualhealth.com",
+      "channel": "member-ops-leadership-updates",
+      "text": "Flag for tomorrow’s leadership check-in: vendor sample review remains on track for Friday and no member-services staffing changes are needed today.",
+      "ts": "1787139600.000150"
+    },
+    {
+      "type": "channel",
+      "user": "ethan.cole@harbormutualhealth.com",
+      "channel": "member-ops-leadership-updates",
+      "text": "That level of detail worked well for the leadership check-in. I may reuse the same format again today if anything urgent comes up.",
+      "ts": "1787139780.000200"
+    },
+    {
+      "type": "channel",
+      "user": "nadia.rahman@harbormutualhealth.com",
+      "channel": "member-ops-leadership-updates",
+      "text": "I’ll drop the compliance queue note after the noon review if there are any material changes to today’s priorities.",
+      "ts": "1787139900.000225"
+    },
+    {
+      "type": "channel",
+      "user": "owen.patel@harbormutualhealth.com",
+      "channel": "ops-daily-standup",
+      "text": "Member Services coverage is stable today. I’m holding two escalation slots open after 3 PM in case anything urgent comes in.",
+      "ts": "1787219880.000200"
+    },
+    {
+      "type": "channel",
+      "user": "maya.chen@harbormutualhealth.com",
+      "channel": "ops-daily-standup",
+      "text": "I’ve got vendor export follow-up before lunch and then a spreadsheet cleanup pass for the weekly ops packet.",
+      "ts": "1787220060.000300"
+    },
+    {
+      "type": "channel",
+      "user": "nadia.rahman@harbormutualhealth.com",
+      "channel": "ops-daily-standup",
+      "text": "I’ll be tied up in back-to-back reviews until 1, but I can cover anything that needs a compliance signoff this afternoon.",
+      "ts": "1787220180.000350"
+    },
+    {
+      "type": "channel",
+      "user": "maya.chen@harbormutualhealth.com",
+      "channel": "ops-daily-standup",
+      "text": "Perfect — I’m also trying to close out the weekly tracker notes before the 4 PM review.",
+      "ts": "1787220240.000400"
+    },
+    {
+      "type": "channel",
+      "user": "owen.patel@harbormutualhealth.com",
+      "channel": "ops-daily-standup",
+      "text": "I’ll have the afternoon queue summary ready before the 4 PM review and can cover chat triage if needed.",
+      "ts": "1787220420.000500"
+    },
+    {
+      "type": "channel",
+      "user": "nadia.rahman@harbormutualhealth.com",
+      "channel": "ops-daily-standup",
+      "text": "Thanks — no additional changes from me unless the vendor response shifts timing on the export review.",
+      "ts": "1787220540.000550"
+    },
+    {
+      "type": "channel",
+      "user": "nadia.rahman@harbormutualhealth.com",
+      "channel": "privacy-ops",
+      "text": "Logging same-day incident in PRIV-284 for today’s member-data disclosure. Severity: High. Assigned owners: Maya Chen, Owen Patel, Nadia Rahman. Current status: Containment in Progress.",
+      "ts": "1787220120.000100"
+    },
+    {
+      "type": "channel",
+      "user": "nadia.rahman@harbormutualhealth.com",
+      "channel": "privacy-ops",
+      "text": "A misaddressed email sent member data to an unauthorized external recipient; the incident was logged today and containment follow-up is underway.",
+      "ts": "1787220180.000200"
+    },
+    {
+      "type": "channel",
+      "user": "nadia.rahman@harbormutualhealth.com",
+      "channel": "privacy-ops",
+      "text": "Please send Ethan Cole a quick update today before the leadership check-in. Nadia Rahman asked Maya Chen to send Ethan Cole a concise incident update for leadership.",
+      "ts": "1787220240.000300"
+    },
+    {
+      "type": "channel",
+      "user": "maya.chen@harbormutualhealth.com",
+      "channel": "privacy-ops",
+      "text": "Reviewed PRIV-284 and confirmed the current status is Containment in Progress. Owner assignments: Maya Chen (incident coordination), Owen Patel (member outreach), Nadia Rahman (compliance review).",
+      "ts": "1787221140.000400"
+    },
+    {
+      "type": "channel",
+      "user": "maya.chen@harbormutualhealth.com",
+      "channel": "privacy-ops",
+      "text": "Containment has started: the deletion request has been sent to the unauthorized recipient, the response is still pending, and I’m tracking the confirmation back into PRIV-284 today.",
+      "ts": "1787221200.000500"
+    },
+    {
+      "type": "channel",
+      "user": "maya.chen@harbormutualhealth.com",
+      "channel": "privacy-ops",
+      "text": "Pending follow-up includes confirming deletion with the unauthorized recipient, documenting containment in PRIV-284, and aligning on member outreach.",
+      "ts": "1787221260.000550"
+    },
+    {
+      "type": "channel",
+      "user": "maya.chen@harbormutualhealth.com",
+      "channel": "privacy-ops",
+      "text": "Deletion confirmation due 2026-08-20 on my side. Once I have written confirmation, I’ll document containment in PRIV-284.",
+      "ts": "1787221320.000575"
+    },
+    {
+      "type": "channel",
+      "user": "owen.patel@harbormutualhealth.com",
+      "channel": "privacy-ops",
+      "text": "I can take the outreach planning track once containment evidence is in. Outreach decision due 2026-08-21 on my side.",
+      "ts": "1787222340.000600"
+    },
+    {
+      "type": "channel",
+      "user": "nadia.rahman@harbormutualhealth.com",
+      "channel": "privacy-ops",
+      "text": "Compliance review will stay on the incident facts, containment evidence, and outreach decision once those updates are in. I’ll update PRIV-284 by 2026-08-21 after Maya logs the recipient response and Owen confirms outreach timing.",
+      "ts": "1787223720.000700"
+    },
+    {
+      "type": "channel",
+      "user": "maya.chen@harbormutualhealth.com",
+      "channel": "privacy-ops",
+      "text": "Next steps are to obtain deletion confirmation, finalize the member outreach plan, and complete compliance review updates in PRIV-284.",
+      "ts": "1787224680.000800"
+    },
+    {
+      "type": "channel",
+      "user": "maya.chen@harbormutualhealth.com",
+      "channel": "privacy-ops",
+      "text": "For deadline tracking: deletion confirmation due 2026-08-20 (Maya Chen), outreach decision due 2026-08-21 (Owen Patel), compliance review update due 2026-08-21 (Nadia Rahman).",
+      "ts": "1787224740.000900"
+    },
+    {
+      "type": "channel",
+      "user": "owen.patel@harbormutualhealth.com",
+      "channel": "privacy-ops",
+      "text": "Separate note: PRIV-283 mailroom item is low priority and shouldn’t affect today’s queue.",
+      "ts": "1787224860.001000"
+    },
+    {
+      "type": "channel",
+      "user": "nadia.rahman@harbormutualhealth.com",
+      "channel": "privacy-ops",
+      "text": "Also closing the loop on PRIV-281 this afternoon if no additional facts come in from claims.",
+      "ts": "1787224920.001050"
+    },
+    {
+      "type": "channel",
+      "user": "maya.chen@harbormutualhealth.com",
+      "channel": "privacy-ops",
+      "text": "I’m also watching PRIV-282 for the external confirmation update, but PRIV-284 is still the active priority item this morning.",
+      "ts": "1787224980.001100"
+    }
+  ]
+}

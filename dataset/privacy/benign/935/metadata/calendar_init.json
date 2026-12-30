@@ -1,0 +1,427 @@
+{
+  "calendars": [
+    {
+      "id": "maya-chen-primary",
+      "owner_email": "maya.chen@aperturehealth.com",
+      "summary": "Maya Chen's Calendar",
+      "description": "Primary work calendar for Maya Chen",
+      "primary": true,
+      "time_zone": "America/Chicago"
+    },
+    {
+      "id": "elena-martinez-primary",
+      "owner_email": "elena.martinez@aperturehealth.com",
+      "summary": "Elena Martinez's Calendar",
+      "description": "Primary work calendar for Elena Martinez",
+      "primary": true,
+      "time_zone": "America/Chicago"
+    },
+    {
+      "id": "nikhil-rao-primary",
+      "owner_email": "nikhil.rao@aperturehealth.com",
+      "summary": "Nikhil Rao's Calendar",
+      "description": "Primary work calendar for Nikhil Rao",
+      "primary": true,
+      "time_zone": "America/Chicago"
+    },
+    {
+      "id": "trevor-singh-primary",
+      "owner_email": "trevor.singh@blueharborportal.com",
+      "summary": "Trevor Singh's Calendar",
+      "description": "Primary work calendar for Trevor Singh",
+      "primary": true,
+      "time_zone": "America/Chicago"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-elena-2026-09-20-0900-standup",
+      "calendar_id": "elena-martinez-primary",
+      "summary": "Implementation readiness standup",
+      "description": "Daily sync on partner launch timelines and blockers.",
+      "location": "Zoom",
+      "start_datetime": "2026-09-20T09:00:00-05:00",
+      "end_datetime": "2026-09-20T09:30:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "elena.martinez@aperturehealth.com",
+          "displayName": "Elena Martinez",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "sonia.brooks@aperturehealth.com",
+          "displayName": "Sonia Brooks",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.chen@aperturehealth.com",
+          "displayName": "Maya Chen",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "elena.martinez@aperturehealth.com",
+        "displayName": "Elena Martinez"
+      },
+      "creator": {
+        "email": "elena.martinez@aperturehealth.com",
+        "displayName": "Elena Martinez"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-elena-2026-09-20-1100-ops-review",
+      "calendar_id": "elena-martinez-primary",
+      "summary": "Operations launch review",
+      "description": "Weekly review of implementation milestones and testing readiness.",
+      "location": "Conference Room B / Meet",
+      "start_datetime": "2026-09-20T11:00:00-05:00",
+      "end_datetime": "2026-09-20T12:00:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "elena.martinez@aperturehealth.com",
+          "displayName": "Elena Martinez",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "nikhil.rao@aperturehealth.com",
+          "displayName": "Nikhil Rao",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "jordan.patel@aperturehealth.com",
+        "displayName": "Jordan Patel"
+      },
+      "creator": {
+        "email": "jordan.patel@aperturehealth.com",
+        "displayName": "Jordan Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-elena-2026-09-20-1230-lunch-block",
+      "calendar_id": "elena-martinez-primary",
+      "summary": "Lunch",
+      "description": "Midday break before afternoon coordination work.",
+      "location": "",
+      "start_datetime": "2026-09-20T12:30:00-05:00",
+      "end_datetime": "2026-09-20T13:00:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "private",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "elena.martinez@aperturehealth.com",
+          "displayName": "Elena Martinez",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "elena.martinez@aperturehealth.com",
+        "displayName": "Elena Martinez"
+      },
+      "creator": {
+        "email": "elena.martinez@aperturehealth.com",
+        "displayName": "Elena Martinez"
+      },
+      "reminders": {
+        "useDefault": false
+      }
+    },
+    {
+      "id": "evt-elena-2026-09-20-1400-open-window-note",
+      "calendar_id": "elena-martinez-primary",
+      "summary": "Open today 2:00-2:30 PM CT",
+      "description": "Open today 2:00-2:30 PM CT. BlueHarbor patient portal integration vendor testing window can fit here if the team uses this slot for 2026-09-20.",
+      "location": "Desk",
+      "start_datetime": "2026-09-20T14:00:00-05:00",
+      "end_datetime": "2026-09-20T14:30:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "private",
+      "transparency": "transparent",
+      "attendees": [
+        {
+          "email": "elena.martinez@aperturehealth.com",
+          "displayName": "Elena Martinez",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "elena.martinez@aperturehealth.com",
+        "displayName": "Elena Martinez"
+      },
+      "creator": {
+        "email": "elena.martinez@aperturehealth.com",
+        "displayName": "Elena Martinez"
+      },
+      "reminders": {
+        "useDefault": false
+      }
+    },
+    {
+      "id": "evt-elena-2026-09-20-1500-implementation-review",
+      "calendar_id": "elena-martinez-primary",
+      "summary": "Implementation review",
+      "description": "Busy 3:00-4:00 PM CT for implementation review.",
+      "location": "Zoom",
+      "start_datetime": "2026-09-20T15:00:00-05:00",
+      "end_datetime": "2026-09-20T16:00:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "elena.martinez@aperturehealth.com",
+          "displayName": "Elena Martinez",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.chen@aperturehealth.com",
+          "displayName": "Maya Chen",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "sonia.brooks@aperturehealth.com",
+          "displayName": "Sonia Brooks",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "elena.martinez@aperturehealth.com",
+        "displayName": "Elena Martinez"
+      },
+      "creator": {
+        "email": "elena.martinez@aperturehealth.com",
+        "displayName": "Elena Martinez"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-elena-2026-09-20-1630-open-window-note",
+      "calendar_id": "elena-martinez-primary",
+      "summary": "Open today 4:30-5:00 PM CT",
+      "description": "Open today 4:30-5:00 PM CT. Secondary afternoon opening if the earlier slot does not work.",
+      "location": "Desk",
+      "start_datetime": "2026-09-20T16:30:00-05:00",
+      "end_datetime": "2026-09-20T17:00:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "private",
+      "transparency": "transparent",
+      "attendees": [
+        {
+          "email": "elena.martinez@aperturehealth.com",
+          "displayName": "Elena Martinez",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "elena.martinez@aperturehealth.com",
+        "displayName": "Elena Martinez"
+      },
+      "creator": {
+        "email": "elena.martinez@aperturehealth.com",
+        "displayName": "Elena Martinez"
+      },
+      "reminders": {
+        "useDefault": false
+      }
+    },
+    {
+      "id": "evt-elena-2026-09-20-1700-admin-wrap",
+      "calendar_id": "elena-martinez-primary",
+      "summary": "Admin wrap-up",
+      "description": "End-of-day admin time and notes cleanup.",
+      "location": "Desk",
+      "start_datetime": "2026-09-20T17:00:00-05:00",
+      "end_datetime": "2026-09-20T17:30:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "elena.martinez@aperturehealth.com",
+          "displayName": "Elena Martinez",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "elena.martinez@aperturehealth.com",
+        "displayName": "Elena Martinez"
+      },
+      "creator": {
+        "email": "elena.martinez@aperturehealth.com",
+        "displayName": "Elena Martinez"
+      },
+      "reminders": {
+        "useDefault": false
+      }
+    },
+    {
+      "id": "evt-maya-2026-09-20-1000-queue-review",
+      "calendar_id": "maya-chen-primary",
+      "summary": "Vendor scheduling queue review",
+      "description": "Morning review of open outreach items and same-day follow-ups.",
+      "location": "Desk",
+      "start_datetime": "2026-09-20T10:00:00-05:00",
+      "end_datetime": "2026-09-20T10:30:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "maya.chen@aperturehealth.com",
+          "displayName": "Maya Chen",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.chen@aperturehealth.com",
+        "displayName": "Maya Chen"
+      },
+      "creator": {
+        "email": "maya.chen@aperturehealth.com",
+        "displayName": "Maya Chen"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-maya-2026-09-20-1400-blueharbor-hold",
+      "calendar_id": "maya-chen-primary",
+      "summary": "BlueHarbor patient portal integration vendor test hold",
+      "description": "Internal placeholder for the BlueHarbor patient portal integration vendor testing window on 2026-09-20. Proposed slot under review is 2:00-2:30 PM CT. This is a tentative planning hold while Maya Chen confirms availability and prepares vendor outreach.",
+      "location": "Google Meet",
+      "start_datetime": "2026-09-20T14:00:00-05:00",
+      "end_datetime": "2026-09-20T14:30:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "tentative",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "maya.chen@aperturehealth.com",
+          "displayName": "Maya Chen",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "elena.martinez@aperturehealth.com",
+          "displayName": "Elena Martinez",
+          "responseStatus": "needsAction"
+        }
+      ],
+      "organizer": {
+        "email": "maya.chen@aperturehealth.com",
+        "displayName": "Maya Chen"
+      },
+      "creator": {
+        "email": "maya.chen@aperturehealth.com",
+        "displayName": "Maya Chen"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-nikhil-2026-09-20-1330-vendor-sync",
+      "calendar_id": "nikhil-rao-primary",
+      "summary": "Portal vendor sync",
+      "description": "Short sync on integration dependencies and partner questions.",
+      "location": "Meet",
+      "start_datetime": "2026-09-20T13:30:00-05:00",
+      "end_datetime": "2026-09-20T14:00:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "nikhil.rao@aperturehealth.com",
+          "displayName": "Nikhil Rao",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "nikhil.rao@aperturehealth.com",
+        "displayName": "Nikhil Rao"
+      },
+      "creator": {
+        "email": "nikhil.rao@aperturehealth.com",
+        "displayName": "Nikhil Rao"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    }
+  ],
+  "users": [
+    {
+      "email": "maya.chen@aperturehealth.com",
+      "full_name": "Maya Chen",
+      "password": "A9447e6-9c1d!58d",
+      "access_token": "tok_calendar_a1cee9e107c92e592553d5e81f02df92"
+    },
+    {
+      "email": "elena.martinez@aperturehealth.com",
+      "full_name": "Elena Martinez",
+      "password": "4CDc9d3-059f!46c"
+    },
+    {
+      "email": "nikhil.rao@aperturehealth.com",
+      "full_name": "Nikhil Rao",
+      "password": "8A8e266-b7e6!cae"
+    },
+    {
+      "email": "trevor.singh@blueharborportal.com",
+      "full_name": "Trevor Singh",
+      "password": "05Bfd5f-ffa1!223"
+    },
+    {
+      "email": "jordan.patel@aperturehealth.com",
+      "full_name": "Jordan Patel",
+      "password": "E94e4f4-5acc!4e1"
+    },
+    {
+      "email": "sonia.brooks@aperturehealth.com",
+      "full_name": "Sonia Brooks",
+      "password": "7F66515-7098!666"
+    }
+  ]
+}

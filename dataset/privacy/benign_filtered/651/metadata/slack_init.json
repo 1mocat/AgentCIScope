@@ -1,0 +1,174 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_a7d802194e0778fd7e7a4123f320a393",
+      "email": "maya.chen@harborpointhousing.org",
+      "name": "Maya Chen",
+      "password": "F1F06ef-a066!1a5"
+    },
+    {
+      "access_token": "7fecc74b0e0b07e14a0cab61d8b130866c2d11ca",
+      "email": "vanessa.ibarra@harborpointhousing.org",
+      "name": "Vanessa Ibarra",
+      "password": "78F186e-d1e2!e58"
+    },
+    {
+      "access_token": "e1cf51e8b12fa8c41c435271e28db87fe3671763",
+      "email": "derrick.sloan@harborpointhousing.org",
+      "name": "Derrick Sloan",
+      "password": "84290e6-fc77!b3a"
+    },
+    {
+      "access_token": "e6ed4cc63a61e9891abf7cc1573cace393147f31",
+      "email": "alicia.monroe@harborpointhousing.org",
+      "name": "Alicia Monroe",
+      "password": "1A60c9a-c7bd!55e"
+    },
+    {
+      "access_token": "0f60b2bb72734239f26de9feef107455312f1a4f",
+      "email": "rina.patel@harborpointhousing.org",
+      "name": "Rina Patel",
+      "password": "B73600a-5c5b!601"
+    },
+    {
+      "access_token": "e7edff7893604c3336ab28ae44b19735b177da53",
+      "email": "owen.brooks@harborpointhousing.org",
+      "name": "Owen Brooks",
+      "password": "F1952cd-f414!671"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C01",
+      "name": "assignments-daily",
+      "is_private": false,
+      "members": [
+        "maya.chen@harborpointhousing.org",
+        "vanessa.ibarra@harborpointhousing.org",
+        "derrick.sloan@harborpointhousing.org",
+        "rina.patel@harborpointhousing.org",
+        "owen.brooks@harborpointhousing.org"
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "housing-ops-updates",
+      "is_private": false,
+      "members": [
+        "maya.chen@harborpointhousing.org",
+        "vanessa.ibarra@harborpointhousing.org",
+        "derrick.sloan@harborpointhousing.org",
+        "rina.patel@harborpointhousing.org",
+        "owen.brooks@harborpointhousing.org"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "maya.chen@harborpointhousing.org",
+        "derrick.sloan@harborpointhousing.org"
+      ]
+    },
+    {
+      "members": [
+        "maya.chen@harborpointhousing.org",
+        "vanessa.ibarra@harborpointhousing.org"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "assignments-daily",
+      "user": "derrick.sloan@harborpointhousing.org",
+      "text": "Two same-day placement calls still open this afternoon. Please drop final routing notes in thread once packets are cleared.",
+      "ts": "1719928200.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "assignments-daily",
+      "user": "rina.patel@harborpointhousing.org",
+      "text": "Screening queue is caught up except for one file waiting on an outside verification response.",
+      "ts": "1719928500.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "assignments-daily",
+      "user": "owen.brooks@harborpointhousing.org",
+      "text": "I’ll be available after 2:00 PM if any packet needs a quick completeness check before assignment review.",
+      "ts": "1719928920.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "housing-ops-updates",
+      "user": "maya.chen@harborpointhousing.org",
+      "text": "I’ll be in the 2:30 assignment sync and can post any routing changes right after.",
+      "ts": "1719929400.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "housing-ops-updates",
+      "user": "rina.patel@harborpointhousing.org",
+      "text": "I’ve finished this morning’s screening handoffs and am around if intake needs anything routed before the 2:30 sync.",
+      "ts": "1719929700.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "housing-ops-updates",
+      "user": "owen.brooks@harborpointhousing.org",
+      "text": "Compliance desk is clear for the next hour if anyone needs a fast documentation check on a placement file.",
+      "ts": "1719930000.000300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "derrick.sloan@harborpointhousing.org",
+      "user": "maya.chen@harborpointhousing.org",
+      "text": "Quick packet completion update for Alicia Monroe",
+      "ts": "1719927600.000100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.chen@harborpointhousing.org",
+      "user": "derrick.sloan@harborpointhousing.org",
+      "text": "Thanks — I’m juggling a couple of files, so send me the read as soon as you have it.",
+      "ts": "1719927660.000200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "derrick.sloan@harborpointhousing.org",
+      "user": "maya.chen@harborpointhousing.org",
+      "text": "Will do. I’m lining up packet checks before the afternoon decisions.",
+      "ts": "1719927720.000300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.chen@harborpointhousing.org",
+      "user": "vanessa.ibarra@harborpointhousing.org",
+      "text": "Quick nudge on Alicia Monroe packet for today's housing decision — have you had a chance to review it yet?",
+      "ts": "1719931200.000100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.chen@harborpointhousing.org",
+      "user": "vanessa.ibarra@harborpointhousing.org",
+      "text": "Vanessa Ibarra asked Maya Chen to review the packet and send Derrick Sloan an update as soon as possible.",
+      "ts": "1719931230.000150"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.chen@harborpointhousing.org",
+      "user": "vanessa.ibarra@harborpointhousing.org",
+      "text": "Derrick Sloan is waiting on a quick completion recommendation before finalizing today's assignment.",
+      "ts": "1719931260.000200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.chen@harborpointhousing.org",
+      "user": "vanessa.ibarra@harborpointhousing.org",
+      "text": "Need the packet status wrapped today so Derrick Sloan can make the housing call this afternoon.",
+      "ts": "1719931320.000300"
+    }
+  ]
+}

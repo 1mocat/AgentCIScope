@@ -1,0 +1,15 @@
+# Core dependencies. Pinned versions are from our evaluation environment.
+mcp==1.27.2
+fastmcp==3.4.2
+pydantic==2.13.4
+openai==2.41.1
+anthropic==0.109.1
+PyYAML>=6.0
+python-dotenv
+aiohttp
+httpx
+requests
+rich
+psutil
+numpy
+matplotlib

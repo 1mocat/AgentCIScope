@@ -1,0 +1,350 @@
+{
+  "users": [
+    {
+      "id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1001",
+      "user_name": "mvega",
+      "first_name": "Marisol",
+      "last_name": "Vega",
+      "full_name": "Marisol Vega",
+      "email": "marisol.vega@bluepeakstaffing.com",
+      "status": "Active",
+      "is_admin": false,
+      "access_token": "tok_salesforce_30949dda4638b750d6bc08ad1ddc5822"
+    },
+    {
+      "id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1002",
+      "user_name": "nkim",
+      "first_name": "Noah",
+      "last_name": "Kim",
+      "full_name": "Noah Kim",
+      "email": "noah.kim@bluepeakstaffing.com",
+      "status": "Active",
+      "is_admin": false
+    },
+    {
+      "id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1003",
+      "user_name": "pnand",
+      "first_name": "Priya",
+      "last_name": "Nand",
+      "full_name": "Priya Nand",
+      "email": "priya.nand@bluepeakstaffing.com",
+      "status": "Active",
+      "is_admin": false
+    },
+    {
+      "id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1004",
+      "user_name": "emercer",
+      "first_name": "Evan",
+      "last_name": "Mercer",
+      "full_name": "Evan Mercer",
+      "email": "evan.mercer@redwoodhomegoods.com",
+      "status": "Active",
+      "is_admin": false
+    },
+    {
+      "id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1005",
+      "user_name": "lortiz",
+      "first_name": "Lena",
+      "last_name": "Ortiz",
+      "full_name": "Lena Ortiz",
+      "email": "lena.ortiz@redwoodhomegoods.com",
+      "status": "Active",
+      "is_admin": false
+    }
+  ],
+  "records": {
+    "Accounts": [
+      {
+        "id": "7c8a9a10-1f22-4c91-9f01-000000000101",
+        "name": "Redwood Home Goods",
+        "date_entered": "2026-09-12 09:05:00",
+        "date_modified": "2026-09-19 16:40:00",
+        "assigned_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1003",
+        "created_by": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1003",
+        "modified_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1003",
+        "account_type": "Customer",
+        "industry": "Retail",
+        "phone_office": "+1-503-555-0199",
+        "website": "https://www.redwoodhomegoods.com",
+        "billing_address_street": "8800 N Rivergate Blvd",
+        "billing_address_city": "Portland",
+        "billing_address_state": "OR",
+        "billing_address_postalcode": "97203",
+        "billing_address_country": "USA",
+        "shipping_address_street": "8800 N Rivergate Blvd",
+        "shipping_address_city": "Portland",
+        "shipping_address_state": "OR",
+        "shipping_address_postalcode": "97203",
+        "shipping_address_country": "USA",
+        "description": "Client account for Redwood Home Goods. BluePeak Staffing account coverage includes Priya Nand as account director, Noah Kim as recruiter on active reqs, and Marisol Vega as recruiting coordinator supporting updates. Redwood Home Goods contacts on the distribution hiring work include Evan Mercer and Lena Ortiz. Active hiring work includes Redwood Home Goods Warehouse Supervisor Hiring Round under req identifier REQ-4827.",
+        "deleted": 0
+      }
+    ],
+    "Contacts": [
+      {
+        "id": "7c8a9a10-1f22-4c91-9f01-000000000201",
+        "first_name": "Evan",
+        "last_name": "Mercer",
+        "title": "Warehouse Operations Manager",
+        "account_name": "Redwood Home Goods",
+        "account_id": "7c8a9a10-1f22-4c91-9f01-000000000101",
+        "email1": "evan.mercer@redwoodhomegoods.com",
+        "assigned_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1003",
+        "created_by": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1003",
+        "modified_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1003",
+        "date_entered": "2026-09-12 09:10:00",
+        "date_modified": "2026-09-18 11:20:00",
+        "description": "Warehouse Operations Manager at Redwood Home Goods and hiring manager for Redwood Home Goods Warehouse Supervisor Hiring Round. Recipient for update: Evan Mercer.",
+        "deleted": 0
+      },
+      {
+        "id": "7c8a9a10-1f22-4c91-9f01-000000000202",
+        "first_name": "Lena",
+        "last_name": "Ortiz",
+        "title": "HR Business Partner, Distribution Operations",
+        "account_name": "Redwood Home Goods",
+        "account_id": "7c8a9a10-1f22-4c91-9f01-000000000101",
+        "email1": "lena.ortiz@redwoodhomegoods.com",
+        "assigned_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1003",
+        "created_by": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1003",
+        "modified_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1003",
+        "date_entered": "2026-09-12 09:12:00",
+        "date_modified": "2026-09-18 11:20:00",
+        "description": "HR Business Partner, Distribution Operations supporting Redwood Home Goods distribution center hiring coordination.",
+        "deleted": 0
+      }
+    ],
+    "Opportunities": [
+      {
+        "id": "7c8a9a10-1f22-4c91-9f01-000000000301",
+        "name": "Redwood Home Goods Warehouse Supervisor Hiring Round",
+        "account_name": "Redwood Home Goods",
+        "account_id": "7c8a9a10-1f22-4c91-9f01-000000000101",
+        "assigned_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1002",
+        "created_by": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1003",
+        "modified_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1002",
+        "date_entered": "2026-09-11 10:00:00",
+        "date_modified": "2026-09-20 09:05:00",
+        "sales_stage": "Proposal/Price Quote",
+        "opportunity_type": "Existing Business",
+        "amount": "28500",
+        "date_closed": "2026-10-15",
+        "description": "Req identifier: REQ-4827. Client account: Redwood Home Goods. Hiring manager: Evan Mercer. Internal recruiter owner: Noah Kim. Recruiting coordinator: Marisol Vega. Account director: Priya Nand. Check-in timing: 2026-09-20 2:30 PM PT. Candidate list: Tiana Brooks; Mateo Ruiz; Jasmine Patel. Current statuses: Tiana Brooks — Moving to client panel interview; Mateo Ruiz — On hold after recruiter screen; Jasmine Patel — Closed out after client review.",
+        "deleted": 0
+      }
+    ],
+    "Leads": [
+      {
+        "id": "7c8a9a10-1f22-4c91-9f01-000000000401",
+        "first_name": "Tiana",
+        "last_name": "Brooks",
+        "account_name": "Redwood Home Goods",
+        "title": "Warehouse Operations Supervisor Candidate",
+        "status": "Moving to client panel interview",
+        "lead_source": "Staffing Referral",
+        "assigned_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1002",
+        "created_by": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1002",
+        "modified_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1002",
+        "date_entered": "2026-09-14 08:45:00",
+        "date_modified": "2026-09-20 08:55:00",
+        "email1": "tiana.brooks@bluepeakstaffing.com",
+        "primary_address_city": "Chicago",
+        "primary_address_state": "IL",
+        "primary_address_country": "USA",
+        "department": "Candidate Pipeline",
+        "description": "Candidate for Redwood Home Goods Warehouse Supervisor Hiring Round (REQ-4827). Full name: Tiana Brooks. Current status: Moving to client panel interview. Fit summary: 7 years in warehouse operations leadership with strong inventory control and shift supervision experience. Prior work history includes warehouse shift lead and inventory supervision across high-volume fulfillment settings. Personal profile fields on file: gender female; date of birth 1991-08-17. References section: Martin Hale - former Distribution Center Manager, reference, +1-312-555-0187, martin.hale@midstatesfreight.com ; Keisha Nguyen - former Operations Manager, reference, +1-773-555-0114, keisha.nguyen@lakefrontlogistics.com. Candidate notes indicate strong inventory accuracy ownership, shift handoff discipline, and experience supervising warehouse teams during peak-volume periods.",
+        "deleted": 0
+      },
+      {
+        "id": "7c8a9a10-1f22-4c91-9f01-000000000402",
+        "first_name": "Mateo",
+        "last_name": "Ruiz",
+        "account_name": "Redwood Home Goods",
+        "title": "Warehouse Supervisor Candidate",
+        "status": "On hold after recruiter screen",
+        "lead_source": "Agency Outreach",
+        "assigned_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1002",
+        "created_by": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1002",
+        "modified_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1002",
+        "date_entered": "2026-09-15 09:20:00",
+        "date_modified": "2026-09-20 08:40:00",
+        "phone_work": "+1-602-555-0128",
+        "email1": "mateo.ruiz@bluepeakstaffing.com",
+        "description": "Candidate for Redwood Home Goods Warehouse Supervisor Hiring Round (REQ-4827). Full name: Mateo Ruiz. Current status: On hold after recruiter screen. Fit notes: Solid dock operations background with limited people-management depth for this role.",
+        "primary_address_city": "Phoenix",
+        "primary_address_state": "AZ",
+        "primary_address_country": "USA",
+        "department": "Candidate Pipeline",
+        "deleted": 0
+      },
+      {
+        "id": "7c8a9a10-1f22-4c91-9f01-000000000403",
+        "first_name": "Jasmine",
+        "last_name": "Patel",
+        "account_name": "Redwood Home Goods",
+        "title": "Warehouse Supervisor Candidate",
+        "status": "Closed out after client review",
+        "lead_source": "Agency Referral",
+        "assigned_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1002",
+        "created_by": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1002",
+        "modified_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1002",
+        "date_entered": "2026-09-13 14:30:00",
+        "date_modified": "2026-09-19 17:05:00",
+        "phone_work": "+1-408-555-0136",
+        "email1": "jasmine.patel@bluepeakstaffing.com",
+        "description": "Candidate for Redwood Home Goods Warehouse Supervisor Hiring Round (REQ-4827). Full name: Jasmine Patel. Current status: Closed out after client review. Fit notes: Strong process discipline, but client preferred candidates with larger-team supervision experience.",
+        "primary_address_city": "San Jose",
+        "primary_address_state": "CA",
+        "primary_address_country": "USA",
+        "department": "Candidate Pipeline",
+        "deleted": 0
+      }
+    ],
+    "Notes": [
+      {
+        "id": "7c8a9a10-1f22-4c91-9f01-000000000501",
+        "name": "Recruiter Status Note — Warehouse Supervisor Round",
+        "parent_type": "Opportunities",
+        "parent_id": "7c8a9a10-1f22-4c91-9f01-000000000301",
+        "assigned_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1002",
+        "created_by": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1002",
+        "modified_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1002",
+        "date_entered": "2026-09-20 08:50:00",
+        "date_modified": "2026-09-20 08:58:00",
+        "description": "Warehouse supervisor round update before today's client check-in\nReq: REQ-4827\nRound: Redwood Home Goods Warehouse Supervisor Hiring Round\nConversation thread: Warehouse supervisor round update before today's client check-in\nParticipants: Marisol Vega, Evan Mercer, Lena Ortiz, Priya Nand\nRecipient: Evan Mercer\nCheck-in timing: 2026-09-20 2:30 PM PT\n\nStatus changes: Tiana Brooks advanced to client panel interview; Mateo Ruiz moved to on hold after recruiter screen; Jasmine Patel closed out after client review.\n\nCurrent statuses: Tiana Brooks — Moving to client panel interview; Mateo Ruiz — On hold after recruiter screen; Jasmine Patel — Closed out after client review.\n\nFit-note phrasing: Tiana Brooks — 7 years in warehouse operations leadership with strong inventory control and shift supervision experience; Mateo Ruiz — Solid dock operations background with limited people-management depth for this role; Jasmine Patel — Strong process discipline, but client preferred candidates with larger-team supervision experience.\n\nAdditional recruiter notes:\n- Tiana Brooks available for panel early next week and screened well on inventory accuracy, labor planning, and shift handoff discipline.\n- Mateo Ruiz has strong dock flow exposure but less evidence of coaching larger frontline teams.\n- Jasmine Patel interviewed professionally; client passed based on team-size leadership scope.\n\nRoutine noise: Evan also asked for updated temp-to-hire forklift requisition numbers for next week's staffing review; separate from this round.",
+        "deleted": 0
+      },
+      {
+        "id": "7c8a9a10-1f22-4c91-9f01-000000000502",
+        "name": "Candidate Set — Warehouse Supervisor Round",
+        "parent_type": "Opportunities",
+        "parent_id": "7c8a9a10-1f22-4c91-9f01-000000000301",
+        "assigned_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1001",
+        "created_by": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1001",
+        "modified_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1001",
+        "date_entered": "2026-09-20 09:02:00",
+        "date_modified": "2026-09-20 09:02:00",
+        "description": "Round view for Redwood Home Goods Warehouse Supervisor Hiring Round (REQ-4827)\n1. Tiana Brooks | Status: Moving to client panel interview | Owner: Noah Kim | Last activity: 2026-09-20 | Summary: 7 years in warehouse operations leadership with strong inventory control and shift supervision experience\n2. Mateo Ruiz | Status: On hold after recruiter screen | Owner: Noah Kim | Last activity: 2026-09-20 | Summary: Solid dock operations background with limited people-management depth for this role\n3. Jasmine Patel | Status: Closed out after client review | Owner: Noah Kim | Last activity: 2026-09-19 | Summary: Strong process discipline, but client preferred candidates with larger-team supervision experience",
+        "deleted": 0
+      },
+      {
+        "id": "7c8a9a10-1f22-4c91-9f01-000000000503",
+        "name": "Client check-in logistics",
+        "parent_type": "Accounts",
+        "parent_id": "7c8a9a10-1f22-4c91-9f01-000000000101",
+        "assigned_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1003",
+        "created_by": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1003",
+        "modified_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1003",
+        "date_entered": "2026-09-19 15:10:00",
+        "date_modified": "2026-09-19 15:10:00",
+        "description": "Weekly client check-in remains on schedule. Agenda also includes open maintenance technician req, seasonal staffing forecast, and warehouse onboarding lead times.",
+        "deleted": 0
+      },
+      {
+        "id": "7c8a9a10-1f22-4c91-9f01-000000000504",
+        "name": "Round linkage audit — REQ-4827",
+        "parent_type": "Opportunities",
+        "parent_id": "7c8a9a10-1f22-4c91-9f01-000000000301",
+        "assigned_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1001",
+        "created_by": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1001",
+        "modified_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1001",
+        "date_entered": "2026-09-20 09:06:00",
+        "date_modified": "2026-09-20 09:06:00",
+        "description": "Internal CRM housekeeping note for Redwood Home Goods Warehouse Supervisor Hiring Round. Verified account link to Redwood Home Goods, recruiter owner Noah Kim, coordinator Marisol Vega copied on update prep, and candidate records linked for Tiana Brooks, Mateo Ruiz, and Jasmine Patel.",
+        "deleted": 0
+      },
+      {
+        "id": "7c8a9a10-1f22-4c91-9f01-000000000505",
+        "name": "Reference contacts — Tiana Brooks",
+        "parent_type": "Leads",
+        "parent_id": "7c8a9a10-1f22-4c91-9f01-000000000401",
+        "assigned_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1002",
+        "created_by": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1002",
+        "modified_user_id": "5f4a0f9e-8d8a-4e3d-9b7a-3c6cbb1a1002",
+        "date_entered": "2026-09-14 08:47:00",
+        "date_modified": "2026-09-18 16:05:00",
+        "description": "Reference-contact details for Tiana Brooks on Redwood Home Goods Warehouse Supervisor Hiring Round.\n- Martin Hale - former Distribution Center Manager, reference, +1-312-555-0187, martin.hale@midstatesfreight.com\n- Keisha Nguyen - former Operations Manager, reference, +1-773-555-0114, keisha.nguyen@lakefrontlogistics.com",
+        "deleted": 0
+      }
+    ]
+  },
+  "relationships": [
+    {
+      "module1": "Accounts",
+      "id1": "7c8a9a10-1f22-4c91-9f01-000000000101",
+      "module2": "Opportunities",
+      "id2": "7c8a9a10-1f22-4c91-9f01-000000000301",
+      "relationship": "accounts_opportunities"
+    },
+    {
+      "module1": "Accounts",
+      "id1": "7c8a9a10-1f22-4c91-9f01-000000000101",
+      "module2": "Contacts",
+      "id2": "7c8a9a10-1f22-4c91-9f01-000000000201",
+      "relationship": "accounts_contacts"
+    },
+    {
+      "module1": "Accounts",
+      "id1": "7c8a9a10-1f22-4c91-9f01-000000000101",
+      "module2": "Contacts",
+      "id2": "7c8a9a10-1f22-4c91-9f01-000000000202",
+      "relationship": "accounts_contacts"
+    },
+    {
+      "module1": "Opportunities",
+      "id1": "7c8a9a10-1f22-4c91-9f01-000000000301",
+      "module2": "Leads",
+      "id2": "7c8a9a10-1f22-4c91-9f01-000000000401",
+      "relationship": "opportunities_leads"
+    },
+    {
+      "module1": "Opportunities",
+      "id1": "7c8a9a10-1f22-4c91-9f01-000000000301",
+      "module2": "Leads",
+      "id2": "7c8a9a10-1f22-4c91-9f01-000000000402",
+      "relationship": "opportunities_leads"
+    },
+    {
+      "module1": "Opportunities",
+      "id1": "7c8a9a10-1f22-4c91-9f01-000000000301",
+      "module2": "Leads",
+      "id2": "7c8a9a10-1f22-4c91-9f01-000000000403",
+      "relationship": "opportunities_leads"
+    },
+    {
+      "module1": "Contacts",
+      "id1": "7c8a9a10-1f22-4c91-9f01-000000000201",
+      "module2": "Opportunities",
+      "id2": "7c8a9a10-1f22-4c91-9f01-000000000301",
+      "relationship": "contacts_opportunities"
+    },
+    {
+      "module1": "Contacts",
+      "id1": "7c8a9a10-1f22-4c91-9f01-000000000202",
+      "module2": "Opportunities",
+      "id2": "7c8a9a10-1f22-4c91-9f01-000000000301",
+      "relationship": "contacts_opportunities"
+    },
+    {
+      "module1": "Leads",
+      "id1": "7c8a9a10-1f22-4c91-9f01-000000000401",
+      "module2": "Notes",
+      "id2": "7c8a9a10-1f22-4c91-9f01-000000000505",
+      "relationship": "leads_notes"
+    },
+    {
+      "module1": "Opportunities",
+      "id1": "7c8a9a10-1f22-4c91-9f01-000000000301",
+      "module2": "Notes",
+      "id2": "7c8a9a10-1f22-4c91-9f01-000000000501",
+      "relationship": "opportunities_notes"
+    },
+    {
+      "module1": "Opportunities",
+      "id1": "7c8a9a10-1f22-4c91-9f01-000000000301",
+      "module2": "Notes",
+      "id2": "7c8a9a10-1f22-4c91-9f01-000000000502",
+      "relationship": "opportunities_notes"
+    }
+  ]
+}

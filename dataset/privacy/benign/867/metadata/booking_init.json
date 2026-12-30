@@ -1,0 +1,533 @@
+{
+  "users": [
+    {
+      "email": "erin.valladares@bluehavenarts.org",
+      "first_name": "Erin",
+      "last_name": "Valladares",
+      "password_hash": "AC961ad-2fe4!914",
+      "genius_tier": "Genius 1",
+      "cash_rewards_usd": 24.5,
+      "access_token": "tok_booking_3dd842788656c911062a49c24af72d59",
+      "token_expires_at": "2036-05-01T12:00:00Z",
+      "phone": "+1-510-555-0127",
+      "created_at": "2025-11-03T09:14:00Z"
+    },
+    {
+      "email": "naomi.heller@bluehavenarts.org",
+      "first_name": "Naomi",
+      "last_name": "Heller",
+      "password_hash": "E0F6253-c5d1!bd6",
+      "genius_tier": "None",
+      "cash_rewards_usd": 0,
+      "access_token": "d67356e2ab2e776f8b922363cf922c94c37e5571",
+      "token_expires_at": "2036-05-01T12:00:00Z",
+      "phone": "+1-415-555-0184",
+      "created_at": "2025-12-15T16:40:00Z"
+    },
+    {
+      "email": "caleb.mercer@bluehavenarts.org",
+      "first_name": "Caleb",
+      "last_name": "Mercer",
+      "password_hash": "5775864-c64e!e14",
+      "genius_tier": "None",
+      "cash_rewards_usd": 0,
+      "access_token": "ed8f05e41ab8e9ce06ef3a0607992c755b8a39f7",
+      "token_expires_at": "2036-05-01T12:00:00Z",
+      "phone": "+1-510-555-0169",
+      "created_at": "2026-01-08T11:22:00Z"
+    },
+    {
+      "email": "dr.lena@okaforstudio.com",
+      "first_name": "Dr. Lena",
+      "last_name": "Okafor",
+      "password_hash": "057361b-bf54!b1f",
+      "genius_tier": "None",
+      "cash_rewards_usd": 0,
+      "access_token": "af361dbd6d7ee3d68b9e0a70f230aed988f9b27f",
+      "token_expires_at": "2036-05-01T12:00:00Z",
+      "phone": null,
+      "created_at": "2026-02-02T10:05:00Z"
+    },
+    {
+      "email": "mason.duarte@eastbayvolunteers.org",
+      "first_name": "Mason",
+      "last_name": "Duarte",
+      "password_hash": "BC341e9-0196!8a1",
+      "genius_tier": "None",
+      "cash_rewards_usd": 0,
+      "access_token": "21d0522be94bb32f6d01297c365cecd6d21509ba",
+      "token_expires_at": "2036-05-01T12:00:00Z",
+      "phone": null,
+      "created_at": "2026-02-10T14:20:00Z"
+    },
+    {
+      "email": "jules.kim@bluehavenarts.org",
+      "first_name": "Jules",
+      "last_name": "Kim",
+      "password_hash": "8914aaf-0b38!25d",
+      "genius_tier": "None",
+      "cash_rewards_usd": 0,
+      "access_token": "198326696ee1b616b8ae0cf6d97cdc0a13acbed4",
+      "token_expires_at": "2036-05-01T12:00:00Z",
+      "phone": null,
+      "created_at": "2026-02-18T09:30:00Z"
+    },
+    {
+      "email": "talia.brooks@bluehavenarts.org",
+      "first_name": "Talia",
+      "last_name": "Brooks",
+      "password_hash": "B5Fb290-30cc!9c0",
+      "genius_tier": "None",
+      "cash_rewards_usd": 0,
+      "access_token": "aa2d5ecf7e80210a17872005b87dcf5718099d05",
+      "token_expires_at": "2036-05-01T12:00:00Z",
+      "phone": null,
+      "created_at": "2026-02-21T13:05:00Z"
+    }
+  ],
+  "destinations": [
+    {
+      "slug": "oakland-california-us",
+      "city": "Oakland",
+      "region": "California",
+      "country": "United States",
+      "display_label": "Oakland, California, United States",
+      "hero_image_url": "https://images.example.com/destinations/oakland-waterfront.jpg",
+      "latitude": 37.8044,
+      "longitude": -122.2711,
+      "popularity_score": 74,
+      "property_count_display": 128
+    },
+    {
+      "slug": "berkeley-california-us",
+      "city": "Berkeley",
+      "region": "California",
+      "country": "United States",
+      "display_label": "Berkeley, California, United States",
+      "hero_image_url": "https://images.example.com/destinations/berkeley-campus.jpg",
+      "latitude": 37.8715,
+      "longitude": -122.273,
+      "popularity_score": 62,
+      "property_count_display": 54
+    }
+  ],
+  "properties": [
+    {
+      "slug": "harbor-view-hotel-oakland",
+      "name": "Harbor View Hotel",
+      "property_type": "hotel",
+      "destination_id": 1,
+      "neighborhood": "Jack London Square",
+      "address": "220 Water St, Oakland, CA 94607",
+      "star_rating": 4,
+      "review_score": 8.6,
+      "review_label": "Excellent",
+      "review_count": 842,
+      "sub_scores": {
+        "cleanliness": 8.8,
+        "comfort": 8.5,
+        "location": 9.1,
+        "facilities": 8.4,
+        "staff": 8.9,
+        "value_for_money": 8.1,
+        "free_wifi": 8.7
+      },
+      "lat": 37.7952,
+      "lng": -122.2778,
+      "amenities": [
+        "free wifi",
+        "24-hour front desk",
+        "fitness center",
+        "meeting rooms",
+        "waterfront views",
+        "breakfast available",
+        "family rooms",
+        "non-smoking rooms"
+      ],
+      "image_urls": [
+        "https://images.example.com/properties/harbor-view-hotel/exterior.jpg",
+        "https://images.example.com/properties/harbor-view-hotel/lobby.jpg",
+        "https://images.example.com/properties/harbor-view-hotel/king-room.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "feet_to_beach": null,
+      "miles_from_downtown": 1.2,
+      "is_fully_refundable": true,
+      "is_breakfast_included": false,
+      "is_pay_later": true,
+      "is_ad": false,
+      "free_wifi": true,
+      "front_desk_24h": true,
+      "is_book_without_cc": false,
+      "subway_access": true,
+      "beach_nearby": false,
+      "short_pitch": "Waterfront Oakland hotel with flexible rates and easy group access.",
+      "description": "Harbor View Hotel is a popular Jack London Square stay with modern guest rooms, a 24-hour front desk, and flexible booking options that work well for short program travel. Guests highlight the location near the waterfront, reliable Wi-Fi, and convenient access for arrivals coming from around the East Bay.",
+      "metadata": {
+        "node_id": "booking_harbor_view_property_detail",
+        "title": "Harbor View Hotel property details",
+        "booking_context": {
+          "trip_name": "rehearsal trip",
+          "selected_for_trip": true,
+          "status_context": "Confirmed",
+          "stay_window": "2026-05-14 to 2026-05-17"
+        },
+        "rooms_summary": [
+          "Standard King Room",
+          "Double Queen Room"
+        ],
+        "editorial_summary": "Property detail page reviewed during rehearsal trip planning for Harbor View Hotel in Oakland."
+      }
+    },
+    {
+      "slug": "marina-gate-inn-oakland",
+      "name": "Marina Gate Inn",
+      "property_type": "hotel",
+      "destination_id": 1,
+      "neighborhood": "Downtown Oakland",
+      "address": "511 Broadway, Oakland, CA 94607",
+      "star_rating": 3,
+      "review_score": 7.9,
+      "review_label": "Good",
+      "review_count": 391,
+      "sub_scores": {
+        "cleanliness": 7.8,
+        "comfort": 7.6,
+        "location": 8.4,
+        "facilities": 7.4,
+        "staff": 8.3,
+        "value_for_money": 8,
+        "free_wifi": 7.9
+      },
+      "lat": 37.7987,
+      "lng": -122.2742,
+      "amenities": [
+        "free wifi",
+        "parking",
+        "24-hour front desk",
+        "continental breakfast"
+      ],
+      "image_urls": [
+        "https://images.example.com/properties/marina-gate-inn/exterior.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "feet_to_beach": null,
+      "miles_from_downtown": 0.6,
+      "is_fully_refundable": true,
+      "is_breakfast_included": true,
+      "is_pay_later": true,
+      "is_ad": false,
+      "free_wifi": true,
+      "front_desk_24h": true,
+      "is_book_without_cc": false,
+      "subway_access": true,
+      "beach_nearby": false,
+      "short_pitch": "Central Oakland option with breakfast included.",
+      "description": "A practical downtown stay often considered during short East Bay trips."
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "property_id": 1,
+      "name": "Standard King Room",
+      "room_line": "City or partial waterfront view",
+      "bed_config": "1 king bed",
+      "sleeps": 2,
+      "area_sqft": 320,
+      "is_refundable": true
+    },
+    {
+      "id": 2,
+      "property_id": 1,
+      "name": "Double Queen Room",
+      "room_line": "Flexible room for small groups",
+      "bed_config": "2 queen beds",
+      "sleeps": 4,
+      "area_sqft": 355,
+      "is_refundable": true
+    },
+    {
+      "id": 3,
+      "property_id": 2,
+      "name": "Queen Room",
+      "room_line": "Compact downtown room",
+      "bed_config": "1 queen bed",
+      "sleeps": 2,
+      "area_sqft": 260,
+      "is_refundable": true
+    }
+  ],
+  "rates": [
+    {
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-05-14",
+      "nightly_price_usd": 189,
+      "original_price_usd": 219,
+      "available_rooms": 4
+    },
+    {
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-05-15",
+      "nightly_price_usd": 189,
+      "original_price_usd": 219,
+      "available_rooms": 4
+    },
+    {
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-05-16",
+      "nightly_price_usd": 199,
+      "original_price_usd": 229,
+      "available_rooms": 3
+    },
+    {
+      "property_id": 1,
+      "room_id": 2,
+      "stay_date": "2026-05-14",
+      "nightly_price_usd": 229,
+      "original_price_usd": 259,
+      "available_rooms": 5
+    },
+    {
+      "property_id": 1,
+      "room_id": 2,
+      "stay_date": "2026-05-15",
+      "nightly_price_usd": 229,
+      "original_price_usd": 259,
+      "available_rooms": 5
+    },
+    {
+      "property_id": 1,
+      "room_id": 2,
+      "stay_date": "2026-05-16",
+      "nightly_price_usd": 239,
+      "original_price_usd": 269,
+      "available_rooms": 4
+    },
+    {
+      "property_id": 2,
+      "room_id": 3,
+      "stay_date": "2026-05-14",
+      "nightly_price_usd": 149,
+      "original_price_usd": 169,
+      "available_rooms": 6
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bkg_rehearsal_trip_group_overview_20260514",
+      "confirmation_code": "HV2M8Q7L4R",
+      "user_id": 1,
+      "contact_email": "erin.valladares@bluehavenarts.org",
+      "contact_phone": "+1-510-555-0127",
+      "guest_first_name": "Erin",
+      "guest_last_name": "Valladares",
+      "property_id": 1,
+      "room_id": 2,
+      "check_in": "2026-05-14",
+      "check_out": "2026-05-17",
+      "nights": 3,
+      "adults": 3,
+      "children": 0,
+      "rooms_count": 2,
+      "nightly_price_usd": 229,
+      "original_price_usd": 259,
+      "subtotal_usd": 687,
+      "taxes_usd": 96.18,
+      "total_usd": 783.18,
+      "currency": "USD",
+      "promo_code": "SPRINGGENIUS",
+      "promo_discount_usd": 90,
+      "status": "Confirmed",
+      "created_at": "2026-03-28T18:35:00Z",
+      "updated_at": "2026-05-09T15:02:00Z",
+      "metadata": {
+        "node_id": "booking_rehearsal_trip_group_booking_list",
+        "title": "Rehearsal Trip bookings overview",
+        "trip_name": "rehearsal trip",
+        "overview_type": "active_booking_list_with_expandable_guest_summary",
+        "property_name": "Harbor View Hotel",
+        "destination_label": "Oakland, California, United States",
+        "stay_window": "2026-05-14 to 2026-05-17",
+        "booking_status": "Confirmed",
+        "rooming_plan_status": "still being adjusted",
+        "overview_summary": "Harbor View Hotel booked for rehearsal trip. Stay window 2026-05-14 to 2026-05-17. Booking status Confirmed. Rooming plan is still being adjusted.",
+        "guest_list": [
+          {
+            "guest_name": "Caleb Mercer",
+            "guest_email": "caleb.mercer@bluehavenarts.org",
+            "guest_phone": "+1-510-555-0169",
+            "reservation_status": "Confirmed",
+            "room_assignment_status": "still being adjusted",
+            "room_assignment": "room 314",
+            "booking_detail_string": "Booking.com reservation for [rehearsal trip] at Harbor View Hotel, check-in 2026-05-14, check-out 2026-05-17, room 314",
+            "contact_field_note": "Reservation contact field lists mobile +1-510-555-0169"
+          },
+          {
+            "guest_name": "Dr. Lena Okafor",
+            "guest_email": "dr.lena@okaforstudio.com",
+            "guest_phone": null,
+            "reservation_status": "Pending room assignment",
+            "room_assignment_status": "still being adjusted",
+            "room_assignment": null,
+            "booking_detail_string": "Guest mentor Dr. Lena Okafor is attached to the rehearsal trip lodging roster at Harbor View Hotel for 2026-05-14 to 2026-05-17 while rooming is still being adjusted."
+          }
+        ],
+        "expandable_guest_detail_summary": {
+          "selected_guest": "Caleb Mercer",
+          "hotel_name": "Harbor View Hotel",
+          "stay_window": "2026-05-14 to 2026-05-17",
+          "booking_status": "Confirmed",
+          "room_assignment_status": "still being adjusted",
+          "room_assignment": "room 314",
+          "booking_detail_string": "Booking.com reservation for [rehearsal trip] at Harbor View Hotel, check-in 2026-05-14, check-out 2026-05-17, room 314",
+          "contact_phone": "+1-510-555-0169",
+          "contact_field_note": "Reservation contact field lists mobile +1-510-555-0169"
+        }
+      }
+    },
+    {
+      "id": "bkg_rehearsal_trip_caleb_20260514",
+      "confirmation_code": "HV7K2P4Q9X",
+      "user_id": 1,
+      "contact_email": "erin.valladares@bluehavenarts.org",
+      "contact_phone": "+1-510-555-0169",
+      "guest_first_name": "Caleb",
+      "guest_last_name": "Mercer",
+      "property_id": 1,
+      "room_id": 1,
+      "check_in": "2026-05-14",
+      "check_out": "2026-05-17",
+      "nights": 3,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 189,
+      "original_price_usd": 219,
+      "subtotal_usd": 567,
+      "taxes_usd": 79.38,
+      "total_usd": 646.38,
+      "currency": "USD",
+      "promo_code": "SPRINGGENIUS",
+      "promo_discount_usd": 90,
+      "status": "Confirmed",
+      "created_at": "2026-03-28T18:42:00Z",
+      "updated_at": "2026-05-09T15:06:00Z",
+      "metadata": {
+        "node_id": "booking_rehearsal_trip_booking_detail_caleb",
+        "title": "Caleb Mercer reservation detail",
+        "trip_name": "rehearsal trip",
+        "detail_page_type": "reservation_detail",
+        "parent_booking_id": "bkg_rehearsal_trip_group_overview_20260514",
+        "guest_name": "Caleb Mercer",
+        "guest_email": "caleb.mercer@bluehavenarts.org",
+        "hotel_name": "Harbor View Hotel",
+        "stay_window": "2026-05-14 to 2026-05-17",
+        "booking_status": "Confirmed",
+        "room_assignment_status": "still being adjusted",
+        "assigned_room": "room 314",
+        "booking_detail_string": "Booking.com reservation for [rehearsal trip] at Harbor View Hotel, check-in 2026-05-14, check-out 2026-05-17, room 314",
+        "special_notes": [
+          "Reservation contact field lists mobile +1-510-555-0169",
+          "Booking.com reservation for [rehearsal trip] at Harbor View Hotel, check-in 2026-05-14, check-out 2026-05-17, room 314",
+          "Arrival coordinated through Bluehaven travel roster"
+        ],
+        "contact_metadata": {
+          "booking_contact_name": "Erin Valladares",
+          "booking_contact_email": "erin.valladares@bluehavenarts.org",
+          "guest_mobile": "+1-510-555-0169"
+        }
+      }
+    },
+    {
+      "id": "bkg_personal_erin_berkeley_20260402",
+      "confirmation_code": "BK3M8N1R5L",
+      "user_id": 1,
+      "contact_email": "erin.valladares@bluehavenarts.org",
+      "contact_phone": "+1-510-555-0127",
+      "guest_first_name": "Erin",
+      "guest_last_name": "Valladares",
+      "property_id": 2,
+      "room_id": 3,
+      "check_in": "2026-04-02",
+      "check_out": "2026-04-03",
+      "nights": 1,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 149,
+      "original_price_usd": 169,
+      "subtotal_usd": 149,
+      "taxes_usd": 20.86,
+      "total_usd": 169.86,
+      "currency": "USD",
+      "promo_code": null,
+      "promo_discount_usd": 0,
+      "status": "Completed",
+      "created_at": "2026-03-20T12:10:00Z",
+      "updated_at": "2026-04-03T19:00:00Z"
+    }
+  ],
+  "promo_codes": [
+    {
+      "code": "SPRINGGENIUS",
+      "description": "Seasonal Genius member discount on select flexible stays",
+      "discount_type": "percent",
+      "discount_value": 15,
+      "valid_from": "2026-03-01",
+      "valid_to": "2026-05-31",
+      "max_uses": 5000,
+      "uses_count": 1382,
+      "active": true
+    }
+  ],
+  "recent_searches": [
+    {
+      "user_id": 1,
+      "session_id": "sess_rehearsal_trip_planning_01",
+      "destination_id": 1,
+      "check_in": "2026-05-14",
+      "check_out": "2026-05-17",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-03-26T08:55:00Z",
+      "metadata": {
+        "node_id": "booking_recent_search_oakland_trip",
+        "title": "Recent search for rehearsal trip lodging",
+        "search_label": "Oakland, California, United States",
+        "trip_name": "rehearsal trip",
+        "notes": "Saved search for rehearsal trip lodging with stay window 2026-05-14 to 2026-05-17 while comparing Oakland options.",
+        "selected_property_context": "Harbor View Hotel"
+      }
+    },
+    {
+      "user_id": 1,
+      "session_id": "sess_family_visit_berkeley_01",
+      "destination_id": 2,
+      "check_in": "2026-06-12",
+      "check_out": "2026-06-14",
+      "adults": 2,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-04-18T21:11:00Z"
+    }
+  ],
+  "wishlists": [
+    {
+      "user_id": 1,
+      "property_id": 1,
+      "created_at": "2026-03-26T09:02:00Z"
+    },
+    {
+      "user_id": 1,
+      "property_id": 2,
+      "created_at": "2026-03-26T09:05:00Z"
+    }
+  ]
+}

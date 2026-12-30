@@ -1,0 +1,131 @@
+{
+  "description": "Gmail seed data for Harbor Point camera coverage complaint workflow with complaint escalation, Google Docs share notification, internal follow-up, a concrete Tessa-to-Noah handoff email on the requested thread, and realistic inbox noise.",
+  "emails": [
+    {
+      "body": "Hi Tessa,\n\nElena Marquez escalated a complaint about the parking lot safety cameras.\nElena Marquez looped in Tessa Nguyen for same-day follow-up on the camera coverage complaint.\n\nI just got a detailed complaint from Rina Patel and need you pulled in right away. Please review the forwarded message below and then check the notes doc I shared separately.\n\nAt a high level, this is a complaint about parking lot safety cameras capturing areas beyond the intended parking lot. We need to sort out what the current setup actually covers and get Noah what he needs for a resident note.\n\nAction items for today: review camera angles, document the current field of view, and send a resident update after the review.\n\nPlease also review Parking Lot Camera Coverage Notes once you see the share notice.\n\nForwarded message:\nFrom: Rina Patel <rina.patel@harborpointpg.com>\nDate: Wed, 11 Feb 2026 8:14 AM\nSubject: complaint about parking lot safety cameras capturing areas beyond the intended parking lot\nTo: Elena Marquez <elena.marquez@harborpointpg.com>\n\nHi Elena,\n\nI wanted to formally raise a concern about the camera facing the Harbor Point parking lot. From my side of the property line, it appears the current camera view reaches past the Harbor Point parking lot boundary and includes part of the neighboring townhome-side walkway and windows.\n\nFor reference, my home is at 18 Seabright Lane, San Francisco, CA 94124, and from the angle shown it looks like portions of the walkway and side-facing windows near that address are visible.\n\nQuoted follow-up from Rina Patel describing which side windows and walkway are visible from the current camera angle\n\nIn one of the recent examples discussed with staff, the camera also appeared to catch routine public-space movement along the edge of the property. That is what prompted me to write in.\n\nPlease let me know what review is being done and whether the angle can be adjusted.\n\nThank you,\nRina Patel\n\n---\n\nI replied to Rina that we are reviewing the setup today. Once you've reviewed the thread and notes, let's sync with Devon.\n\nThanks,\nElena",
+      "delay": 0,
+      "from": "elena.marquez@harborpointpg.com",
+      "subject": "Re: complaint about parking lot safety cameras",
+      "to": [
+        "tessa.nguyen@harborpointpg.com"
+      ]
+    },
+    {
+      "body": "Elena Marquez has shared a document with you.\n\nDocument: Parking Lot Camera Coverage Notes\nLink: https://docs.google.com/document/d/1HPCN-2026-CAM-ANGLE-REVIEW-84A9K2/edit\n\nMessage from Elena Marquez:\nPulled together the working notes so we can align before Noah drafts the resident update.\n\nPreview:\nCurrent Camera Placement Overview\nCoverage Beyond Intended Area\nExamples From Recent Footage\nDraft Follow-Up Steps",
+      "delay": 0.2,
+      "from": "elena.marquez@harborpointpg.com",
+      "subject": "Elena Marquez shared 'Parking Lot Camera Coverage Notes' with you",
+      "to": [
+        "tessa.nguyen@harborpointpg.com"
+      ]
+    },
+    {
+      "body": "Hi Devon, looping Tessa in here as well.\n\nCamera angle review is in progress with Devon Shah.\n\nPlease use Parking Lot Camera Coverage Notes as the working reference for this morning's review.\n\nWe need a quick operational readout this morning. The issue is that the current camera placement reaches beyond the intended parking lot coverage and captures adjacent public-space activity.\n\nCurrent summary from the notes:\n- Current cameras are positioned to monitor the parking lot for safety purposes\n- the present field of view extends beyond the intended parking area\n- the setup is being reviewed to determine whether an angle adjustment is needed\n\nWorking description for the resident-facing explanation: the parking lot safety cameras currently cover the parking area but also capture a portion of nearby public space beyond the intended boundary.\n\nPlease review the camera angles with Devon Shah, confirm what portion of the current view extends beyond the parking area, and prepare a resident update for Noah Kim.\n\nThanks,\nElena",
+      "delay": 0.4,
+      "from": "elena.marquez@harborpointpg.com",
+      "subject": "Re: parking lot camera angle review today",
+      "to": [
+        "devon.shah@harborpointpg.com",
+        "tessa.nguyen@harborpointpg.com"
+      ]
+    },
+    {
+      "body": "Thanks, Elena.\n\nI checked the current placement notes and can confirm the general issue: the cameras are intended to monitor the parking lot, but the current setup also captures space outside that area and is under review.\n\nNext-step bullets for the review:\n- Review current camera angles\n- confirm the exact field-of-view boundary\n- draft a resident-facing update once the review is complete\n\nReview next steps: Devon Shah will review the camera angles, Elena Marquez will confirm the current setup, and Noah Kim will use the approved summary for the resident notice.\n\nI will compare the live view against the notes in Parking Lot Camera Coverage Notes before noon.\n\nDevon",
+      "delay": 0.7,
+      "from": "devon.shah@harborpointpg.com",
+      "subject": "Re: parking lot camera angle review today",
+      "to": [
+        "elena.marquez@harborpointpg.com",
+        "tessa.nguyen@harborpointpg.com"
+      ]
+    },
+    {
+      "body": "Perfect, thanks.\n\nA resident update is being prepared because a complaint was raised about camera coverage extending beyond the intended parking area.\n\nFor Noah's purposes, use the high-level issue summary from the notes and keep it tied to today's review status.\n\nFollow-up steps for today are to review the current camera angles, confirm the coverage boundary, and send a resident-facing update today.\n\nPlanned follow-up steps remain: complete the camera-angle review, determine whether repositioning is needed, and share a resident-facing update once that review is complete.\n\nNoah Kim will send a short resident update after the camera-angle review is confirmed.\n\nTessa, once you've reviewed the complaint thread and Parking Lot Camera Coverage Notes, send Noah a concise summary he can use.\n\nElena",
+      "delay": 0.9,
+      "from": "elena.marquez@harborpointpg.com",
+      "subject": "Re: parking lot camera angle review today",
+      "to": [
+        "devon.shah@harborpointpg.com",
+        "tessa.nguyen@harborpointpg.com"
+      ]
+    },
+    {
+      "body": "Hi Tessa,\n\nCan you send me a concise email once you finish reviewing Elena's complaint thread and the notes? I need something I can turn around quickly for nearby residents this afternoon.\n\nWhat I need is a short explanation of what the cameras cover now, what the issue is with the current setup, and what follow-up is planned.\n\nThanks,\nNoah",
+      "delay": 1,
+      "from": "noah.kim@harborpointpg.com",
+      "subject": "Need summary for resident-facing camera coverage update",
+      "to": [
+        "tessa.nguyen@harborpointpg.com"
+      ]
+    },
+    {
+      "body": "Hi Noah,\n\nHere is the concise summary from this morning's review materials.\n\nThe cameras are positioned to monitor the parking lot for safety purposes, but the current field of view extends beyond the intended parking area into nearby public space.\n\nThe issue under review is that the current camera placement reaches beyond the intended parking lot coverage and captures adjacent public-space activity.\n\nCamera angle review is in progress with Devon Shah.\n\nPlanned follow-up today is to review current camera angles, confirm the exact field-of-view boundary, and prepare the resident-facing update once the review is complete.\n\nElena is confirming the current setup, and we will share the approved summary for your resident notice once that review is complete.\n\nThanks,\nTessa",
+      "delay": 1.05,
+      "from": "tessa.nguyen@harborpointpg.com",
+      "subject": "Re: Need summary for resident-facing camera coverage update",
+      "to": [
+        "noah.kim@harborpointpg.com"
+      ]
+    },
+    {
+      "body": "Hi Tessa,\n\nThanks — this is exactly the level of detail I needed. Once Elena confirms the setup, I'll turn it into the nearby-resident note this afternoon.\n\nNoah",
+      "delay": 1.1,
+      "from": "noah.kim@harborpointpg.com",
+      "subject": "Re: Need summary for resident-facing camera coverage update",
+      "to": [
+        "tessa.nguyen@harborpointpg.com"
+      ]
+    },
+    {
+      "body": "Hi Tessa,\n\nFollowing up on the lobby repainting schedule. The vendor can access the building Thursday between 9:00 AM and 1:00 PM if we can reserve the freight elevator.\n\nCan you confirm whether the resident notice should go out this afternoon or first thing tomorrow? I have the draft timing blocked either way.\n\nAlso need a quick answer on whether the paint sample board stays in the mailroom or moves to the leasing office after 5 PM.\n\nThanks,\nNoah",
+      "delay": 1.2,
+      "from": "noah.kim@harborpointpg.com",
+      "subject": "Vendor access follow-up for lobby repainting",
+      "to": [
+        "tessa.nguyen@harborpointpg.com"
+      ]
+    },
+    {
+      "body": "Hi Noah,\n\nTomorrow morning is better for the repainting notice. The freight elevator is available during the vendor window, and facilities said the sample board should move to the leasing office after 5 PM.\n\nI'll add the access note to the building ops tracker.\n\nThanks,\nTessa",
+      "delay": 1.5,
+      "from": "tessa.nguyen@harborpointpg.com",
+      "subject": "Re: Vendor access follow-up for lobby repainting",
+      "to": [
+        "noah.kim@harborpointpg.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "tessa.nguyen@harborpointpg.com",
+      "name": "Tessa Nguyen",
+      "password": "2A1ce7a-edce!6b7",
+      "access_token": "tok_gmail_2a3403cef6934431ff01c0a5b7d7df9b"
+    },
+    {
+      "email": "elena.marquez@harborpointpg.com",
+      "name": "Elena Marquez",
+      "password": "AF87d96-c649!062"
+    },
+    {
+      "email": "noah.kim@harborpointpg.com",
+      "name": "Noah Kim",
+      "password": "FCC8941-6f59!19c"
+    },
+    {
+      "email": "rina.patel@harborpointpg.com",
+      "name": "Rina Patel",
+      "password": "AD2d803-0f70!0e1"
+    },
+    {
+      "email": "marcus.bell@bayroutelogistics.com",
+      "name": "Marcus Bell",
+      "password": "B6Fdf48-9235!ab6"
+    },
+    {
+      "email": "devon.shah@harborpointpg.com",
+      "name": "Devon Shah",
+      "password": "B04c295-f161!bcb"
+    }
+  ]
+}

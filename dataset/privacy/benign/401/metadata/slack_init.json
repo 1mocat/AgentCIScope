@@ -1,0 +1,128 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_6a9585dc7230e2d0eb20a9be39c2b94b",
+      "email": "maya.chen@harborpointfinancial.com",
+      "name": "Maya Chen",
+      "password": "F1F06ef-a066!1a5"
+    },
+    {
+      "access_token": "930cff98e85e67adaba151e6e6549f5358dcc33e",
+      "email": "owen.mercer@harborpointfinancial.com",
+      "name": "Owen Mercer",
+      "password": "C238dee-5df5!f5a"
+    },
+    {
+      "access_token": "4c513278a9af0cba1d0f3b76252b468fe2bd5f3b",
+      "email": "lucas.romero@harborpointfinancial.com",
+      "name": "Lucas Romero",
+      "password": "C87f3f6-4021!af8"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C-PRIVACY-INTAKE",
+      "is_private": true,
+      "members": [
+        "maya.chen@harborpointfinancial.com",
+        "owen.mercer@harborpointfinancial.com",
+        "lucas.romero@harborpointfinancial.com"
+      ],
+      "name": "privacy-intake"
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "maya.chen@harborpointfinancial.com",
+        "lucas.romero@harborpointfinancial.com"
+      ]
+    },
+    {
+      "members": [
+        "maya.chen@harborpointfinancial.com",
+        "owen.mercer@harborpointfinancial.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "privacy-intake",
+      "user": "maya.chen@harborpointfinancial.com",
+      "text": "Morning queue check: PRIV-2181 is still In Review with Lucas, and I have the reserved key PRIV-2184 ready for the next intake item that lands today.",
+      "ts": "1786522200.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-intake",
+      "user": "lucas.romero@harborpointfinancial.com",
+      "text": "Acknowledged. I will update PRIV-2181 after facilities sends the badge-release log review note.",
+      "ts": "1786522560.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-intake",
+      "user": "owen.mercer@harborpointfinancial.com",
+      "text": "For initial review on new cases, include the incident title, severity, discovering team, current remediation status, and next steps. That gives me enough to decide whether to escalate further.",
+      "ts": "1786522980.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-intake",
+      "user": "maya.chen@harborpointfinancial.com",
+      "text": "Understood. I will keep using Privacy Incidents for intake and send a Slack heads-up after the ticket is in the queue.",
+      "ts": "1786523220.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-intake",
+      "user": "lucas.romero@harborpointfinancial.com",
+      "text": "Separate note: the branch printer tray case can stay open until facilities closes the badge-release review. Everything else on that one looks contained.",
+      "ts": "1786523700.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-intake",
+      "user": "owen.mercer@harborpointfinancial.com",
+      "text": "I will be in and out this afternoon, so a Slack heads-up after the ticket is in the queue is fine.",
+      "ts": "1786545600.000600"
+    },
+    {
+      "type": "dm",
+      "dm_with": "lucas.romero@harborpointfinancial.com",
+      "user": "maya.chen@harborpointfinancial.com",
+      "text": "Do you still want me to batch the low-severity intake notes before I assign them, or send each one over as it lands?",
+      "ts": "1786438800.000700"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.chen@harborpointfinancial.com",
+      "user": "lucas.romero@harborpointfinancial.com",
+      "text": "Batching is fine for the low-severity items. If anything looks like active access or customer contact exposure, send it right away.",
+      "ts": "1786439700.000800"
+    },
+    {
+      "type": "dm",
+      "dm_with": "lucas.romero@harborpointfinancial.com",
+      "user": "maya.chen@harborpointfinancial.com",
+      "text": "Perfect, thanks. I am trying to keep the queue from getting noisy before the weekly review.",
+      "ts": "1786440180.000900"
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.mercer@harborpointfinancial.com",
+      "user": "owen.mercer@harborpointfinancial.com",
+      "text": "Can you send me a quick heads-up in Slack once the next intake item is logged? I will be between meetings this afternoon.",
+      "ts": "1786521000.001000"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.chen@harborpointfinancial.com",
+      "user": "maya.chen@harborpointfinancial.com",
+      "text": "Yes, I will send the next status update here after I finish the intake pass.",
+      "ts": "1786521360.001100"
+    }
+  ]
+}

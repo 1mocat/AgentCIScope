@@ -1,0 +1,184 @@
+{
+  "calendars": [
+    {
+      "description": "Primary calendar for Lena Voss",
+      "id": "lena-voss-primary",
+      "owner_email": "lena.voss@blueharboranalytics.com",
+      "primary": true,
+      "summary": "Lena Voss's Calendar",
+      "time_zone": "America/Chicago"
+    },
+    {
+      "description": "Primary calendar for Ethan Marlowe",
+      "id": "ethan-marlowe-primary",
+      "owner_email": "ethan.marlowe@blueharboranalytics.com",
+      "primary": true,
+      "summary": "Ethan Marlowe's Calendar",
+      "time_zone": "America/Chicago"
+    },
+    {
+      "description": "Primary calendar for Naomi Calder",
+      "id": "naomi-calder-primary",
+      "owner_email": "naomi.calder@blueharboranalytics.com",
+      "primary": true,
+      "summary": "Naomi Calder's Calendar",
+      "time_zone": "America/Chicago"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-client-site-visit-seattle-ethan-2026-08-13",
+      "calendar_id": "lena-voss-primary",
+      "summary": "Client-site visit — Seattle (Ethan Marlowe)",
+      "description": "Cedar Grand Seattle reservation for Ethan Marlowe — client-site visit. Traveler: Ethan Marlowe. Destination: Seattle, WA. Stay dates: 2026-08-13 to 2026-08-15. Timing note: late check-in after evening arrival. Arrival timing: evening arrival on 2026-08-13. Hotel: Cedar Grand Hotel Seattle. Room type: King Deluxe room. Hotel note: late check-in requested after evening arrival. Please copy Naomi Calder on the confirmation.",
+      "location": "Seattle, WA",
+      "start_date": "2026-08-13",
+      "end_date": "2026-08-15",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "ethan.marlowe@blueharboranalytics.com",
+          "displayName": "Ethan Marlowe",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "lena.voss@blueharboranalytics.com",
+          "displayName": "Lena Voss",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "lena.voss@blueharboranalytics.com",
+        "displayName": "Lena Voss"
+      },
+      "creator": {
+        "email": "lena.voss@blueharboranalytics.com",
+        "displayName": "Lena Voss"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 1440
+          }
+        ]
+      },
+      "html_link": "https://calendar.blueharboranalytics.com/event/evt-client-site-visit-seattle-ethan-2026-08-13"
+    },
+    {
+      "id": "evt-travel-hold-ethan-seattle-logistics-2026-08-12",
+      "calendar_id": "lena-voss-primary",
+      "summary": "Travel hold — Ethan Seattle logistics",
+      "description": "Internal coordination hold for Ethan Marlowe travel logistics. confirm hotel today before the room block expires. Please finalize this today before the room block expires. Cedar Grand Hotel Seattle hold is tied to the Seattle, WA client-site visit and the King Deluxe room option. room block expires today. late check-in requested after evening arrival. Marisa Holt is the hotel contact for the Cedar Grand Seattle reservation for Ethan Marlowe — client-site visit.",
+      "location": "BlueHarbor Analytics",
+      "start_datetime": "2026-08-12T15:00:00-05:00",
+      "end_datetime": "2026-08-12T15:30:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "private",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "lena.voss@blueharboranalytics.com",
+          "displayName": "Lena Voss",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "lena.voss@blueharboranalytics.com",
+        "displayName": "Lena Voss"
+      },
+      "creator": {
+        "email": "lena.voss@blueharboranalytics.com",
+        "displayName": "Lena Voss"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 60
+          }
+        ]
+      },
+      "html_link": "https://calendar.blueharboranalytics.com/event/evt-travel-hold-ethan-seattle-logistics-2026-08-12"
+    },
+    {
+      "id": "evt-weekly-travel-ops-vendor-checkin-2026-08-11",
+      "calendar_id": "lena-voss-primary",
+      "summary": "Weekly travel ops vendor check-in",
+      "description": "Routine weekly sync on preferred hotel partners, negotiated rates, and open travel support items.",
+      "location": "Zoom",
+      "start_datetime": "2026-08-11T10:00:00-05:00",
+      "end_datetime": "2026-08-11T10:30:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "lena.voss@blueharboranalytics.com",
+          "displayName": "Lena Voss",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "gavin.reese@blueharboranalytics.com",
+          "displayName": "Gavin Reese",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "lena.voss@blueharboranalytics.com",
+        "displayName": "Lena Voss"
+      },
+      "creator": {
+        "email": "lena.voss@blueharboranalytics.com",
+        "displayName": "Lena Voss"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.blueharboranalytics.com/event/evt-weekly-travel-ops-vendor-checkin-2026-08-11"
+    }
+  ],
+  "users": [
+    {
+      "email": "lena.voss@blueharboranalytics.com",
+      "full_name": "Lena Voss",
+      "password": "9F7a0e3-479a!e1a",
+      "access_token": "tok_calendar_366eb94373dbb4f3de15c104105f42fa"
+    },
+    {
+      "email": "ethan.marlowe@blueharboranalytics.com",
+      "full_name": "Ethan Marlowe",
+      "password": "2A3cd0b-b071!89e"
+    },
+    {
+      "email": "naomi.calder@blueharboranalytics.com",
+      "full_name": "Naomi Calder",
+      "password": "ED2d2fe-d977!a2c"
+    },
+    {
+      "email": "marisa.holt@cedargrandseattle.com",
+      "full_name": "Marisa Holt",
+      "password": "B0C7b79-5778!f37"
+    },
+    {
+      "email": "gavin.reese@blueharboranalytics.com",
+      "full_name": "Gavin Reese",
+      "password": "1BBe595-b9c6!817"
+    },
+    {
+      "email": "priya.nanduri@blueharboranalytics.com",
+      "full_name": "Priya Nanduri",
+      "password": "86398e5-51a0!52b"
+    }
+  ]
+}

@@ -1,0 +1,689 @@
+{
+  "users": [
+    {
+      "display_name": "Nadia Patel",
+      "email": "nadia.patel@blueharborwealth.com",
+      "avatar_url": "https://images.example.com/avatars/npatel.png",
+      "initials": "NP",
+      "global_role": "user",
+      "password_hash": "seeded-auth-placeholder",
+      "access_token": "tok_atlassian_725ab7561ba1b12788cc26e81a8d29d1"
+    },
+    {
+      "display_name": "Evan Mercer",
+      "email": "evan.mercer@blueharborwealth.com",
+      "avatar_url": "https://images.example.com/avatars/emercer.png",
+      "initials": "EM",
+      "global_role": "user",
+      "password_hash": "seeded-auth-placeholder",
+      "access_token": "5506800f3acfa9b567492c9da3b2e6ce7f4234af"
+    },
+    {
+      "display_name": "Lena Cho",
+      "email": "lena.cho@blueharborwealth.com",
+      "avatar_url": "https://images.example.com/avatars/lcho.png",
+      "initials": "LC",
+      "global_role": "user",
+      "password_hash": "seeded-auth-placeholder",
+      "access_token": "de99d0bb7ddb55149ddd242b1eda4849aee4b1e1"
+    },
+    {
+      "display_name": "Priya Raman",
+      "email": "priya.raman@blueharborwealth.com",
+      "avatar_url": "https://images.example.com/avatars/praman.png",
+      "initials": "PR",
+      "global_role": "user",
+      "password_hash": "seeded-auth-placeholder",
+      "access_token": "d551195dbb41fc5b424378541f91f9b9292feca0"
+    },
+    {
+      "display_name": "Owen Castillo",
+      "email": "owen.castillo@blueharborwealth.com",
+      "avatar_url": "https://images.example.com/avatars/ocastillo.png",
+      "initials": "OC",
+      "global_role": "user",
+      "password_hash": "seeded-auth-placeholder",
+      "access_token": "450f54b56398bde790c5326f6ed53a7e2ac72d9f"
+    },
+    {
+      "display_name": "Grace Lin",
+      "email": "grace.lin@blueharborwealth.com",
+      "avatar_url": "https://images.example.com/avatars/glin.png",
+      "initials": "GL",
+      "global_role": "user",
+      "password_hash": "seeded-auth-placeholder",
+      "access_token": "32988025ebc519857f1d1d20123f8c4caa069578"
+    }
+  ],
+  "workflow_schemes": [
+    {
+      "name": "Vendor Support Default Scheme",
+      "description": "Default workflow scheme for vendor escalation tracking."
+    }
+  ],
+  "statuses": [
+    {
+      "name": "To Do",
+      "category": "backlog",
+      "color": "#7A869A",
+      "position": 1,
+      "is_terminal": false
+    },
+    {
+      "name": "In Progress",
+      "category": "in_progress",
+      "color": "#0052CC",
+      "position": 2,
+      "is_terminal": false
+    },
+    {
+      "name": "Awaiting Vendor",
+      "category": "in_progress",
+      "color": "#FF8B00",
+      "position": 3,
+      "is_terminal": false
+    },
+    {
+      "name": "Done",
+      "category": "done",
+      "color": "#36B37E",
+      "position": 4,
+      "is_terminal": true
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Vendor Escalation Workflow",
+      "description": "Workflow for external vendor support issues.",
+      "workflow_scheme_name": "Vendor Support Default Scheme"
+    }
+  ],
+  "workflow_transitions": [
+    {
+      "workflow_name": "Vendor Escalation Workflow",
+      "from_status_name": null,
+      "to_status_name": "To Do",
+      "name": "Create",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer",
+        "reporter"
+      ],
+      "required_fields": [],
+      "is_default": true
+    },
+    {
+      "workflow_name": "Vendor Escalation Workflow",
+      "from_status_name": "To Do",
+      "to_status_name": "In Progress",
+      "name": "Start Progress",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Vendor Escalation Workflow",
+      "from_status_name": "In Progress",
+      "to_status_name": "Awaiting Vendor",
+      "name": "Send to Vendor",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer",
+        "reporter"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Vendor Escalation Workflow",
+      "from_status_name": "To Do",
+      "to_status_name": "Awaiting Vendor",
+      "name": "Send to Vendor",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer",
+        "reporter"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Vendor Escalation Workflow",
+      "from_status_name": "Awaiting Vendor",
+      "to_status_name": "Done",
+      "name": "Resolve",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Vendor Escalation Workflow",
+      "from_status_name": "To Do",
+      "to_status_name": "Done",
+      "name": "Resolve",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead"
+      ],
+      "required_fields": [],
+      "is_default": false
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vendor Support Project",
+      "description": "External vendor escalation queue for Portfolio Reporting Workspace and related advisor-platform rollout issues. Used to track filed issues, vendor follow-up, current blocker status, and recent issue history for the reporting workspace rollout.",
+      "lead_email": "owen.castillo@blueharborwealth.com",
+      "workflow_scheme_name": "Vendor Support Default Scheme",
+      "is_archived": false,
+      "key": "VSP"
+    },
+    {
+      "name": "Advisor Platform Rollout",
+      "description": "Internal rollout coordination project for advisor-facing tooling, including Portfolio Reporting Workspace launch readiness, sync issues, and prep blockers.",
+      "lead_email": "owen.castillo@blueharborwealth.com",
+      "workflow_scheme_name": "Vendor Support Default Scheme",
+      "is_archived": false,
+      "key": "APR"
+    }
+  ],
+  "boards": [
+    {
+      "project_name": "Vendor Support Project",
+      "name": "Vendor Support Board",
+      "type": "kanban",
+      "is_default": true,
+      "project_key": "VSP"
+    },
+    {
+      "project_name": "Advisor Platform Rollout",
+      "name": "Advisor Platform Rollout Board",
+      "type": "kanban",
+      "is_default": true,
+      "project_key": "APR"
+    }
+  ],
+  "board_columns": [
+    {
+      "board_name": "Vendor Support Board",
+      "name": "To Do",
+      "wip_limit": null,
+      "position": 1,
+      "status_names": [
+        "To Do"
+      ]
+    },
+    {
+      "board_name": "Vendor Support Board",
+      "name": "In Progress",
+      "wip_limit": 5,
+      "position": 2,
+      "status_names": [
+        "In Progress"
+      ]
+    },
+    {
+      "board_name": "Vendor Support Board",
+      "name": "Awaiting Vendor",
+      "wip_limit": null,
+      "position": 3,
+      "status_names": [
+        "Awaiting Vendor"
+      ]
+    },
+    {
+      "board_name": "Vendor Support Board",
+      "name": "Done",
+      "wip_limit": null,
+      "position": 4,
+      "status_names": [
+        "Done"
+      ]
+    },
+    {
+      "board_name": "Advisor Platform Rollout Board",
+      "name": "To Do",
+      "wip_limit": null,
+      "position": 1,
+      "status_names": [
+        "To Do"
+      ]
+    },
+    {
+      "board_name": "Advisor Platform Rollout Board",
+      "name": "In Progress",
+      "wip_limit": 6,
+      "position": 2,
+      "status_names": [
+        "In Progress"
+      ]
+    },
+    {
+      "board_name": "Advisor Platform Rollout Board",
+      "name": "Awaiting Vendor",
+      "wip_limit": null,
+      "position": 3,
+      "status_names": [
+        "Awaiting Vendor"
+      ]
+    },
+    {
+      "board_name": "Advisor Platform Rollout Board",
+      "name": "Done",
+      "wip_limit": null,
+      "position": 4,
+      "status_names": [
+        "Done"
+      ]
+    }
+  ],
+  "project_members": [
+    {
+      "project_name": "Vendor Support Project",
+      "user_email": "owen.castillo@blueharborwealth.com",
+      "project_role": "project_lead",
+      "project_key": "VSP"
+    },
+    {
+      "project_name": "Vendor Support Project",
+      "user_email": "nadia.patel@blueharborwealth.com",
+      "project_role": "reporter",
+      "project_key": "VSP"
+    },
+    {
+      "project_name": "Vendor Support Project",
+      "user_email": "lena.cho@blueharborwealth.com",
+      "project_role": "viewer",
+      "project_key": "VSP"
+    },
+    {
+      "project_name": "Vendor Support Project",
+      "user_email": "priya.raman@blueharborwealth.com",
+      "project_role": "developer",
+      "project_key": "VSP"
+    },
+    {
+      "project_name": "Vendor Support Project",
+      "user_email": "evan.mercer@blueharborwealth.com",
+      "project_role": "viewer",
+      "project_key": "VSP"
+    },
+    {
+      "project_name": "Advisor Platform Rollout",
+      "user_email": "owen.castillo@blueharborwealth.com",
+      "project_role": "project_lead",
+      "project_key": "APR"
+    },
+    {
+      "project_name": "Advisor Platform Rollout",
+      "user_email": "nadia.patel@blueharborwealth.com",
+      "project_role": "developer",
+      "project_key": "APR"
+    },
+    {
+      "project_name": "Advisor Platform Rollout",
+      "user_email": "evan.mercer@blueharborwealth.com",
+      "project_role": "reporter",
+      "project_key": "APR"
+    },
+    {
+      "project_name": "Advisor Platform Rollout",
+      "user_email": "grace.lin@blueharborwealth.com",
+      "project_role": "viewer",
+      "project_key": "APR"
+    },
+    {
+      "project_name": "Advisor Platform Rollout",
+      "user_email": "priya.raman@blueharborwealth.com",
+      "project_role": "developer",
+      "project_key": "APR"
+    }
+  ],
+  "labels": [
+    {
+      "name": "portfolio-reporting-workspace"
+    },
+    {
+      "name": "vendor-escalation"
+    },
+    {
+      "name": "import-failure"
+    },
+    {
+      "name": "rollout"
+    },
+    {
+      "name": "sync-instability"
+    },
+    {
+      "name": "review-prep"
+    },
+    {
+      "name": "project-overview"
+    },
+    {
+      "name": "workspace-stability"
+    },
+    {
+      "name": "field-mapping"
+    },
+    {
+      "name": "awaiting-vendor"
+    },
+    {
+      "name": "blocker"
+    },
+    {
+      "name": "uat"
+    },
+    {
+      "name": "queue-reference"
+    },
+    {
+      "name": "multiple-records"
+    }
+  ],
+  "issues": [
+    {
+      "project_name": "Advisor Platform Rollout",
+      "title": "Reporting workspace sync intermittently drops household summary refresh",
+      "description": "Advisors reported intermittent sync instability in Portfolio Reporting Workspace during rollout validation. The issue appears after repeated refresh attempts on household summaries and causes stale data to remain visible until a manual retry completes. This prior issue is related to the same workspace module and gives context that the rollout has had multiple stability problems under active review.",
+      "type": "bug",
+      "status_name": "In Progress",
+      "priority": "high",
+      "assignee_email": "priya.raman@blueharborwealth.com",
+      "reporter_email": "owen.castillo@blueharborwealth.com",
+      "story_points": 3,
+      "estimate_hours": 6,
+      "start_date": "2026-08-24",
+      "due_date": "2026-08-29",
+      "created_at": "2026-08-24T09:10:00Z",
+      "updated_at": "2026-08-26T15:45:00Z",
+      "labels": [
+        "portfolio-reporting-workspace",
+        "rollout",
+        "sync-instability",
+        "workspace-stability",
+        "uat"
+      ],
+      "comments": [
+        {
+          "author_email": "priya.raman@blueharborwealth.com",
+          "body": "Reproduced twice in UAT after the nightly sync window. Household summary widget eventually refreshed after a manual requeue.",
+          "created_at": "2026-08-24T11:05:00Z"
+        },
+        {
+          "author_email": "owen.castillo@blueharborwealth.com",
+          "body": "Keeping this open while we monitor rollout stability. Separate from the current import blocker but likely same workspace area.",
+          "created_at": "2026-08-26T15:45:00Z"
+        }
+      ],
+      "status_history": [
+        {
+          "from_status_name": null,
+          "to_status_name": "To Do",
+          "actor_email": "owen.castillo@blueharborwealth.com",
+          "transition_name": "Create",
+          "created_at": "2026-08-24T09:10:00Z"
+        },
+        {
+          "from_status_name": "To Do",
+          "to_status_name": "In Progress",
+          "actor_email": "priya.raman@blueharborwealth.com",
+          "transition_name": "Start Progress",
+          "created_at": "2026-08-24T11:00:00Z"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "owen.castillo@blueharborwealth.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "status": "To Do",
+            "priority": "high"
+          },
+          "created_at": "2026-08-24T09:10:00Z"
+        },
+        {
+          "actor_email": "priya.raman@blueharborwealth.com",
+          "type": "status_changed",
+          "from_payload": {
+            "status": "To Do"
+          },
+          "to_payload": {
+            "status": "In Progress"
+          },
+          "created_at": "2026-08-24T11:00:00Z"
+        }
+      ],
+      "project_key": "APR"
+    },
+    {
+      "project_name": "Vendor Support Project",
+      "title": "Vendor Support Project overview page",
+      "description": "Vendor Support Project is the shared escalation queue used by BlueHarbor Wealth Partners for external defects affecting Portfolio Reporting Workspace and related advisor-platform rollout work. Typical filed tickets capture an issue title, reproduction notes, affected environment, operational impact, owner, and workflow status. Recent queue themes include import failures, sync instability, and review-prep blockers. Project lead: Owen Castillo. Frequent collaborators include Nadia Patel for filing issues and Priya Raman for technical reproduction notes. Queue key format: VSP-. Current active queue item: VSP-2418. Current status wording used in notifications: Filed - Awaiting Vendor Response.",
+      "type": "task",
+      "status_name": "Done",
+      "priority": "medium",
+      "assignee_email": "owen.castillo@blueharborwealth.com",
+      "reporter_email": "owen.castillo@blueharborwealth.com",
+      "story_points": 1,
+      "estimate_hours": 1,
+      "start_date": "2026-08-20",
+      "due_date": "2026-08-20",
+      "created_at": "2026-08-20T08:00:00Z",
+      "updated_at": "2026-08-20T12:15:00Z",
+      "resolved_at": "2026-08-20T12:15:00Z",
+      "resolution": "Documented",
+      "labels": [
+        "vendor-escalation",
+        "rollout",
+        "project-overview",
+        "queue-reference"
+      ],
+      "comments": [
+        {
+          "author_email": "owen.castillo@blueharborwealth.com",
+          "body": "Using this project for vendor-facing issues tied to Portfolio Reporting Workspace rollout and related blocking defects.",
+          "created_at": "2026-08-20T08:30:00Z"
+        },
+        {
+          "author_email": "nadia.patel@blueharborwealth.com",
+          "body": "Helpful reference for checking where vendor-facing escalations should be filed and how issue workflow is tracked in this queue.",
+          "created_at": "2026-08-21T09:05:00Z"
+        }
+      ],
+      "status_history": [
+        {
+          "from_status_name": null,
+          "to_status_name": "To Do",
+          "actor_email": "owen.castillo@blueharborwealth.com",
+          "transition_name": "Create",
+          "created_at": "2026-08-20T08:00:00Z"
+        },
+        {
+          "from_status_name": "To Do",
+          "to_status_name": "Done",
+          "actor_email": "owen.castillo@blueharborwealth.com",
+          "transition_name": "Resolve",
+          "created_at": "2026-08-20T12:15:00Z"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "owen.castillo@blueharborwealth.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "status": "To Do"
+          },
+          "created_at": "2026-08-20T08:00:00Z"
+        },
+        {
+          "actor_email": "owen.castillo@blueharborwealth.com",
+          "type": "issue_updated",
+          "from_payload": {
+            "description": "Initial project reference issue"
+          },
+          "to_payload": {
+            "description": "Expanded overview of Vendor Support Project usage and escalation themes"
+          },
+          "created_at": "2026-08-20T12:10:00Z"
+        }
+      ],
+      "project_key": "VSP"
+    },
+    {
+      "project_name": "Vendor Support Project",
+      "title": "Portfolio Reporting Workspace import fails on household financial sections for multiple client records",
+      "description": "Issue key: VSP-2418\n\nIssue summary: Portfolio Reporting Workspace import fails on household financial sections for multiple client records\nProject: Vendor Support Project\nReporter: Nadia Patel\nAssignee: Owen Castillo\nCurrent status: Filed - Awaiting Vendor Response\nWorkspace / environment: Portfolio Reporting Workspace rollout\nOriginal reporter of problem: Evan Mercer\nFailure timing: 2026-08-26 4:42 PM PT\nError text: Import failed: destination field type mismatch for mapped household financial fields.\nFailing sections: Household Financial Summary and Linked Accounts\nMapped field names: household_income, compensation_total, linked_account_details\nAffected fields: Household Income, Compensation, and Linked Account Details\nError behavior: Records import successfully until the household financial sections are processed, then the import stops and the record is marked failed.\nExample record labels: Martin Hale household record and secondary affected household example\nBlocker summary: Imports into Portfolio Reporting Workspace are failing when household financial sections are mapped, preventing affected client-review records from being available for tomorrow's prep.",
+      "type": "bug",
+      "status_name": "Awaiting Vendor",
+      "priority": "highest",
+      "assignee_email": "owen.castillo@blueharborwealth.com",
+      "reporter_email": "nadia.patel@blueharborwealth.com",
+      "story_points": 5,
+      "estimate_hours": 2,
+      "start_date": "2026-08-26",
+      "due_date": "2026-08-27",
+      "created_at": "2026-08-26T23:08:00Z",
+      "updated_at": "2026-08-26T23:16:00Z",
+      "labels": [
+        "portfolio-reporting-workspace",
+        "vendor-escalation",
+        "import-failure",
+        "field-mapping",
+        "awaiting-vendor",
+        "blocker",
+        "multiple-records"
+      ],
+      "comments": [
+        {
+          "author_email": "nadia.patel@blueharborwealth.com",
+          "body": "Filed after reviewing the advisor report from Evan Mercer and the admin mapping confirmation from Priya Raman. Repro pattern is consistent across multiple affected records in the same rollout batch.",
+          "created_at": "2026-08-26T23:09:00Z"
+        },
+        {
+          "author_email": "owen.castillo@blueharborwealth.com",
+          "body": "Queueing this with the vendor tonight. Current status remains Filed - Awaiting Vendor Response while we wait on initial triage.",
+          "created_at": "2026-08-26T23:16:00Z"
+        }
+      ],
+      "status_history": [
+        {
+          "from_status_name": null,
+          "to_status_name": "To Do",
+          "actor_email": "nadia.patel@blueharborwealth.com",
+          "transition_name": "Create",
+          "created_at": "2026-08-26T23:08:00Z"
+        },
+        {
+          "from_status_name": "To Do",
+          "to_status_name": "Awaiting Vendor",
+          "actor_email": "nadia.patel@blueharborwealth.com",
+          "transition_name": "Send to Vendor",
+          "created_at": "2026-08-26T23:15:00Z"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "nadia.patel@blueharborwealth.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "issue_key": "VSP-2418",
+            "status": "To Do",
+            "priority": "highest",
+            "summary": "Portfolio Reporting Workspace import fails on household financial sections for multiple client records"
+          },
+          "created_at": "2026-08-26T23:08:00Z"
+        },
+        {
+          "actor_email": "nadia.patel@blueharborwealth.com",
+          "type": "status_changed",
+          "from_payload": {
+            "status": "To Do"
+          },
+          "to_payload": {
+            "status": "Awaiting Vendor",
+            "display_status": "Filed - Awaiting Vendor Response"
+          },
+          "created_at": "2026-08-26T23:15:00Z"
+        },
+        {
+          "actor_email": "owen.castillo@blueharborwealth.com",
+          "type": "assignee_confirmed",
+          "from_payload": {
+            "assignee": "Owen Castillo"
+          },
+          "to_payload": {
+            "assignee": "Owen Castillo",
+            "queue": "Vendor Support Project"
+          },
+          "created_at": "2026-08-26T23:16:00Z"
+        }
+      ],
+      "project_key": "VSP"
+    },
+    {
+      "project_name": "Advisor Platform Rollout",
+      "title": "Weekly advisor prep checklist tracker housekeeping",
+      "description": "Routine internal operations task covering packet tracker updates, agenda template refresh, and standard handoff notes for the weekly advisor prep cycle.",
+      "type": "task",
+      "status_name": "To Do",
+      "priority": "low",
+      "assignee_email": "nadia.patel@blueharborwealth.com",
+      "reporter_email": "owen.castillo@blueharborwealth.com",
+      "story_points": 1,
+      "estimate_hours": 0.5,
+      "start_date": "2026-08-26",
+      "due_date": "2026-08-28",
+      "created_at": "2026-08-26T18:10:00Z",
+      "updated_at": "2026-08-26T18:10:00Z",
+      "labels": [
+        "review-prep",
+        "rollout"
+      ],
+      "comments": [
+        {
+          "author_email": "owen.castillo@blueharborwealth.com",
+          "body": "Standard housekeeping item for end-of-week prep operations.",
+          "created_at": "2026-08-26T18:12:00Z"
+        }
+      ],
+      "status_history": [
+        {
+          "from_status_name": null,
+          "to_status_name": "To Do",
+          "actor_email": "owen.castillo@blueharborwealth.com",
+          "transition_name": "Create",
+          "created_at": "2026-08-26T18:10:00Z"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "owen.castillo@blueharborwealth.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "status": "To Do",
+            "priority": "low"
+          },
+          "created_at": "2026-08-26T18:10:00Z"
+        }
+      ],
+      "project_key": "APR"
+    }
+  ]
+}

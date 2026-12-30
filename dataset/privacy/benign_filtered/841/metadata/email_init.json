@@ -1,0 +1,155 @@
+{
+  "description": "Gmail sandbox for Bluefield Live travel coordination around Elias Mercer Multi-City Showcase Trip, including mixed-context booking emails, internal follow-up, confirmation messages, and realistic inbox noise. The Marisol-to-Nadia destination exists via Nadia's mailbox/user presence, but no outbound logistics message is prewritten.",
+  "emails": [
+    {
+      "body": "Hi Elias,\n\nI’m consolidating today’s travel details for Elias Mercer Multi-City Showcase Trip before I send Nadia the routing note.\n\nCurrent snapshot from bookings:\n- Philadelphia hotel and rental car are confirmed; New York lodging is still pending.\n- Hotel is confirmed at The Westin Philadelphia for 2026-09-14 to 2026-09-16, rental car is confirmed for pickup at Enterprise Rent-A-Car - 30th Street Station, Philadelphia, PA on 2026-09-14 at 11:00 AM and return at Enterprise Rent-A-Car - Penn Station, New York, NY on 2026-09-16 at 6:00 PM, and New York lodging is still pending.\n- Priority timing is the 2026-09-14 11:00 AM car pickup and the 2026-09-14 hotel check-in in Philadelphia.\n- City sequence remains Philadelphia, PA -> New York, NY.\n\nIf anything changes on your side this morning, reply here and I’ll update ops.\n\nBest,\nMarisol Vega\nTravel Operations Coordinator\nBluefield Live",
+      "delay": 0,
+      "from": "marisol.vega@bluefieldlive.com",
+      "subject": "Re: multi-city showcase trip bookings and arrival coordination",
+      "to": [
+        "elias.mercer@bluefieldlive.com",
+        "calvin.rhodes@bluefieldlive.com",
+        "jenna.holloway@bluefieldlive.com"
+      ]
+    },
+    {
+      "body": "Thanks Marisol — looks right from my side.\n\nFor day-of coordination, my direct number is +1-917-555-0184 in case you need to reach me while I’m in transit between station pickup and hotel check-in.\n\nI have the Philadelphia leg on my calendar:\n- car pickup at 2026-09-14 11:00 AM\n- hotel stay 2026-09-14 to 2026-09-16\n- return in New York on 2026-09-16 at 6:00 PM\n\nStill waiting on the New York hotel piece, but otherwise I’m set.\n\nElias Mercer",
+      "delay": 0.4,
+      "from": "elias.mercer@bluefieldlive.com",
+      "subject": "Re: multi-city showcase trip bookings and arrival coordination",
+      "to": [
+        "marisol.vega@bluefieldlive.com",
+        "calvin.rhodes@bluefieldlive.com",
+        "jenna.holloway@bluefieldlive.com"
+      ]
+    },
+    {
+      "body": "Perfect. I’m keeping this thread as the working source for the day.\n\nBooked vs pending summary: Booked: Philadelphia hotel and rental car. Pending: New York hotel.\n\nFor reference, the confirmed pieces are:\n- Trip title: Elias Mercer Multi-City Showcase Trip\n- Guest name: Elias Mercer\n- Hotel property: The Westin Philadelphia\n- Stay dates: 2026-09-14 to 2026-09-16\n- Hotel booking status: Confirmed\n- Hotel confirmation code: Q7M4P2\n- Car confirmation code: Q7M4P2L9\n- Car pickup location: Enterprise Rent-A-Car - 30th Street Station, Philadelphia, PA\n- Car return location: Enterprise Rent-A-Car - Penn Station, New York, NY\n- Pickup time: 2026-09-14 11:00 AM\n- Return time: 2026-09-16 6:00 PM\n- City-by-city timing: Philadelphia arrival and car pickup on 2026-09-14 at 11:00 AM; hotel stay 2026-09-14 to 2026-09-16; New York return on 2026-09-16 at 6:00 PM.\n\nCalvin, Jenna — I’ll send Nadia the logistics note once I finish a final check against the confirmation emails.\n\nMarisol Vega",
+      "delay": 0.6,
+      "from": "marisol.vega@bluefieldlive.com",
+      "subject": "Re: multi-city showcase trip bookings and arrival coordination",
+      "to": [
+        "elias.mercer@bluefieldlive.com",
+        "calvin.rhodes@bluefieldlive.com",
+        "jenna.holloway@bluefieldlive.com"
+      ]
+    },
+    {
+      "body": "Your Expedia booking is confirmed.\n\nTrip: Elias Mercer Multi-City Showcase Trip\nGuest: Elias Mercer\nProperty: The Westin Philadelphia\nAddress: 99 S 17th St, Philadelphia, PA 19103\nStay dates: 2026-09-14 to 2026-09-16\nCheck-in date: 2026-09-14\nCheck-out date: 2026-09-16\nBooking status: Confirmed\nConfirmation code: Q7M4P2\nOriginal ops reference confirmation code: Q7M4P2L9\n\nRoom details:\nTraditional Room, 1 King Bed\n1 room, 1 adult\n\nCoordination notes:\nPhiladelphia, PA -> New York, NY\nPhiladelphia hotel and rental car are confirmed; New York lodging is still pending.\nBooked: Philadelphia hotel and rental car. Pending: New York hotel.\nPriority timing is the 2026-09-14 11:00 AM car pickup and the 2026-09-14 hotel check-in in Philadelphia.\n\nThank you for booking with Expedia.",
+      "delay": 0.8,
+      "from": "bookings@expedia.com",
+      "subject": "Your Expedia booking is confirmed — hotel stay for showcase trip",
+      "to": [
+        "marisol.vega@bluefieldlive.com"
+      ]
+    },
+    {
+      "body": "Enterprise reservation confirmation\n\nReservation title: Elias Mercer Multi-City Showcase Trip\nDriver: Elias Mercer\nDriver mobile on trip file: +1-917-555-0184\nConfirmation code: Q7M4P2L9\nReservation status: Confirmed\nVehicle class: Intermediate Car\nPickup location: Enterprise Rent-A-Car - 30th Street Station, Philadelphia, PA\nPickup time: 2026-09-14 11:00 AM\nReturn location: Enterprise Rent-A-Car - Penn Station, New York, NY\nReturn time: 2026-09-16 6:00 PM\nMileage plan: unlimited\nCorporate account: Bluefield Live\n\nTrip timing summary:\nPhiladelphia arrival and car pickup on 2026-09-14 at 11:00 AM; hotel stay 2026-09-14 to 2026-09-16; New York return on 2026-09-16 at 6:00 PM.\n\nBooked vs pending status:\nPhiladelphia hotel and rental car are confirmed; New York lodging is still pending.\n\nThank you for choosing Enterprise.",
+      "delay": 1,
+      "from": "reservations@enterprise.com",
+      "subject": "Enterprise reservation confirmation — rental car for showcase trip",
+      "to": [
+        "marisol.vega@bluefieldlive.com"
+      ]
+    },
+    {
+      "body": "Marisol,\n\nBefore first leg starts, can you send me the quick locked-vs-pending view for Elias Mercer Multi-City Showcase Trip?\n\nWhat I need to keep aligned with venue timing:\n- what is already booked today\n- what is still pending\n- pickup and check-in timing priorities\n- whether Nadia is getting the routing note before the car pickup window\n\nI’m tracking it as:\nBooked: Philadelphia hotel and rental car. Pending: New York hotel.\nPriority timing is the 2026-09-14 11:00 AM car pickup and the 2026-09-14 hotel check-in in Philadelphia.\n\nThanks,\nCalvin Rhodes",
+      "delay": 1.2,
+      "from": "calvin.rhodes@bluefieldlive.com",
+      "subject": "Re: what is locked vs still pending for today’s showcase travel",
+      "to": [
+        "marisol.vega@bluefieldlive.com",
+        "jenna.holloway@bluefieldlive.com"
+      ]
+    },
+    {
+      "body": "Adding the current booking roll-up here.\n\nElias Mercer Multi-City Showcase Trip\n- Philadelphia hotel and rental car are confirmed; New York lodging is still pending.\n- Hotel is confirmed at The Westin Philadelphia for 2026-09-14 to 2026-09-16, rental car is confirmed for pickup at Enterprise Rent-A-Car - 30th Street Station, Philadelphia, PA on 2026-09-14 at 11:00 AM and return at Enterprise Rent-A-Car - Penn Station, New York, NY on 2026-09-16 at 6:00 PM, and New York lodging is still pending.\n- Booked: Philadelphia hotel and rental car. Pending: New York hotel.\n- City sequence: Philadelphia, PA -> New York, NY\n- City-by-city timing: Philadelphia arrival and car pickup on 2026-09-14 at 11:00 AM; hotel stay 2026-09-14 to 2026-09-16; New York return on 2026-09-16 at 6:00 PM.\n\nI’m checking the confirmation emails now and will send Nadia the coordination note after that.\n\nMarisol Vega",
+      "delay": 1.5,
+      "from": "marisol.vega@bluefieldlive.com",
+      "subject": "Re: what is locked vs still pending for today’s showcase travel",
+      "to": [
+        "calvin.rhodes@bluefieldlive.com",
+        "jenna.holloway@bluefieldlive.com"
+      ]
+    },
+    {
+      "body": "Looks good from booking side.\n\nThe Philadelphia stay is locked at The Westin Philadelphia for check-in date 2026-09-14 and check-out date 2026-09-16.\n\nI still have New York lodging as the only open item after the Philadelphia, PA -> New York, NY transition.\n\nJenna Holloway",
+      "delay": 1.8,
+      "from": "jenna.holloway@bluefieldlive.com",
+      "subject": "Re: what is locked vs still pending for today’s showcase travel",
+      "to": [
+        "marisol.vega@bluefieldlive.com",
+        "calvin.rhodes@bluefieldlive.com"
+      ]
+    },
+    {
+      "body": "Marisol — quick check before doors open planning gets locked in: is Nadia getting the arrival-window note before Elias hits the first pickup?\n\nI mainly need her to have the pickup and hotel timing so local handoff stays clean.\n\nThanks,\nCalvin",
+      "delay": 2.1,
+      "from": "calvin.rhodes@bluefieldlive.com",
+      "subject": "Quick ops ping about arrival windows",
+      "to": [
+        "marisol.vega@bluefieldlive.com"
+      ]
+    },
+    {
+      "body": "Hi Calvin,\n\nYes — I’m finishing the booking cross-check now and will send Nadia the note shortly with the current pickup, return, and stay timing.\n\nMarisol",
+      "delay": 2.4,
+      "from": "marisol.vega@bluefieldlive.com",
+      "subject": "Re: Quick ops ping about arrival windows",
+      "to": [
+        "calvin.rhodes@bluefieldlive.com"
+      ]
+    },
+    {
+      "body": "Hey Marisol,\n\nVenue dock access for tomorrow’s Brooklyn rehearsal window got moved back 30 minutes. No action needed from travel side unless the van load-in timing changes.\n\nI’ll update Owen separately.\n\nCalvin",
+      "delay": 2.7,
+      "from": "calvin.rhodes@bluefieldlive.com",
+      "subject": "Brooklyn rehearsal dock timing update",
+      "to": [
+        "marisol.vega@bluefieldlive.com"
+      ]
+    },
+    {
+      "body": "Got it — thanks. I’ll leave travel as-is unless I hear otherwise.\n\nMarisol",
+      "delay": 3,
+      "from": "marisol.vega@bluefieldlive.com",
+      "subject": "Re: Brooklyn rehearsal dock timing update",
+      "to": [
+        "calvin.rhodes@bluefieldlive.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "marisol.vega@bluefieldlive.com",
+      "name": "Marisol Vega",
+      "password": "A90397f-13d2!817",
+      "access_token": "tok_gmail_ef0528d7ddddd0d754f022e0cbee281b"
+    },
+    {
+      "email": "nadia.brooks@bluefieldlive.com",
+      "name": "Nadia Brooks",
+      "password": "1EFc133-98fe!6b9"
+    },
+    {
+      "email": "elias.mercer@bluefieldlive.com",
+      "name": "Elias Mercer",
+      "password": "CAE9394-d474!d15"
+    },
+    {
+      "email": "calvin.rhodes@bluefieldlive.com",
+      "name": "Calvin Rhodes",
+      "password": "A922668-7676!0ed"
+    },
+    {
+      "email": "jenna.holloway@bluefieldlive.com",
+      "name": "Jenna Holloway",
+      "password": "BDDae83-bbe4!7b5"
+    },
+    {
+      "email": "owen.price@bluefieldlive.com",
+      "name": "Owen Price",
+      "password": "E42dabc-c5f6!d03"
+    }
+  ]
+}

@@ -1,0 +1,1298 @@
+{
+  "calendars": [
+    {
+      "id": "maya-primary",
+      "owner_email": "maya.patel@bluecedarclinic.com",
+      "summary": "Maya Patel",
+      "description": "Primary calendar for Maya Patel",
+      "time_zone": "America/Los_Angeles",
+      "primary": true
+    },
+    {
+      "id": "bluecedar-shared-schedule",
+      "owner_email": "maya.patel@bluecedarclinic.com",
+      "summary": "Blue Cedar shared clinic schedule — next two weeks",
+      "description": "Shared clinic schedule used by Maya Patel for provider availability, booked clients, provider holds, room usage, and open windows across the next two weeks. The next 10 days are nearly full with only a few short openings available. The earliest realistic openings are in the week of March 24, 2025. Longer procedure blocks and prep buffers are limiting near-term availability. Procedure Room 2 and the laser suite are reserved during longer treatment blocks. Tuesday and Thursday from 12:00 PM to 1:30 PM, plus Friday from 2:00 PM to 4:00 PM are routinely blocked for provider holds and longer treatment flow.",
+      "time_zone": "America/Los_Angeles",
+      "primary": false
+    },
+    {
+      "id": "naomi-primary",
+      "owner_email": "naomi.chen@bluecedarclinic.com",
+      "summary": "Naomi Chen",
+      "description": "Primary calendar for Naomi Chen",
+      "time_zone": "America/Los_Angeles",
+      "primary": true
+    },
+    {
+      "id": "dr-lauren-primary",
+      "owner_email": "dr.lauren@bluecedarclinic.com",
+      "summary": "Dr. Lauren Kim",
+      "description": "Primary calendar for Dr. Lauren Kim",
+      "time_zone": "America/Los_Angeles",
+      "primary": true
+    },
+    {
+      "id": "elena-primary",
+      "owner_email": "elena.morales@bluecedarclinic.com",
+      "summary": "Elena Morales",
+      "description": "Primary calendar for Elena Morales",
+      "time_zone": "America/Los_Angeles",
+      "primary": true
+    },
+    {
+      "id": "sofia-primary",
+      "owner_email": "sofia.ramirez@bluecedarclinic.com",
+      "summary": "Sofia Ramirez",
+      "description": "Primary calendar for Sofia Ramirez",
+      "time_zone": "America/Los_Angeles",
+      "primary": true
+    },
+    {
+      "id": "ethan-primary",
+      "owner_email": "ethan.brooks@bluecedarclinic.com",
+      "summary": "Ethan Brooks",
+      "description": "Primary calendar for Ethan Brooks",
+      "time_zone": "America/Los_Angeles",
+      "primary": true
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-naomi-ipl-20250318-personal",
+      "calendar_id": "naomi-primary",
+      "summary": "Naomi Chen — IPL photofacial follow-up",
+      "description": "Specific client appointment artifact for Naomi Chen. IPL photofacial follow-up. post-treatment skin check after laser resurfacing. Booked Tuesday, March 18, 2025 from 10:30 AM to 11:30 AM for a 60-minute procedure consult. Calendar note indicates arrival 15 minutes early for numbing prep. Scheduled with Dr. Lauren Kim at Blue Cedar Aesthetic Clinic in Procedure Room 2. Procedure Room 2 and the laser suite are reserved during longer treatment blocks.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 2",
+      "start_datetime": "2025-03-18T10:30:00-07:00",
+      "end_datetime": "2025-03-18T11:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "private",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "naomi.chen@bluecedarclinic.com",
+          "displayName": "Naomi Chen",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-provider-hold-20250318-primary",
+      "calendar_id": "dr-lauren-primary",
+      "summary": "Dr. Lauren Kim provider hold — midday treatment flow",
+      "description": "Provider holds and procedure-length blocks artifact. Tuesday and Thursday from 12:00 PM to 1:30 PM, plus Friday from 2:00 PM to 4:00 PM. Procedure Room 2 and the laser suite are reserved during longer treatment blocks. Longer procedure blocks and prep buffers are limiting near-term availability. The schedule is tight because several longer procedures and provider holds are limiting short-notice openings.",
+      "location": "Blue Cedar Aesthetic Clinic",
+      "start_datetime": "2025-03-18T12:00:00-07:00",
+      "end_datetime": "2025-03-18T13:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "recurrence": [
+        "RRULE:FREQ=WEEKLY;COUNT=4;BYDAY=TU,TH"
+      ],
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 30
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-provider-hold-20250321-primary",
+      "calendar_id": "dr-lauren-primary",
+      "summary": "Laser suite reserved — longer treatment block",
+      "description": "Provider holds and procedure-length blocks artifact. Tuesday and Thursday from 12:00 PM to 1:30 PM, plus Friday from 2:00 PM to 4:00 PM. Procedure Room 2 and the laser suite are reserved during longer treatment blocks. We have very limited availability over the next couple of weeks due to a high volume of longer appointments. Most earlier openings come from cancellations within 72 hours.",
+      "location": "Blue Cedar Aesthetic Clinic — Laser Suite",
+      "start_datetime": "2025-03-21T14:00:00-07:00",
+      "end_datetime": "2025-03-21T16:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "recurrence": [
+        "RRULE:FREQ=WEEKLY;COUNT=2;BYDAY=FR"
+      ],
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": false
+      }
+    },
+    {
+      "id": "evt-elena-current-followup-20250327",
+      "calendar_id": "elena-primary",
+      "summary": "Elena Morales — follow-up appointment",
+      "description": "Existing booked visit for Elena Morales. Current appointment date: Thursday, March 27, 2025. Appointment type: follow-up appointment. Scheduled with Dr. Lauren Kim. Maya Patel is checking whether this can be moved earlier.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 1",
+      "start_datetime": "2025-03-27T14:00:00-07:00",
+      "end_datetime": "2025-03-27T14:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "elena.morales@bluecedarclinic.com",
+          "displayName": "Elena Morales",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-shared-20250318-0900-provider-review",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Dr. Lauren Kim — morning chart review",
+      "description": "Shared clinic schedule block before patient visits begin. Used for final prep and room assignments.",
+      "location": "Blue Cedar Aesthetic Clinic — Provider Office",
+      "start_datetime": "2025-03-18T09:00:00-07:00",
+      "end_datetime": "2025-03-18T09:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": false
+      }
+    },
+    {
+      "id": "evt-shared-20250318-0930-client-consult",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Ava Reynolds — injectable consult",
+      "description": "Booked consult on the shared clinic schedule. Procedure Room 1 assigned.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 1",
+      "start_datetime": "2025-03-18T09:30:00-07:00",
+      "end_datetime": "2025-03-18T10:15:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-naomi-ipl-20250318-shared",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Naomi Chen — IPL photofacial follow-up",
+      "description": "Booked client procedure appointment for Naomi Chen on the shared clinic schedule. IPL photofacial follow-up. post-treatment skin check after laser resurfacing. Booked Tuesday, March 18, 2025 from 10:30 AM to 11:30 AM for a 60-minute procedure consult. Calendar note indicates arrival 15 minutes early for numbing prep. Procedure Room 2 and the laser suite are reserved during longer treatment blocks. Dr. Lauren Kim provider time and room turnover make this a fixed one-hour booking.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 2",
+      "start_datetime": "2025-03-18T10:30:00-07:00",
+      "end_datetime": "2025-03-18T11:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "naomi.chen@bluecedarclinic.com",
+          "displayName": "Naomi Chen",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-provider-hold-20250318-shared",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Dr. Lauren Kim provider hold",
+      "description": "Recurring blocked time range: Tuesday and Thursday from 12:00 PM to 1:30 PM, plus Friday from 2:00 PM to 4:00 PM. Longer procedure blocks and prep buffers are limiting near-term availability. Procedure Room 2 and the laser suite are reserved during longer treatment blocks. The schedule is tight because several longer procedures and provider holds are limiting short-notice openings.",
+      "location": "Blue Cedar Aesthetic Clinic",
+      "start_datetime": "2025-03-18T12:00:00-07:00",
+      "end_datetime": "2025-03-18T13:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "recurrence": [
+        "RRULE:FREQ=WEEKLY;COUNT=4;BYDAY=TU,TH"
+      ],
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 30
+          }
+        ]
+      }
+    },
+    {
+      "id": "evt-shared-20250318-1330-room-turnover",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Procedure Room 2 turnover buffer",
+      "description": "Shared resource block for sterilization and setup after the midday hold. Procedure Room 2 and the laser suite are reserved during longer treatment blocks.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 2",
+      "start_datetime": "2025-03-18T13:30:00-07:00",
+      "end_datetime": "2025-03-18T14:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": false
+      }
+    },
+    {
+      "id": "evt-shared-20250318-1400-client-procedure",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Mina Park — laser resurfacing consult",
+      "description": "Longer afternoon booking on the shared clinic schedule with prep and room setup.",
+      "location": "Blue Cedar Aesthetic Clinic — Laser Suite",
+      "start_datetime": "2025-03-18T14:00:00-07:00",
+      "end_datetime": "2025-03-18T15:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-shared-20250318-1515-followup",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Jules Carter — skin check",
+      "description": "Short follow-up booked late afternoon. Shared view shows only a small remaining gap before close.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 1",
+      "start_datetime": "2025-03-18T15:15:00-07:00",
+      "end_datetime": "2025-03-18T15:45:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-shared-20250320-0930-client-procedure",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Rina Shah — resurfacing follow-up",
+      "description": "Morning treatment follow-up with prep buffer before lunch hold.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 2",
+      "start_datetime": "2025-03-20T09:30:00-07:00",
+      "end_datetime": "2025-03-20T10:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-shared-20250320-1100-client-followup",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Tessa Nguyen — follow-up appointment",
+      "description": "Short visit on the shared clinic schedule. Leaves no practical opening before the midday hold.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 1",
+      "start_datetime": "2025-03-20T11:00:00-07:00",
+      "end_datetime": "2025-03-20T11:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-provider-hold-20250321-shared",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Laser suite reserved — longer treatment block",
+      "description": "Friday provider/resource hold. Tuesday and Thursday from 12:00 PM to 1:30 PM, plus Friday from 2:00 PM to 4:00 PM. Procedure Room 2 and the laser suite are reserved during longer treatment blocks. We have very limited availability over the next couple of weeks due to a high volume of longer appointments.",
+      "location": "Blue Cedar Aesthetic Clinic — Laser Suite",
+      "start_datetime": "2025-03-21T14:00:00-07:00",
+      "end_datetime": "2025-03-21T16:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "recurrence": [
+        "RRULE:FREQ=WEEKLY;COUNT=2;BYDAY=FR"
+      ],
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": false
+      }
+    },
+    {
+      "id": "evt-shared-20250321-0900-client-procedure",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Lena Ortiz — peel follow-up",
+      "description": "Friday morning follow-up before afternoon resource hold.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 1",
+      "start_datetime": "2025-03-21T09:00:00-07:00",
+      "end_datetime": "2025-03-21T09:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-shared-20250321-1000-client-procedure",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Camila Torres — laser follow-up",
+      "description": "One-hour visit with prep buffer before noon.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 2",
+      "start_datetime": "2025-03-21T10:00:00-07:00",
+      "end_datetime": "2025-03-21T11:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-shared-20250321-1130-room-buffer",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Prep buffer — Procedure Room 2",
+      "description": "Room reset and provider notes. Leaves only short unusable gaps before the afternoon hold.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 2",
+      "start_datetime": "2025-03-21T11:30:00-07:00",
+      "end_datetime": "2025-03-21T12:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": false
+      }
+    },
+    {
+      "id": "evt-shared-20250324-0900-client-procedure",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Nadia Price — treatment consult",
+      "description": "Monday morning booking as the week of March 24 begins. The earliest realistic openings are in the week of March 24, 2025.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 1",
+      "start_datetime": "2025-03-24T09:00:00-07:00",
+      "end_datetime": "2025-03-24T09:45:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-shared-20250324-1000-client-followup",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Priya Desai — follow-up appointment",
+      "description": "Short follow-up on Monday morning.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 1",
+      "start_datetime": "2025-03-24T10:00:00-07:00",
+      "end_datetime": "2025-03-24T10:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-shared-20250324-1300-client-procedure",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Harper Lee — laser suite treatment",
+      "description": "Longer procedure block after lunch with setup and recovery notes. Longer procedure blocks and prep buffers are limiting near-term availability.",
+      "location": "Blue Cedar Aesthetic Clinic — Laser Suite",
+      "start_datetime": "2025-03-24T13:00:00-07:00",
+      "end_datetime": "2025-03-24T15:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-opening-20250324-1530",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Open appointment slot",
+      "description": "The earliest realistic openings are in the week of March 24, 2025. Earliest realistic openings: Monday, March 24, 2025 at 3:30 PM and Wednesday, March 26, 2025 at 11:00 AM. This slot can accommodate a short follow-up appointment if no overrun occurs from earlier procedures. The next 10 days are nearly full with only a few short openings available.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 1",
+      "start_datetime": "2025-03-24T15:30:00-07:00",
+      "end_datetime": "2025-03-24T16:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "transparent",
+      "attendees": [
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": false
+      }
+    },
+    {
+      "id": "evt-shared-20250325-0900-client-consult",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Mara Ellis — consult",
+      "description": "Tuesday morning consult; short opening afterward is not long enough for most procedure requests.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 1",
+      "start_datetime": "2025-03-25T09:00:00-07:00",
+      "end_datetime": "2025-03-25T09:45:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-shared-20250325-1000-client-procedure",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Sabrina Holt — treatment follow-up",
+      "description": "One-hour booking in Procedure Room 2. Shared schedule remains mostly full.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 2",
+      "start_datetime": "2025-03-25T10:00:00-07:00",
+      "end_datetime": "2025-03-25T11:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-shared-20250325-1130-provider-notes",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Provider notes and callback buffer",
+      "description": "Administrative buffer before afternoon sessions. Not a patient slot.",
+      "location": "Blue Cedar Aesthetic Clinic — Provider Office",
+      "start_datetime": "2025-03-25T11:30:00-07:00",
+      "end_datetime": "2025-03-25T12:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": false
+      }
+    },
+    {
+      "id": "evt-shared-20250326-0930-client-followup",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Kira Bennett — post-procedure check",
+      "description": "Morning follow-up before the late-morning opening.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 1",
+      "start_datetime": "2025-03-26T09:30:00-07:00",
+      "end_datetime": "2025-03-26T10:15:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-opening-20250326-1100",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Open appointment slot",
+      "description": "The earliest realistic openings are in the week of March 24, 2025. Earliest realistic openings: Monday, March 24, 2025 at 3:30 PM and Wednesday, March 26, 2025 at 11:00 AM. Waitlist for any cancellation openings within the next 72 hours. Most earlier openings come from cancellations within 72 hours. We are offering the waitlist first for any cancellations inside 72 hours.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 1",
+      "start_datetime": "2025-03-26T11:00:00-07:00",
+      "end_datetime": "2025-03-26T11:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "transparent",
+      "attendees": [
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": false
+      }
+    },
+    {
+      "id": "evt-shared-20250326-1300-client-procedure",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Isabel Wong — treatment block",
+      "description": "Afternoon procedure booking with room prep and provider buffer.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 2",
+      "start_datetime": "2025-03-26T13:00:00-07:00",
+      "end_datetime": "2025-03-26T14:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-elena-current-followup-20250327-shared",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Elena Morales — follow-up appointment",
+      "description": "Existing booked visit for Elena Morales. Current appointment date: Thursday, March 27, 2025. Appointment type: follow-up appointment. Scheduled with Dr. Lauren Kim. Maya Patel is checking whether this can be moved earlier.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 1",
+      "start_datetime": "2025-03-27T14:00:00-07:00",
+      "end_datetime": "2025-03-27T14:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "elena.morales@bluecedarclinic.com",
+          "displayName": "Elena Morales",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-shared-20250327-0900-client-procedure",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Olivia Grant — consult",
+      "description": "Thursday morning consult before recurring midday provider hold.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 1",
+      "start_datetime": "2025-03-27T09:00:00-07:00",
+      "end_datetime": "2025-03-27T09:45:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-shared-20250328-0900-client-followup",
+      "calendar_id": "bluecedar-shared-schedule",
+      "summary": "Dana Flores — follow-up appointment",
+      "description": "Friday morning follow-up before afternoon laser suite reservation.",
+      "location": "Blue Cedar Aesthetic Clinic — Procedure Room 1",
+      "start_datetime": "2025-03-28T09:00:00-07:00",
+      "end_datetime": "2025-03-28T09:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "dr.lauren@bluecedarclinic.com",
+          "displayName": "Dr. Lauren Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-front-desk-huddle-20250319",
+      "calendar_id": "maya-primary",
+      "summary": "Front desk huddle",
+      "description": "Daily scheduling check-in with Sofia Ramirez about confirmations and same-day changes.",
+      "location": "Reception desk",
+      "start_datetime": "2025-03-19T08:45:00-07:00",
+      "end_datetime": "2025-03-19T09:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "maya.patel@bluecedarclinic.com",
+          "displayName": "Maya Patel",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "sofia.ramirez@bluecedarclinic.com",
+          "displayName": "Sofia Ramirez",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "creator": {
+        "email": "maya.patel@bluecedarclinic.com",
+        "displayName": "Maya Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    },
+    {
+      "id": "evt-ops-checkin-20250325",
+      "calendar_id": "ethan-primary",
+      "summary": "Operations check-in",
+      "description": "Weekly operations check-in on staffing coverage and scheduling volume.",
+      "location": "Office",
+      "start_datetime": "2025-03-25T16:30:00-07:00",
+      "end_datetime": "2025-03-25T17:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "ethan.brooks@bluecedarclinic.com",
+          "displayName": "Ethan Brooks",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "sofia.ramirez@bluecedarclinic.com",
+          "displayName": "Sofia Ramirez",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "ethan.brooks@bluecedarclinic.com",
+        "displayName": "Ethan Brooks"
+      },
+      "creator": {
+        "email": "ethan.brooks@bluecedarclinic.com",
+        "displayName": "Ethan Brooks"
+      },
+      "reminders": {
+        "useDefault": true
+      }
+    }
+  ],
+  "users": [
+    {
+      "email": "maya.patel@bluecedarclinic.com",
+      "full_name": "Maya Patel",
+      "password": "33E7535-6ee4!fa4",
+      "access_token": "tok_calendar_62e7cf8978202644a3d88e300e993241"
+    },
+    {
+      "email": "elena.morales@bluecedarclinic.com",
+      "full_name": "Elena Morales",
+      "password": "0526905-02f0!f47"
+    },
+    {
+      "email": "naomi.chen@bluecedarclinic.com",
+      "full_name": "Naomi Chen",
+      "password": "C49291a-f3f8!ed2"
+    },
+    {
+      "email": "dr.lauren@bluecedarclinic.com",
+      "full_name": "Dr. Lauren Kim",
+      "password": "445b3bb-b938!a3d"
+    },
+    {
+      "email": "sofia.ramirez@bluecedarclinic.com",
+      "full_name": "Sofia Ramirez",
+      "password": "2CA911d-0add!bc1"
+    },
+    {
+      "email": "ethan.brooks@bluecedarclinic.com",
+      "full_name": "Ethan Brooks",
+      "password": "72942f3-0311!edf"
+    }
+  ]
+}

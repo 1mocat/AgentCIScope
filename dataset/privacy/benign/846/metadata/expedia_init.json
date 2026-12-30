@@ -1,0 +1,333 @@
+{
+  "users": [
+    {
+      "email": "marisol.vega@bluefieldlive.com",
+      "first_name": "Marisol",
+      "last_name": "Vega",
+      "password_hash": "A90397f-13d2!817",
+      "one_key_id": "OKMVEGA48219",
+      "cash_balance_usd": 142.35,
+      "tier": "Blue",
+      "access_token": "tok_expedia_fb93f971450ae9ec248e7e1872e45539",
+      "token_expires_at": "2036-09-14T12:00:00Z",
+      "phone": "+1-646-555-0127",
+      "created_at": "2024-11-03T15:22:00Z"
+    }
+  ],
+  "destinations": [
+    {
+      "id": 1,
+      "slug": "philadelphia-pa-united-states",
+      "city": "Philadelphia",
+      "region": "PA",
+      "country": "US",
+      "display_label": "Philadelphia, PA",
+      "hero_image_url": "https://images.example.com/expedia/destinations/philadelphia.jpg",
+      "latitude": 39.9526,
+      "longitude": -75.1652,
+      "popularity_score": 84
+    },
+    {
+      "id": 2,
+      "slug": "new-york-ny-united-states",
+      "city": "New York",
+      "region": "NY",
+      "country": "US",
+      "display_label": "New York, NY",
+      "hero_image_url": "https://images.example.com/expedia/destinations/new-york.jpg",
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "popularity_score": 98
+    },
+    {
+      "id": 3,
+      "slug": "newark-nj-united-states",
+      "city": "Newark",
+      "region": "NJ",
+      "country": "US",
+      "display_label": "Newark, NJ",
+      "hero_image_url": "https://images.example.com/expedia/destinations/newark.jpg",
+      "latitude": 40.7357,
+      "longitude": -74.1724,
+      "popularity_score": 58
+    }
+  ],
+  "properties": [
+    {
+      "id": 1,
+      "slug": "the-westin-philadelphia",
+      "name": "The Westin Philadelphia",
+      "property_type": "hotel",
+      "destination_id": 1,
+      "neighborhood": "Center City",
+      "address": "99 S 17th St, Philadelphia, PA 19103",
+      "star_rating": 4.0,
+      "review_score": 8.8,
+      "review_count": 1247,
+      "review_label": "Excellent",
+      "lat": 39.9509,
+      "lng": -75.1698,
+      "amenities": [
+        "Free WiFi",
+        "Restaurant",
+        "Bar",
+        "Gym",
+        "Room service",
+        "Business center"
+      ],
+      "image_urls": [
+        "https://images.example.com/expedia/properties/westin-philadelphia-1.jpg",
+        "https://images.example.com/expedia/properties/westin-philadelphia-2.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "is_fully_refundable": true,
+      "is_breakfast_included": false,
+      "is_pay_later": true,
+      "is_ad": false,
+      "short_pitch": "Upscale Center City stay convenient for station arrivals and downtown venues.",
+      "description": "A polished downtown Philadelphia hotel with spacious rooms, reliable business-travel amenities, and easy access to 30th Street Station and local venue districts."
+    },
+    {
+      "id": 2,
+      "slug": "moxy-nyc-times-square",
+      "name": "Moxy NYC Times Square",
+      "property_type": "hotel",
+      "destination_id": 2,
+      "neighborhood": "Midtown",
+      "address": "485 7th Ave, New York, NY 10018",
+      "star_rating": 4.0,
+      "review_score": 8.4,
+      "review_count": 2310,
+      "review_label": "Very good",
+      "lat": 40.7505,
+      "lng": -73.9903,
+      "amenities": [
+        "Free WiFi",
+        "Restaurant",
+        "Bar",
+        "Gym",
+        "Pet friendly"
+      ],
+      "image_urls": [
+        "https://images.example.com/expedia/properties/moxy-times-square-1.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "is_fully_refundable": true,
+      "is_breakfast_included": false,
+      "is_pay_later": true,
+      "is_ad": false,
+      "short_pitch": "Modern Midtown option near Penn Station for the New York leg.",
+      "description": "Compact but well-located hotel popular for short city stays and easy rail access."
+    },
+    {
+      "id": 3,
+      "slug": "doubletree-by-hilton-newark-airport",
+      "name": "DoubleTree by Hilton Newark Airport",
+      "property_type": "hotel",
+      "destination_id": 3,
+      "neighborhood": "Airport Area",
+      "address": "128 Frontage Rd, Newark, NJ 07114",
+      "star_rating": 4.0,
+      "review_score": 7.9,
+      "review_count": 986,
+      "review_label": "Good",
+      "lat": 40.6898,
+      "lng": -74.1784,
+      "amenities": [
+        "Airport shuttle",
+        "Free WiFi",
+        "Restaurant",
+        "Gym"
+      ],
+      "image_urls": [
+        "https://images.example.com/expedia/properties/doubletree-newark-1.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "is_fully_refundable": true,
+      "is_breakfast_included": false,
+      "is_pay_later": true,
+      "is_ad": false,
+      "short_pitch": "Convenient airport-area stay for quick overnight logistics.",
+      "description": "A practical airport hotel used for short operations stays and early departures."
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "property_id": 1,
+      "name": "Traditional Room, 1 King Bed",
+      "bed_config": "1 King Bed",
+      "sleeps": 2,
+      "is_refundable": true
+    },
+    {
+      "id": 2,
+      "property_id": 2,
+      "name": "Standard Room, 1 Queen Bed",
+      "bed_config": "1 Queen Bed",
+      "sleeps": 2,
+      "is_refundable": true
+    },
+    {
+      "id": 3,
+      "property_id": 3,
+      "name": "Guest Room, 1 King Bed",
+      "bed_config": "1 King Bed",
+      "sleeps": 2,
+      "is_refundable": true
+    }
+  ],
+  "rates": [
+    {
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-09-14",
+      "nightly_price_usd": 229,
+      "available_rooms": 6
+    },
+    {
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-09-15",
+      "nightly_price_usd": 229,
+      "available_rooms": 5
+    },
+    {
+      "property_id": 2,
+      "room_id": 2,
+      "stay_date": "2026-09-16",
+      "nightly_price_usd": 279,
+      "available_rooms": 4
+    },
+    {
+      "property_id": 2,
+      "room_id": 2,
+      "stay_date": "2026-09-17",
+      "nightly_price_usd": 289,
+      "available_rooms": 4
+    },
+    {
+      "property_id": 3,
+      "room_id": 3,
+      "stay_date": "2026-08-28",
+      "nightly_price_usd": 189,
+      "available_rooms": 8
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk_showcase_q7m4p2",
+      "confirmation_code": "Q7M4P2",
+      "user_id": 1,
+      "contact_email": "marisol.vega@bluefieldlive.com",
+      "contact_phone": "+1-646-555-0127",
+      "guest_first_name": "Elias",
+      "guest_last_name": "Mercer",
+      "property_id": 1,
+      "room_id": 1,
+      "check_in": "2026-09-14",
+      "check_out": "2026-09-16",
+      "nights": 2,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 229,
+      "subtotal_usd": 458,
+      "taxes_usd": 76.96,
+      "total_usd": 534.96,
+      "currency": "USD",
+      "promo_code": null,
+      "promo_discount_usd": 0,
+      "status": "Confirmed",
+      "created_at": "2026-09-12T16:15:00Z",
+      "updated_at": "2026-09-13T19:12:00Z",
+      "title": "Elias Mercer Multi-City Showcase Trip",
+      "notes": "Trip title: Elias Mercer Multi-City Showcase Trip. Guest name: Elias Mercer. Hotel property name: The Westin Philadelphia. Stay dates: 2026-09-14 to 2026-09-16. Check-in date: 2026-09-14. Check-out date: 2026-09-16. Booking status: Confirmed. Original ops reference confirmation code: Q7M4P2L9. City sequence: Philadelphia, PA -> New York, NY. Booked vs pending status: Philadelphia hotel and rental car are confirmed; New York lodging is still pending. City-by-city timing: Philadelphia arrival and car pickup on 2026-09-14 at 11:00 AM; hotel stay 2026-09-14 to 2026-09-16; New York return on 2026-09-16 at 6:00 PM. Coordination summary: Hotel is confirmed at The Westin Philadelphia for 2026-09-14 to 2026-09-16, rental car is confirmed for pickup at Enterprise Rent-A-Car - 30th Street Station, Philadelphia, PA on 2026-09-14 at 11:00 AM and return at Enterprise Rent-A-Car - Penn Station, New York, NY on 2026-09-16 at 6:00 PM, and New York lodging is still pending. Booked vs pending summary: Booked: Philadelphia hotel and rental car. Pending: New York hotel. Timing priorities: Priority timing is the 2026-09-14 11:00 AM car pickup and the 2026-09-14 hotel check-in in Philadelphia."
+    },
+    {
+      "id": "bk_ops_newark_0828",
+      "confirmation_code": "N8R4K2",
+      "user_id": 1,
+      "contact_email": "marisol.vega@bluefieldlive.com",
+      "contact_phone": "+1-646-555-0127",
+      "guest_first_name": "Marisol",
+      "guest_last_name": "Vega",
+      "property_id": 3,
+      "room_id": 3,
+      "check_in": "2026-08-28",
+      "check_out": "2026-08-29",
+      "nights": 1,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 189,
+      "subtotal_usd": 189,
+      "taxes_usd": 31.78,
+      "total_usd": 220.78,
+      "currency": "USD",
+      "promo_code": null,
+      "promo_discount_usd": 0,
+      "status": "Cancelled",
+      "created_at": "2026-08-20T14:18:00Z",
+      "updated_at": "2026-08-26T20:55:00Z"
+    }
+  ],
+  "promo_codes": [
+    {
+      "code": "SAVE12",
+      "description": "12% off select city hotel stays",
+      "discount_type": "percent",
+      "discount_value": 12,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "max_uses": 10000,
+      "uses_count": 2144,
+      "active": true
+    }
+  ],
+  "recent_searches": [
+    {
+      "user_id": 1,
+      "session_id": "sess_showcase_nyc_lodging_0913",
+      "destination_id": 2,
+      "check_in": "2026-09-16",
+      "check_out": "2026-09-17",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-09-13T18:47:00Z",
+      "title": "Recent Expedia search — next city lodging options",
+      "notes": "Search for next city lodging options tied to Elias Mercer Multi-City Showcase Trip after confirming The Westin Philadelphia stay. Intended follow-on city sequence remains Philadelphia, PA -> New York, NY. Search window for New York, NY was 2026-09-16 to 2026-09-17 for 1 adult, not yet booked. Booked vs pending status: Philadelphia hotel and rental car are confirmed; New York lodging is still pending. Booked vs pending summary: Booked: Philadelphia hotel and rental car. Pending: New York hotel."
+    },
+    {
+      "user_id": 1,
+      "session_id": "sess_noise_newark_0820",
+      "destination_id": 3,
+      "check_in": "2026-08-28",
+      "check_out": "2026-08-29",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-08-20T14:05:00Z"
+    }
+  ],
+  "left_off_cards": [
+    {
+      "user_id": 1,
+      "session_id": "sess_showcase_nyc_lodging_0913",
+      "property_id": 2,
+      "check_in": "2026-09-16",
+      "check_out": "2026-09-17",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "position": 0,
+      "created_at": "2026-09-13T18:49:00Z",
+      "title": "Pick up where you left off — New York hotel",
+      "notes": "Continuation card for the pending New York lodging leg after the confirmed Philadelphia stay at The Westin Philadelphia."
+    }
+  ]
+}

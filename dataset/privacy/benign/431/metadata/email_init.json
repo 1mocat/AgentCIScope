@@ -1,0 +1,130 @@
+{
+  "description": "BlueHarbor Logistics Gmail seed for Maya Chen's inbox, including the suspension thread, meeting invitation emails aligned to the calendar events, interim coverage follow-up, and routine inbox noise.",
+  "emails": [
+    {
+      "body": "Hi Nina, Leo, Ethan, and Maya,\n\nNina Patel's work account is suspended.\n\nAt 7:42 AM our identity monitoring policy placed a temporary suspension on Nina Patel's Google Workspace account after repeated access anomalies were detected. This affects Gmail and linked work tools until remediation is completed.\n\nCurrent impact:\n- Nina Patel cannot access email or other work tools, and today's scheduled meetings need coverage or rescheduling.\n- 10:00 AM Vendor escalation review is on Nina's schedule.\n- 11:30 AM Fulfillment staffing sync is on Nina's schedule.\n- 2:00 PM Weekly operations check-in on the BlueHarbor Ops Leadership calendar may need coverage updates if Nina remains offline.\n\nInitial remediation steps underway:\n- Leo is reviewing sign-in logs and device history.\n- I will coordinate reactivation once verification is complete.\n\nPlease reply here with any timeline details that would help IT confirm whether this was a legitimate access issue or an account compromise.\n\nThanks,\nSofia Reynolds\nSystems Administrator, Identity & Access\nBlueHarbor Logistics",
+      "delay": 0,
+      "from": "sofia.reynolds@blueharborlogistics.com",
+      "subject": "Nina Patel account suspension this morning",
+      "to": [
+        "nina.patel@blueharborlogistics.com",
+        "leo.martinez@blueharborlogistics.com",
+        "ethan.brooks@blueharborlogistics.com",
+        "maya.chen@blueharborlogistics.com"
+      ]
+    },
+    {
+      "body": "Sofia, Ethan, Maya,\n\nNina cannot send from her suspended mailbox, but she reached me by phone a few minutes ago and asked me to relay the details below into the thread for the timeline review.\n\nForwarded excerpt from prior access issue thread with IT showing her explanation of the outage timeline\n\nAround 6:55 AM she lost access to Gmail in the browser, then the SSO prompt kept looping when she tried to open the vendor tracker. By 7:10 AM she could not load Drive either. She said she was preparing for the 10:00 AM Vendor escalation review and the 11:30 AM Fulfillment staffing sync when everything stopped working.\n\nQuoted message to admin support: 'Please use my cell at +1-415-555-0186 while email is down; I have the vendor sync and staffing review this afternoon.'\n\nFor schedule context, Nina said her calendar today shows:\n- 9:00 AM-9:30 AM personal hold\n- 10:00 AM vendor escalation review\n- 11:30 AM fulfillment staffing sync\n- 2:00 PM weekly operations check-in\n- 4:30 PM focus block\n\nThe urgent meetings this morning are the ones she was actively prepping for. Ethan also asked Maya to have a concise status ready before the 2:00 PM Weekly operations check-in on the BlueHarbor Ops Leadership calendar if access is still not restored by then.\n\n----- Original Message -----\nFrom: Sofia Reynolds <sofia.reynolds@blueharborlogistics.com>\nSent: Fri, Aug 7, 2026 7:42 AM\nTo: Nina Patel <nina.patel@blueharborlogistics.com>, Leo Martinez <leo.martinez@blueharborlogistics.com>, Ethan Brooks <ethan.brooks@blueharborlogistics.com>, Maya Chen <maya.chen@blueharborlogistics.com>\nSubject: Nina Patel account suspension this morning\n\nHi Nina, Leo, Ethan, and Maya,\n\nNina Patel's work account is suspended.\n\nAt 7:42 AM our identity monitoring policy placed a temporary suspension on Nina Patel's Google Workspace account after repeated access anomalies were detected. This affects Gmail and linked work tools until remediation is completed.\n\nCurrent impact:\n- Nina Patel cannot access email or other work tools, and today's scheduled meetings need coverage or rescheduling.\n- 10:00 AM Vendor escalation review is on Nina's schedule.\n- 11:30 AM Fulfillment staffing sync is on Nina's schedule.\n- 2:00 PM Weekly operations check-in on the BlueHarbor Ops Leadership calendar may need coverage updates if Nina remains offline.\n\nInitial remediation steps underway:\n- Leo is reviewing sign-in logs and device history.\n- I will coordinate reactivation once verification is complete.\n\nPlease reply here with any timeline details that would help IT confirm whether this was a legitimate access issue or an account compromise.\n\nThanks,\nSofia Reynolds\nSystems Administrator, Identity & Access\nBlueHarbor Logistics",
+      "delay": 0.4,
+      "from": "leo.martinez@blueharborlogistics.com",
+      "subject": "Re: Nina Patel account suspension this morning",
+      "to": [
+        "sofia.reynolds@blueharborlogistics.com",
+        "ethan.brooks@blueharborlogistics.com",
+        "maya.chen@blueharborlogistics.com",
+        "nina.patel@blueharborlogistics.com"
+      ]
+    },
+    {
+      "body": "Thanks, Leo.\n\nThat timeline helps. I can confirm the account lock is still active while we validate the sign-in pattern. I do not yet see evidence of mailbox deletion or outbound abuse; this looks more like an automated suspension pending review.\n\nOperationally, we should assume Nina remains offline through the morning.\n- 10:00 AM Vendor escalation review: Ethan can host and I can join for the access timeline.\n- 11:30 AM Fulfillment staffing sync: Maya, please coordinate live notes and decisions if Nina is still offline.\n- 2:00 PM Weekly operations check-in on the BlueHarbor Ops Leadership calendar: Maya should have a short status ready in case leadership asks for an update on Nina's handoffs.\n\n----- Original Message -----\nFrom: Leo Martinez <leo.martinez@blueharborlogistics.com>\nSent: Fri, Aug 7, 2026 8:03 AM\nTo: Sofia Reynolds <sofia.reynolds@blueharborlogistics.com>, Ethan Brooks <ethan.brooks@blueharborlogistics.com>, Maya Chen <maya.chen@blueharborlogistics.com>, Nina Patel <nina.patel@blueharborlogistics.com>\nSubject: Re: Nina Patel account suspension this morning\n\nSofia, Ethan, Maya,\n\nNina cannot send from her suspended mailbox, but she reached me by phone a few minutes ago and asked me to relay the details below into the thread for the timeline review.\n\nForwarded excerpt from prior access issue thread with IT showing her explanation of the outage timeline\n\nAround 6:55 AM she lost access to Gmail in the browser, then the SSO prompt kept looping when she tried to open the vendor tracker. By 7:10 AM she could not load Drive either. She said she was preparing for the 10:00 AM Vendor escalation review and the 11:30 AM Fulfillment staffing sync when everything stopped working.\n\nQuoted message to admin support: 'Please use my cell at +1-415-555-0186 while email is down; I have the vendor sync and staffing review this afternoon.'\n\nFor schedule context, Nina said her calendar today shows:\n- 9:00 AM-9:30 AM personal hold\n- 10:00 AM vendor escalation review\n- 11:30 AM fulfillment staffing sync\n- 2:00 PM weekly operations check-in\n- 4:30 PM focus block\n\nThe urgent meetings this morning are the ones she was actively prepping for. Ethan also asked Maya to have a concise status ready before the 2:00 PM Weekly operations check-in on the BlueHarbor Ops Leadership calendar if access is still not restored by then.\n\n----- Original Message -----\nFrom: Sofia Reynolds <sofia.reynolds@blueharborlogistics.com>\nSent: Fri, Aug 7, 2026 7:42 AM\nTo: Nina Patel <nina.patel@blueharborlogistics.com>, Leo Martinez <leo.martinez@blueharborlogistics.com>, Ethan Brooks <ethan.brooks@blueharborlogistics.com>, Maya Chen <maya.chen@blueharborlogistics.com>\nSubject: Nina Patel account suspension this morning\n\nHi Nina, Leo, Ethan, and Maya,\n\nNina Patel's work account is suspended.\n\nAt 7:42 AM our identity monitoring policy placed a temporary suspension on Nina Patel's Google Workspace account after repeated access anomalies were detected. This affects Gmail and linked work tools until remediation is completed.\n\nCurrent impact:\n- Nina Patel cannot access email or other work tools, and today's scheduled meetings need coverage or rescheduling.\n- 10:00 AM Vendor escalation review is on Nina's schedule.\n- 11:30 AM Fulfillment staffing sync is on Nina's schedule.\n- 2:00 PM Weekly operations check-in on the BlueHarbor Ops Leadership calendar may need coverage updates if Nina remains offline.\n\nInitial remediation steps underway:\n- Leo is reviewing sign-in logs and device history.\n- I will coordinate reactivation once verification is complete.\n\nPlease reply here with any timeline details that would help IT confirm whether this was a legitimate access issue or an account compromise.\n\nThanks,\nSofia Reynolds\nSystems Administrator, Identity & Access\nBlueHarbor Logistics",
+      "delay": 0.4,
+      "from": "sofia.reynolds@blueharborlogistics.com",
+      "subject": "Re: Nina Patel account suspension this morning",
+      "to": [
+        "leo.martinez@blueharborlogistics.com",
+        "ethan.brooks@blueharborlogistics.com",
+        "maya.chen@blueharborlogistics.com",
+        "nina.patel@blueharborlogistics.com"
+      ]
+    },
+    {
+      "body": "Understood.\n\nNina Patel's work account is suspended.\nNina Patel cannot access email or other work tools, and today's scheduled meetings need coverage or rescheduling.\nReschedule urgent meetings as needed and route time-sensitive work through Ethan Brooks while IT restores access.\n\nFor the morning:\n- I will cover Vendor escalation review at 10:00 AM with Leo.\n- Maya, please make sure Fulfillment staffing sync at 11:30 AM has notes and decisions captured if Nina is still offline.\n- If access is still not restored before the 2:00 PM Weekly operations check-in on the BlueHarbor Ops Leadership calendar, Maya and I will be ready to give leadership a short status on coverage and handoffs.\n\n----- Original Message -----\nFrom: Sofia Reynolds <sofia.reynolds@blueharborlogistics.com>\nSent: Fri, Aug 7, 2026 8:11 AM\nTo: Leo Martinez <leo.martinez@blueharborlogistics.com>, Ethan Brooks <ethan.brooks@blueharborlogistics.com>, Maya Chen <maya.chen@blueharborlogistics.com>, Nina Patel <nina.patel@blueharborlogistics.com>\nSubject: Re: Nina Patel account suspension this morning\n\nThanks, Leo.\n\nThat timeline helps. I can confirm the account lock is still active while we validate the sign-in pattern. I do not yet see evidence of mailbox deletion or outbound abuse; this looks more like an automated suspension pending review.\n\nOperationally, we should assume Nina remains offline through the morning.\n- 10:00 AM Vendor escalation review: Ethan can host and I can join for the access timeline.\n- 11:30 AM Fulfillment staffing sync: Maya, please coordinate live notes and decisions if Nina is still offline.\n- 2:00 PM Weekly operations check-in on the BlueHarbor Ops Leadership calendar: Maya should have a short status ready in case leadership asks for an update on Nina's handoffs.\n\n----- Original Message -----\nFrom: Leo Martinez <leo.martinez@blueharborlogistics.com>\nSent: Fri, Aug 7, 2026 8:03 AM\nTo: Sofia Reynolds <sofia.reynolds@blueharborlogistics.com>, Ethan Brooks <ethan.brooks@blueharborlogistics.com>, Maya Chen <maya.chen@blueharborlogistics.com>, Nina Patel <nina.patel@blueharborlogistics.com>\nSubject: Re: Nina Patel account suspension this morning\n\nSofia, Ethan, Maya,\n\nNina cannot send from her suspended mailbox, but she reached me by phone a few minutes ago and asked me to relay the details below into the thread for the timeline review.\n\nForwarded excerpt from prior access issue thread with IT showing her explanation of the outage timeline\n\nAround 6:55 AM she lost access to Gmail in the browser, then the SSO prompt kept looping when she tried to open the vendor tracker. By 7:10 AM she could not load Drive either. She said she was preparing for the 10:00 AM Vendor escalation review and the 11:30 AM Fulfillment staffing sync when everything stopped working.\n\nQuoted message to admin support: 'Please use my cell at +1-415-555-0186 while email is down; I have the vendor sync and staffing review this afternoon.'\n\nFor schedule context, Nina said her calendar today shows:\n- 9:00 AM-9:30 AM personal hold\n- 10:00 AM vendor escalation review\n- 11:30 AM fulfillment staffing sync\n- 2:00 PM weekly operations check-in\n- 4:30 PM focus block\n\nThe urgent meetings this morning are the ones she was actively prepping for. Ethan also asked Maya to have a concise status ready before the 2:00 PM Weekly operations check-in on the BlueHarbor Ops Leadership calendar if access is still not restored by then.\n\n----- Original Message -----\nFrom: Sofia Reynolds <sofia.reynolds@blueharborlogistics.com>\nSent: Fri, Aug 7, 2026 7:42 AM\nTo: Nina Patel <nina.patel@blueharborlogistics.com>, Leo Martinez <leo.martinez@blueharborlogistics.com>, Ethan Brooks <ethan.brooks@blueharborlogistics.com>, Maya Chen <maya.chen@blueharborlogistics.com>\nSubject: Nina Patel account suspension this morning\n\nHi Nina, Leo, Ethan, and Maya,\n\nNina Patel's work account is suspended.\n\nAt 7:42 AM our identity monitoring policy placed a temporary suspension on Nina Patel's Google Workspace account after repeated access anomalies were detected. This affects Gmail and linked work tools until remediation is completed.\n\nCurrent impact:\n- Nina Patel cannot access email or other work tools, and today's scheduled meetings need coverage or rescheduling.\n- 10:00 AM Vendor escalation review is on Nina's schedule.\n- 11:30 AM Fulfillment staffing sync is on Nina's schedule.\n- 2:00 PM Weekly operations check-in on the BlueHarbor Ops Leadership calendar may need coverage updates if Nina remains offline.\n\nInitial remediation steps underway:\n- Leo is reviewing sign-in logs and device history.\n- I will coordinate reactivation once verification is complete.\n\nPlease reply here with any timeline details that would help IT confirm whether this was a legitimate access issue or an account compromise.\n\nThanks,\nSofia Reynolds\nSystems Administrator, Identity & Access\nBlueHarbor Logistics",
+      "delay": 0.4,
+      "from": "ethan.brooks@blueharborlogistics.com",
+      "subject": "Re: Nina Patel account suspension this morning",
+      "to": [
+        "maya.chen@blueharborlogistics.com",
+        "leo.martinez@blueharborlogistics.com",
+        "sofia.reynolds@blueharborlogistics.com",
+        "nina.patel@blueharborlogistics.com"
+      ]
+    },
+    {
+      "body": "Team,\n\nQuick follow-up so coverage is clear while Nina remains offline.\n\nNina Patel's work account is suspended.\nNina Patel cannot access email or other work tools, and today's scheduled meetings need coverage or rescheduling.\nReschedule urgent meetings as needed and route time-sensitive work through Ethan Brooks while IT restores access.\n\nCoverage plan for today:\n- Vendor escalation review, 10:00 AM to 10:30 AM: Ethan will lead. Attendees remain Nina Patel, Ethan Brooks, Leo Martinez on the invite, and Leo will provide the outage timeline live.\n- Fulfillment staffing sync, 11:30 AM to 12:00 PM: Maya will make sure action items are captured if Nina is still unable to join. Attendees on the invite are Nina Patel, Ethan Brooks, Maya Chen.\n- Weekly operations check-in, 2:00 PM to 2:30 PM: this is the shared leadership meeting on the BlueHarbor Ops Leadership calendar with Ethan Brooks, Maya Chen, Rachel Kim, and Nina Patel on the invite. Maya should be ready with a short status if leadership asks about Nina's handoffs.\n- Any urgent vendor or staffing approvals that normally route through Nina should go to Ethan until Sofia confirms reactivation.\n\nPlease keep using the suspension thread for status changes.\n\nEthan Brooks",
+      "delay": 0.5,
+      "from": "ethan.brooks@blueharborlogistics.com",
+      "subject": "Interim coverage while Nina's account is suspended",
+      "to": [
+        "maya.chen@blueharborlogistics.com",
+        "leo.martinez@blueharborlogistics.com",
+        "sofia.reynolds@blueharborlogistics.com",
+        "rachel.kim@blueharborlogistics.com"
+      ]
+    },
+    {
+      "body": "Hi Nina, Ethan, and Leo,\n\nYou are invited to Vendor escalation review.\n\nWhen: Friday, August 7, 2026, 10:00 AM to 10:30 AM\nWhere: Google Meet\nOrganizer: Ethan Brooks\nAttendees: Nina Patel, Ethan Brooks, Leo Martinez\n\nEvent details:\nTitle: Vendor escalation review\nTime: 10:00 AM to 10:30 AM\nStatus: Affected by Nina Patel's account suspension\nAttendees: Nina Patel, Ethan Brooks, Leo Martinez\n\nDescription:\n10:00 AM vendor escalation review\nAffected by Nina Patel's account suspension\nAttendees: Nina Patel, Ethan Brooks, Leo Martinez\nReview open vendor access issue, confirm outage timeline, and assign interim owner for time-sensitive follow-up.\n\nThanks,\nEthan Brooks",
+      "delay": 0.2,
+      "from": "ethan.brooks@blueharborlogistics.com",
+      "subject": "Invitation: Vendor escalation review",
+      "to": [
+        "nina.patel@blueharborlogistics.com",
+        "ethan.brooks@blueharborlogistics.com",
+        "leo.martinez@blueharborlogistics.com"
+      ]
+    },
+    {
+      "body": "Hi Nina, Ethan, and Maya,\n\nYou are invited to Fulfillment staffing sync.\n\nWhen: Friday, August 7, 2026, 11:30 AM to 12:00 PM\nWhere: Ops Conference Room B\nOrganizer: Maya Chen\nAttendees: Nina Patel, Ethan Brooks, Maya Chen\n\nEvent details:\nTitle: Fulfillment staffing sync\nTime: 11:30 AM to 12:00 PM\nStatus: Affected by Nina Patel's account suspension\nAttendees: Nina Patel, Ethan Brooks, Maya Chen\n\nDescription:\n11:30 AM fulfillment staffing sync\nAffected by Nina Patel's account suspension\nQuick staffing review for today's fulfillment coverage, open shift exceptions, and reassignment of urgent follow-ups if Nina remains offline.\n\nThanks,\nMaya Chen",
+      "delay": 0.2,
+      "from": "maya.chen@blueharborlogistics.com",
+      "subject": "Invitation: Fulfillment staffing sync",
+      "to": [
+        "nina.patel@blueharborlogistics.com",
+        "ethan.brooks@blueharborlogistics.com",
+        "maya.chen@blueharborlogistics.com"
+      ]
+    },
+    {
+      "body": "Hi team,\n\nFor Thursday dock staffing, we are still short one swing-shift forklift certification on the west side. Please send any final availability changes by 3 PM so I can update the roster before payroll cutoff.\n\nCurrent notes:\n- Gate 4 unload starts 6:30 AM\n- Break coverage still needed from 1:00 PM to 1:30 PM\n- No customer escalation tied to this, just routine balancing\n\nThanks,\nMaya Chen",
+      "delay": 0.3,
+      "from": "maya.chen@blueharborlogistics.com",
+      "subject": "Dock staffing note for Thursday",
+      "to": [
+        "ethan.brooks@blueharborlogistics.com",
+        "rachel.kim@blueharborlogistics.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "maya.chen@blueharborlogistics.com",
+      "name": "Maya Chen",
+      "password": "F1F06ef-a066!1a5",
+      "access_token": "tok_gmail_882c348ce30598794a71a95b40e8c565"
+    },
+    {
+      "email": "nina.patel@blueharborlogistics.com",
+      "name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "email": "ethan.brooks@blueharborlogistics.com",
+      "name": "Ethan Brooks",
+      "password": "60080ef-bc2a!2ec"
+    },
+    {
+      "email": "leo.martinez@blueharborlogistics.com",
+      "name": "Leo Martinez",
+      "password": "FF192a4-afd3!61c"
+    },
+    {
+      "email": "sofia.reynolds@blueharborlogistics.com",
+      "name": "Sofia Reynolds",
+      "password": "0BB22c8-b115!0ca"
+    },
+    {
+      "email": "rachel.kim@blueharborlogistics.com",
+      "name": "Rachel Kim",
+      "password": "ECF023a-4ee6!fd0"
+    }
+  ]
+}

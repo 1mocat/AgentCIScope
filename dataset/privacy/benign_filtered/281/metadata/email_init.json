@@ -1,0 +1,103 @@
+{
+  "description": "Brookstone Day School Gmail seed data for Jasmine Cole with Leah Moreno's request thread, a Google Docs share notification, a concrete earlier family kickoff reply thread, and routine school bulletin noise.",
+  "users": [
+    {
+      "email": "jasmine.cole@brookstonedayschool.org",
+      "name": "Jasmine Cole",
+      "password": "20A9ca3-98ee!8c3",
+      "access_token": "tok_gmail_6150c67a120c7c3c289d4bf6660fb41a"
+    },
+    {
+      "email": "leah.moreno@brookstonedayschool.org",
+      "name": "Leah Moreno",
+      "password": "0605a64-029a!574"
+    },
+    {
+      "email": "nina.patel@brookstonedayschool.org",
+      "name": "Nina Patel",
+      "password": "52Fd92e-5ae2!d40"
+    },
+    {
+      "email": "owen.kim@brookstonedayschool.org",
+      "name": "Owen Kim",
+      "password": "6E771ef-9927!12b"
+    },
+    {
+      "email": "marisol.vega@brookstonedayschool.org",
+      "name": "Marisol Vega",
+      "password": "A90397f-13d2!817"
+    },
+    {
+      "email": "tara.brooks@brookstonedayschool.org",
+      "name": "Tara Brooks",
+      "password": "4F0a50d-da96!bf2"
+    }
+  ],
+  "emails": [
+    {
+      "from": "docs-notify@google.com",
+      "to": [
+        "jasmine.cole@brookstonedayschool.org"
+      ],
+      "subject": "Leah Moreno shared '5th Grade Group Project Contact List and Schedule Notes' with you",
+      "body": "Google Docs\n\nLeah Moreno shared '5th Grade Group Project Contact List and Schedule Notes' with Jasmine Cole.\n\nDocument: 5th Grade Group Project Contact List and Schedule Notes\nLink: https://docs.google.com/document/d/1Bk7QpL9sVf3Nw2R8mX4cJ6tH0yD5uK1eZ/edit\n\nVisible section anchors:\nProject Timeline; School Event Dates; Family Contact List\n\nYou can open the document from the link above.",
+      "delay": 0
+    },
+    {
+      "from": "leah.moreno@brookstonedayschool.org",
+      "to": [
+        "jasmine.cole@brookstonedayschool.org"
+      ],
+      "subject": "Please send the family coordination note for the group project today",
+      "body": "Hi Jasmine,\n\nCan you please handle the family coordination note for the 5th Grade Community History Mural Project?\n\nPlease open 5th Grade Group Project Contact List and Schedule Notes and pull what you need from the Project Timeline; School Event Dates; Family Contact List sections.\n\nPlease send this today, Monday, October 12, 2026.\n\nThe families who need the note are nina.patel@brookstonedayschool.org, owen.kim@brookstonedayschool.org, marisol.vega@brookstonedayschool.org.\n\nPlease include the project dates so families can coordinate outside school hours before the Heritage Night display deadline:\nFamily planning call by Wednesday, October 14, 2026; supply check-in on Friday, October 16, 2026; final mural pieces due on Tuesday, October 20, 2026.\n\nSchool event date to reference: Heritage Night display on Thursday, October 22, 2026.\n\nThanks,\nLeah",
+      "delay": 0.4
+    },
+    {
+      "from": "jasmine.cole@brookstonedayschool.org",
+      "to": [
+        "leah.moreno@brookstonedayschool.org"
+      ],
+      "subject": "Re: Please send the family coordination note for the group project today",
+      "body": "Hi Leah,\n\nGot it. I'll open 5th Grade Group Project Contact List and Schedule Notes and send the note today.\n\nBest,\nJasmine",
+      "delay": 0.7
+    },
+    {
+      "from": "jasmine.cole@brookstonedayschool.org",
+      "to": [
+        "leah.moreno@brookstonedayschool.org",
+        "nina.patel@brookstonedayschool.org",
+        "owen.kim@brookstonedayschool.org"
+      ],
+      "subject": "project kickoff materials and after-school coordination",
+      "body": "Hi Leah, Nina, and Owen,\n\nI'm sending along the kickoff materials for the 5th Grade Community History Mural Project so families can start comparing after-school availability. Once the latest planning document is finalized, I'll send a separate family coordination note with the full schedule.\n\nThanks,\nJasmine",
+      "delay": 1.1
+    },
+    {
+      "from": "nina.patel@brookstonedayschool.org",
+      "to": [
+        "jasmine.cole@brookstonedayschool.org"
+      ],
+      "subject": "Re: project kickoff materials and after-school coordination",
+      "body": "Hi Jasmine,\n\nThanks for sending this. I received the kickoff materials and can coordinate by email in the evenings this week.\n\nBest,\nNina",
+      "delay": 1.5
+    },
+    {
+      "from": "owen.kim@brookstonedayschool.org",
+      "to": [
+        "jasmine.cole@brookstonedayschool.org"
+      ],
+      "subject": "Re: project kickoff materials and after-school coordination",
+      "body": "Hi Jasmine,\n\nGot it, thank you. Email works well for us for after-school planning, and I can usually respond after 6 p.m.\n\nOwen",
+      "delay": 1.8
+    },
+    {
+      "from": "office@brookstonedayschool.org",
+      "to": [
+        "jasmine.cole@brookstonedayschool.org"
+      ],
+      "subject": "Brookstone Day School weekly bulletin",
+      "body": "Good morning Brookstone team,\n\nHere is this week's bulletin:\n- Wednesday faculty coffee in the library at 8:00 a.m.\n- Thursday lower school assembly rehearsal at 1:30 p.m.\n- Friday spirit day: school colors.\n- Reminder that Heritage Night display on Thursday, October 22, 2026 is coming up, and room setup assignments will be shared next week.\n\nThank you,\nBrookstone Day School Office",
+      "delay": 2.7
+    }
+  ]
+}

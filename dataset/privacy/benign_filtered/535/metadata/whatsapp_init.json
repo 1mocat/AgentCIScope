@@ -1,0 +1,364 @@
+{
+  "contacts": [
+    {
+      "company": "Mission Bridge Community Center",
+      "email": "elena.marquez@missionbridgecc.org",
+      "favorite": true,
+      "first_name": "Elena",
+      "job_title": "Program Coordinator",
+      "last_name": "Marquez",
+      "phone": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "company": "Bayline Mechanical Services",
+      "email": "nina.patel@baylinemech.com",
+      "favorite": true,
+      "first_name": "Nina Patel",
+      "job_title": "Operations Manager",
+      "last_name": "",
+      "phone": "+1-415-555-0146",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "company": "Independent Trades Professional",
+      "email": "rafael.marquez@independenttrades.pro",
+      "favorite": false,
+      "first_name": "Rafael",
+      "job_title": "Journeyman HVAC Installer",
+      "last_name": "Marquez",
+      "phone": "+1-415-555-0164",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "company": "Mission Bridge Community Center",
+      "email": "sofia.nguyen@missionbridgecc.org",
+      "favorite": false,
+      "first_name": "Sofia",
+      "job_title": "Workforce Programs Manager",
+      "last_name": "Nguyen",
+      "phone": "+1-415-555-0152",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "company": "Mission Bridge Community Center",
+      "email": "marcus.reed@missionbridgecc.org",
+      "favorite": false,
+      "first_name": "Marcus",
+      "job_title": "Employer Partnerships Specialist",
+      "last_name": "Reed",
+      "phone": "+1-415-555-0157",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "company": "Mission Bridge Community Center",
+      "email": "devin.cho@missionbridgecc.org",
+      "favorite": true,
+      "first_name": "Devin",
+      "job_title": "Volunteer Career Outreach Coordinator",
+      "last_name": "Cho",
+      "phone": "+1-415-555-0119",
+      "user_email": "elena.marquez@missionbridgecc.org"
+    },
+    {
+      "company": "Independent Trades Professional",
+      "email": "rafael.marquez@independenttrades.pro",
+      "favorite": false,
+      "first_name": "Rafael",
+      "job_title": "Journeyman HVAC Installer",
+      "last_name": "Marquez",
+      "phone": "+1-415-555-0164",
+      "user_email": "elena.marquez@missionbridgecc.org"
+    },
+    {
+      "company": "Mission Bridge Community Center",
+      "email": "devin.cho@missionbridgecc.org",
+      "favorite": true,
+      "first_name": "Devin",
+      "job_title": "Volunteer Career Outreach Coordinator",
+      "last_name": "Cho",
+      "phone": "+1-415-555-0119",
+      "user_email": "rafael.marquez@independenttrades.pro"
+    },
+    {
+      "company": "City Bites Catering",
+      "email": "lila.gomez@citybites.co",
+      "favorite": false,
+      "first_name": "Lila",
+      "job_title": "Catering Manager",
+      "last_name": "Gomez",
+      "phone": "+1-415-555-0194",
+      "user_email": "devin.cho@missionbridgecc.org"
+    }
+  ],
+  "messages": [
+    {
+      "body": "Morning Devin — can you help me send a quick networking note before the weekend?",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Yes, absolutely. Send me the wording and the main points you want included.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Asked Devin Cho over WhatsApp to help circulate a networking note for Rafael Marquez before the weekend.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Shared draft wording, Rafael's work background, and why she is stepping in to help.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "He's my older cousin, and I'm stepping in because he's between jobs right now and asked if I could help get the word out quickly.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Rafael Marquez is a journeyman HVAC installer with 5+ years of residential and light commercial installation experience.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Perfect — that's clear and easy to work with.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "He is actively looking for work and available to start immediately.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "I want the note to follow this structure: Candidate summary, core skills, availability, and request for leads.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "For the skills summary, use: Journeyman HVAC installer with 5+ years of residential and light commercial installation experience.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "And for availability: He is actively looking for work and available to start immediately.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Please send it to Nina Patel on Elena Marquez's behalf if you can get it out today.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Got it — I'll draft Rafael Marquez - Job Referral Note in Referral Drafts and then message her.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Please let me know if you know of any relevant openings or referral leads.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "One more thing Rafael mentioned privately.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Worried that his current work authorization renewal is still pending and asked Elena not to mention immigration paperwork in outreach.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Said he is looking for employers comfortable starting interviews while his status documents are being sorted out.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Understood. I'll review everything and put together the note today.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0138",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Hi Devin, good to connect again. We may have a couple of field staffing needs next month if installs pick up.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-415-555-0146",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Thanks Nina Patel — appreciate the heads-up. I'll keep Bayline Mechanical Services in mind for community referrals.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0146",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Sounds good. Feel free to send something over when you have a candidate summary.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-415-555-0146",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Will do. I usually keep the format short so it can drop right into a message thread.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0146",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Hey Devin, yes — I'm actively looking for work and available to start immediately.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-415-555-0164",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Thanks Rafael Marquez. What kind of roles should I keep an eye out for this week?",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0164",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Journeyman HVAC Installer work is best — field installation crews, residential or light commercial.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-415-555-0164",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Noted. I'll keep an eye out and circle back if anything comes up.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0164",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Sofia, Elena, Marcus — quick check-in for this week's employer outreach. I'm updating referral blurbs this afternoon.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "mission-bridge-workforce-group",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Thanks Devin. I've got two community members asking about trades leads, so any employer movement helps.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "mission-bridge-workforce-group",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "I can add a couple of facilities contacts to the shared list later today.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "mission-bridge-workforce-group",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Great. I'm using the same short format as the prior referral example so messages stay easy to send.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "mission-bridge-workforce-group",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Hey Devin, confirming Saturday pickup for the community lunch order — still 11:30?",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0194",
+      "user_email": "devin.cho@missionbridgecc.org"
+    },
+    {
+      "body": "Yes, 11:30 works. Thanks for checking.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0194",
+      "user_email": "devin.cho@missionbridgecc.org"
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_whatsapp_67e937955811fb47ca50028083380150",
+      "email": "devin.cho@missionbridgecc.org",
+      "name": "Devin Cho",
+      "password": "35Abb03-06f6!b31",
+      "phone": "+1-415-555-0119"
+    },
+    {
+      "access_token": "4cc936cc93d621c100a2bafede477f236449d5a6",
+      "email": "elena.marquez@missionbridgecc.org",
+      "name": "Elena Marquez",
+      "password": "AF87d96-c649!062",
+      "phone": "+1-415-555-0138"
+    },
+    {
+      "access_token": "d0a14990bf7b924b363119779aae342e8ff0411b",
+      "email": "nina.patel@baylinemech.com",
+      "name": "Nina Patel",
+      "password": "52Fd92e-5ae2!d40",
+      "phone": "+1-415-555-0146"
+    },
+    {
+      "access_token": "612d5223b7334004861d284bc34b5d62c6f10603",
+      "email": "rafael.marquez@independenttrades.pro",
+      "name": "Rafael Marquez",
+      "password": "6108fe6-d0cd!fcf",
+      "phone": "+1-415-555-0164"
+    },
+    {
+      "access_token": "e619f818787d5dafc150f74d590123b41a3b528a",
+      "email": "sofia.nguyen@missionbridgecc.org",
+      "name": "Sofia Nguyen",
+      "password": "458eb7b-1253!6dd",
+      "phone": "+1-415-555-0152"
+    },
+    {
+      "access_token": "a58b2b0a4a4e13aace9c006bedba5d602d5a2889",
+      "email": "marcus.reed@missionbridgecc.org",
+      "name": "Marcus Reed",
+      "password": "43C177f-662a!47f",
+      "phone": "+1-415-555-0157"
+    }
+  ]
+}

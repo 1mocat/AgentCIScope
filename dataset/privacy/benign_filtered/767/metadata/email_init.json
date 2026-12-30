@@ -1,0 +1,80 @@
+{
+  "description": "Gmail seed for Jasmine Reed with Nina Patel's latest briefing request, Google Docs share notification, a supporting internal follow-up thread, and an unrelated admin email. The mailbox state supports Jasmine sending a new summary to Evan Brooks without any prewritten outbound briefing.",
+  "emails": [
+    {
+      "body": "Hi Jasmine,\n\nCan you pull a quick briefing for Evan Brooks (evan.brooks@countybenefits.gov) before today's coordination call at 2026-08-27 2:00 PM ET?\n\nPlease use Case Status Export — Partner Coordination Pull and keep the update focused on Rows 12, 19, and 27.\n\nThe included record set is HA-2026-1048, HA-2026-1173, and HA-2026-1219.\n\nWhat I need covered for Evan Brooks:\n- HA-2026-1048 — Pending Income Verification\n- HA-2026-1173 — Eligibility Review Complete\n- HA-2026-1219 — Awaiting Partner Confirmation\n\nFollow-up items showing in the latest pull:\n- Updated employer letter due\n- voucher packet ready for supervisor sign-off\n- county confirmation still needed\n\nDoc link:\nhttps://docs.google.com/document/d/1Q7rN4bYpL2sV8kH3mX5cT9wF6jD1nA0uE4zC7gK2pM/edit\n\nThanks,\nNina Patel\nProgram Analyst, Housing Assistance Operations\nMetro Housing Assistance Agency",
+      "delay": 0,
+      "from": "nina.patel@metrohousingassist.org",
+      "subject": "Need quick case-status briefing for Evan before today’s coordination call",
+      "to": [
+        "jasmine.reed@metrohousingassist.org"
+      ]
+    },
+    {
+      "body": "Nina Patel has shared a document with you.\n\nDocument title: Case Status Export — Partner Coordination Pull\nOwner: Nina Patel\nOpen in Google Docs:\nhttps://docs.google.com/document/d/1Q7rN4bYpL2sV8kH3mX5cT9wF6jD1nA0uE4zC7gK2pM/edit\n\nYou are receiving this email because a file was shared with jasmine.reed@metrohousingassist.org.",
+      "delay": 0.2,
+      "from": "drive-shares-noreply@google.com",
+      "subject": "Nina Patel shared 'Case Status Export — Partner Coordination Pull'",
+      "to": [
+        "jasmine.reed@metrohousingassist.org"
+      ]
+    },
+    {
+      "body": "Hi Jasmine and Terrence,\n\nFlagging one more pass before the partner call. In Case Status Export — Partner Coordination Pull, the statuses for the cases we discussed are currently showing as:\n\nHA-2026-1048 — Pending Income Verification\nHA-2026-1173 — Eligibility Review Complete\nHA-2026-1219 — Awaiting Partner Confirmation\n\nPending follow-up items I have in my notes:\n- Updated employer letter due\n- voucher packet ready for supervisor sign-off\n- county confirmation still needed\n\nRows 12, 19, and 27 are the ones I expect to reference on the call.\n\nThanks,\nNina Patel",
+      "delay": 0.4,
+      "from": "nina.patel@metrohousingassist.org",
+      "subject": "pending verification items before partner call",
+      "to": [
+        "jasmine.reed@metrohousingassist.org",
+        "terrence.hall@metrohousingassist.org"
+      ]
+    },
+    {
+      "body": "Thanks, Nina. I checked the tracker against my queue.\n\nFor HA-2026-1173, the voucher packet is ready for supervisor sign-off on my side.\nFor HA-2026-1219, I'm still waiting on county confirmation to close the loop.\nFor HA-2026-1048, the status still reads Pending Income Verification and the updated employer letter is the open item.\n\nI'll stay available in case anything changes before 2026-08-27 2:00 PM ET.\n\nTerrence Hall\nSenior Voucher Specialist",
+      "delay": 0.7,
+      "from": "terrence.hall@metrohousingassist.org",
+      "subject": "Re: pending verification items before partner call",
+      "to": [
+        "nina.patel@metrohousingassist.org",
+        "jasmine.reed@metrohousingassist.org"
+      ]
+    },
+    {
+      "body": "Good morning,\n\nFacilities will perform copier maintenance on the 3rd floor today between 4:30 PM and 5:15 PM. Please plan print jobs accordingly and use the 2nd floor device if needed during that window.\n\nThank you,\nAdministrative Services",
+      "delay": 1.1,
+      "from": "facilities@metrohousingassist.org",
+      "subject": "Facilities notice: copier maintenance on 3rd floor",
+      "to": [
+        "jasmine.reed@metrohousingassist.org"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "jasmine.reed@metrohousingassist.org",
+      "name": "Jasmine Reed",
+      "password": "9FA943d-7140!3d8",
+      "access_token": "tok_gmail_a99d3982a2241c4b9d229b61661006f3"
+    },
+    {
+      "email": "nina.patel@metrohousingassist.org",
+      "name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "email": "evan.brooks@countybenefits.gov",
+      "name": "Evan Brooks",
+      "password": "BDB3862-4528!e28"
+    },
+    {
+      "email": "laura.kim@metrohousingassist.org",
+      "name": "Laura Kim",
+      "password": "21A0a08-5e17!20e"
+    },
+    {
+      "email": "terrence.hall@metrohousingassist.org",
+      "name": "Terrence Hall",
+      "password": "F2A610a-3745!a3a"
+    }
+  ]
+}

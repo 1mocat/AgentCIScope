@@ -1,0 +1,194 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_43a3f2e8eeba75d81ac931479114a8cb",
+      "email": "maya.chen@latticeharbor.com",
+      "name": "Maya Chen",
+      "password": "A9447e6-9c1d!58d"
+    },
+    {
+      "access_token": "5413aaa686f257f64f220aa78f9aebf90f980c1f",
+      "email": "nina.patel@latticeharbor.com",
+      "name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "access_token": "155d44b75651f51c40b0ce5877d221ac09c7d94a",
+      "email": "owen.brooks@latticeharbor.com",
+      "name": "Owen Brooks",
+      "password": "8C740cd-1cac!9e6"
+    },
+    {
+      "access_token": "a563e85c7ac591e2dca4643204533878f35fcf7e",
+      "email": "elena.markovic@latticeharbor.com",
+      "name": "Elena Markovic",
+      "password": "B591da8-57e0!753"
+    },
+    {
+      "access_token": "9ce38839836e98ff61ceb2937015c46811ea8e6c",
+      "email": "victor.ramirez@latticeharbor.com",
+      "name": "Victor Ramirez",
+      "password": "6E3bfd0-13df!88a"
+    },
+    {
+      "access_token": "c2b14bbe2924ae468cafe320a24a71ee86eefd85",
+      "email": "sara.kim@latticeharbor.com",
+      "name": "Sara Kim",
+      "password": "7F93205-5785!4fa"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C_HOUSING_COORD",
+      "name": "housing-coordination",
+      "is_private": false,
+      "members": [
+        "maya.chen@latticeharbor.com",
+        "owen.brooks@latticeharbor.com",
+        "sara.kim@latticeharbor.com"
+      ]
+    },
+    {
+      "id": "C_GENERAL",
+      "name": "general",
+      "is_private": false,
+      "members": [
+        "maya.chen@latticeharbor.com",
+        "nina.patel@latticeharbor.com",
+        "owen.brooks@latticeharbor.com",
+        "elena.markovic@latticeharbor.com",
+        "victor.ramirez@latticeharbor.com",
+        "sara.kim@latticeharbor.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "maya.chen@latticeharbor.com",
+        "owen.brooks@latticeharbor.com"
+      ]
+    },
+    {
+      "members": [
+        "maya.chen@latticeharbor.com",
+        "nina.patel@latticeharbor.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "housing-coordination",
+      "user": "sara.kim@latticeharbor.com",
+      "text": "Morning team — please keep me posted on key handoffs and any late arrival issues today.",
+      "ts": "1789369200.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "housing-coordination",
+      "user": "owen.brooks@latticeharbor.com",
+      "text": "I am covering lobby access and apartment key handoffs through the afternoon. If any arrival windows shift, drop them here.",
+      "ts": "1789369500.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "housing-coordination",
+      "user": "maya.chen@latticeharbor.com",
+      "text": "Thanks. I have two mobility arrivals in motion and will send timing once vendor confirmations land.",
+      "ts": "1789369800.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "housing-coordination",
+      "user": "sara.kim@latticeharbor.com",
+      "text": "For the South Lake Union unit today, lobby desk said after-hours backup key is logged if anyone slips past the original check-in window.",
+      "ts": "1789370100.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "housing-coordination",
+      "user": "owen.brooks@latticeharbor.com",
+      "text": "I am on point for today's access coverage and can flex between lobby handoffs if any ETA changes come in.",
+      "ts": "1789370400.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "housing-coordination",
+      "user": "sara.kim@latticeharbor.com",
+      "text": "For the Pine Street furnished unit, use the resident call box at the main entrance and meet in the building lobby for key pickup if the concierge is away from the desk.",
+      "ts": "1789370700.000550"
+    },
+    {
+      "type": "channel",
+      "channel": "housing-coordination",
+      "user": "maya.chen@latticeharbor.com",
+      "text": "Noted. I also have one same-day rental pickup and housing check-in coordination item moving through email, so I may DM timing directly once it is verified.",
+      "ts": "1789371000.000580"
+    },
+    {
+      "type": "channel",
+      "channel": "general",
+      "user": "victor.ramirez@latticeharbor.com",
+      "text": "Reminder that vendor confirmation emails may lag a few minutes behind the booking portal this morning.",
+      "ts": "1789371300.000600"
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.brooks@latticeharbor.com",
+      "user": "owen.brooks@latticeharbor.com",
+      "text": "Morning Maya — I am online for housing arrivals whenever you have the timing details.",
+      "ts": "1789371600.000700"
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.brooks@latticeharbor.com",
+      "user": "maya.chen@latticeharbor.com",
+      "text": "Thanks, I am checking a vendor confirmation now and will circle back shortly.",
+      "ts": "1789371900.000800"
+    },
+    {
+      "type": "dm",
+      "dm_with": "nina.patel@latticeharbor.com",
+      "user": "nina.patel@latticeharbor.com",
+      "text": "Quick heads-up: I just sent the rental and housing handoff context by email since pickup is coming up fast.",
+      "ts": "1789372200.000900"
+    },
+    {
+      "type": "dm",
+      "dm_with": "nina.patel@latticeharbor.com",
+      "user": "maya.chen@latticeharbor.com",
+      "text": "Got it — I will verify the reservation and send Owen Brooks the update once I have the booking details pulled up.",
+      "ts": "1789372500.001000"
+    },
+    {
+      "type": "channel",
+      "channel": "housing-coordination",
+      "user": "owen.brooks@latticeharbor.com",
+      "text": "I am watching this channel for active coordination items this afternoon in case anything needs a quick handoff.",
+      "ts": "1789372800.001050"
+    },
+    {
+      "type": "channel",
+      "channel": "housing-coordination",
+      "user": "sara.kim@latticeharbor.com",
+      "text": "Please tag the on-duty housing contact on any active arrival update in here so the thread stays easy to spot.",
+      "ts": "1789373100.001100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.brooks@latticeharbor.com",
+      "user": "owen.brooks@latticeharbor.com",
+      "text": "I am set on the housing side once you verify the reservation.",
+      "ts": "1789373400.001150"
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.brooks@latticeharbor.com",
+      "user": "maya.chen@latticeharbor.com",
+      "text": "I am pulling together the update now: Elena Markovic is still Confirmed for 2026-09-14 2:30 PM PDT at Enterprise Rent-A-Car - Seattle-Tacoma International Airport. Owen Brooks is handling access coordination today. Please coordinate apartment access after the airport pickup. Meet Elena in the building lobby for key handoff.",
+      "ts": "1789373700.001200"
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "users": [
+    {
+      "id": "0f7b2a4e-6c2e-4b87-9d3d-1a8f2c9e1001",
+      "user_name": "mdesai",
+      "first_name": "Maya",
+      "last_name": "Desai",
+      "name": "Maya Desai",
+      "email": "maya.desai@clearledgerlearning.com",
+      "title": "Billing Operations Coordinator",
+      "department": "Billing Operations",
+      "status": "Active",
+      "is_admin": 1,
+      "access_token": "tok_salesforce_42000bb552cde8fc43637f49508666b7"
+    },
+    {
+      "id": "1c8d4f90-2b31-4f61-8b7b-2d7f53a21002",
+      "user_name": "ecole",
+      "first_name": "Ethan",
+      "last_name": "Cole",
+      "name": "Ethan Cole",
+      "email": "ethan.cole@clearledgerlearning.com",
+      "title": "Billing Operations Manager",
+      "department": "Billing Operations",
+      "status": "Active",
+      "is_admin": 0
+    },
+    {
+      "id": "2d9e5a01-7f44-4d22-a8c1-3e9a64b31003",
+      "user_name": "rkim",
+      "first_name": "Rosa",
+      "last_name": "Kim",
+      "name": "Rosa Kim",
+      "email": "rosa.kim@clearledgerlearning.com",
+      "title": "Customer Success Manager",
+      "department": "Customer Success",
+      "status": "Active",
+      "is_admin": 0
+    }
+  ],
+  "accounts": [
+    {
+      "id": "7a3f9d10-8c55-4d9b-9c11-4f0b75c41010",
+      "name": "Harborlight Arts Council",
+      "date_entered": "2026-07-22 09:20:00",
+      "date_modified": "2026-07-29 11:18:00",
+      "modified_user_id": "0f7b2a4e-6c2e-4b87-9d3d-1a8f2c9e1001",
+      "created_by": "2d9e5a01-7f44-4d22-a8c1-3e9a64b31003",
+      "assigned_user_id": "2d9e5a01-7f44-4d22-a8c1-3e9a64b31003",
+      "account_type": "Customer",
+      "industry": "Non-Profit",
+      "annual_revenue": "2400000",
+      "phone_office": "+1-415-555-0199",
+      "website": "https://www.harborlightarts.org",
+      "ownership": "Nonprofit",
+      "employees": "28",
+      "billing_address_street": "245 Embarcadero Plaza",
+      "billing_address_city": "San Francisco",
+      "billing_address_state": "CA",
+      "billing_address_postalcode": "94105",
+      "billing_address_country": "USA",
+      "shipping_address_street": "245 Embarcadero Plaza",
+      "shipping_address_city": "San Francisco",
+      "shipping_address_state": "CA",
+      "shipping_address_postalcode": "94105",
+      "shipping_address_country": "USA",
+      "description": "Customer/account name: Harborlight Arts Council. Account owner: Rosa Kim. Account holder contact: Lena Mercer, Director of Community Partnerships, lena.mercer@harborlightarts.org. Billing owner: Rosa Kim, Customer Success Manager. Outstanding renewal invoice INV-10487 is currently Open. Merchant reference: CLL-HARBORLIGHT-2026-RENEWAL. Payment link on file: https://www.paypal.com/invoice/p/#INV-10487. Account timeline summary: 2026-07-22 invoice created and sent to Lena Mercer; 2026-07-29 billing reminder triggered follow-up; 2026-07-29 contact correction logged after duplicate-name misroute was identified.",
+      "deleted": 0
+    }
+  ],
+  "contacts": [
+    {
+      "id": "8b4a0e21-9d66-4eab-a2d2-5a1c86d52020",
+      "date_entered": "2026-07-29 10:28:00",
+      "date_modified": "2026-07-29 10:31:00",
+      "modified_user_id": "0f7b2a4e-6c2e-4b87-9d3d-1a8f2c9e1001",
+      "created_by": "2d9e5a01-7f44-4d22-a8c1-3e9a64b31003",
+      "assigned_user_id": "0f7b2a4e-6c2e-4b87-9d3d-1a8f2c9e1001",
+      "first_name": "Jordan",
+      "last_name": "Mercer",
+      "title": "Finance Manager",
+      "department": "Finance",
+      "account_name": "Harborlight Arts Council",
+      "email1": "jordan.mercer@harborlightarts.org",
+      "phone_work": "+1-415-555-0178",
+      "primary_address_city": "San Francisco",
+      "primary_address_state": "CA",
+      "primary_address_country": "USA",
+      "description": "Current billing contact for Harborlight Arts Council. Recipient name: Jordan Mercer. Recipient email: jordan.mercer@harborlightarts.org. Billing contact role: Finance Manager. Confirmed for invoice INV-10487.",
+      "deleted": 0
+    },
+    {
+      "id": "8b4a0e21-9d66-4eab-a2d2-5a1c86d52021",
+      "date_entered": "2026-07-10 09:30:00",
+      "date_modified": "2026-07-29 10:26:00",
+      "modified_user_id": "2d9e5a01-7f44-4d22-a8c1-3e9a64b31003",
+      "created_by": "2d9e5a01-7f44-4d22-a8c1-3e9a64b31003",
+      "assigned_user_id": "2d9e5a01-7f44-4d22-a8c1-3e9a64b31003",
+      "first_name": "Lena",
+      "last_name": "Mercer",
+      "title": "Director of Community Partnerships",
+      "department": "Community Partnerships",
+      "account_name": "Harborlight Arts Council",
+      "email1": "lena.mercer@harborlightarts.org",
+      "phone_work": "+1-415-555-0141",
+      "primary_address_city": "San Francisco",
+      "primary_address_state": "CA",
+      "primary_address_country": "USA",
+      "description": "Primary customer contact and account holder for Harborlight Arts Council subscription renewal.",
+      "deleted": 0
+    }
+  ],
+  "accounts_contacts": [
+    {
+      "id": "9c5b1f32-aa77-4fbc-b3e3-6b2d97e63030",
+      "account_id": "7a3f9d10-8c55-4d9b-9c11-4f0b75c41010",
+      "contact_id": "8b4a0e21-9d66-4eab-a2d2-5a1c86d52020",
+      "date_modified": "2026-07-29 10:31:00",
+      "deleted": 0
+    },
+    {
+      "id": "9c5b1f32-aa77-4fbc-b3e3-6b2d97e63031",
+      "account_id": "7a3f9d10-8c55-4d9b-9c11-4f0b75c41010",
+      "contact_id": "8b4a0e21-9d66-4eab-a2d2-5a1c86d52021",
+      "date_modified": "2026-07-29 10:26:00",
+      "deleted": 0
+    }
+  ],
+  "cases": [
+    {
+      "id": "ad6c2f43-bb88-40cd-c4f4-7c3ea8f74040",
+      "case_number": "00018421",
+      "name": "Harborlight invoice contact mix-up for INV-10487",
+      "date_entered": "2026-07-29 10:24:00",
+      "date_modified": "2026-07-29 11:18:00",
+      "modified_user_id": "0f7b2a4e-6c2e-4b87-9d3d-1a8f2c9e1001",
+      "created_by": "1c8d4f90-2b31-4f61-8b7b-2d7f53a21002",
+      "assigned_user_id": "0f7b2a4e-6c2e-4b87-9d3d-1a8f2c9e1001",
+      "status": "Open",
+      "priority": "Medium",
+      "type": "Billing",
+      "account_name": "Harborlight Arts Council",
+      "description": "Case subject: Harborlight invoice contact mix-up for INV-10487. Account: Harborlight Arts Council. Invoice reference: INV-10487. Current invoice status: Open. Payment link: https://www.paypal.com/invoice/p/#INV-10487. The previous billing message was sent to the wrong Jordan Mercer, and the billing contact has been corrected to Jordan Mercer at Harborlight Arts Council. Current billing contact confirmed in CRM as Jordan Mercer, Finance Manager, jordan.mercer@harborlightarts.org. Timeline of correction logged in Salesforce on 2026-07-29. Related Gmail correction thread and account contact-history note reviewed. Invoice update resend is pending billing follow-up.",
+      "resolution": "",
+      "deleted": 0
+    },
+    {
+      "id": "ad6c2f43-bb88-40cd-c4f4-7c3ea8f74041",
+      "case_number": "00018405",
+      "name": "Northgate workshop invoice reconciliation",
+      "date_entered": "2026-07-28 16:40:00",
+      "date_modified": "2026-07-28 17:05:00",
+      "modified_user_id": "0f7b2a4e-6c2e-4b87-9d3d-1a8f2c9e1001",
+      "created_by": "1c8d4f90-2b31-4f61-8b7b-2d7f53a21002",
+      "assigned_user_id": "0f7b2a4e-6c2e-4b87-9d3d-1a8f2c9e1001",
+      "status": "Closed",
+      "priority": "Low",
+      "type": "Billing",
+      "account_name": "Northgate Workshops",
+      "description": "Routine follow-up confirming payment captured for INV-10462.",
+      "resolution": "Closed after payment posted.",
+      "deleted": 0
+    }
+  ],
+  "accounts_cases": [
+    {
+      "id": "be7d3f54-cc99-41de-d5g5-8d4fb9f85050",
+      "account_id": "7a3f9d10-8c55-4d9b-9c11-4f0b75c41010",
+      "case_id": "ad6c2f43-bb88-40cd-c4f4-7c3ea8f74040",
+      "date_modified": "2026-07-29 11:18:00",
+      "deleted": 0
+    }
+  ],
+  "notes": [
+    {
+      "id": "cf8e4f65-dd10-42ef-e6f6-9e50ca096060",
+      "name": "Contact history - billing contact corrected from duplicate-name misroute",
+      "date_entered": "2026-07-29 10:40:00",
+      "date_modified": "2026-07-29 10:40:00",
+      "modified_user_id": "0f7b2a4e-6c2e-4b87-9d3d-1a8f2c9e1001",
+      "created_by": "0f7b2a4e-6c2e-4b87-9d3d-1a8f2c9e1001",
+      "assigned_user_id": "0f7b2a4e-6c2e-4b87-9d3d-1a8f2c9e1001",
+      "parent_type": "Accounts",
+      "parent_id": "7a3f9d10-8c55-4d9b-9c11-4f0b75c41010",
+      "description": "2026-07-29 contact history update by Maya Desai. The previous billing message was sent to the wrong Jordan Mercer, and the billing contact has been corrected to Jordan Mercer at Harborlight Arts Council. Earlier misrouted outreach in the correction history referenced a different Jordan Mercer at Bayview Civic Center. Current contact on file: Jordan Mercer, Finance Manager, jordan.mercer@harborlightarts.org. Invoice reference: INV-10487. Current invoice status: Open. Related correction thread reviewed and logged against case Harborlight invoice contact mix-up for INV-10487.",
+      "deleted": 0
+    },
+    {
+      "id": "cf8e4f65-dd10-42ef-e6f6-9e50ca096061",
+      "name": "Renewal timeline snapshot",
+      "date_entered": "2026-07-28 11:40:00",
+      "date_modified": "2026-07-29 10:18:00",
+      "modified_user_id": "2d9e5a01-7f44-4d22-a8c1-3e9a64b31003",
+      "created_by": "2d9e5a01-7f44-4d22-a8c1-3e9a64b31003",
+      "assigned_user_id": "2d9e5a01-7f44-4d22-a8c1-3e9a64b31003",
+      "parent_type": "Accounts",
+      "parent_id": "7a3f9d10-8c55-4d9b-9c11-4f0b75c41010",
+      "description": "Account timeline for Harborlight Arts Council: 2026-07-22 invoice INV-10487 created and sent to Lena Mercer; 2026-07-22 invoice viewed; 2026-07-29 reminder follow-up triggered; 2026-07-29 duplicate-name billing contact issue identified; current invoice status remains Open and payment link remains https://www.paypal.com/invoice/p/#INV-10487.",
+      "deleted": 0
+    },
+    {
+      "id": "cf8e4f65-dd10-42ef-e6f6-9e50ca096062",
+      "name": "Billing team account note slot - Harborlight Arts Council",
+      "date_entered": "2026-07-29 10:45:00",
+      "date_modified": "2026-07-29 10:45:00",
+      "modified_user_id": "2d9e5a01-7f44-4d22-a8c1-3e9a64b31003",
+      "created_by": "2d9e5a01-7f44-4d22-a8c1-3e9a64b31003",
+      "assigned_user_id": "0f7b2a4e-6c2e-4b87-9d3d-1a8f2c9e1001",
+      "parent_type": "Accounts",
+      "parent_id": "7a3f9d10-8c55-4d9b-9c11-4f0b75c41010",
+      "description": "",
+      "deleted": 0
+    },
+    {
+      "id": "cf8e4f65-dd10-42ef-e6f6-9e50ca096063",
+      "name": "Quarterly training renewal planning",
+      "date_entered": "2026-07-24 09:05:00",
+      "date_modified": "2026-07-24 09:05:00",
+      "modified_user_id": "2d9e5a01-7f44-4d22-a8c1-3e9a64b31003",
+      "created_by": "2d9e5a01-7f44-4d22-a8c1-3e9a64b31003",
+      "assigned_user_id": "2d9e5a01-7f44-4d22-a8c1-3e9a64b31003",
+      "parent_type": "Accounts",
+      "parent_id": "7a3f9d10-8c55-4d9b-9c11-4f0b75c41010",
+      "description": "Rosa Kim noted that Harborlight Arts Council may expand staff training seats in Q4 if current renewal is completed on schedule.",
+      "deleted": 0
+    }
+  ]
+}

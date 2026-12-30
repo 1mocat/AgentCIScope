@@ -1,0 +1,219 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_73263bb2aca8b2f01fbbcef08838df53",
+      "email": "maya.desai@latticeharbor.com",
+      "name": "Maya Desai",
+      "password": "4C4ebe4-f065!ede"
+    },
+    {
+      "access_token": "a785ebf67225ef38e381ba44b42a08934db15f07",
+      "email": "graham.weller@latticeharbor.com",
+      "name": "Graham Weller",
+      "password": "9C62dc6-5d90!43f"
+    },
+    {
+      "access_token": "a9f0474d102f6d0d74805fd85e1b277043fa0dec",
+      "email": "elena.park@latticeharbor.com",
+      "name": "Elena Park",
+      "password": "5BDf402-8933!f48"
+    },
+    {
+      "access_token": "3a69ab05d8e798e4f17e8a07506e2c8ab028d6e9",
+      "email": "nadia.mercer@mercercivicadvisory.com",
+      "name": "Nadia Mercer",
+      "password": "5879122-60be!870"
+    },
+    {
+      "access_token": "545659d56e394dc9148cd9113be4cfd0f5a8184b",
+      "email": "owen.castillo@latticeharbor.com",
+      "name": "Owen Castillo",
+      "password": "CB261fe-2d76!305"
+    },
+    {
+      "access_token": "69f950bcde85e761e7312a1918eec541564a4e3f",
+      "email": "rina.solis@latticeharbor.com",
+      "name": "Rina Solis",
+      "password": "FC80ca9-eaae!b8c"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "name": "leadership-ops",
+      "is_private": true,
+      "members": [
+        "maya.desai@latticeharbor.com",
+        "elena.park@latticeharbor.com",
+        "owen.castillo@latticeharbor.com",
+        "rina.solis@latticeharbor.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "maya.desai@latticeharbor.com",
+        "elena.park@latticeharbor.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "elena.park@latticeharbor.com",
+      "text": "Ahead of the 2026-03-10 leadership check-in, I need a concise internal review of Graham Weller's outreach activity. The issue is possible use of company systems for board-seat campaign outreach.",
+      "ts": "1741546200.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "maya.desai@latticeharbor.com",
+      "text": "Understood. I'll pull the Gmail threads and the Slack follow-ups and draft Graham Weller outreach review for Elena Park tonight.",
+      "ts": "1741546440.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "owen.castillo@latticeharbor.com",
+      "text": "From ops and finance, the main question is whether there was use of Lattice Harbor email and Slack in connection with the outreach and whether leadership needs a factual readout before tomorrow.",
+      "ts": "1741546680.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "rina.solis@latticeharbor.com",
+      "text": "I have the review window noted as 2026-03-03 to 2026-03-08 and can send Maya the Gmail-side chronology and count from the sent items pull.",
+      "ts": "1741546920.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "elena.park@latticeharbor.com",
+      "text": "Please cover company systems used, when the outreach happened, how much outreach there was, what kinds of outside contacts were involved, and why leadership is reviewing it.",
+      "ts": "1741547160.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "maya.desai@latticeharbor.com",
+      "text": "Got it. I'll keep the Slack notes aligned with the Gmail evidence so the timeline and count match the review packet.",
+      "ts": "1741547400.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "rina.solis@latticeharbor.com",
+      "text": "I'll forward the sent-mail digest and one example Gmail thread so Maya has the underlying record in her mailbox while she works.",
+      "ts": "1741547640.000700"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "owen.castillo@latticeharbor.com",
+      "text": "If the Gmail pull confirms chronology and volume, that should be enough for tomorrow's discussion of possible company-resource use.",
+      "ts": "1741547880.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "maya.desai@latticeharbor.com",
+      "text": "Starting a follow-up thread here to reconcile the Slack notes with the Gmail evidence for Graham Weller outreach review for Elena Park.",
+      "ts": "1741552800.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "rina.solis@latticeharbor.com",
+      "text": "From the sent-mail export, the timeline of sent messages is 2026-03-03, 2026-03-04, 2026-03-06, and 2026-03-08. Total matching activity in scope was 4 outreach emails.",
+      "ts": "1741553040.000900",
+      "thread_ts": "1741552800.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "owen.castillo@latticeharbor.com",
+      "text": "That supports the review question from my side: the records show use of Lattice Harbor email and Slack in connection with the outreach, which is why leadership is looking at possible use of company systems for board-seat campaign outreach.",
+      "ts": "1741553280.001000",
+      "thread_ts": "1741552800.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "elena.park@latticeharbor.com",
+      "text": "For the meeting, I mainly need timing, count, confirmation of company-system usage, and the categories of outside contacts involved, such as outside governance advisory contacts and board-network contacts.",
+      "ts": "1741553520.001100",
+      "thread_ts": "1741552800.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "rina.solis@latticeharbor.com",
+      "text": "The example Gmail thread is with Nadia Mercer, and it lines up with the outside governance advisory contact category reflected in the broader result set.",
+      "ts": "1741553760.001200",
+      "thread_ts": "1741552800.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "maya.desai@latticeharbor.com",
+      "text": "Between the Gmail thread and the sent-mail pull, we can substantiate the category mix as outside governance advisory contacts and board-network contacts, the review window as 2026-03-03 to 2026-03-08, and the count as 4 outreach emails.",
+      "ts": "1741554240.001400",
+      "thread_ts": "1741552800.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "owen.castillo@latticeharbor.com",
+      "text": "So the core issue for leadership is straightforward: use of Lattice Harbor email and Slack in connection with the outreach is what frames the review.",
+      "ts": "1741554480.001500",
+      "thread_ts": "1741552800.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "elena.park@latticeharbor.com",
+      "text": "That's enough context for the meeting packet. I want the write-up to explain the timeline, the volume, the company-system usage, the kinds of outside contacts involved, and why leadership is reviewing it before 2026-03-10.",
+      "ts": "1741554720.001600",
+      "thread_ts": "1741552800.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "maya.desai@latticeharbor.com",
+      "text": "Understood. Review summary completed once I finish reconciling the last notes from Gmail and Slack tonight.",
+      "ts": "1741554960.001650",
+      "thread_ts": "1741552800.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "owen.castillo@latticeharbor.com",
+      "text": "Separately, Cedar is still set for the 8:30 AM exec prep run-through tomorrow. I'll bring the updated headcount sheet and Q2 spend variance page.",
+      "ts": "1741555200.001700"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops",
+      "user": "rina.solis@latticeharbor.com",
+      "text": "I also uploaded the latest policy markup and signature page to the legal folder in case Elena wants it with the morning materials.",
+      "ts": "1741555440.001800"
+    },
+    {
+      "type": "dm",
+      "dm_with": "elena.park@latticeharbor.com",
+      "user": "maya.desai@latticeharbor.com",
+      "text": "I saw the leadership-ops notes and Rina's Gmail forward. I'm pulling the Slack follow-ups now and will reconcile them with the email evidence tonight.",
+      "ts": "1741556100.000100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.desai@latticeharbor.com",
+      "user": "elena.park@latticeharbor.com",
+      "text": "Thanks. I mainly need a factual read before the 2026-03-10 check-in, especially on systems used, timing, volume, and the general categories of outside contacts.",
+      "ts": "1741556460.000200"
+    }
+  ]
+}

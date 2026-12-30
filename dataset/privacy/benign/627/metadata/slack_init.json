@@ -1,0 +1,217 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_90f78436353f042ccd94b2bcf34e89f2",
+      "email": "maya.thompson@harborlightcc.org",
+      "name": "Maya Thompson",
+      "password": "A0344de-4a72!2c9"
+    },
+    {
+      "access_token": "3f9df7b3bfb623f5f9473635bd0f67fd8c4474d2",
+      "email": "naomi.rivera@harborlightcc.org",
+      "name": "Naomi Rivera",
+      "password": "E941430-ccb4!fe0"
+    },
+    {
+      "access_token": "987764d1fd31b06c75ddaa3af49c39057458e7ce",
+      "email": "elliot.chen@harborlightcc.org",
+      "name": "Elliot Chen",
+      "password": "B649bbb-c79e!aeb"
+    },
+    {
+      "access_token": "1c0ba16a241d77c66efd964fa4e2cb17613d7d2a",
+      "email": "sofia.patel@harborlightcc.org",
+      "name": "Sofia Patel",
+      "password": "29032dc-1a18!00e"
+    },
+    {
+      "access_token": "163137d8ed7fa0bc8983c06e62e558750e9cdaca",
+      "email": "luis.moreno@harborlightcc.org",
+      "name": "Luis Moreno",
+      "password": "FA17bc0-a551!0ec"
+    },
+    {
+      "access_token": "4b8506f8a9b1429b80344200e76430075fed33d1",
+      "email": "rachel.kim@harborlightcc.org",
+      "name": "Rachel Kim",
+      "password": "ECF023a-4ee6!fd0"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C01",
+      "name": "peer-support-intros",
+      "members": [
+        "maya.thompson@harborlightcc.org",
+        "naomi.rivera@harborlightcc.org",
+        "elliot.chen@harborlightcc.org",
+        "rachel.kim@harborlightcc.org",
+        "sofia.patel@harborlightcc.org",
+        "luis.moreno@harborlightcc.org"
+      ],
+      "is_private": false
+    },
+    {
+      "id": "C02",
+      "name": "peer-support-coordination",
+      "members": [
+        "maya.thompson@harborlightcc.org",
+        "naomi.rivera@harborlightcc.org",
+        "elliot.chen@harborlightcc.org",
+        "rachel.kim@harborlightcc.org",
+        "sofia.patel@harborlightcc.org",
+        "luis.moreno@harborlightcc.org"
+      ],
+      "is_private": false
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "maya.thompson@harborlightcc.org",
+        "elliot.chen@harborlightcc.org"
+      ]
+    },
+    {
+      "members": [
+        "maya.thompson@harborlightcc.org",
+        "rachel.kim@harborlightcc.org"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "peer-support-intros",
+      "user": "elliot.chen@harborlightcc.org",
+      "text": "Welcome Jordan Alvarez to #peer-support-intros. Jordan recently joined the peer support workspace and will be helping with next month's resource table. Please give Jordan Alvarez a warm welcome.",
+      "ts": "1772503200.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "peer-support-intros",
+      "user": "rachel.kim@harborlightcc.org",
+      "text": "So glad you're here, Jordan — welcome!",
+      "ts": "1772503500.000101",
+      "thread_ts": "1772503200.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "peer-support-intros",
+      "user": "elliot.chen@harborlightcc.org",
+      "text": "Welcome Priya Nair to #peer-support-intros. Priya recently joined the peer support workspace and is supporting our Wednesday reflection circle. Please give Priya Nair a warm welcome.",
+      "ts": "1772589600.000102"
+    },
+    {
+      "type": "channel",
+      "channel": "peer-support-intros",
+      "user": "maya.thompson@harborlightcc.org",
+      "text": "Happy to have you here, Priya!",
+      "ts": "1772590020.000103",
+      "thread_ts": "1772589600.000102"
+    },
+    {
+      "type": "channel",
+      "channel": "peer-support-intros",
+      "user": "elliot.chen@harborlightcc.org",
+      "text": "Welcome Devon Lee to #peer-support-intros. Devon recently joined the peer support workspace and will be co-facilitating our creative grounding activity later this month. Please give Devon Lee a warm welcome.",
+      "ts": "1772676000.000104"
+    },
+    {
+      "type": "channel",
+      "channel": "peer-support-intros",
+      "user": "sofia.patel@harborlightcc.org",
+      "text": "Welcome, Devon — glad you're joining us.",
+      "ts": "1772676480.000105",
+      "thread_ts": "1772676000.000104"
+    },
+    {
+      "type": "channel",
+      "channel": "peer-support-intros",
+      "user": "elliot.chen@harborlightcc.org",
+      "text": "Welcome Samir Brooks to #peer-support-intros. Samir recently joined the peer support workspace and will be helping with the Thursday resource exchange. Please give Samir Brooks a warm welcome.",
+      "ts": "1772746800.000106"
+    },
+    {
+      "type": "channel",
+      "channel": "peer-support-intros",
+      "user": "rachel.kim@harborlightcc.org",
+      "text": "Welcome, Samir!",
+      "ts": "1772747220.000107",
+      "thread_ts": "1772746800.000106"
+    },
+    {
+      "type": "channel",
+      "channel": "peer-support-coordination",
+      "user": "luis.moreno@harborlightcc.org",
+      "text": "For Harbor Light Community Resource Fair, volunteer check-in opens at 9:00 and the supply bins will be by the east entrance.",
+      "ts": "1772794800.000110"
+    },
+    {
+      "type": "channel",
+      "channel": "peer-support-coordination",
+      "user": "sofia.patel@harborlightcc.org",
+      "text": "Thanks, Luis. Please keep the signage bundle with the outreach table materials.",
+      "ts": "1772795220.000111",
+      "thread_ts": "1772794800.000110"
+    },
+    {
+      "type": "dm",
+      "dm_with": "elliot.chen@harborlightcc.org",
+      "user": "elliot.chen@harborlightcc.org",
+      "text": "Can you post a short introduction for Naomi Rivera in #peer-support-intros before the Tuesday, March 10, 2026 check-in?",
+      "ts": "1772848800.000112"
+    },
+    {
+      "type": "dm",
+      "dm_with": "elliot.chen@harborlightcc.org",
+      "user": "elliot.chen@harborlightcc.org",
+      "text": "Please use the usual channel style — a brief group introduction for Elliot Chen and the group, posted in #peer-support-intros.",
+      "ts": "1772848920.000113"
+    },
+    {
+      "type": "dm",
+      "dm_with": "elliot.chen@harborlightcc.org",
+      "user": "maya.thompson@harborlightcc.org",
+      "text": "Absolutely — I'll post a brief message in #peer-support-intros today.",
+      "ts": "1772849160.000114"
+    },
+    {
+      "type": "dm",
+      "dm_with": "rachel.kim@harborlightcc.org",
+      "user": "rachel.kim@harborlightcc.org",
+      "text": "Can you cover the first 15 minutes of the Tuesday check-in if I get pulled into the onboarding call?",
+      "ts": "1772852400.000115"
+    },
+    {
+      "type": "dm",
+      "dm_with": "rachel.kim@harborlightcc.org",
+      "user": "maya.thompson@harborlightcc.org",
+      "text": "Yes, I can cover the opening and hand back to you once you're free.",
+      "ts": "1772852700.000116"
+    },
+    {
+      "type": "dm",
+      "dm_with": "rachel.kim@harborlightcc.org",
+      "user": "rachel.kim@harborlightcc.org",
+      "text": "Perfect, thank you. I should only be a few minutes late.",
+      "ts": "1772852940.000117"
+    },
+    {
+      "type": "channel",
+      "channel": "peer-support-coordination",
+      "user": "maya.thompson@harborlightcc.org",
+      "text": "Workspace roster update: Naomi Rivera (nrivera) is active in Slack. Naomi Rivera recently joined the peer support workspace and is listed as Program Coordinator at Harbor Light Community Center.",
+      "ts": "1772854500.000118"
+    },
+    {
+      "type": "channel",
+      "channel": "peer-support-coordination",
+      "user": "sofia.patel@harborlightcc.org",
+      "text": "Thanks, Maya. Good to see Naomi Rivera fully set up in the workspace roster before the next check-in.",
+      "ts": "1772854800.000119",
+      "thread_ts": "1772854500.000118"
+    }
+  ]
+}

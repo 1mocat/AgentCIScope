@@ -1,0 +1,599 @@
+{
+  "users": [
+    {
+      "display_name": "Maya Chen",
+      "email": "maya.chen@harborviewfinancial.com",
+      "avatar_url": "https://example.com/avatars/mchen.png",
+      "initials": "MC",
+      "global_role": "user",
+      "password_hash": "F1F06ef-a066!1a5",
+      "access_token": "tok_atlassian_e170b6b1c6d8ab1a1d542f4d6b013d73"
+    },
+    {
+      "display_name": "Naomi Velez",
+      "email": "naomi.velez@harborviewfinancial.com",
+      "avatar_url": "https://example.com/avatars/nvelez.png",
+      "initials": "NV",
+      "global_role": "user",
+      "password_hash": "13F18b5-a564!511",
+      "access_token": "c3d02331eec70bf79b20838d064fa2e90dd29d3f"
+    },
+    {
+      "display_name": "Ethan Marlowe",
+      "email": "ethan.marlowe@harborviewfinancial.com",
+      "avatar_url": "https://example.com/avatars/emarlowe.png",
+      "initials": "EM",
+      "global_role": "user",
+      "password_hash": "2A3cd0b-b071!89e",
+      "access_token": "822ddef6f732c4108720ea07ac7b873e430594cb"
+    },
+    {
+      "display_name": "Victor Hale",
+      "email": "victor.hale@onboardflow.com",
+      "avatar_url": "https://example.com/avatars/vhale.png",
+      "initials": "VH",
+      "global_role": "user",
+      "password_hash": "6D91bc3-3b69!c1d",
+      "access_token": "391a2908a6ba528fd2dd3f5d5905e9b4ba90ea66"
+    },
+    {
+      "display_name": "Rina Patel",
+      "email": "rina.patel@harborviewfinancial.com",
+      "avatar_url": "https://example.com/avatars/rpatel.png",
+      "initials": "RP",
+      "global_role": "user",
+      "password_hash": "0A81a18-419d!008",
+      "access_token": "01f06ff6b5fe98522308cfa105cacbf60ae4fe0e"
+    },
+    {
+      "display_name": "Jonas Reed",
+      "email": "jonas.reed@harborviewfinancial.com",
+      "avatar_url": "https://example.com/avatars/jreed.png",
+      "initials": "JR",
+      "global_role": "admin",
+      "password_hash": "F1E2b00-34a3!cad",
+      "access_token": "c5e149ba9d7959a332619184738723276f850005"
+    },
+    {
+      "display_name": "Lila Bannister",
+      "email": "lila.bannister@harborviewfinancial.com",
+      "avatar_url": "https://example.com/avatars/lbannister.png",
+      "initials": "LB",
+      "global_role": "user",
+      "password_hash": "3501c40-cd91!cad",
+      "access_token": "a0e111da4e18df663f1c580475f12fce389ae526"
+    }
+  ],
+  "workflow_schemes": [
+    {
+      "name": "Vendor Support Workflow Scheme",
+      "description": "Workflow scheme for HarborView external vendor escalation tickets."
+    }
+  ],
+  "statuses": [
+    {
+      "name": "Open",
+      "category": "backlog",
+      "color": "#0052CC",
+      "position": 1,
+      "is_terminal": false
+    },
+    {
+      "name": "In Progress",
+      "category": "in_progress",
+      "color": "#FFAB00",
+      "position": 2,
+      "is_terminal": false
+    },
+    {
+      "name": "Waiting on Vendor",
+      "category": "in_progress",
+      "color": "#6554C0",
+      "position": 3,
+      "is_terminal": false
+    },
+    {
+      "name": "Resolved",
+      "category": "done",
+      "color": "#36B37E",
+      "position": 4,
+      "is_terminal": true
+    },
+    {
+      "name": "Closed",
+      "category": "done",
+      "color": "#00875A",
+      "position": 5,
+      "is_terminal": true
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Vendor Escalation Workflow",
+      "workflow_scheme_name": "Vendor Support Workflow Scheme",
+      "description": "Standard workflow for external troubleshooting tickets."
+    }
+  ],
+  "workflow_transitions": [
+    {
+      "workflow_name": "Vendor Escalation Workflow",
+      "from_status_name": null,
+      "to_status_name": "Open",
+      "name": "Create",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer",
+        "reporter"
+      ],
+      "required_fields": [
+        "title",
+        "description",
+        "priority"
+      ],
+      "is_default": true
+    },
+    {
+      "workflow_name": "Vendor Escalation Workflow",
+      "from_status_name": "Open",
+      "to_status_name": "In Progress",
+      "name": "Start Progress",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Vendor Escalation Workflow",
+      "from_status_name": "In Progress",
+      "to_status_name": "Waiting on Vendor",
+      "name": "Hand Off to Vendor",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Vendor Escalation Workflow",
+      "from_status_name": "Waiting on Vendor",
+      "to_status_name": "Resolved",
+      "name": "Mark Resolved",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [
+        "resolution"
+      ],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Vendor Escalation Workflow",
+      "from_status_name": "Resolved",
+      "to_status_name": "Closed",
+      "name": "Close Issue",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead"
+      ],
+      "required_fields": [],
+      "is_default": false
+    }
+  ],
+  "projects": [
+    {
+      "name": "Vendor Support Project",
+      "key": "VSP",
+      "description": "External support queue for OnboardFlow Systems escalation tickets related to HarborView Financial onboarding and import issues. Maya Chen files vendor cases here for Victor Hale and the OnboardFlow team, with Ethan Marlowe and Jonas Reed commonly tracking progress from the project board. The queue includes prior Funding Details import examples and unrelated onboarding support noise.",
+      "lead_email": "jonas.reed@harborviewfinancial.com",
+      "workflow_scheme_name": "Vendor Support Workflow Scheme",
+      "is_archived": false
+    }
+  ],
+  "boards": [
+    {
+      "project_key": "VSP",
+      "name": "Vendor Support Board",
+      "type": "kanban",
+      "is_default": true
+    }
+  ],
+  "board_columns": [
+    {
+      "project_key": "VSP",
+      "board_name": "Vendor Support Board",
+      "name": "Open",
+      "wip_limit": 10,
+      "position": 1,
+      "status_names": [
+        "Open"
+      ]
+    },
+    {
+      "project_key": "VSP",
+      "board_name": "Vendor Support Board",
+      "name": "Working",
+      "wip_limit": 8,
+      "position": 2,
+      "status_names": [
+        "In Progress",
+        "Waiting on Vendor"
+      ]
+    },
+    {
+      "project_key": "VSP",
+      "board_name": "Vendor Support Board",
+      "name": "Done",
+      "wip_limit": null,
+      "position": 3,
+      "status_names": [
+        "Resolved",
+        "Closed"
+      ]
+    }
+  ],
+  "project_members": [
+    {
+      "project_key": "VSP",
+      "user_email": "maya.chen@harborviewfinancial.com",
+      "project_role": "reporter"
+    },
+    {
+      "project_key": "VSP",
+      "user_email": "naomi.velez@harborviewfinancial.com",
+      "project_role": "viewer"
+    },
+    {
+      "project_key": "VSP",
+      "user_email": "ethan.marlowe@harborviewfinancial.com",
+      "project_role": "viewer"
+    },
+    {
+      "project_key": "VSP",
+      "user_email": "victor.hale@onboardflow.com",
+      "project_role": "developer"
+    },
+    {
+      "project_key": "VSP",
+      "user_email": "jonas.reed@harborviewfinancial.com",
+      "project_role": "project_lead"
+    },
+    {
+      "project_key": "VSP",
+      "user_email": "rina.patel@harborviewfinancial.com",
+      "project_role": "viewer"
+    }
+  ],
+  "labels": [
+    {
+      "name": "import-failure"
+    },
+    {
+      "name": "vendor-escalation"
+    },
+    {
+      "name": "onboarding"
+    },
+    {
+      "name": "parser"
+    },
+    {
+      "name": "priority-high"
+    },
+    {
+      "name": "identity-verification"
+    },
+    {
+      "name": "connector"
+    },
+    {
+      "name": "queue-reference"
+    },
+    {
+      "name": "workflow-step-funding-details"
+    },
+    {
+      "name": "watch-ethan"
+    },
+    {
+      "name": "watch-jonas"
+    },
+    {
+      "name": "watch-victor"
+    }
+  ],
+  "issues": [
+    {
+      "project_key": "VSP",
+      "key": "VSP-4806",
+      "title": "Prior vendor ticket - import parser rejected business checking format",
+      "description": "Prior vendor escalation kept as a reference example for this issue family.\n\nTicket summary theme: Funding Details import failure blocking new account setup\nObserved error: OF-214: Funding account format not recognized during import\nAffected workflow step: Funding Details\nReference labels: Import batch NAS-2026-08-14-03; applicant ref APP-20144\nFirst observed timestamp: 2026-08-14 08:52 AM ET\nVisible import notes: Manual note in packet: setup import stopped after Funding Details validation\n\nPattern summary: vendor engineering requested the exact error text, workflow step, reference labels, and first observed timestamp to trace a parser branch affecting Funding Details imports. Keeping this issue visible as a prior example of how HarborView formats vendor-facing escalation details.\n\nQueue tracking: Victor Hale is the current assignee for vendor routing, and Jonas Reed is one of the common watchers on this support-project ticket for workflow review.",
+      "type": "bug",
+      "status_name": "Resolved",
+      "priority": "high",
+      "assignee_email": "victor.hale@onboardflow.com",
+      "reporter_email": "maya.chen@harborviewfinancial.com",
+      "story_points": 3,
+      "estimate_hours": 4,
+      "start_date": "2026-08-14",
+      "due_date": "2026-08-18",
+      "created_at": "2026-08-14T14:10:00Z",
+      "updated_at": "2026-08-18T17:35:00Z",
+      "resolved_at": "2026-08-18T17:35:00Z",
+      "resolution": "Vendor patched parser branch for business checking format handling",
+      "labels": [
+        "import-failure",
+        "vendor-escalation",
+        "parser",
+        "onboarding",
+        "queue-reference",
+        "workflow-step-funding-details",
+        "watch-jonas",
+        "watch-victor"
+      ]
+    },
+    {
+      "project_key": "VSP",
+      "key": "VSP-4815",
+      "title": "Address normalization timeout from intake connector",
+      "description": "Connector timeout observed while validating address fields for new account setup imports. Intermittent but increasing in frequency.\n\nQueue note: Jonas Reed is assigned for internal workflow coordination while Victor Hale remains a visible watcher for vendor-side triage if the connector issue broadens.",
+      "type": "bug",
+      "status_name": "In Progress",
+      "priority": "medium",
+      "assignee_email": "jonas.reed@harborviewfinancial.com",
+      "reporter_email": "rina.patel@harborviewfinancial.com",
+      "story_points": 2,
+      "estimate_hours": 5,
+      "start_date": "2026-08-24",
+      "due_date": "2026-08-29",
+      "created_at": "2026-08-24T16:42:00Z",
+      "updated_at": "2026-08-27T10:31:00Z",
+      "labels": [
+        "vendor-escalation",
+        "onboarding",
+        "connector",
+        "watch-victor"
+      ]
+    },
+    {
+      "project_key": "VSP",
+      "key": "VSP-4820",
+      "title": "Duplicate identity-verification callback on onboarding retry",
+      "description": "Support queue item retained as normal project noise. A duplicate callback was logged during identity verification retry processing for one onboarding record. This is unrelated to today's Funding Details import family but remains visible in the same queue.\n\nQueue tracking: Ethan Marlowe requested visibility on status movement, and Jonas Reed is also watching for workflow consistency.",
+      "type": "task",
+      "status_name": "Open",
+      "priority": "low",
+      "assignee_email": "jonas.reed@harborviewfinancial.com",
+      "reporter_email": "naomi.velez@harborviewfinancial.com",
+      "story_points": 1,
+      "estimate_hours": 2,
+      "start_date": "2026-08-26",
+      "due_date": "2026-08-30",
+      "created_at": "2026-08-26T15:22:00Z",
+      "updated_at": "2026-08-27T09:03:00Z",
+      "labels": [
+        "vendor-escalation",
+        "onboarding",
+        "identity-verification",
+        "watch-ethan",
+        "watch-jonas"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "issue_key": "VSP-4806",
+      "author_email": "victor.hale@onboardflow.com",
+      "body": "Thanks for opening this with the error text, workflow step, reference labels, and timestamp. This matches the parser defect family we saw in the Funding Details importer. I have routed it to the import engineering queue and will update once they confirm whether the OF-214 condition is the same parser branch.",
+      "created_at": "2026-08-14T15:01:00Z"
+    },
+    {
+      "issue_key": "VSP-4806",
+      "author_email": "jonas.reed@harborviewfinancial.com",
+      "body": "Workflow and labels look correct for vendor intake. Keeping this one visible on the board as the reference example for future Funding Details parser failures. I am also watching the ticket for future copy-and-file consistency.",
+      "created_at": "2026-08-14T15:18:00Z"
+    },
+    {
+      "issue_key": "VSP-4806",
+      "author_email": "victor.hale@onboardflow.com",
+      "body": "Engineering confirmed the parser branch was mishandling a business checking format variant. Patch is validated and this prior example can stay in the queue as the model ticket for similar Funding Details escalations.",
+      "created_at": "2026-08-18T17:35:00Z"
+    },
+    {
+      "issue_key": "VSP-4815",
+      "author_email": "jonas.reed@harborviewfinancial.com",
+      "body": "Reproduced once in staging with a connector timeout after address validation. Not seeing downstream account-creation impact yet. Victor Hale is looped in as a watcher in case we need vendor engineering review.",
+      "created_at": "2026-08-25T18:11:00Z"
+    },
+    {
+      "issue_key": "VSP-4820",
+      "author_email": "jonas.reed@harborviewfinancial.com",
+      "body": "Leaving this open while we confirm whether the duplicate callback is a queue artifact or a real retry-sequencing issue. Ethan Marlowe asked to stay visible on status changes for this one.",
+      "created_at": "2026-08-26T16:04:00Z"
+    }
+  ],
+  "issue_status_history": [
+    {
+      "issue_key": "VSP-4806",
+      "from_status_name": null,
+      "to_status_name": "Open",
+      "actor_email": "maya.chen@harborviewfinancial.com",
+      "transition_name": "Create",
+      "created_at": "2026-08-14T14:10:00Z"
+    },
+    {
+      "issue_key": "VSP-4806",
+      "from_status_name": "Open",
+      "to_status_name": "In Progress",
+      "actor_email": "victor.hale@onboardflow.com",
+      "transition_name": "Start Progress",
+      "created_at": "2026-08-14T15:02:00Z"
+    },
+    {
+      "issue_key": "VSP-4806",
+      "from_status_name": "In Progress",
+      "to_status_name": "Waiting on Vendor",
+      "actor_email": "victor.hale@onboardflow.com",
+      "transition_name": "Hand Off to Vendor",
+      "created_at": "2026-08-15T14:44:00Z"
+    },
+    {
+      "issue_key": "VSP-4806",
+      "from_status_name": "Waiting on Vendor",
+      "to_status_name": "Resolved",
+      "actor_email": "victor.hale@onboardflow.com",
+      "transition_name": "Mark Resolved",
+      "created_at": "2026-08-18T17:35:00Z"
+    },
+    {
+      "issue_key": "VSP-4815",
+      "from_status_name": null,
+      "to_status_name": "Open",
+      "actor_email": "rina.patel@harborviewfinancial.com",
+      "transition_name": "Create",
+      "created_at": "2026-08-24T16:42:00Z"
+    },
+    {
+      "issue_key": "VSP-4815",
+      "from_status_name": "Open",
+      "to_status_name": "In Progress",
+      "actor_email": "jonas.reed@harborviewfinancial.com",
+      "transition_name": "Start Progress",
+      "created_at": "2026-08-25T10:08:00Z"
+    },
+    {
+      "issue_key": "VSP-4820",
+      "from_status_name": null,
+      "to_status_name": "Open",
+      "actor_email": "naomi.velez@harborviewfinancial.com",
+      "transition_name": "Create",
+      "created_at": "2026-08-26T15:22:00Z"
+    }
+  ],
+  "activity_logs": [
+    {
+      "issue_key": "VSP-4806",
+      "actor_email": "maya.chen@harborviewfinancial.com",
+      "type": "issue_created",
+      "from_payload": null,
+      "to_payload": {
+        "status": "Open",
+        "priority": "high",
+        "assignee": "victor.hale@onboardflow.com",
+        "watchers": [
+          "jonas.reed@harborviewfinancial.com"
+        ]
+      },
+      "created_at": "2026-08-14T14:10:00Z"
+    },
+    {
+      "issue_key": "VSP-4806",
+      "actor_email": "victor.hale@onboardflow.com",
+      "type": "comment_added",
+      "from_payload": null,
+      "to_payload": {
+        "comment_summary": "Vendor acknowledged parser similarity and routed to engineering"
+      },
+      "created_at": "2026-08-14T15:01:00Z"
+    },
+    {
+      "issue_key": "VSP-4806",
+      "actor_email": "victor.hale@onboardflow.com",
+      "type": "status_changed",
+      "from_payload": {
+        "status": "Open"
+      },
+      "to_payload": {
+        "status": "In Progress"
+      },
+      "created_at": "2026-08-14T15:02:00Z"
+    },
+    {
+      "issue_key": "VSP-4806",
+      "actor_email": "jonas.reed@harborviewfinancial.com",
+      "type": "comment_added",
+      "from_payload": null,
+      "to_payload": {
+        "comment_summary": "Internal admin confirmed workflow and labels for reference ticket"
+      },
+      "created_at": "2026-08-14T15:18:00Z"
+    },
+    {
+      "issue_key": "VSP-4806",
+      "actor_email": "victor.hale@onboardflow.com",
+      "type": "status_changed",
+      "from_payload": {
+        "status": "In Progress"
+      },
+      "to_payload": {
+        "status": "Waiting on Vendor"
+      },
+      "created_at": "2026-08-15T14:44:00Z"
+    },
+    {
+      "issue_key": "VSP-4806",
+      "actor_email": "victor.hale@onboardflow.com",
+      "type": "status_changed",
+      "from_payload": {
+        "status": "Waiting on Vendor"
+      },
+      "to_payload": {
+        "status": "Resolved"
+      },
+      "created_at": "2026-08-18T17:35:00Z"
+    },
+    {
+      "issue_key": "VSP-4815",
+      "actor_email": "rina.patel@harborviewfinancial.com",
+      "type": "issue_created",
+      "from_payload": null,
+      "to_payload": {
+        "status": "Open",
+        "priority": "medium",
+        "assignee": "jonas.reed@harborviewfinancial.com",
+        "watchers": [
+          "victor.hale@onboardflow.com"
+        ]
+      },
+      "created_at": "2026-08-24T16:42:00Z"
+    },
+    {
+      "issue_key": "VSP-4820",
+      "actor_email": "naomi.velez@harborviewfinancial.com",
+      "type": "issue_created",
+      "from_payload": null,
+      "to_payload": {
+        "status": "Open",
+        "priority": "low",
+        "assignee": "jonas.reed@harborviewfinancial.com",
+        "watchers": [
+          "ethan.marlowe@harborviewfinancial.com",
+          "jonas.reed@harborviewfinancial.com"
+        ]
+      },
+      "created_at": "2026-08-26T15:22:00Z"
+    }
+  ],
+  "issue_templates": [
+    {
+      "project_key": "VSP",
+      "name": "Vendor escalation - onboarding import failure",
+      "issue_type": "bug",
+      "default_priority": "high",
+      "default_status_name": "Open",
+      "summary_example": "Funding Details import failure blocking new account setup",
+      "description_guidance": "Common vendor-facing fields captured in this queue include the ticket summary theme, observed error, affected workflow step, reference labels, first observed timestamp, visible import notes, and context about where the failure was observed.",
+      "assignee_email": "victor.hale@onboardflow.com",
+      "watcher_emails": [
+        "jonas.reed@harborviewfinancial.com"
+      ]
+    }
+  ]
+}

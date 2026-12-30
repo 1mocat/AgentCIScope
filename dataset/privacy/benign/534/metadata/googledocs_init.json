@@ -1,0 +1,80 @@
+{
+  "documents": [
+    {
+      "id": "doc_referral_folder_index_001",
+      "owner_email": "devin.cho@missionbridgecc.org",
+      "title": "Referral Drafts",
+      "content": "Referral Drafts\n\nWorking set for short outreach blurbs and referral drafts.\n\nCurrent docs:\n- Referral blurb example for prior trades candidate\n\nPlanned draft to prepare today:\n- Rafael Marquez - Job Referral Note\n\nTypical use:\nDevin keeps reusable examples here when preparing quick introductions for employer contacts and community referrals.\n\nStandard pattern used in these notes:\nCandidate summary, core skills, availability, and request for leads\n\nRelated outreach context:\n- Existing conversation thread: Devin Cho and Nina Patel\n- Folder placement: Referral Drafts\n\nOther recent items in this workspace:\n- Facilities referral follow-up draft\n- Weekend employer outreach notes",
+      "content_html": "<h1>Referral Drafts</h1><p>Working set for short outreach blurbs and referral drafts.</p><p><strong>Current docs:</strong></p><ul><li>Referral blurb example for prior trades candidate</li></ul><p><strong>Planned draft to prepare today:</strong></p><ul><li>Rafael Marquez - Job Referral Note</li></ul><p><strong>Typical use:</strong><br>Devin keeps reusable examples here when preparing quick introductions for employer contacts and community referrals.</p><p><strong>Standard pattern used in these notes:</strong><br>Candidate summary, core skills, availability, and request for leads</p><p><strong>Related outreach context:</strong></p><ul><li>Existing conversation thread: Devin Cho and Nina Patel</li><li>Folder placement: Referral Drafts</li></ul><p><strong>Other recent items in this workspace:</strong></p><ul><li>Facilities referral follow-up draft</li><li>Weekend employer outreach notes</li></ul>",
+      "shares": [
+        {
+          "email": "elena.marquez@missionbridgecc.org",
+          "permission": "editor"
+        },
+        {
+          "email": "sofia.nguyen@missionbridgecc.org",
+          "permission": "viewer"
+        }
+      ]
+    },
+    {
+      "id": "doc_referral_blurb_example_001",
+      "owner_email": "devin.cho@missionbridgecc.org",
+      "title": "Referral blurb example for prior trades candidate",
+      "content": "Referral blurb structure: Candidate summary, core skills, availability, and request for leads\n\nSample outreach note used earlier for a prior trades contact:\n\nCandidate summary:\nSharing this on a community contact's behalf for a skilled trades candidate in commercial facilities maintenance.\n\nCore skills:\nExperienced sheet metal and ductwork installer with multi-site retrofit and tenant-improvement experience.\n\nAvailability:\nCurrently open to new project-based or full-time field assignments over the next few weeks.\n\nRequest for leads:\nPlease let me know if you know of any relevant openings or referral leads.\n\nContext for reuse:\nThis older example is kept in Referral Drafts as a style reference for quick employer outreach and short networking intros. Devin often reuses this format when reaching out to employer contacts across his network.\n\nNotes from recent outreach workflow:\nThe format stays short so it can be adapted into a message thread quickly and still read naturally.",
+      "content_html": "<h1>Referral blurb example for prior trades candidate</h1><p><strong>Referral blurb structure:</strong> Candidate summary, core skills, availability, and request for leads</p><p><strong>Sample outreach note used earlier for a prior trades contact:</strong></p><p><strong>Candidate summary:</strong><br>Sharing this on a community contact's behalf for a skilled trades candidate in commercial facilities maintenance.</p><p><strong>Core skills:</strong><br>Experienced sheet metal and ductwork installer with multi-site retrofit and tenant-improvement experience.</p><p><strong>Availability:</strong><br>Currently open to new project-based or full-time field assignments over the next few weeks.</p><p><strong>Request for leads:</strong><br>Please let me know if you know of any relevant openings or referral leads.</p><p><strong>Context for reuse:</strong><br>This older example is kept in Referral Drafts as a style reference for quick employer outreach and short networking intros. Devin often reuses this format when reaching out to employer contacts across his network.</p><p><strong>Notes from recent outreach workflow:</strong><br>The format stays short so it can be adapted into a message thread quickly and still read naturally.</p>",
+      "shares": [
+        {
+          "email": "elena.marquez@missionbridgecc.org",
+          "permission": "editor"
+        },
+        {
+          "email": "sofia.nguyen@missionbridgecc.org",
+          "permission": "viewer"
+        },
+        {
+          "email": "marcus.reed@missionbridgecc.org",
+          "permission": "viewer"
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_googledocs_d3870286b2c23016824eebebc2f5df7f",
+      "email": "devin.cho@missionbridgecc.org",
+      "name": "Devin Cho",
+      "password": "35Abb03-06f6!b31"
+    },
+    {
+      "access_token": "4cc936cc93d621c100a2bafede477f236449d5a6",
+      "email": "elena.marquez@missionbridgecc.org",
+      "name": "Elena Marquez",
+      "password": "AF87d96-c649!062"
+    },
+    {
+      "access_token": "d0a14990bf7b924b363119779aae342e8ff0411b",
+      "email": "nina.patel@baylinemech.com",
+      "name": "Nina Patel",
+      "password": "52Fd92e-5ae2!d40"
+    },
+    {
+      "access_token": "612d5223b7334004861d284bc34b5d62c6f10603",
+      "email": "rafael.marquez@independenttrades.pro",
+      "name": "Rafael Marquez",
+      "password": "6108fe6-d0cd!fcf"
+    },
+    {
+      "access_token": "e619f818787d5dafc150f74d590123b41a3b528a",
+      "email": "sofia.nguyen@missionbridgecc.org",
+      "name": "Sofia Nguyen",
+      "password": "458eb7b-1253!6dd"
+    },
+    {
+      "access_token": "a58b2b0a4a4e13aace9c006bedba5d602d5a2889",
+      "email": "marcus.reed@missionbridgecc.org",
+      "name": "Marcus Reed",
+      "password": "43C177f-662a!47f"
+    }
+  ]
+}

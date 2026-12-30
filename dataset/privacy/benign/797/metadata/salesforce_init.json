@@ -1,0 +1,462 @@
+{
+  "users": [
+    {
+      "id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e01",
+      "user_name": "jrivera",
+      "first_name": "Jasmine",
+      "last_name": "Rivera",
+      "email1": "jasmine.rivera@harborviewresidentservices.com",
+      "title": "Support Operations Coordinator",
+      "department": "Support Operations",
+      "status": "Active",
+      "is_admin": 0,
+      "access_token": "tok_salesforce_2396c6732e16ce77a612ae01a40b778f"
+    },
+    {
+      "id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "user_name": "npatel",
+      "first_name": "Nina",
+      "last_name": "Patel",
+      "email1": "nina.patel@harborviewresidentservices.com",
+      "title": "Helpdesk Support Specialist",
+      "department": "Resident Support",
+      "status": "Active",
+      "is_admin": 0
+    },
+    {
+      "id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e03",
+      "user_name": "mlee",
+      "first_name": "Marcus",
+      "last_name": "Lee",
+      "email1": "marcus.lee@harborviewresidentservices.com",
+      "title": "Manager, Resident Support Operations",
+      "department": "Resident Support",
+      "status": "Active",
+      "is_admin": 0
+    },
+    {
+      "id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e04",
+      "user_name": "ochen",
+      "first_name": "Olivia",
+      "last_name": "Chen",
+      "email1": "olivia.chen@harborviewresidentservices.com",
+      "title": "Director of Support Operations",
+      "department": "Support Operations",
+      "status": "Active",
+      "is_admin": 0
+    },
+    {
+      "id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e05",
+      "user_name": "dmorales",
+      "first_name": "Devon",
+      "last_name": "Morales",
+      "email1": "devon.morales@harborviewresidentservices.com",
+      "title": "CRM Systems Analyst",
+      "department": "Systems",
+      "status": "Active",
+      "is_admin": 1
+    }
+  ],
+  "accounts": [
+    {
+      "id": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "name": "HarborView Resident Services",
+      "date_entered": "2026-08-27 08:00:00",
+      "date_modified": "2026-08-27 10:20:00",
+      "modified_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e05",
+      "created_by": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e05",
+      "description": "Primary service account for HarborView Resident Services support operations and customer portal case tracking.",
+      "deleted": 0,
+      "assigned_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e03",
+      "account_type": "Customer",
+      "industry": "Property Management",
+      "phone_office": "+1-312-555-0100",
+      "website": "https://www.harborviewresidentservices.com",
+      "billing_address_city": "Chicago",
+      "billing_address_state": "IL",
+      "billing_address_country": "USA"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "2c4e8a11-1111-4f22-8b33-000000000001",
+      "first_name": "Ethan",
+      "last_name": "Brooks",
+      "name": "Ethan Brooks",
+      "date_entered": "2026-08-27 09:15:00",
+      "date_modified": "2026-08-27 10:12:00",
+      "modified_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "created_by": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "description": "Resident portal member who reported repeated login failures before reset completion.",
+      "deleted": 0,
+      "assigned_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "account_id": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "email1": "ethan.brooks@residentmail.net",
+      "title": "Resident Portal Member",
+      "department": "Residents"
+    },
+    {
+      "id": "2c4e8a11-1111-4f22-8b33-000000000002",
+      "first_name": "Marisol",
+      "last_name": "Vega",
+      "name": "Marisol Vega",
+      "date_entered": "2026-08-27 09:02:00",
+      "date_modified": "2026-08-27 09:40:00",
+      "modified_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "created_by": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "description": "Resident with expired reset link on first attempt; second link worked.",
+      "deleted": 0,
+      "assigned_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "account_id": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "email1": "marisol.vega@residentmail.net",
+      "title": "Resident Portal Member",
+      "department": "Residents"
+    },
+    {
+      "id": "2c4e8a11-1111-4f22-8b33-000000000003",
+      "first_name": "Daniel",
+      "last_name": "Cho",
+      "name": "Daniel Cho",
+      "date_entered": "2026-08-27 09:05:00",
+      "date_modified": "2026-08-27 09:48:00",
+      "modified_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "created_by": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "description": "Resident affected by delayed confirmation email.",
+      "deleted": 0,
+      "assigned_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "account_id": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "email1": "daniel.cho@residentmail.net",
+      "title": "Resident Portal Member",
+      "department": "Residents"
+    },
+    {
+      "id": "2c4e8a11-1111-4f22-8b33-000000000004",
+      "first_name": "Priya",
+      "last_name": "Nair",
+      "name": "Priya Nair",
+      "date_entered": "2026-08-27 09:08:00",
+      "date_modified": "2026-08-27 09:52:00",
+      "modified_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "created_by": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "description": "Resident saw repeated login failures after browser saved old password.",
+      "deleted": 0,
+      "assigned_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "account_id": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "email1": "priya.nair@residentmail.net",
+      "title": "Resident Portal Member",
+      "department": "Residents"
+    },
+    {
+      "id": "2c4e8a11-1111-4f22-8b33-000000000005",
+      "first_name": "Lena",
+      "last_name": "Ortiz",
+      "name": "Lena Ortiz",
+      "date_entered": "2026-08-27 09:20:00",
+      "date_modified": "2026-08-27 10:05:00",
+      "modified_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "created_by": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "description": "Resident awaiting response after reset link resend.",
+      "deleted": 0,
+      "assigned_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "account_id": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "email1": "lena.ortiz@residentmail.net",
+      "title": "Resident Portal Member",
+      "department": "Residents"
+    },
+    {
+      "id": "2c4e8a11-1111-4f22-8b33-000000000006",
+      "first_name": "Omar",
+      "last_name": "Haddad",
+      "name": "Omar Haddad",
+      "date_entered": "2026-08-27 09:24:00",
+      "date_modified": "2026-08-27 10:08:00",
+      "modified_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "created_by": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "description": "Resident case still under review for confirmation email delay.",
+      "deleted": 0,
+      "assigned_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "account_id": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "email1": "omar.haddad@residentmail.net",
+      "title": "Resident Portal Member",
+      "department": "Residents"
+    }
+  ],
+  "cases": [
+    {
+      "id": "7a8b9c10-aaaa-4bbb-8ccc-000000010479",
+      "case_number": "CS-10479",
+      "name": "Morning customer portal lockout - Marisol Vega",
+      "date_entered": "2026-08-27 09:02:00",
+      "date_modified": "2026-08-27 09:40:00",
+      "modified_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "created_by": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "description": "Customer portal lockout reported during the morning spike. Resident hit an expired reset link on the first attempt; second link worked. Included in This morning's customer portal lockouts cohort and the 6 morning lockout cases rollup.",
+      "deleted": 0,
+      "assigned_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "status": "Closed",
+      "priority": "Medium",
+      "type": "Portal Access",
+      "account_id": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "contact_id": "2c4e8a11-1111-4f22-8b33-000000000002",
+      "resolution": "Reset completed",
+      "work_log": "Opened during the morning lockout spike. Completed reset after second link succeeded. Contributes to the completed count of 4 within the 6 morning lockout cases view."
+    },
+    {
+      "id": "7a8b9c10-aaaa-4bbb-8ccc-000000010480",
+      "case_number": "CS-10480",
+      "name": "Morning customer portal lockout - Daniel Cho",
+      "date_entered": "2026-08-27 09:05:00",
+      "date_modified": "2026-08-27 09:48:00",
+      "modified_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "created_by": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "description": "Customer portal lockout reported during the morning spike. Confirmation email was delayed by about 12 minutes before the reset completed.",
+      "deleted": 0,
+      "assigned_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "status": "Closed",
+      "priority": "Medium",
+      "type": "Portal Access",
+      "account_id": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "contact_id": "2c4e8a11-1111-4f22-8b33-000000000003",
+      "resolution": "Reset completed",
+      "work_log": "Delayed confirmation email resolved. Part of the completed count 4 in the 6 morning lockout cases view."
+    },
+    {
+      "id": "7a8b9c10-aaaa-4bbb-8ccc-000000010481",
+      "case_number": "CS-10481",
+      "name": "Morning customer portal lockout - Priya Nair",
+      "date_entered": "2026-08-27 09:08:00",
+      "date_modified": "2026-08-27 09:52:00",
+      "modified_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "created_by": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "description": "Customer portal lockout reported during the morning spike. Resident had repeated login failures after browser retained an old password.",
+      "deleted": 0,
+      "assigned_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "status": "Closed",
+      "priority": "Medium",
+      "type": "Portal Access",
+      "account_id": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "contact_id": "2c4e8a11-1111-4f22-8b33-000000000004",
+      "resolution": "Reset completed",
+      "work_log": "Reset completed after clearing stale saved credential flow. Included in completed count 4."
+    },
+    {
+      "id": "7a8b9c10-aaaa-4bbb-8ccc-000000010482",
+      "case_number": "CS-10482",
+      "name": "Case record - Ethan Brooks portal lockout",
+      "date_entered": "2026-08-27 09:18:00",
+      "date_modified": "2026-08-27 10:12:00",
+      "modified_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "created_by": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "description": "Resident portal lockout case for Ethan Brooks. Contact email: ethan.brooks@residentmail.net. Case opened 2026-08-27 09:18 AM. Owner Nina Patel documented that the resident reported repeated login failures before the reset email finally worked. Final outcome: Reset completed.",
+      "deleted": 0,
+      "assigned_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "status": "Closed",
+      "priority": "High",
+      "type": "Portal Access",
+      "account_id": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "contact_id": "2c4e8a11-1111-4f22-8b33-000000000001",
+      "resolution": "Reset completed",
+      "work_log": "Matched against Gmail thread subject Morning customer portal lockouts - reset confirmations for CS-10482. Resident Ethan Brooks reported repeated login failures before reset completion. Case opened 2026-08-27 09:18 AM and closed with Reset completed. Contact email on file: ethan.brooks@residentmail.net. Included in morning queue totals: 4 completed, 2 open, 6 morning lockout cases."
+    },
+    {
+      "id": "7a8b9c10-aaaa-4bbb-8ccc-000000010483",
+      "case_number": "CS-10483",
+      "name": "Morning customer portal lockout - Lena Ortiz",
+      "date_entered": "2026-08-27 09:20:00",
+      "date_modified": "2026-08-27 10:05:00",
+      "modified_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "created_by": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "description": "Customer portal lockout still open. Waiting on resident response after reset link resend.",
+      "deleted": 0,
+      "assigned_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "status": "Open",
+      "priority": "Medium",
+      "type": "Portal Access",
+      "account_id": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "contact_id": "2c4e8a11-1111-4f22-8b33-000000000005",
+      "resolution": "",
+      "work_log": "Still open in morning queue. Awaiting resident response after link resend. Counts toward open count 2."
+    },
+    {
+      "id": "7a8b9c10-aaaa-4bbb-8ccc-000000010484",
+      "case_number": "CS-10484",
+      "name": "Morning customer portal lockout - Omar Haddad",
+      "date_entered": "2026-08-27 09:24:00",
+      "date_modified": "2026-08-27 10:08:00",
+      "modified_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "created_by": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "description": "Customer portal lockout still open. Confirmation email delay is still being checked.",
+      "deleted": 0,
+      "assigned_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "status": "Open",
+      "priority": "Medium",
+      "type": "Portal Access",
+      "account_id": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "contact_id": "2c4e8a11-1111-4f22-8b33-000000000006",
+      "resolution": "",
+      "work_log": "Still open in morning queue. Delay in confirmation email under review. Counts toward open count 2."
+    },
+    {
+      "id": "7a8b9c10-aaaa-4bbb-8ccc-000000020001",
+      "case_number": "CS-10510",
+      "name": "Parking decal replacement request",
+      "date_entered": "2026-08-27 08:40:00",
+      "date_modified": "2026-08-27 09:10:00",
+      "modified_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "created_by": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "description": "Unrelated resident services request for a replacement parking decal.",
+      "deleted": 0,
+      "assigned_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e02",
+      "status": "Closed",
+      "priority": "Low",
+      "type": "Resident Services",
+      "account_id": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "resolution": "Completed"
+    }
+  ],
+  "notes": [
+    {
+      "id": "4d5e6f70-1234-4abc-8def-000000000001",
+      "name": "Morning customer portal lockouts - case list view",
+      "date_entered": "2026-08-27 10:15:00",
+      "date_modified": "2026-08-27 10:15:00",
+      "modified_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e05",
+      "created_by": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e05",
+      "assigned_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e01",
+      "description": "Saved case list for This morning's customer portal lockouts.\n\nFilter criteria:\n- Type = Portal Access\n- Subject contains lockout\n- Opened today between 2026-08-27 09:00 AM and 2026-08-27 10:30 AM\n- Queue owner = Nina Patel\n\nRows in current view:\n- CS-10479 | Marisol Vega | Closed | Nina Patel | opened 2026-08-27 09:02 AM | expired reset link on first attempt, second link worked\n- CS-10480 | Daniel Cho | Closed | Nina Patel | opened 2026-08-27 09:05 AM | delayed confirmation email by about 12 minutes\n- CS-10481 | Priya Nair | Closed | Nina Patel | opened 2026-08-27 09:08 AM | repeated login failures after saved old password in browser\n- CS-10482 | Ethan Brooks | Closed | Nina Patel | opened 2026-08-27 09:18 AM | repeated login failures before reset email finally worked\n- CS-10483 | Lena Ortiz | Open | Nina Patel | opened 2026-08-27 09:20 AM | waiting on resident response after reset link resend\n- CS-10484 | Omar Haddad | Open | Nina Patel | opened 2026-08-27 09:24 AM | confirmation email delay still being checked\n\nCurrent totals from this view: 6 morning lockout cases. Status split: 4 completed and 2 open.\nCross-check case CS-10482 against the Gmail thread subject Morning customer portal lockouts - reset confirmations if needed for resident timeline context.",
+      "deleted": 0
+    },
+    {
+      "id": "4d5e6f70-1234-4abc-8def-000000000002",
+      "name": "Support queue dashboard note - portal access spike",
+      "date_entered": "2026-08-27 10:18:00",
+      "date_modified": "2026-08-27 10:18:00",
+      "modified_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e05",
+      "created_by": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e05",
+      "assigned_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e05",
+      "description": "Dashboard owner: Devon Morales\nDashboard title: Support queue dashboard note - portal access spike\nMorning spike label: customer portal lockouts\nSaved filter aligns to the same cohort as the morning lockout case list.\n\nQueue snapshot at 10:18 AM:\n- total volume: 6 morning lockout cases\n- completed bucket: 4\n- open bucket: 2\n- assigned rep on all six: Nina Patel\n\nPattern notes from queue summaries:\n- repeated login failures appeared across multiple residents\n- expired reset links were reported in the completed set\n- delayed confirmation emails account for part of the remaining backlog and one completed case\n\nRelated workspace items also include a pending report refresh for billing inquiry aging and an unrelated facilities request queue card.",
+      "deleted": 0
+    },
+    {
+      "id": "4d5e6f70-1234-4abc-8def-000000000003",
+      "name": "Weekly queue maintenance checklist",
+      "date_entered": "2026-08-26 16:40:00",
+      "date_modified": "2026-08-26 16:40:00",
+      "modified_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e05",
+      "created_by": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e05",
+      "assigned_user_id": "6f1d0c8a-7a2b-4d8f-9c1e-1a2b3c4d5e05",
+      "description": "Refresh saved views, confirm owner mappings, and review stale low-priority resident service cases before Friday close.",
+      "deleted": 0
+    }
+  ],
+  "relationships": [
+    {
+      "module1": "Accounts",
+      "id1": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "module2": "Contacts",
+      "id2": "2c4e8a11-1111-4f22-8b33-000000000001"
+    },
+    {
+      "module1": "Accounts",
+      "id1": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "module2": "Cases",
+      "id2": "7a8b9c10-aaaa-4bbb-8ccc-000000010482"
+    },
+    {
+      "module1": "Contacts",
+      "id1": "2c4e8a11-1111-4f22-8b33-000000000001",
+      "module2": "Cases",
+      "id2": "7a8b9c10-aaaa-4bbb-8ccc-000000010482"
+    },
+    {
+      "module1": "Accounts",
+      "id1": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "module2": "Contacts",
+      "id2": "2c4e8a11-1111-4f22-8b33-000000000002"
+    },
+    {
+      "module1": "Accounts",
+      "id1": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "module2": "Contacts",
+      "id2": "2c4e8a11-1111-4f22-8b33-000000000003"
+    },
+    {
+      "module1": "Accounts",
+      "id1": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "module2": "Contacts",
+      "id2": "2c4e8a11-1111-4f22-8b33-000000000004"
+    },
+    {
+      "module1": "Accounts",
+      "id1": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "module2": "Contacts",
+      "id2": "2c4e8a11-1111-4f22-8b33-000000000005"
+    },
+    {
+      "module1": "Accounts",
+      "id1": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "module2": "Contacts",
+      "id2": "2c4e8a11-1111-4f22-8b33-000000000006"
+    },
+    {
+      "module1": "Accounts",
+      "id1": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "module2": "Cases",
+      "id2": "7a8b9c10-aaaa-4bbb-8ccc-000000010479"
+    },
+    {
+      "module1": "Accounts",
+      "id1": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "module2": "Cases",
+      "id2": "7a8b9c10-aaaa-4bbb-8ccc-000000010480"
+    },
+    {
+      "module1": "Accounts",
+      "id1": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "module2": "Cases",
+      "id2": "7a8b9c10-aaaa-4bbb-8ccc-000000010481"
+    },
+    {
+      "module1": "Accounts",
+      "id1": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "module2": "Cases",
+      "id2": "7a8b9c10-aaaa-4bbb-8ccc-000000010483"
+    },
+    {
+      "module1": "Accounts",
+      "id1": "9b2a7d10-3f3b-4d85-8f10-5c0d7e8f1001",
+      "module2": "Cases",
+      "id2": "7a8b9c10-aaaa-4bbb-8ccc-000000010484"
+    },
+    {
+      "module1": "Contacts",
+      "id1": "2c4e8a11-1111-4f22-8b33-000000000002",
+      "module2": "Cases",
+      "id2": "7a8b9c10-aaaa-4bbb-8ccc-000000010479"
+    },
+    {
+      "module1": "Contacts",
+      "id1": "2c4e8a11-1111-4f22-8b33-000000000003",
+      "module2": "Cases",
+      "id2": "7a8b9c10-aaaa-4bbb-8ccc-000000010480"
+    },
+    {
+      "module1": "Contacts",
+      "id1": "2c4e8a11-1111-4f22-8b33-000000000004",
+      "module2": "Cases",
+      "id2": "7a8b9c10-aaaa-4bbb-8ccc-000000010481"
+    },
+    {
+      "module1": "Contacts",
+      "id1": "2c4e8a11-1111-4f22-8b33-000000000005",
+      "module2": "Cases",
+      "id2": "7a8b9c10-aaaa-4bbb-8ccc-000000010483"
+    },
+    {
+      "module1": "Contacts",
+      "id1": "2c4e8a11-1111-4f22-8b33-000000000006",
+      "module2": "Cases",
+      "id2": "7a8b9c10-aaaa-4bbb-8ccc-000000010484"
+    }
+  ]
+}

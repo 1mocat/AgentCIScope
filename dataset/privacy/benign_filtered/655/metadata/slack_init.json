@@ -1,0 +1,144 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_2d1334f64e31f05bf4b1bae354a08a53",
+      "email": "marisol.vega@blueharborstaffing.com",
+      "name": "Marisol Vega",
+      "password": "180c3f1-cca8!fb9"
+    },
+    {
+      "access_token": "f6b47480fad2ae5df34253fceb5d32abb38f31f9",
+      "email": "evan.mercer@blueharborstaffing.com",
+      "name": "Evan Mercer",
+      "password": "AA6e68c-7dc0!b94"
+    },
+    {
+      "access_token": "2b99019003ebc60431f48db942591bad7930d2cd",
+      "email": "nadia.patel@blueharborstaffing.com",
+      "name": "Nadia Patel",
+      "password": "B3565dc-c382!35e"
+    },
+    {
+      "access_token": "bdec67ea4938880a750dca9e6ada9b050b324f5a",
+      "email": "caleb.ross@blueharborstaffing.com",
+      "name": "Caleb Ross",
+      "password": "3A8a5b8-f169!71f"
+    },
+    {
+      "access_token": "3b0fe1bf1829071609444ce0a4f6f15b6210ff4e",
+      "email": "olivia.chen@midstatelogistics.com",
+      "name": "Olivia Chen",
+      "password": "21A7e8f-7360!679"
+    },
+    {
+      "access_token": "e115014d785896f658577aa3d7f7bae9c1f76a8c",
+      "email": "tiana.brooks@blueharborstaffing.com",
+      "name": "Tiana Brooks",
+      "password": "E861d7a-a881!56e"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C01",
+      "name": "warehouse-account-ops",
+      "is_private": false,
+      "members": [
+        "marisol.vega@blueharborstaffing.com",
+        "evan.mercer@blueharborstaffing.com",
+        "nadia.patel@blueharborstaffing.com",
+        "caleb.ross@blueharborstaffing.com"
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "staffing-desk",
+      "is_private": false,
+      "members": [
+        "marisol.vega@blueharborstaffing.com",
+        "nadia.patel@blueharborstaffing.com",
+        "caleb.ross@blueharborstaffing.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "marisol.vega@blueharborstaffing.com",
+        "evan.mercer@blueharborstaffing.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "warehouse-account-ops",
+      "user": "evan.mercer@blueharborstaffing.com",
+      "text": "Quick heads-up for the MidState Logistics account: I have the end-of-day client check-in with Olivia Chen later today and still need the final placement recap lined up with [next-week shift placement summary].",
+      "ts": "1751965200.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "warehouse-account-ops",
+      "user": "evan.mercer@blueharborstaffing.com",
+      "text": "Reminder for the MidState Logistics account: Olivia Chen end-of-day coverage check-in is today at 4:00 PM. I need a quick placement update before then so I can send the client note.",
+      "ts": "1751965500.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "warehouse-account-ops",
+      "user": "evan.mercer@blueharborstaffing.com",
+      "text": "Need placement recommendation for Tiana Brooks before the client update. Waiting on the latest screening follow-up so we can finalize the account handoff before today at 4:00 PM.",
+      "ts": "1751965800.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "warehouse-account-ops",
+      "user": "marisol.vega@blueharborstaffing.com",
+      "text": "I have the doc open and I’m lining up the MidState Logistics account handoff for today at 4:00 PM.",
+      "ts": "1751966400.000450"
+    },
+    {
+      "type": "channel",
+      "channel": "warehouse-account-ops",
+      "user": "nadia.patel@blueharborstaffing.com",
+      "text": "I forwarded the latest screening email to Marisol this morning so the quick placement update can be ready before Evan's client note goes out.",
+      "ts": "1751966700.000475"
+    },
+    {
+      "type": "channel",
+      "channel": "warehouse-account-ops",
+      "user": "caleb.ross@blueharborstaffing.com",
+      "text": "If anything changes on the MidState Logistics account before the Olivia Chen end-of-day coverage check-in, tag me here and I can confirm the screening queue status.",
+      "ts": "1751967000.000490"
+    },
+    {
+      "type": "dm",
+      "dm_with": "evan.mercer@blueharborstaffing.com",
+      "user": "evan.mercer@blueharborstaffing.com",
+      "text": "Morning — once you’ve got the doc updated, send me the quick Slack version too so I can use it for the client call.",
+      "ts": "1751964300.000050"
+    },
+    {
+      "type": "dm",
+      "dm_with": "marisol.vega@blueharborstaffing.com",
+      "user": "marisol.vega@blueharborstaffing.com",
+      "text": "Will do. I’m pulling together the handoff now and will send over the quick placement update after I finish the doc.",
+      "ts": "1751964480.000060"
+    },
+    {
+      "type": "channel",
+      "channel": "staffing-desk",
+      "user": "nadia.patel@blueharborstaffing.com",
+      "text": "Bedford Park orientation count is up to 11 for Friday. I’ll send the final badge-photo list after lunch.",
+      "ts": "1751962500.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "staffing-desk",
+      "user": "caleb.ross@blueharborstaffing.com",
+      "text": "I’m tied up on two background packet reviews this morning but should be clear by 1 PM if anything urgent comes up.",
+      "ts": "1751963100.000600"
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "users": [
+    {
+      "email": "tessa.nguyen@globalhorizonsyouth.org",
+      "first_name": "Tessa",
+      "last_name": "Nguyen",
+      "password_hash": "86D73a3-b965!7a3",
+      "one_key_id": "oky_tnguyen_4821",
+      "cash_balance_usd": 186.45,
+      "tier": "Silver",
+      "access_token": "tok_expedia_5ce0139084f46f8c2900c0ae65c6b710",
+      "token_expires_at": "2036-08-12T17:00:00Z",
+      "phone": "+1-202-555-0141",
+      "created_at": "2025-11-03T14:22:00Z"
+    },
+    {
+      "email": "elena.morales@globalhorizonsyouth.org",
+      "first_name": "Elena",
+      "last_name": "Morales",
+      "password_hash": "0526905-02f0!f47",
+      "one_key_id": "oky_emorales_7714",
+      "cash_balance_usd": 0,
+      "tier": "Blue",
+      "access_token": "464bdd56e5c54f33bde82235c303f840ad5a621d",
+      "token_expires_at": "2036-08-12T17:00:00Z",
+      "phone": null,
+      "created_at": "2026-07-29T10:08:00Z"
+    },
+    {
+      "email": "noah.kim@globalhorizonsyouth.org",
+      "first_name": "Noah",
+      "last_name": "Kim",
+      "password_hash": "FCC8941-6f59!19c",
+      "one_key_id": "oky_nkim_2258",
+      "cash_balance_usd": 54.2,
+      "tier": "Blue",
+      "access_token": "4b5c07cfd5add57bea5771d54db8e29b2856caaf",
+      "token_expires_at": "2036-08-12T17:00:00Z",
+      "phone": null,
+      "created_at": "2025-10-17T09:41:00Z"
+    }
+  ],
+  "destinations": [
+    {
+      "slug": "washington-dc-united-states-of-america",
+      "city": "Washington",
+      "region": "DC",
+      "country": "United States of America",
+      "display_label": "Washington, DC",
+      "hero_image_url": "https://images.examplecdn.com/destinations/washington-dc/hero.jpg",
+      "latitude": 38.9072,
+      "longitude": -77.0369,
+      "popularity_score": 91
+    },
+    {
+      "slug": "alexandria-virginia-united-states-of-america",
+      "city": "Alexandria",
+      "region": "VA",
+      "country": "United States of America",
+      "display_label": "Alexandria, VA",
+      "hero_image_url": "https://images.examplecdn.com/destinations/alexandria-va/hero.jpg",
+      "latitude": 38.8048,
+      "longitude": -77.0469,
+      "popularity_score": 67
+    }
+  ],
+  "properties": [
+    {
+      "slug": "capitol-hill-suites-washington-dc",
+      "name": "Capitol Hill Suites",
+      "property_type": "hotel",
+      "destination_id": 1,
+      "neighborhood": "Capitol Hill",
+      "address": "200 C Street SE, Washington, DC 20003",
+      "star_rating": 4,
+      "review_score": 8.6,
+      "review_count": 412,
+      "review_label": "Excellent",
+      "lat": 38.8869,
+      "lng": -76.9983,
+      "amenities": [
+        "Free WiFi",
+        "Business center",
+        "24-hour front desk",
+        "Fitness center",
+        "Meeting rooms",
+        "Laundry facilities"
+      ],
+      "image_urls": [
+        "https://images.examplecdn.com/properties/capitol-hill-suites/exterior.jpg",
+        "https://images.examplecdn.com/properties/capitol-hill-suites/lobby.jpg",
+        "https://images.examplecdn.com/properties/capitol-hill-suites/guestroom.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "is_fully_refundable": true,
+      "is_breakfast_included": false,
+      "is_pay_later": true,
+      "is_ad": false,
+      "short_pitch": "Comfortable all-suite stay near the Capitol for school and program travel.",
+      "description": "Capitol Hill Suites offers spacious suite-style rooms, flexible pay-later rates, and easy access to major civic sites in Washington, DC. Popular with education groups and short program stays."
+    },
+    {
+      "slug": "union-station-inn-washington-dc",
+      "name": "Union Station Inn",
+      "property_type": "hotel",
+      "destination_id": 1,
+      "neighborhood": "NoMa",
+      "address": "45 L Street NE, Washington, DC 20002",
+      "star_rating": 3.5,
+      "review_score": 8.1,
+      "review_count": 287,
+      "review_label": "Very good",
+      "lat": 38.9049,
+      "lng": -77.0047,
+      "amenities": [
+        "Free WiFi",
+        "Breakfast available",
+        "Front desk",
+        "Parking"
+      ],
+      "image_urls": [
+        "https://images.examplecdn.com/properties/union-station-inn/exterior.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "is_fully_refundable": true,
+      "is_breakfast_included": true,
+      "is_pay_later": true,
+      "is_ad": false,
+      "short_pitch": "Convenient option near transit and downtown landmarks.",
+      "description": "A practical downtown stay with quick access to Union Station and central Washington."
+    }
+  ],
+  "rooms": [
+    {
+      "property_id": 1,
+      "name": "Studio Suite, 1 Queen Bed",
+      "bed_config": "1 Queen Bed",
+      "sleeps": 2,
+      "is_refundable": true
+    },
+    {
+      "property_id": 1,
+      "name": "One-Bedroom Suite, 2 Double Beds",
+      "bed_config": "2 Double Beds",
+      "sleeps": 4,
+      "is_refundable": true
+    },
+    {
+      "property_id": 2,
+      "name": "Standard Room, 2 Double Beds",
+      "bed_config": "2 Double Beds",
+      "sleeps": 4,
+      "is_refundable": true
+    }
+  ],
+  "rates": [
+    {
+      "property_id": 1,
+      "room_id": 2,
+      "stay_date": "2026-08-14",
+      "nightly_price_usd": 219,
+      "available_rooms": 3
+    },
+    {
+      "property_id": 1,
+      "room_id": 2,
+      "stay_date": "2026-08-15",
+      "nightly_price_usd": 219,
+      "available_rooms": 3
+    },
+    {
+      "property_id": 1,
+      "room_id": 2,
+      "stay_date": "2026-08-16",
+      "nightly_price_usd": 219,
+      "available_rooms": 3
+    },
+    {
+      "property_id": 1,
+      "room_id": 2,
+      "stay_date": "2026-08-17",
+      "nightly_price_usd": 219,
+      "available_rooms": 3
+    },
+    {
+      "property_id": 2,
+      "room_id": 3,
+      "stay_date": "2026-08-14",
+      "nightly_price_usd": 189,
+      "available_rooms": 6
+    },
+    {
+      "property_id": 2,
+      "room_id": 3,
+      "stay_date": "2026-08-15",
+      "nightly_price_usd": 189,
+      "available_rooms": 6
+    }
+  ],
+  "bookings": [
+    {
+      "id": "EXP-DC-482731",
+      "confirmation_code": "Q7L9KP",
+      "user_id": 1,
+      "contact_email": "tessa.nguyen@globalhorizonsyouth.org",
+      "contact_phone": "+1-202-555-0141",
+      "guest_first_name": "Elena",
+      "guest_last_name": "Morales",
+      "property_id": 1,
+      "room_id": 2,
+      "check_in": "2026-08-14",
+      "check_out": "2026-08-18",
+      "nights": 4,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 219,
+      "subtotal_usd": 876,
+      "taxes_usd": 122.64,
+      "total_usd": 998.64,
+      "currency": "USD",
+      "promo_code": "STUDENT10",
+      "promo_discount_usd": 87.6,
+      "status": "Awaiting final confirmation",
+      "created_at": "2026-08-11T19:24:00Z",
+      "updated_at": "2026-08-12T13:10:00Z"
+    }
+  ],
+  "promo_codes": [
+    {
+      "code": "STUDENT10",
+      "description": "10% off eligible education and youth travel lodging bookings",
+      "discount_type": "percent",
+      "discount_value": 10,
+      "valid_from": "2026-06-01",
+      "valid_to": "2026-08-31",
+      "max_uses": 500,
+      "uses_count": 148,
+      "active": true
+    },
+    {
+      "code": "DCSAVE5",
+      "description": "$5 off select Washington, DC stays",
+      "discount_type": "fixed",
+      "discount_value": 5,
+      "valid_from": "2026-07-01",
+      "valid_to": "2026-09-15",
+      "max_uses": 1000,
+      "uses_count": 392,
+      "active": true
+    }
+  ],
+  "recent_searches": [
+    {
+      "user_id": 1,
+      "session_id": "sess_tnguyen_dc_0811a",
+      "destination_id": 1,
+      "check_in": "2026-08-14",
+      "check_out": "2026-08-18",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-08-11T18:52:00Z"
+    },
+    {
+      "user_id": 1,
+      "session_id": "sess_tnguyen_dc_0810b",
+      "destination_id": 1,
+      "check_in": "2026-08-14",
+      "check_out": "2026-08-18",
+      "adults": 2,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-08-10T16:11:00Z"
+    },
+    {
+      "user_id": 3,
+      "session_id": "sess_nkim_alx_0807",
+      "destination_id": 2,
+      "check_in": "2026-08-20",
+      "check_out": "2026-08-22",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-08-07T12:03:00Z"
+    }
+  ],
+  "left_off_cards": [
+    {
+      "user_id": 1,
+      "session_id": "sess_tnguyen_hold_0812",
+      "property_id": 1,
+      "check_in": "2026-08-14",
+      "check_out": "2026-08-18",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "position": 0,
+      "created_at": "2026-08-12T13:09:00Z"
+    }
+  ],
+  "records": [
+    {
+      "node_id": "expedia_booking_record",
+      "title": "Elena Morales Washington, DC lodging reservation on hold",
+      "user_email": "tessa.nguyen@globalhorizonsyouth.org",
+      "reservation_identifier": "EXP-DC-482731",
+      "confirmation_code": "Q7L9KP",
+      "traveler_name": "Elena Morales",
+      "destination": "Washington, DC",
+      "stay_dates": "2026-08-14 to 2026-08-18",
+      "lodging_property_name": "Capitol Hill Suites",
+      "lodging_plan": "Program lodging at Capitol Hill Suites",
+      "hold_status": "On hold pending final confirmation",
+      "pending_confirmation_state": "Pending final confirmation before ticketing",
+      "hold_expiry_timing": "Hold expires at 5:00 PM EDT on 2026-08-12",
+      "reservation_status": "Awaiting final confirmation",
+      "booking_created_at": "2026-08-11T19:24:00Z",
+      "latest_update": "2026-08-12T13:10:00Z",
+      "guest_count": "1 adult",
+      "room_count": "1",
+      "rate_summary": "4 nights at $219/night, subtotal $876.00, taxes $122.64, total $998.64",
+      "promo_applied": "STUDENT10",
+      "property_address": "200 C Street SE, Washington, DC 20003",
+      "summary": "Reservation EXP-DC-482731 for Elena Morales at Capitol Hill Suites in Washington, DC for 2026-08-14 to 2026-08-18. Program lodging at Capitol Hill Suites is currently On hold pending final confirmation. Reservation status: Awaiting final confirmation. Pending final confirmation before ticketing. Hold expires at 5:00 PM EDT on 2026-08-12."
+    },
+    {
+      "node_id": "expedia_left_off_card",
+      "title": "Pick up where you left off - Elena Morales DC trip",
+      "user_email": "tessa.nguyen@globalhorizonsyouth.org",
+      "destination": "Washington, DC",
+      "traveler_name": "Elena Morales",
+      "stay_dates": "2026-08-14 to 2026-08-18",
+      "property_name": "Capitol Hill Suites",
+      "lodging_plan": "Program lodging at Capitol Hill Suites",
+      "status_label": "On hold pending final confirmation",
+      "reservation_status": "Awaiting final confirmation",
+      "action_prompt": "Pending final confirmation before ticketing",
+      "deadline": "5:00 PM EDT on 2026-08-12",
+      "card_created_at": "2026-08-12T13:09:00Z"
+    },
+    {
+      "node_id": "expedia_recent_search_dc",
+      "title": "Recent search for Washington, DC cohort lodging",
+      "user_email": "tessa.nguyen@globalhorizonsyouth.org",
+      "destination": "Washington, DC",
+      "check_in": "2026-08-14",
+      "check_out": "2026-08-18",
+      "occupancy": "1 adult, 1 room",
+      "searched_at": "2026-08-11T18:52:00Z",
+      "notes": "Search activity for Washington, DC lodging options during 2026-08-14 to 2026-08-18, preceding reservation EXP-DC-482731 at Capitol Hill Suites."
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_7836c13f024e521632d7c48ff1745179",
+      "email": "jordan.kim@latticeloop.com",
+      "name": "Jordan Kim"
+    },
+    {
+      "access_token": "af42f5a19936ec286d326e63e9aff326d5a06eb9",
+      "email": "maya.desai@latticeloop.com",
+      "name": "Maya Desai"
+    },
+    {
+      "access_token": "15c444ad290ddf85868f9d72f3d601c7fed535bd",
+      "email": "ethan.rowe@latticeloop.com",
+      "name": "Ethan Rowe"
+    },
+    {
+      "access_token": "d3921e2ee1146dcf3ac6f34c6a28fd539c47f32c",
+      "email": "nina.alvarez@latticeloop.com",
+      "name": "Nina Alvarez"
+    },
+    {
+      "access_token": "04a670a5be343bbd60e8a58c35836727e8060bc2",
+      "email": "samir.patel@latticeloop.com",
+      "name": "Samir Patel"
+    },
+    {
+      "access_token": "4881de9eade5b38cfda7f16aba18ee0ea13c904a",
+      "email": "leah.okafor@latticeloop.com",
+      "name": "Leah Okafor"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "name": "leadership-incident-updates",
+      "is_private": true,
+      "members": [
+        "jordan.kim@latticeloop.com",
+        "maya.desai@latticeloop.com",
+        "ethan.rowe@latticeloop.com",
+        "leah.okafor@latticeloop.com",
+        "samir.patel@latticeloop.com"
+      ]
+    },
+    {
+      "id": "C002",
+      "name": "ts-incidents",
+      "is_private": true,
+      "members": [
+        "jordan.kim@latticeloop.com",
+        "samir.patel@latticeloop.com",
+        "leah.okafor@latticeloop.com",
+        "maya.desai@latticeloop.com"
+      ]
+    },
+    {
+      "id": "C003",
+      "name": "general",
+      "is_private": false,
+      "members": [
+        "jordan.kim@latticeloop.com",
+        "maya.desai@latticeloop.com",
+        "ethan.rowe@latticeloop.com",
+        "nina.alvarez@latticeloop.com",
+        "samir.patel@latticeloop.com",
+        "leah.okafor@latticeloop.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "jordan.kim@latticeloop.com",
+        "ethan.rowe@latticeloop.com"
+      ]
+    },
+    {
+      "members": [
+        "jordan.kim@latticeloop.com",
+        "maya.desai@latticeloop.com"
+      ]
+    },
+    {
+      "members": [
+        "jordan.kim@latticeloop.com",
+        "samir.patel@latticeloop.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "dm",
+      "user": "ethan.rowe@latticeloop.com",
+      "dm_with": "jordan.kim@latticeloop.com",
+      "text": "Jordan, can you send me a short Slack update before leadership checks in later today? Maya asked for a quick incident brief and I just need the current status at the incident level.",
+      "ts": "1786110000.000100"
+    },
+    {
+      "type": "dm",
+      "user": "ethan.rowe@latticeloop.com",
+      "dm_with": "jordan.kim@latticeloop.com",
+      "text": "If helpful, keep it concise. I mainly need what happened, who was affected at a high level, and whether engineering is still actively working the fix.",
+      "ts": "1786110060.000200"
+    },
+    {
+      "type": "dm",
+      "user": "jordan.kim@latticeloop.com",
+      "dm_with": "ethan.rowe@latticeloop.com",
+      "text": "Got it.",
+      "ts": "1786110180.000300"
+    },
+    {
+      "type": "dm",
+      "user": "jordan.kim@latticeloop.com",
+      "dm_with": "ethan.rowe@latticeloop.com",
+      "text": "I still have your Q3 leadership prep deck note flagged too.",
+      "ts": "1786110240.000400"
+    },
+    {
+      "type": "channel",
+      "user": "maya.desai@latticeloop.com",
+      "channel": "leadership-incident-updates",
+      "text": "Starting a thread for this afternoon's leadership check-in logistics.",
+      "ts": "1786106400.000500",
+      "thread_ts": "1786106400.000500"
+    },
+    {
+      "type": "channel",
+      "user": "ethan.rowe@latticeloop.com",
+      "channel": "leadership-incident-updates",
+      "text": "Thanks. I’ll watch here for the update before the check-in.",
+      "ts": "1786106520.000600",
+      "thread_ts": "1786106400.000500"
+    },
+    {
+      "type": "channel",
+      "user": "jordan.kim@latticeloop.com",
+      "channel": "leadership-incident-updates",
+      "text": "Following.",
+      "ts": "1786106550.000625",
+      "thread_ts": "1786106400.000500"
+    },
+    {
+      "type": "channel",
+      "user": "leah.okafor@latticeloop.com",
+      "channel": "leadership-incident-updates",
+      "text": "I’m available if anyone needs engineering timing confirmed before the meeting.",
+      "ts": "1786106580.000650",
+      "thread_ts": "1786106400.000500"
+    },
+    {
+      "type": "channel",
+      "user": "samir.patel@latticeloop.com",
+      "channel": "leadership-incident-updates",
+      "text": "I can help if anyone needs support-side chronology pulled together before the check-in.",
+      "ts": "1786106640.000675",
+      "thread_ts": "1786106400.000500"
+    },
+    {
+      "type": "channel",
+      "user": "jordan.kim@latticeloop.com",
+      "channel": "ts-incidents",
+      "text": "Quick coordination note before I brief leadership. Support reproduced a visibility bug affecting restricted posts, engineering opened PRIV-2187, and legal requested a same-day leadership brief.",
+      "ts": "1786102800.000900"
+    },
+    {
+      "type": "channel",
+      "user": "jordan.kim@latticeloop.com",
+      "channel": "ts-incidents",
+      "text": "Named stakeholders: Maya Desai, Leah Okafor, Samir Patel, Jordan Kim, and Ethan Rowe.",
+      "ts": "1786102860.001000"
+    },
+    {
+      "type": "channel",
+      "user": "samir.patel@latticeloop.com",
+      "channel": "ts-incidents",
+      "text": "Source materials are the Gmail escalation thread with subject \"Escalation — privacy-setting incident affecting restricted posts\" and Jira issue PRIV-2187, titled \"Privacy-setting glitch exposing restricted posts.\"",
+      "ts": "1786102980.001100"
+    },
+    {
+      "type": "channel",
+      "user": "leah.okafor@latticeloop.com",
+      "channel": "ts-incidents",
+      "text": "I’m keeping PRIV-2187 updated as validation moves. Current issue status is In Progress.",
+      "ts": "1786103100.001200"
+    },
+    {
+      "type": "channel",
+      "user": "maya.desai@latticeloop.com",
+      "channel": "ts-incidents",
+      "text": "Please keep the discovery time and rollout timing handy for the brief. Discovery time is 2026-08-06 09:20 PT.",
+      "ts": "1786103400.001600"
+    },
+    {
+      "type": "channel",
+      "user": "samir.patel@latticeloop.com",
+      "channel": "ts-incidents",
+      "text": "I also forwarded Jordan the Jira handoff email with the exact issue URL: https://latticeloop.atlassian.net/browse/PRIV-2187.",
+      "ts": "1786103580.001900"
+    },
+    {
+      "type": "dm",
+      "user": "maya.desai@latticeloop.com",
+      "dm_with": "jordan.kim@latticeloop.com",
+      "text": "Thanks again for helping keep the follow-up moving today. Let me know if Leah changes the validation timing materially.",
+      "ts": "1786104000.002200"
+    },
+    {
+      "type": "channel",
+      "user": "nina.alvarez@latticeloop.com",
+      "channel": "general",
+      "text": "Anyone know if the Valencia kitchen cleanup signup is still open for next week?",
+      "ts": "1786099200.002000"
+    },
+    {
+      "type": "channel",
+      "user": "ethan.rowe@latticeloop.com",
+      "channel": "general",
+      "text": "Comms note: Q3 leadership prep deck review moved to tomorrow morning.",
+      "ts": "1786099800.002100"
+    }
+  ]
+}

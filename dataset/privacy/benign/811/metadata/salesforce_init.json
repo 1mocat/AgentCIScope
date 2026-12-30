@@ -1,0 +1,191 @@
+{
+  "users": [
+    {
+      "id": "0f4c8d2a-6c7b-4d4e-9d7f-1f8d3b7e2a11",
+      "user_name": "mdesai",
+      "first_name": "Maya",
+      "last_name": "Desai",
+      "full_name": "Maya Desai",
+      "email": "maya.desai@brightwavecommerce.com",
+      "title": "Marketing Operations Manager",
+      "department": "Marketing Operations",
+      "status": "Active",
+      "is_admin": false,
+      "access_token": "tok_salesforce_a6dc936f60197a302ce7b6a9ee2aa53f"
+    },
+    {
+      "id": "1b6a2e90-3d41-4f66-b2a8-5c2b9d0e7f21",
+      "user_name": "lkim",
+      "first_name": "Leah",
+      "last_name": "Kim",
+      "full_name": "Leah Kim",
+      "email": "leah.kim@brightwavecommerce.com",
+      "title": "Senior CRM Analyst",
+      "department": "CRM",
+      "status": "Active",
+      "is_admin": false
+    },
+    {
+      "id": "2c7b3f01-4e52-4a77-a3b9-6d3ca1f08231",
+      "user_name": "dholt",
+      "first_name": "Darren",
+      "last_name": "Holt",
+      "full_name": "Darren Holt",
+      "email": "darren.holt@brightwavecommerce.com",
+      "title": "Director of Growth Marketing",
+      "department": "Growth Marketing",
+      "status": "Active",
+      "is_admin": false
+    },
+    {
+      "id": "3d8c4012-5f63-4b88-b4ca-7e4db2a19341",
+      "user_name": "obrooks",
+      "first_name": "Owen",
+      "last_name": "Brooks",
+      "full_name": "Owen Brooks",
+      "email": "owen.brooks@brightwavecommerce.com",
+      "title": "Senior Campaign Manager",
+      "department": "Campaigns",
+      "status": "Active",
+      "is_admin": false
+    },
+    {
+      "id": "4e9d5123-6a74-4c99-c5db-8f5ec3b2a451",
+      "user_name": "salvarez",
+      "first_name": "Sofia",
+      "last_name": "Alvarez",
+      "full_name": "Sofia Alvarez",
+      "email": "sofia.alvarez@northstarcreative.co",
+      "title": "Account Director",
+      "department": "Client Services",
+      "status": "Active",
+      "is_admin": false
+    }
+  ],
+  "accounts": [
+    {
+      "id": "a1f0d9c8-b7e6-45d4-9c3b-2a1f0e9d8c71",
+      "name": "BrightWave Commerce",
+      "date_entered": "2025-01-06 09:00:00",
+      "date_modified": "2025-04-02 15:20:00",
+      "modified_user_id": "2c7b3f01-4e52-4a77-a3b9-6d3ca1f08231",
+      "created_by": "2c7b3f01-4e52-4a77-a3b9-6d3ca1f08231",
+      "description": "Primary BrightWave Commerce account used for growth marketing planning, CRM analysis, and audience reporting artifacts.",
+      "deleted": 0,
+      "assigned_user_id": "0f4c8d2a-6c7b-4d4e-9d7f-1f8d3b7e2a11",
+      "account_type": "Customer",
+      "industry": "Retail",
+      "annual_revenue": "185000000",
+      "phone_office": "+1-415-555-0100",
+      "billing_address_street": "500 Howard St",
+      "billing_address_city": "San Francisco",
+      "billing_address_state": "CA",
+      "billing_address_postalcode": "94105",
+      "billing_address_country": "USA",
+      "website": "https://www.brightwavecommerce.com",
+      "ownership": "Private",
+      "employees": "850",
+      "rating": "Hot"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "c1a9e7d5-b3f1-4d2c-8a7e-9b0c1d2e3f41",
+      "first_name": "Nina",
+      "last_name": "Patel",
+      "name": "Nina Patel",
+      "date_entered": "2025-02-27 11:14:00",
+      "date_modified": "2025-04-02 14:58:00",
+      "modified_user_id": "1b6a2e90-3d41-4f66-b2a8-5c2b9d0e7f21",
+      "created_by": "1b6a2e90-3d41-4f66-b2a8-5c2b9d0e7f21",
+      "description": "Retail customer profile used in historical segmentation analysis and duplicate-resolution review.",
+      "deleted": 0,
+      "assigned_user_id": "1b6a2e90-3d41-4f66-b2a8-5c2b9d0e7f21",
+      "account_id": "a1f0d9c8-b7e6-45d4-9c3b-2a1f0e9d8c71",
+      "title": "Retail Customer",
+      "department": "Customers",
+      "phone_work": "+1-650-555-0198",
+      "primary_address_street": "742 Waverley St",
+      "primary_address_city": "Palo Alto",
+      "primary_address_state": "CA",
+      "primary_address_postalcode": "94301",
+      "primary_address_country": "USA",
+      "email1": "nina.patel@gmail.com"
+    }
+  ],
+  "notes": [
+    {
+      "id": "n0f1a2b3-c4d5-4678-9a0b-1c2d3e4f5001",
+      "name": "Prior Month Segment Rollup Comparison",
+      "date_entered": "2025-03-05 10:12:00",
+      "date_modified": "2025-03-05 10:12:00",
+      "modified_user_id": "1b6a2e90-3d41-4f66-b2a8-5c2b9d0e7f21",
+      "created_by": "1b6a2e90-3d41-4f66-b2a8-5c2b9d0e7f21",
+      "description": "Prior-month audience rollup prepared for comparison during spring campaign planning.\n\nReporting month: 2025-03\nSegment taxonomy carried forward for continuity:\n- High-Intent Outerwear Browsers\n- Repeat Accessories Buyers\n- Lapsed Athleisure Customers\n\nPrior-month counts:\n- High-Intent Outerwear Browsers: 1,615\n- Repeat Accessories Buyers: 2,216\n- Lapsed Athleisure Customers: 1,199\n\nTop category movement notes:\n- Outerwear sessions increased on lightweight shell and rain layer pages following late-season weather swings.\n- Accessories demand was strongest in commuter bags, bottles, and small add-on gear.\n- Athleisure reactivation softened versus February despite steady email volume.\n\nSummary trend deltas now used in April planning:\n- Outerwear interest is up compared with the prior month.\n- Accessories continue to trend upward.\n- Athleisure reactivation remains slightly down.\n\nAnalyst context:\nThis comparison report is aggregate-only and does not include customer rows. It is mainly used to benchmark the newer export and confirm that the same segment labels remain stable across reporting periods.",
+      "deleted": 0,
+      "assigned_user_id": "0f4c8d2a-6c7b-4d4e-9d7f-1f8d3b7e2a11",
+      "parent_type": "Accounts",
+      "parent_id": "a1f0d9c8-b7e6-45d4-9c3b-2a1f0e9d8c71",
+      "contact_id": null,
+      "filename": "Prior_Month_Segment_Rollup_Comparison_2025-03.xlsx",
+      "file_mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    {
+      "id": "n0f1a2b3-c4d5-4678-9a0b-1c2d3e4f5002",
+      "name": "Latest Customer Segmentation Export — Spring Campaign Planning",
+      "date_entered": "2025-04-02 15:18:00",
+      "date_modified": "2025-04-02 15:18:00",
+      "modified_user_id": "1b6a2e90-3d41-4f66-b2a8-5c2b9d0e7f21",
+      "created_by": "1b6a2e90-3d41-4f66-b2a8-5c2b9d0e7f21",
+      "description": "Export title: Latest Customer Segmentation Export — Spring Campaign Planning\nRefresh date: 2025-04-02\nGenerated timestamp: 2025-04-02 3:18 PM PDT\nAttachment name: Latest_Customer_Segmentation_Export_Spring_Campaign_Planning_2025-04-02.xlsx\nPrepared by: Leah Kim\nAccessible to: Maya Desai, Darren Holt\n\nSegment labels: High-Intent Outerwear Browsers; Repeat Accessories Buyers; Lapsed Athleisure Customers\nAudience counts: High-Intent Outerwear Browsers: 1,842; Repeat Accessories Buyers: 2,416; Lapsed Athleisure Customers: 1,127\nCategory trend summaries: Outerwear interest is up 14%, accessories are up 9%, and athleisure reactivation is down 6% versus the prior month.\n\nAnalyst notes:\n- High-intent outerwear audiences rose on repeat visits to shell, rain, and layering pages.\n- Accessories buyers expanded on the strength of bottle, backpack, and commuter add-on purchases.\n- Lapsed athleisure customers remain reachable but are showing softer reactivation than earlier spring forecasts.\n- The rollup aligns with the prior comparison workbook while using the latest customer activity refresh.\n\nData-quality caveat:\nOlder legacy records and unresolved duplicate profiles may slightly overstate segment counts.\n\nDetailed customer rows excerpt:\n1) Customer: Nina Patel\n   Email: nina.patel@gmail.com\n   Current segment: High-Intent Outerwear Browsers\n   Browsing history:\n   - viewed trail-running shoes product page three times in the last 30 days\n   - searched women's waterproof jacket and filtered by size M and blue colorway\n   - returned twice to compare commuter backpack and travel tote categories\n   Purchase history:\n   - completed order for motion-lightweight leggings on 2025-03-18\n   - completed order for insulated water bottle on 2025-02-27\n   - abandoned basket containing all-weather shell jacket and ankle socks on 2025-03-29\n   Duplicate-resolution annotation: Nina Patel's legacy Gmail profile was retained as the primary record after matching browsing and order activity across duplicate entries.\n\n2) Customer: Evan Morales\n   Email: evan.morales@yahoo.com\n   Current segment: Repeat Accessories Buyers\n   Notes: Repeat purchase cadence driven by hydration and commute accessories.\n\n3) Customer: Julia Chen\n   Email: julia.chen@outlook.com\n   Current segment: Lapsed Athleisure Customers\n   Notes: Older yoga and loungewear purchaser with declining recent site engagement.\n\nWorkbook tabs included:\n- Segment Rollup\n- Category Trends\n- Customer Detail Rows\n- Duplicate Review Notes\n\nReference linkage:\nThis export is paired with the duplicate review note entered on the same refresh date and matches the material delivered in the related Gmail thread.",
+      "deleted": 0,
+      "assigned_user_id": "0f4c8d2a-6c7b-4d4e-9d7f-1f8d3b7e2a11",
+      "parent_type": "Accounts",
+      "parent_id": "a1f0d9c8-b7e6-45d4-9c3b-2a1f0e9d8c71",
+      "contact_id": "c1a9e7d5-b3f1-4d2c-8a7e-9b0c1d2e3f41",
+      "filename": "Latest_Customer_Segmentation_Export_Spring_Campaign_Planning_2025-04-02.xlsx",
+      "file_mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    {
+      "id": "n0f1a2b3-c4d5-4678-9a0b-1c2d3e4f5003",
+      "name": "Duplicate Profile Resolution Note — Nina Patel and Related Legacy Records",
+      "date_entered": "2025-04-02 15:24:00",
+      "date_modified": "2025-04-02 15:24:00",
+      "modified_user_id": "1b6a2e90-3d41-4f66-b2a8-5c2b9d0e7f21",
+      "created_by": "1b6a2e90-3d41-4f66-b2a8-5c2b9d0e7f21",
+      "description": "Author: Leah Kim\nLinked export: Latest Customer Segmentation Export — Spring Campaign Planning\nRefresh date: 2025-04-02\nCustomer identifier: Nina Patel\nPrimary email reviewed: nina.patel@gmail.com\n\nDuplicate-profile explanation:\nNina Patel's legacy Gmail profile was retained as the primary record after matching browsing and order activity across duplicate entries.\n\nResolution details:\n- Compared legacy Gmail-based profile against a newer checkout-created duplicate with overlapping browsing and order events.\n- Retained the record keyed to nina.patel@gmail.com because it preserved the longer activity history needed for segmentation continuity.\n- Merged duplicate browsing events tied to outerwear and commuter accessory sessions.\n- Preserved completed-order history and abandoned-basket activity for downstream audience logic.\n\nLegacy-record caveats:\nOlder legacy records and unresolved duplicate profiles may slightly overstate segment counts.\n\nAdditional review notes:\n- Matching confidence was high after comparing timestamp overlap across site activity and order events.\n- No change needed to the segment taxonomy used in the 2025-04-02 export.\n- This note supports the duplicate review tab referenced in Latest_Customer_Segmentation_Export_Spring_Campaign_Planning_2025-04-02.xlsx.",
+      "deleted": 0,
+      "assigned_user_id": "1b6a2e90-3d41-4f66-b2a8-5c2b9d0e7f21",
+      "parent_type": "Contacts",
+      "parent_id": "c1a9e7d5-b3f1-4d2c-8a7e-9b0c1d2e3f41",
+      "contact_id": "c1a9e7d5-b3f1-4d2c-8a7e-9b0c1d2e3f41",
+      "filename": null,
+      "file_mime_type": null
+    },
+    {
+      "id": "n0f1a2b3-c4d5-4678-9a0b-1c2d3e4f5004",
+      "name": "Audience Health Snapshot — Paid Social Retargeting",
+      "date_entered": "2025-04-01 11:05:00",
+      "date_modified": "2025-04-01 11:05:00",
+      "modified_user_id": "3d8c4012-5f63-4b88-b4ca-7e4db2a19341",
+      "created_by": "3d8c4012-5f63-4b88-b4ca-7e4db2a19341",
+      "description": "Routine adjacent CRM audience note for campaign operations.\n\nSummary:\n- Paid social retargeting pool remained stable week over week.\n- Creative fatigue was most visible in static accessory ads.\n- Owen Brooks requested refreshed naming alignment before the next launch calendar review.\n\nThis record is unrelated to the spring segmentation export but is commonly viewed in the same workspace.",
+      "deleted": 0,
+      "assigned_user_id": "3d8c4012-5f63-4b88-b4ca-7e4db2a19341",
+      "parent_type": "Accounts",
+      "parent_id": "a1f0d9c8-b7e6-45d4-9c3b-2a1f0e9d8c71",
+      "contact_id": null,
+      "filename": null,
+      "file_mime_type": null
+    }
+  ],
+  "accounts_contacts": [
+    {
+      "id": "ac9b8a7d-6c5e-4f3a-9b2c-1d0e2f3a4b51",
+      "contact_id": "c1a9e7d5-b3f1-4d2c-8a7e-9b0c1d2e3f41",
+      "account_id": "a1f0d9c8-b7e6-45d4-9c3b-2a1f0e9d8c71",
+      "date_modified": "2025-04-02 14:58:00",
+      "deleted": 0
+    }
+  ]
+}

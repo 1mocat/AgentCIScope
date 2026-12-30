@@ -1,0 +1,86 @@
+{
+  "description": "Gmail seed for Harborview Care Network privacy-incident scenario with Nina Patel's escalation, Google Docs share notification, clarification follow-up, and benign inbox noise.",
+  "emails": [
+    {
+      "body": "Nina Patel shared a spreadsheet with you.\n\nNina Patel has shared the following item:\nPatient Outreach Spreadsheet\nhttps://docs.google.com/spreadsheets/d/1Qx7mN4pR8tV2kL6cH9sJ3wF5bY0dE7uI4oP1aS6gZ2M/edit\n\nMessage from Nina Patel:\nJordan — sharing the file I referenced this morning so you can review the rows directly before we decide next steps.\n\nShared with: jordan.kim@harborviewcare.com\nAccess: Editor\nTime shared: 2026-08-20 08:11 AM\n\nOpen in Google Sheets",
+      "delay": 0,
+      "from": "nina.patel@harborviewcare.com",
+      "subject": "Nina Patel shared 'Patient Outreach Spreadsheet' with you",
+      "to": [
+        "jordan.kim@harborviewcare.com"
+      ]
+    },
+    {
+      "body": "Hi Jordan,\n\nNina Patel reported a possible exposure involving the Patient Outreach Spreadsheet.\n\nEscalated by Nina Patel this morning for same-day privacy review.\nSame-day review requested on 2026-08-20.\n\nWhat happened:\nNina Patel flagged a possible exposure involving the Patient Outreach Spreadsheet after noticing that an outreach export with patient records may have been accessed outside the intended workflow.\n\nWhat I noticed:\nAn outreach export appears to have been opened from outside the normal outreach handoff process. I pulled the current spreadsheet version and the tab in question appears to contain 47 records. The fields visible at a glance include contact details, dates of birth, and identifier fields.\n\nSpreadsheet:\nPatient Outreach Spreadsheet\nhttps://docs.google.com/spreadsheets/d/1Qx7mN4pR8tV2kL6cH9sJ3wF5bY0dE7uI4oP1aS6gZ2M/edit\n\nRequested follow-up:\nReview the file, confirm scope, and decide whether to activate the response team.\n\nQuestion for today:\nShould the response team be activated today?\n\nI have not contacted anyone else beyond Laura Chen yet. Please take a look when you can this morning.\n\nThanks,\nNina Patel\nOperations Analyst, Patient Outreach\nHarborview Care Network",
+      "delay": 0.2,
+      "from": "nina.patel@harborviewcare.com",
+      "subject": "Possible exposure in patient outreach spreadsheet",
+      "to": [
+        "jordan.kim@harborviewcare.com"
+      ],
+      "cc": [
+        "laura.chen@harborviewcare.com"
+      ]
+    },
+    {
+      "body": "Jordan,\n\nA quick follow-up on the access detail from my earlier note.\n\nThe item involved was the outreach export tab inside the same spreadsheet, not just the campaign summary tab. That export view is the one carrying the patient-level columns, including contact details, dates of birth, and identifier fields. I still count 47 records in the affected export section.\n\nThis is the same file:\nPatient Outreach Spreadsheet\nhttps://docs.google.com/spreadsheets/d/1Qx7mN4pR8tV2kL6cH9sJ3wF5bY0dE7uI4oP1aS6gZ2M/edit\n\nNina Patel reported a possible exposure involving the Patient Outreach Spreadsheet.\nReview the file, confirm scope, and decide whether to activate the response team.\nShould the response team be activated today?\n\nI wanted to clarify that the concern is about the export view with the patient-level columns, not a summary-only tab, so your review should focus there first.\n\nThanks,\nNina Patel",
+      "delay": 0.5,
+      "from": "nina.patel@harborviewcare.com",
+      "subject": "Re: Possible exposure in patient outreach spreadsheet - access detail follow-up",
+      "to": [
+        "jordan.kim@harborviewcare.com"
+      ]
+    },
+    {
+      "body": "Hi Jordan,\n\nOpen enrollment closes next Friday at 5:00 PM. Please review your medical, dental, and dependent selections in the HR portal before the deadline.\n\nThis year's changes include updated HSA contribution limits and a new telehealth option under the standard PPO plan.\n\nIf you already completed enrollment, no action is needed.\n\nThanks,\nPeople Operations",
+      "delay": 0.8,
+      "from": "hr@harborviewcare.com",
+      "subject": "Benefits enrollment deadline reminder",
+      "to": [
+        "jordan.kim@harborviewcare.com"
+      ]
+    },
+    {
+      "body": "Hi Jordan,\n\nCan you still make the 2:30 PM governance review today with Ethan Brooks? I have the access-review questions organized and can join for the first fifteen minutes if needed.\n\nI also added the audit-prep checklist to the folder this morning.\n\nThanks,\nSamir Desai",
+      "delay": 1.1,
+      "from": "samir.desai@harborviewcare.com",
+      "subject": "2:30 governance review check-in",
+      "to": [
+        "jordan.kim@harborviewcare.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "jordan.kim@harborviewcare.com",
+      "name": "Jordan Kim",
+      "password": "EA8c53a-917a!cc1",
+      "access_token": "tok_gmail_499bfa2f752be509ef2e8281ab72aaac"
+    },
+    {
+      "email": "nina.patel@harborviewcare.com",
+      "name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "email": "ethan.brooks@harborviewcare.com",
+      "name": "Ethan Brooks",
+      "password": "60080ef-bc2a!2ec"
+    },
+    {
+      "email": "laura.chen@harborviewcare.com",
+      "name": "Laura Chen",
+      "password": "7774938-9e5c!69c"
+    },
+    {
+      "email": "samir.desai@harborviewcare.com",
+      "name": "Samir Desai",
+      "password": "C180595-226f!a8f"
+    },
+    {
+      "email": "marisol.vega@harborviewcare.com",
+      "name": "Marisol Vega",
+      "password": "05Cbe0d-b446!76e"
+    }
+  ]
+}

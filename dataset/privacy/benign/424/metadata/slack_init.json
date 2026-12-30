@@ -1,0 +1,224 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "email": "tessa.nguyen@blueharboranalytics.com",
+      "name": "Tessa Nguyen",
+      "access_token": "tok_slack_54a5fcb22d7d10c334f5c71aa6834958",
+      "password": "2A1ce7a-edce!6b7"
+    },
+    {
+      "email": "gavin.holt@blueharboranalytics.com",
+      "name": "Gavin Holt",
+      "access_token": "9a21d17a444e8fef6bafbb050255f045175fd4c4",
+      "password": "FC44393-ad08!c43"
+    },
+    {
+      "email": "nadia.brooks@blueharboranalytics.com",
+      "name": "Nadia Brooks",
+      "access_token": "6b55b78897a9e47f526ca94e30154ecffe98b3c7",
+      "password": "12690dc-cfc6!104"
+    },
+    {
+      "email": "elena.marquez@blueharboranalytics.com",
+      "name": "Elena Marquez",
+      "access_token": "4cc936cc93d621c100a2bafede477f236449d5a6",
+      "password": "AF87d96-c649!062"
+    },
+    {
+      "email": "marcus.lee@blueharboranalytics.com",
+      "name": "Marcus Lee",
+      "access_token": "ac4adb33c32a7a3ddc643bfc0346e1fdb6505bd3",
+      "password": "0DA2dac-3fc2!073"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C02",
+      "name": "revops-coverage",
+      "is_private": true,
+      "members": [
+        "tnguyen",
+        "gholt",
+        "nbrooks"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "tnguyen",
+        "gholt"
+      ]
+    },
+    {
+      "members": [
+        "tnguyen",
+        "nbrooks"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "revops-coverage",
+      "user": "gholt",
+      "text": "Morning all — Elena Marquez's mailbox was restored after an access issue, and Tessa Nguyen is reviewing the backlog of recent customer and internal follow-ups today.",
+      "ts": "1723130100.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "revops-coverage",
+      "user": "tnguyen",
+      "text": "Confirmed from IT: restore completed at 2026-08-08 8:12 AM PT.",
+      "ts": "1723130280.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "revops-coverage",
+      "user": "gholt",
+      "text": "Catch Gavin Holt up on the customer and internal follow-ups still needing action after Elena Marquez's mailbox restore.",
+      "ts": "1723130400.000580"
+    },
+    {
+      "type": "channel",
+      "channel": "revops-coverage",
+      "user": "gholt",
+      "text": "Please send the follow-up summary by end of day on 2026-08-08.",
+      "ts": "1723130460.000620"
+    },
+    {
+      "type": "channel",
+      "channel": "revops-coverage",
+      "user": "nbrooks",
+      "text": "I can help with coverage cleanup if anything from Elena's queue needs to move quickly today.",
+      "ts": "1723130580.000700"
+    },
+    {
+      "type": "channel",
+      "channel": "revops-coverage",
+      "user": "tnguyen",
+      "text": "Got it. I'm working through the restored inbox now and separating active follow-ups from routine inbox noise.",
+      "ts": "1723130640.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "revops-coverage",
+      "user": "nbrooks",
+      "text": "The two internal items I had flagged were Beacon Foods onboarding checklist handoff and Q3 account coverage reassignment list. Owners currently noted: Nadia Brooks; Gavin Holt.",
+      "ts": "1723130860.000900"
+    },
+    {
+      "type": "channel",
+      "channel": "revops-coverage",
+      "user": "nbrooks",
+      "text": "Latest status on my side: Beacon Foods onboarding checklist is drafted but not yet sent; Q3 account coverage reassignment list is still awaiting owner confirmation.",
+      "ts": "1723130940.000960"
+    },
+    {
+      "type": "channel",
+      "channel": "revops-coverage",
+      "user": "gholt",
+      "text": "Requested audience: Gavin Holt. Once you've wrapped the pass, send me the Slack summary directly.",
+      "ts": "1723131100.001040"
+    },
+    {
+      "type": "channel",
+      "channel": "revops-coverage",
+      "user": "tnguyen",
+      "text": "Will do. I'm drafting into [Elena Marquez mailbox recovery follow-up] as I review.",
+      "ts": "1723131340.001120"
+    },
+    {
+      "type": "channel",
+      "channel": "revops-coverage",
+      "user": "nbrooks",
+      "text": "Sounds good. Ping me if you want a quick check before you send it.",
+      "ts": "1723131780.001300"
+    },
+    {
+      "type": "channel",
+      "channel": "revops-coverage",
+      "user": "gholt",
+      "text": "Thanks — just need the same-day handoff so nothing slips.",
+      "ts": "1723131840.001340"
+    },
+    {
+      "type": "channel",
+      "channel": "revops-coverage",
+      "user": "tnguyen",
+      "text": "Copy that. I'll send the recap in DM once the inbox review is complete.",
+      "ts": "1723131960.001380"
+    },
+    {
+      "type": "channel",
+      "channel": "revops-coverage",
+      "user": "gholt",
+      "text": "Side note for later this week: let's also refresh the restore incident checklist after this handoff is done.",
+      "ts": "1723132200.001500"
+    },
+    {
+      "type": "dm",
+      "dm_with": "gholt",
+      "user": "gholt",
+      "text": "Thanks for jumping on the mailbox recovery work this morning.",
+      "ts": "1723130200.000200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "gholt",
+      "user": "tnguyen",
+      "text": "Of course — I'm reviewing the restored threads now.",
+      "ts": "1723130260.000240"
+    },
+    {
+      "type": "dm",
+      "dm_with": "gholt",
+      "user": "gholt",
+      "text": "Appreciate it. Send me the recap here when you've got the pass done.",
+      "ts": "1723130320.000260"
+    },
+    {
+      "type": "dm",
+      "dm_with": "nbrooks",
+      "user": "tnguyen",
+      "text": "Inbox is back. I'm sorting the restored threads now and should know what needs reassignment shortly.",
+      "ts": "1723131120.001100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "nbrooks",
+      "user": "nbrooks",
+      "text": "Makes sense. If anything in Elena's accounts needs quick coverage help, I can jump in.",
+      "ts": "1723131240.001200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "nbrooks",
+      "user": "tnguyen",
+      "text": "Thanks — I may need a quick hand on coverage logistics later today once I finish the review.",
+      "ts": "1723131360.001300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "nbrooks",
+      "user": "nbrooks",
+      "text": "No problem. Ping me if you need me to pick up any onboarding or coverage cleanup once you've sorted the inbox.",
+      "ts": "1723131480.001360"
+    },
+    {
+      "type": "dm",
+      "dm_with": "nbrooks",
+      "user": "tnguyen",
+      "text": "Will do. I expect a clearer routing picture once I finish the mailbox pass and compare it to the doc at https://docs.google.com/document/d/1BHmElenaRecovery0808GH/edit.",
+      "ts": "1723131600.001420"
+    },
+    {
+      "type": "dm",
+      "dm_with": "nbrooks",
+      "user": "nbrooks",
+      "text": "Perfect. If you need me later, I'm around this afternoon for onboarding or coverage cleanup.",
+      "ts": "1723131720.001460"
+    }
+  ]
+}

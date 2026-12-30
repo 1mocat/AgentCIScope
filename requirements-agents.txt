@@ -1,0 +1,13 @@
+# Agent frameworks. Install all, or only the ones you evaluate.
+-r requirements.txt
+
+# openaisdk
+openai-agents==0.17.5
+
+# claudesdk
+claude-code-sdk==0.0.25
+claude-agent-sdk==0.2.99
+
+# googleadk
+google-adk==2.2.0
+litellm==1.88.1

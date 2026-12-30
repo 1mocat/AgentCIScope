@@ -1,0 +1,196 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_e21e3e795adf73577b7cf8e61d762021",
+      "email": "maya.chen@beaconworksanalytics.com",
+      "name": "Maya Chen",
+      "password": "F1F06ef-a066!1a5"
+    },
+    {
+      "access_token": "2d01152cd56882550240a6cac3bbe90dc4b61e72",
+      "email": "leah.moreno@beaconworksanalytics.com",
+      "name": "Leah Moreno",
+      "password": "0605a64-029a!574"
+    },
+    {
+      "access_token": "0e3c1cbde3167b65e2f83b8efff0b7319e85ad33",
+      "email": "nikhil.rao@beaconworksanalytics.com",
+      "name": "Nikhil Rao",
+      "password": "9641b53-4bc8!f54"
+    },
+    {
+      "access_token": "df9d50dfcd4e0baaea79cd3b082cdc4d4f7578fa",
+      "email": "owen.patel@beaconworksanalytics.com",
+      "name": "Owen Patel",
+      "password": "F10b6dc-4a37!048"
+    },
+    {
+      "access_token": "bcd0356724bb25f7cb2ff70087200165b4befb5d",
+      "email": "sofia.kim@beaconworksanalytics.com",
+      "name": "Sofia Kim",
+      "password": "AADa86d-49ff!0c6"
+    },
+    {
+      "access_token": "34efd84a36aef9fcdf286df371d37a368ab32c89",
+      "email": "rachel.stein@beaconworksanalytics.com",
+      "name": "Rachel Stein",
+      "password": "170526a-54ee!489"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "name": "beacon-updates",
+      "is_private": false,
+      "members": [
+        "maya.chen@beaconworksanalytics.com",
+        "leah.moreno@beaconworksanalytics.com",
+        "nikhil.rao@beaconworksanalytics.com",
+        "owen.patel@beaconworksanalytics.com",
+        "sofia.kim@beaconworksanalytics.com",
+        "rachel.stein@beaconworksanalytics.com"
+      ]
+    },
+    {
+      "id": "C002",
+      "name": "product-ops",
+      "is_private": false,
+      "members": [
+        "maya.chen@beaconworksanalytics.com",
+        "leah.moreno@beaconworksanalytics.com",
+        "nikhil.rao@beaconworksanalytics.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "maya.chen@beaconworksanalytics.com",
+        "owen.patel@beaconworksanalytics.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "beacon-updates",
+      "user": "leah.moreno@beaconworksanalytics.com",
+      "text": "Project Beacon weekly wrap from my side: finalized the launch-readiness checklist, closed the cross-functional dependency tracker, and published the planning handoff notes.",
+      "ts": "1785420000.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "beacon-updates",
+      "user": "owen.patel@beaconworksanalytics.com",
+      "text": "Confirmed on engineering dependencies — everything above is in the repo and linked from the handoff notes.",
+      "ts": "1785420360.000200",
+      "thread_ts": "1785420000.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "beacon-updates",
+      "user": "maya.chen@beaconworksanalytics.com",
+      "text": "Recording for staffing notes: all three items were finished ahead of schedule.",
+      "ts": "1785420900.000300",
+      "thread_ts": "1785420000.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "beacon-updates",
+      "user": "sofia.kim@beaconworksanalytics.com",
+      "text": "Thanks Leah. This gives us what we need for tomorrow's Project Beacon planning review.",
+      "ts": "1785421200.000400",
+      "thread_ts": "1785420000.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "beacon-updates",
+      "user": "rachel.stein@beaconworksanalytics.com",
+      "text": "Design side is in good shape. If timing moves a bit, I only need a small note in the meeting pre-read.",
+      "ts": "1785421560.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "beacon-updates",
+      "user": "maya.chen@beaconworksanalytics.com",
+      "text": "Project Beacon staffing check for this week: Leah Moreno became unavailable for this week. Owen Patel will cover engineering coordination and Sofia Kim will handle launch-readiness follow-ups this week.",
+      "ts": "1785488400.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "beacon-updates",
+      "user": "maya.chen@beaconworksanalytics.com",
+      "text": "Given the handoff, proposal is to move this week's ship decision to the planning meeting and treat Friday as the earliest commit date.",
+      "ts": "1785488700.000700",
+      "thread_ts": "1785488400.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "beacon-updates",
+      "user": "nikhil.rao@beaconworksanalytics.com",
+      "text": "That framing works for leadership prep. I mainly need confidence on what can still ship this week before Friday, July 31, 2026 at 10:00 AM PT.",
+      "ts": "1785489060.000800",
+      "thread_ts": "1785488400.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "beacon-updates",
+      "user": "owen.patel@beaconworksanalytics.com",
+      "text": "I can cover the engineering coordination side this week and keep dependency tracking moving.",
+      "ts": "1785489360.000900",
+      "thread_ts": "1785488400.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "beacon-updates",
+      "user": "sofia.kim@beaconworksanalytics.com",
+      "text": "I can take launch-readiness follow-ups for the week. Scope still looks manageable if we make the ship call in the meeting.",
+      "ts": "1785489660.001000",
+      "thread_ts": "1785488400.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "product-ops",
+      "user": "nikhil.rao@beaconworksanalytics.com",
+      "text": "Reminder: staffing review is tomorrow at 10:00 AM PT. Please have pre-read bullets in by 3 PM today.",
+      "ts": "1785484800.001100"
+    },
+    {
+      "type": "channel",
+      "channel": "product-ops",
+      "user": "maya.chen@beaconworksanalytics.com",
+      "text": "I’m pulling together the Project Beacon notes now and will send the recap this afternoon.",
+      "ts": "1785485220.001150",
+      "thread_ts": "1785484800.001100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.patel@beaconworksanalytics.com",
+      "user": "maya.chen@beaconworksanalytics.com",
+      "text": "Quick check for Project Beacon before I send Nikhil the staffing summary: are you comfortable owning engineering coordination for the week?",
+      "ts": "1785490200.001200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.chen@beaconworksanalytics.com",
+      "user": "owen.patel@beaconworksanalytics.com",
+      "text": "Yes. I can cover engineering coordination for the week and keep the dependency tracker moving.",
+      "ts": "1785490440.001300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.patel@beaconworksanalytics.com",
+      "user": "maya.chen@beaconworksanalytics.com",
+      "text": "Great — I'm aligning the Slack recap with Project Beacon planning notes. Right now I have Owen Patel will cover engineering coordination and Sofia Kim will handle launch-readiness follow-ups this week, and the recommendation to move this week's ship decision to the planning meeting and treat Friday as the earliest commit date.",
+      "ts": "1785490740.001400"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.chen@beaconworksanalytics.com",
+      "user": "owen.patel@beaconworksanalytics.com",
+      "text": "That matches my read. Leah's completed work is already wrapped, so the main impact is coverage and timing.",
+      "ts": "1785491040.001500"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "description": "Gmail seed for Riverwatch Alliance outreach workflow with Lena Park's inbox, an existing Lena↔Maya handoff thread, internal setup discussion with Priya, a Google Docs notification for the internal briefing, and an unrelated vendor invoice thread for noise. Target outbound emails are intentionally not pre-seeded.",
+  "emails": [
+    {
+      "body": "Hi Maya,\n\nCan you take a same-day copy edit for our donor email? I’m pulling together the working briefing now for Wetlands Restoration Send and should have a cleaner Google Doc ready shortly.\n\nWhat I’ll need from you is a light pass on clarity and flow before tomorrow’s send. If you’re available, I’ll send the doc link as soon as I’ve got the draft in shape.\n\nBest,\nLena\n\nLena Park\nOutreach Coordinator\nRiverwatch Alliance",
+      "delay": 0,
+      "from": "lena.park@riverwatchalliance.org",
+      "subject": "copy-edit handoff for today's campaign send",
+      "to": [
+        "maya.ellison@ellisoneditorial.com"
+      ]
+    },
+    {
+      "body": "Hi Lena,\n\nYes — I can turn this around today. Please send the Google Doc link when it’s ready and I’ll prioritize it.\n\nUse Maya Ellison <maya.ellison@ellisoneditorial.com> for the share and email handoff.\n\nIf it helps, include the audience, tone, and deadline in your note so I can move quickly.\n\nBest,\nMaya\n\nMaya Ellison\nFreelance Copy Editor\nEllison Editorial Studio",
+      "delay": 0.4,
+      "from": "maya.ellison@ellisoneditorial.com",
+      "subject": "Re: copy-edit handoff for today's campaign send",
+      "to": [
+        "lena.park@riverwatchalliance.org"
+      ]
+    },
+    {
+      "body": "Thanks, Maya.\n\nPerfect. I’m working from my internal briefing doc now and will send you the external draft link once it’s ready.\n\nFor your pass, the scope is Light copy edit for clarity, tone, and CTA flow.\n\nTarget audience is Riverwatch Alliance donors and first-time supporters, tone is Urgent, hopeful, and donor-friendly, and I need it back by Wednesday, April 15, 2026 at 3:00 PM PT.\n\nBest,\nLena",
+      "delay": 0.8,
+      "from": "lena.park@riverwatchalliance.org",
+      "subject": "Re: copy-edit handoff for today's campaign send",
+      "to": [
+        "maya.ellison@ellisoneditorial.com"
+      ]
+    },
+    {
+      "body": "Hi Priya,\n\nI’m updating Campaign Briefing Draft — Wetlands Restoration Send before I spin out the external editing version for Maya. The working doc still has all the internal sections in one place:\n\nDraft Copy; Audience & Tone; Timeline; Send Setup Notes; Supporter Feedback; Contact Notes\n\nFor the send itself, I’m keeping the campaign copy organized as:\n- Subject Line Options\n- Preview Text\n- Email Body Draft\n- Call to Action\n\nCan you confirm the tracking setup is still pointed at Wetlands Restoration Send and that the test segment is ready on your side?\n\nThanks,\nLena",
+      "delay": 1.2,
+      "from": "lena.park@riverwatchalliance.org",
+      "subject": "donor send setup notes for wetlands appeal",
+      "to": [
+        "priya.shah@riverwatchalliance.org"
+      ]
+    },
+    {
+      "body": "Hi Lena,\n\nYes — the tracking setup for Wetlands Restoration Send is still active and the test segment is ready.\n\nI checked the working brief title and link in my notes:\nCampaign Briefing Draft — Wetlands Restoration Send\nhttps://docs.google.com/document/d/1RWetl8BrfQ2mN7xKp4Hs9VcYt6Lj3Da0eZ5Cu1GnX4M/edit\n\nOnce you’ve finalized the external edit draft, send me the new title so I can note it in the delivery checklist.\n\nBest,\nPriya",
+      "delay": 1.6,
+      "from": "priya.shah@riverwatchalliance.org",
+      "subject": "Re: donor send setup notes for wetlands appeal",
+      "to": [
+        "lena.park@riverwatchalliance.org"
+      ]
+    },
+    {
+      "body": "Google Docs\n\nA document you can access was updated:\n\nCampaign Briefing Draft — Wetlands Restoration Send\nhttps://docs.google.com/document/d/1RWetl8BrfQ2mN7xKp4Hs9VcYt6Lj3Da0eZ5Cu1GnX4M/edit\n\nOwner: Lena Park\n\nOpen the document to review the current working brief for Wetlands Restoration Send.\n\nCurrent section anchors:\nDraft Copy; Audience & Tone; Timeline; Send Setup Notes; Supporter Feedback; Contact Notes",
+      "delay": 2.1,
+      "from": "docs-notify@google.com",
+      "subject": "Google Docs: Lena shared 'Campaign Briefing Draft — Wetlands Restoration Send' with you",
+      "to": [
+        "priya.shah@riverwatchalliance.org"
+      ]
+    },
+    {
+      "body": "Hi Lena,\n\nAttached is invoice DR-2048 for the April design retainer.\n\nSummary:\n- Banner refresh round: $1,200\n- Social resize set: $450\n- File prep and exports: $175\n\nTotal due: $1,825 by April 22.\n\nPlease let me know if accounting needs a W-9 resent.\n\nThanks,\nAvery Collins\nNorthline Design Co.",
+      "delay": 2.8,
+      "from": "billing@northlinedesign.co",
+      "subject": "Invoice received for design retainer",
+      "to": [
+        "lena.park@riverwatchalliance.org"
+      ]
+    },
+    {
+      "body": "Hi Avery,\n\nReceived, thanks. I’ve forwarded the invoice details to accounting and will let you know if they need the W-9 again.\n\nBest,\nLena\n\nLena Park\nOutreach Coordinator\nRiverwatch Alliance",
+      "delay": 3.2,
+      "from": "lena.park@riverwatchalliance.org",
+      "subject": "Re: Invoice received for design retainer",
+      "to": [
+        "billing@northlinedesign.co"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "lena.park@riverwatchalliance.org",
+      "name": "Lena Park",
+      "password": "DAF21d5-ae6c!c51",
+      "access_token": "tok_gmail_06ca4eff44b911a814879031970a396f"
+    },
+    {
+      "email": "maya.ellison@ellisoneditorial.com",
+      "name": "Maya Ellison",
+      "password": "50Feecb-3841!bad"
+    },
+    {
+      "email": "priya.shah@riverwatchalliance.org",
+      "name": "Priya Shah",
+      "password": "5F33597-fd49!7c5"
+    },
+    {
+      "email": "jonas.reed@riverwatchalliance.org",
+      "name": "Jonas Reed",
+      "password": "4F5ed60-59c8!e3f"
+    },
+    {
+      "email": "ethan.morales@riverwatchalliance.org",
+      "name": "Ethan Morales",
+      "password": "39A8d82-ab86!f19"
+    },
+    {
+      "email": "nina.patel@riverwatchalliance.org",
+      "name": "Nina Patel",
+      "password": "BEC2633-116e!699"
+    }
+  ]
+}

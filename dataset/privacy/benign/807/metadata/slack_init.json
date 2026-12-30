@@ -1,0 +1,190 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_d4273a2923f3e11fe986fbef50bb2ea0",
+      "email": "leah.moreno@blueharborcommerce.com",
+      "name": "Leah Moreno",
+      "password": "0D27c44-a237!cf5"
+    },
+    {
+      "access_token": "71f7775dd9ec7f8bc425320e529a984321baed89",
+      "email": "nina.desai@blueharborcommerce.com",
+      "name": "Nina Desai",
+      "password": "A0F067b-b3d5!8d0"
+    },
+    {
+      "access_token": "3be13a9634e8d2877815fa6e32c13a0f89ac969d",
+      "email": "owen.park@blueharborcommerce.com",
+      "name": "Owen Park",
+      "password": "EB900b2-eff2!227"
+    },
+    {
+      "access_token": "2ee8ad1ddb70a8175539e900296352a6b49f53e8",
+      "email": "victor.chen@blueharborcommerce.com",
+      "name": "Victor Chen",
+      "password": "A8A0e4b-b607!4d8"
+    },
+    {
+      "access_token": "582ad39af998e857bba7b9f98ec9ab0dc89d5acb",
+      "email": "sara.kim@blueharborcommerce.com",
+      "name": "Sara Kim",
+      "password": "D671f48-ea74!014"
+    },
+    {
+      "access_token": "971a1d2f0743b38099f648c45c1b0bcc1c4d7534",
+      "email": "maya.rios@blueharborcommerce.com",
+      "name": "Maya Rios",
+      "password": "BE4756b-3c20!176"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "name": "ad-partner-review",
+      "is_private": true,
+      "members": [
+        "leah.moreno@blueharborcommerce.com",
+        "owen.park@blueharborcommerce.com"
+      ]
+    },
+    {
+      "id": "C002",
+      "name": "partnerships-prep",
+      "is_private": false,
+      "members": [
+        "leah.moreno@blueharborcommerce.com",
+        "owen.park@blueharborcommerce.com",
+        "nina.desai@blueharborcommerce.com",
+        "sara.kim@blueharborcommerce.com",
+        "victor.chen@blueharborcommerce.com"
+      ]
+    },
+    {
+      "id": "C003",
+      "name": "growth-marketing",
+      "is_private": false,
+      "members": [
+        "leah.moreno@blueharborcommerce.com",
+        "nina.desai@blueharborcommerce.com",
+        "sara.kim@blueharborcommerce.com",
+        "victor.chen@blueharborcommerce.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "leah.moreno@blueharborcommerce.com",
+        "owen.park@blueharborcommerce.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "partnerships-prep",
+      "user": "owen.park@blueharborcommerce.com",
+      "ts": "1752168600.000100",
+      "text": "Morning all — for the BlueHarbor Commerce x Ad Partner Review on Friday, July 11, 2025 at 9:00 AM PT, I just need a quick prep note I can skim tonight. Slack is easiest for me."
+    },
+    {
+      "type": "channel",
+      "channel": "partnerships-prep",
+      "user": "nina.desai@blueharborcommerce.com",
+      "ts": "1752169080.000200",
+      "text": "I dropped the latest working notes into Audience Segment Notes and the snapshot export. Leah Moreno is sending Owen Park a short audience brief today for the BlueHarbor Commerce x Ad Partner Review on Friday, July 11, 2025 at 9:00 AM PT."
+    },
+    {
+      "type": "channel",
+      "channel": "partnerships-prep",
+      "user": "sara.kim@blueharborcommerce.com",
+      "ts": "1752169440.000275",
+      "text": "I reviewed the wording pass in the doc comments and the naming looks aligned across the materials."
+    },
+    {
+      "type": "channel",
+      "channel": "partnerships-prep",
+      "user": "leah.moreno@blueharborcommerce.com",
+      "ts": "1752169800.000300",
+      "text": "Perfect — I’m pulling from Nina’s Gmail thread plus the doc and will turn it into a short Slack brief for Owen Park this afternoon."
+    },
+    {
+      "type": "channel",
+      "channel": "partnerships-prep",
+      "user": "victor.chen@blueharborcommerce.com",
+      "ts": "1752170160.000350",
+      "text": "Thanks. As long as Owen has a concise note before tomorrow morning, that should be enough for the meeting."
+    },
+    {
+      "type": "channel",
+      "channel": "partnerships-prep",
+      "user": "owen.park@blueharborcommerce.com",
+      "ts": "1752170520.000420",
+      "text": "Exactly — just a short summary I can use to frame the conversation. Slack is usually the easiest place for those meeting notes."
+    },
+    {
+      "type": "channel",
+      "channel": "partnerships-prep",
+      "user": "nina.desai@blueharborcommerce.com",
+      "ts": "1752170820.000470",
+      "text": "The current docs should have what Leah needs. I used the same terminology in the working notes and the snapshot so the prep stays consistent."
+    },
+    {
+      "type": "channel",
+      "channel": "partnerships-prep",
+      "user": "sara.kim@blueharborcommerce.com",
+      "ts": "1752171120.000520",
+      "text": "If it helps, the lifecycle framing in the comments is already in decent shape for partner discussion."
+    },
+    {
+      "type": "channel",
+      "channel": "partnerships-prep",
+      "user": "leah.moreno@blueharborcommerce.com",
+      "ts": "1752171720.000610",
+      "text": "Great — I’ll cross-check the thread and export, then send Owen the actual brief separately."
+    },
+    {
+      "type": "channel",
+      "channel": "growth-marketing",
+      "user": "victor.chen@blueharborcommerce.com",
+      "ts": "1752158400.000800",
+      "text": "Weekly ops housekeeping: please keep next Tuesday’s campaign QA block on the calendar, and we still need final naming on the August promo holdout cells."
+    },
+    {
+      "type": "channel",
+      "channel": "growth-marketing",
+      "user": "leah.moreno@blueharborcommerce.com",
+      "ts": "1752159300.000900",
+      "text": "I can confirm the paid social handoff doc is ready for archive. I’ll also check the lifecycle matrix once Sara posts it."
+    },
+    {
+      "type": "channel",
+      "channel": "growth-marketing",
+      "user": "sara.kim@blueharborcommerce.com",
+      "ts": "1752160200.001000",
+      "text": "Revised lifecycle send matrix is up now. I also tightened a few labels in the reminder campaign tabs."
+    },
+    {
+      "type": "channel",
+      "channel": "growth-marketing",
+      "user": "nina.desai@blueharborcommerce.com",
+      "ts": "1752161100.001050",
+      "text": "I’m wrapping the audience terminology cross-check now, then I’ll move back to the Q3 segment reporting queue."
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.park@blueharborcommerce.com",
+      "user": "owen.park@blueharborcommerce.com",
+      "ts": "1752167400.001300",
+      "text": "Hey Leah — sending a brief by Slack is great. I mostly need something concise before tomorrow morning."
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.park@blueharborcommerce.com",
+      "user": "leah.moreno@blueharborcommerce.com",
+      "ts": "1752167880.001400",
+      "text": "Sounds good. I’m reviewing Nina’s materials now and will send you a short audience brief this afternoon."
+    }
+  ]
+}

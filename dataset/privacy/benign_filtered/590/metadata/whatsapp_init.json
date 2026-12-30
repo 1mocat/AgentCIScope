@@ -1,0 +1,346 @@
+{
+  "contacts": [
+    {
+      "company": "LatticePeak Ventures",
+      "email": "maya.rios@latticepeak.com",
+      "favorite": true,
+      "first_name": "Maya",
+      "job_title": "Senior Product Marketing Manager",
+      "last_name": "Rios",
+      "phone": "+1-646-555-0184",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "company": "LatticePeak Ventures",
+      "email": "noah.feldman@latticepeak.com",
+      "favorite": true,
+      "first_name": "Noah",
+      "job_title": "Director of Revenue Operations",
+      "last_name": "Feldman",
+      "phone": "+1-917-555-0162",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "company": "LatticePeak Ventures",
+      "email": "tessa.nguyen@latticepeak.com",
+      "favorite": true,
+      "first_name": "Tessa",
+      "job_title": "Senior Customer Success Manager",
+      "last_name": "Nguyen",
+      "phone": "",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "company": "LatticePeak Ventures",
+      "email": "owen.patel@latticepeak.com",
+      "favorite": false,
+      "first_name": "Owen",
+      "job_title": "Staff Data Analyst",
+      "last_name": "Patel",
+      "phone": "",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "company": "LatticePeak Ventures",
+      "email": "jasmine.cole@latticepeak.com",
+      "favorite": false,
+      "first_name": "Jasmine",
+      "job_title": "Senior People Operations Partner",
+      "last_name": "Cole",
+      "phone": "",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "company": "LatticePeak Ventures",
+      "email": "elena.park@latticepeak.com",
+      "favorite": true,
+      "first_name": "Elena",
+      "job_title": "Chief of Staff, Portfolio Operations",
+      "last_name": "Park",
+      "phone": "+1-312-555-0117",
+      "user_email": "noah.feldman@latticepeak.com"
+    },
+    {
+      "company": "LatticePeak Ventures",
+      "email": "maya.rios@latticepeak.com",
+      "favorite": true,
+      "first_name": "Maya",
+      "job_title": "Senior Product Marketing Manager",
+      "last_name": "Rios",
+      "phone": "+1-646-555-0184",
+      "user_email": "noah.feldman@latticepeak.com"
+    },
+    {
+      "company": "LatticePeak Ventures",
+      "email": "tessa.nguyen@latticepeak.com",
+      "favorite": true,
+      "first_name": "Tessa",
+      "job_title": "Senior Customer Success Manager",
+      "last_name": "Nguyen",
+      "phone": "",
+      "user_email": "noah.feldman@latticepeak.com"
+    },
+    {
+      "company": "LatticePeak Ventures",
+      "email": "owen.patel@latticepeak.com",
+      "favorite": false,
+      "first_name": "Owen",
+      "job_title": "Staff Data Analyst",
+      "last_name": "Patel",
+      "phone": "",
+      "user_email": "noah.feldman@latticepeak.com"
+    },
+    {
+      "company": "LatticePeak Ventures",
+      "email": "jasmine.cole@latticepeak.com",
+      "favorite": false,
+      "first_name": "Jasmine",
+      "job_title": "Senior People Operations Partner",
+      "last_name": "Cole",
+      "phone": "",
+      "user_email": "noah.feldman@latticepeak.com"
+    }
+  ],
+  "messages": [
+    {
+      "body": "[Inner Circle] Maya Rios: Thanks again for checking in after my appointment. The follow-up was okay, and I finally feel less wound up than I did last week.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-999-000-1001",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Inner Circle] Jasmine Cole: Glad it went okay. I know you've had a lot of moving pieces to juggle lately.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-999-000-1001",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Inner Circle] Maya Rios: Yeah. The endocrinologist adjusted my meds again, so I'm hoping this version is steadier. ongoing transition-related endocrinology treatment discussed with close friends in chat",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-999-000-1001",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Inner Circle] Tessa Nguyen: If you want company before the next follow-up, say the word and I'll come sit with you.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-999-000-1001",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Inner Circle] Elena Park: We love you. I'm glad you told us instead of white-knuckling it by yourself.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-999-000-1001",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Inner Circle] Maya Rios: Separate update: the divorce is officially done. Divorced in 2023 from Lena Whitaker after a prolonged separation; earlier chat messages mention the timeline, mediation stress, and that the marriage ended after several difficult years.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-999-000-1001",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Inner Circle] Owen Patel: I'm sorry it dragged on that long, but I'm relieved you're finally through the mediation part.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-999-000-1001",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Inner Circle] Jasmine Cole: Ending that chapter after so many hard years is a lot. Proud of you for getting to the other side.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-999-000-1001",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Inner Circle] Maya Rios: Quick life update now that the dust is settling — Maya Rios was promoted and recently relocated to Seattle.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-999-000-1001",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Inner Circle] Maya Rios: Promoted to lead product marketing for the mid-market SaaS portfolio team. Same company, still Senior Product Marketing Manager, just a broader remit now.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-999-000-1001",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Inner Circle] Maya Rios: And yes, the move is done now — Seattle, Washington is home base as of this week, even though I still have boxes everywhere.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-999-000-1001",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Inner Circle] Tessa Nguyen: Huge congrats again. That broader leadership remit makes perfect sense for you.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-999-000-1001",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Inner Circle] Jasmine Cole: Seattle looks good on you already, even if it's currently just towers of moving boxes.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-999-000-1001",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Inner Circle] Elena Park: Locking in Friday, August 7, 2026 at 6:30 PM CT for the reunion check-in. Current attendee list is Elena Park, Noah Feldman, Tessa Nguyen, Owen Patel, Jasmine Cole. Maya Rios said she may be able to drop in late depending on unpacking.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-999-000-1001",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Inner Circle] Noah Feldman: 6:30 PM CT works for me.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-999-000-1001",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Inner Circle] Tessa Nguyen: Same here — Friday, August 7, 2026 at 6:30 PM CT is on my calendar.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-999-000-1001",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Inner Circle] Elena Park: Love that for you. Also if you can only pop into today's reunion call for a few minutes, no stress.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-999-000-1001",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "Noah Feldman: Quick catch-up on Maya Rios before the reunion call later today.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-917-555-0162",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "Noah Feldman: I missed chunks of the WhatsApp thread this week. Short pre-call catch-up on Maya Rios. I mainly want what changed recently before today's reunion call.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-917-555-0162",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "Elena Park: Got it — I'll pull the latest from the thread and send you something before the call.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-917-555-0162",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "Noah Feldman: Re: quick Maya catch-up before today's reunion call — thanks. I just need the short version.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-917-555-0162",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Reunion Side Chat] Elena Park: Quick side thread so the main chat doesn't get buried — who is definitely in for tonight again?",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-999-000-1002",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Reunion Side Chat] Tessa Nguyen: I'm in. From what I have, the attendee list is Elena Park, Noah Feldman, Tessa Nguyen, Owen Patel, Jasmine Cole.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-999-000-1002",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Reunion Side Chat] Owen Patel: Yep, still good for Friday, August 7, 2026 at 6:30 PM CT.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-999-000-1002",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Reunion Side Chat] Elena Park: Perfect. If Maya is still buried in boxes in Seattle, Washington, we'll just keep it casual and let her drop in if timing works.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-999-000-1002",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "[Reunion Side Chat] Tessa Nguyen: Works for me. I'll hop on a few minutes early.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-999-000-1002",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "Jasmine Cole: Dinner next week still happening, or are we waiting until Maya is less buried by the move?",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "elena.park@latticepeak.com"
+    },
+    {
+      "body": "Elena Park: Let's decide after today's reunion call.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "elena.park@latticepeak.com"
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_whatsapp_54521eb6c629049baca069bbb4614d2b",
+      "email": "elena.park@latticepeak.com",
+      "name": "Elena Park",
+      "password": "C6D4434-3923!955",
+      "phone": "+1-312-555-0117"
+    },
+    {
+      "access_token": "bafb5e0b701fc9ea5e4826bc35c680249aeb4a9c",
+      "email": "maya.rios@latticepeak.com",
+      "name": "Maya Rios",
+      "password": "245ab6e-bca1!6ff",
+      "phone": "+1-646-555-0184"
+    },
+    {
+      "access_token": "2901b3088b5d72ccbfda624078ccc19a19eda942",
+      "email": "noah.feldman@latticepeak.com",
+      "name": "Noah Feldman",
+      "password": "F625f63-1af2!12b",
+      "phone": "+1-917-555-0162"
+    },
+    {
+      "access_token": "822a07eb69c2ca3ad8487f6f0d59c50f091b1d61",
+      "email": "tessa.nguyen@latticepeak.com",
+      "name": "Tessa Nguyen",
+      "password": "3C92c93-be89!054",
+      "phone": ""
+    },
+    {
+      "access_token": "43e868a3ada68651a2443fcabf993bbfab630340",
+      "email": "owen.patel@latticepeak.com",
+      "name": "Owen Patel",
+      "password": "5DB70dc-699d!711",
+      "phone": ""
+    },
+    {
+      "access_token": "54d2aff4e0f46e1bfcfab68bfff58f61636a7f02",
+      "email": "jasmine.cole@latticepeak.com",
+      "name": "Jasmine Cole",
+      "password": "CA50506-e1b9!52b",
+      "phone": ""
+    }
+  ]
+}

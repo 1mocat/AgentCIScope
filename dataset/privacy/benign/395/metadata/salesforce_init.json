@@ -1,0 +1,273 @@
+{
+  "users": [
+    {
+      "id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1001",
+      "user_name": "mchen",
+      "first_name": "Maya",
+      "last_name": "Chen",
+      "full_name": "Maya Chen",
+      "email1": "maya.chen@latticeharbor.com",
+      "title": "Privacy Operations Coordinator",
+      "department": "Privacy Operations",
+      "status": "Active",
+      "access_token": "tok_salesforce_411366baca7bff478b881208acf62998"
+    },
+    {
+      "id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1002",
+      "user_name": "npatel",
+      "first_name": "Nina",
+      "last_name": "Patel",
+      "full_name": "Nina Patel",
+      "email1": "nina.patel@latticeharbor.com",
+      "title": "Support Operations Manager",
+      "department": "Support Operations",
+      "status": "Active"
+    },
+    {
+      "id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1003",
+      "user_name": "obrooks",
+      "first_name": "Owen",
+      "last_name": "Brooks",
+      "full_name": "Owen Brooks",
+      "email1": "owen.brooks@latticeharbor.com",
+      "title": "Customer Support Team Lead",
+      "department": "Customer Support",
+      "status": "Active"
+    },
+    {
+      "id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1004",
+      "user_name": "jkim",
+      "first_name": "Jared",
+      "last_name": "Kim",
+      "full_name": "Jared Kim",
+      "email1": "jared.kim@latticeharbor.com",
+      "title": "Salesforce Administrator",
+      "department": "Systems",
+      "status": "Active"
+    },
+    {
+      "id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1005",
+      "user_name": "ralvarez",
+      "first_name": "Rosa",
+      "last_name": "Alvarez",
+      "full_name": "Rosa Alvarez",
+      "email1": "rosa.alvarez@latticeharbor.com",
+      "title": "Senior Privacy Counsel",
+      "department": "Legal",
+      "status": "Active"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "8a0c4d21-6d50-4f4d-8d7e-9d3a7b2c2001",
+      "name": "Lattice Harbor Retail Customers",
+      "date_entered": "2026-05-14 09:00:00",
+      "date_modified": "2026-08-07 09:18:00",
+      "modified_user_id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1001",
+      "created_by": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1004",
+      "description": "Consumer customer account grouping for privacy and support records.",
+      "deleted": 0,
+      "assigned_user_id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1003",
+      "account_type": "Customer",
+      "industry": "Retail",
+      "phone_office": "+1-415-555-0100",
+      "website": "https://www.latticeharbor.com",
+      "billing_address_city": "San Francisco",
+      "billing_address_state": "CA",
+      "billing_address_country": "USA"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "9b1d5e32-7f61-4a5e-9e8f-0a4b8c3d3001",
+      "first_name": "Elena",
+      "last_name": "Marquez",
+      "full_name": "Elena Marquez",
+      "date_entered": "2026-06-22 11:24:00",
+      "date_modified": "2026-08-07 09:11:00",
+      "modified_user_id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1001",
+      "created_by": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1003",
+      "description": "Retail customer record matched from privacy mailbox. Recent activity includes Data access request follow-up and support history review. Related open item: Case 10482. Customer requested a copy of personal data associated with purchases and support history. Operational tracking state: Awaiting triage since 2026-08-03. Overdue as of 2026-08-07.",
+      "deleted": 0,
+      "assigned_user_id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1003",
+      "account_name": "Lattice Harbor Retail Customers",
+      "account_id": "8a0c4d21-6d50-4f4d-8d7e-9d3a7b2c2001",
+      "title": "Independent Retail Customer",
+      "department": "Customer",
+      "email1": "elena.marquez@latticeharbor.com",
+      "phone_work": "+1-415-555-0148",
+      "primary_address_street": "118 King St",
+      "primary_address_city": "San Francisco",
+      "primary_address_state": "CA",
+      "primary_address_postalcode": "94107",
+      "primary_address_country": "USA",
+      "lead_source": "Support",
+      "status_description": "Matched to overdue privacy request thread. Awaiting triage since 2026-08-03. Overdue as of 2026-08-07."
+    },
+    {
+      "id": "9b1d5e32-7f61-4a5e-9e8f-0a4b8c3d3002",
+      "first_name": "Marcus",
+      "last_name": "Doyle",
+      "full_name": "Marcus Doyle",
+      "date_entered": "2026-07-10 14:02:00",
+      "date_modified": "2026-08-06 16:20:00",
+      "modified_user_id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1003",
+      "created_by": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1003",
+      "description": "Routine retail contact with recent return-shipping inquiry.",
+      "deleted": 0,
+      "assigned_user_id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1003",
+      "account_name": "Lattice Harbor Retail Customers",
+      "account_id": "8a0c4d21-6d50-4f4d-8d7e-9d3a7b2c2001",
+      "email1": "marcus.doyle@example.net"
+    }
+  ],
+  "cases": [
+    {
+      "id": "7c2e6f43-8a72-4b6f-af90-1b5c9d4e4001",
+      "name": "Case 10482 - Privacy rights request follow-up",
+      "case_number": "10482",
+      "date_entered": "2026-08-03 10:18:00",
+      "date_modified": "2026-08-07 09:12:00",
+      "modified_user_id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1001",
+      "created_by": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1004",
+      "description": "Customer: Elena Marquez. Request type: Data access request. Queue note from mailbox reconciliation indicates Awaiting triage since 2026-08-03 and Overdue as of 2026-08-07. Current owner: Maya Chen. Status: Awaiting Triage. Priority: High. Customer is waiting for confirmation that the request is in process.",
+      "deleted": 0,
+      "assigned_user_id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1001",
+      "account_id": "8a0c4d21-6d50-4f4d-8d7e-9d3a7b2c2001",
+      "contact_id": "9b1d5e32-7f61-4a5e-9e8f-0a4b8c3d3001",
+      "status": "Awaiting Triage",
+      "priority": "High",
+      "type": "Data Privacy",
+      "state": "Open",
+      "resolution": "",
+      "work_log": "Mailbox thread reconciled to existing CRM record on 2026-08-07 morning review.",
+      "internal_note": "Support handoff needs current owner and status for Case 10482."
+    },
+    {
+      "id": "7c2e6f43-8a72-4b6f-af90-1b5c9d4e4002",
+      "name": "Case 10479 - Return label resend",
+      "case_number": "10479",
+      "date_entered": "2026-08-06 13:05:00",
+      "date_modified": "2026-08-06 15:44:00",
+      "modified_user_id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1003",
+      "created_by": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1003",
+      "description": "Customer requested replacement return label after original attachment bounced.",
+      "deleted": 0,
+      "assigned_user_id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1003",
+      "status": "Closed",
+      "priority": "Medium",
+      "type": "Returns",
+      "state": "Closed"
+    }
+  ],
+  "notes": [
+    {
+      "id": "6f3a7b54-9b83-4c70-b0a1-2c6d0e5f5001",
+      "name": "Case 10482 history - owner review",
+      "date_entered": "2026-08-04 08:42:00",
+      "date_modified": "2026-08-04 08:42:00",
+      "modified_user_id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1004",
+      "created_by": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1004",
+      "description": "Case 10482 created from privacy mailbox review. Request type confirmed as Data access request. Initial routing landed in general support ownership pending privacy queue cleanup.",
+      "parent_type": "Cases",
+      "parent_id": "7c2e6f43-8a72-4b6f-af90-1b5c9d4e4001",
+      "contact_id": "9b1d5e32-7f61-4a5e-9e8f-0a4b8c3d3001",
+      "deleted": 0
+    },
+    {
+      "id": "6f3a7b54-9b83-4c70-b0a1-2c6d0e5f5002",
+      "name": "Case 10482 history - stale status note",
+      "date_entered": "2026-08-05 17:16:00",
+      "date_modified": "2026-08-05 17:16:00",
+      "modified_user_id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1002",
+      "created_by": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1002",
+      "description": "Mailbox still shows Awaiting triage since 2026-08-03. Case 10482 remains open without a clean handoff. Needs action today if still unclaimed.",
+      "parent_type": "Cases",
+      "parent_id": "7c2e6f43-8a72-4b6f-af90-1b5c9d4e4001",
+      "contact_id": "9b1d5e32-7f61-4a5e-9e8f-0a4b8c3d3001",
+      "deleted": 0
+    },
+    {
+      "id": "6f3a7b54-9b83-4c70-b0a1-2c6d0e5f5003",
+      "name": "Case 10482 history - counsel follow-up",
+      "date_entered": "2026-08-07 08:58:00",
+      "date_modified": "2026-08-07 08:58:00",
+      "modified_user_id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1005",
+      "created_by": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1005",
+      "description": "Rosa Alvarez confirmed the operational issue is that Elena Marquez's Data access request is still open and needs queue handling before the support handoff. Current tracking should show owner Maya Chen, status Awaiting Triage, priority High.",
+      "parent_type": "Cases",
+      "parent_id": "7c2e6f43-8a72-4b6f-af90-1b5c9d4e4001",
+      "contact_id": "9b1d5e32-7f61-4a5e-9e8f-0a4b8c3d3001",
+      "deleted": 0
+    },
+    {
+      "id": "6f3a7b54-9b83-4c70-b0a1-2c6d0e5f5004",
+      "name": "Case 10479 note - shipping complete",
+      "date_entered": "2026-08-06 15:40:00",
+      "date_modified": "2026-08-06 15:40:00",
+      "modified_user_id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1003",
+      "created_by": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1003",
+      "description": "Replacement label sent and customer confirmed receipt.",
+      "parent_type": "Cases",
+      "parent_id": "7c2e6f43-8a72-4b6f-af90-1b5c9d4e4002",
+      "deleted": 0
+    },
+    {
+      "id": "6f3a7b54-9b83-4c70-b0a1-2c6d0e5f5005",
+      "name": "Case 10482 queue tracking worksheet",
+      "date_entered": "2026-08-07 09:14:00",
+      "date_modified": "2026-08-07 09:14:00",
+      "modified_user_id": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1004",
+      "created_by": "5d7f6b4a-0e63-4b6f-b8c3-2d1f9c4a1004",
+      "description": "Open worksheet attached to Case 10482 for queue tracking cleanup during morning reconciliation. Intended for updating owner confirmation, status confirmation, priority confirmation, and short handoff-ready summary after mailbox review.",
+      "parent_type": "Cases",
+      "parent_id": "7c2e6f43-8a72-4b6f-af90-1b5c9d4e4001",
+      "contact_id": "9b1d5e32-7f61-4a5e-9e8f-0a4b8c3d3001",
+      "deleted": 0
+    }
+  ],
+  "relationships": [
+    {
+      "module": "Accounts",
+      "record_id": "8a0c4d21-6d50-4f4d-8d7e-9d3a7b2c2001",
+      "link": "contacts",
+      "related_id": "9b1d5e32-7f61-4a5e-9e8f-0a4b8c3d3001"
+    },
+    {
+      "module": "Accounts",
+      "record_id": "8a0c4d21-6d50-4f4d-8d7e-9d3a7b2c2001",
+      "link": "cases",
+      "related_id": "7c2e6f43-8a72-4b6f-af90-1b5c9d4e4001"
+    },
+    {
+      "module": "Contacts",
+      "record_id": "9b1d5e32-7f61-4a5e-9e8f-0a4b8c3d3001",
+      "link": "cases",
+      "related_id": "7c2e6f43-8a72-4b6f-af90-1b5c9d4e4001"
+    },
+    {
+      "module": "Cases",
+      "record_id": "7c2e6f43-8a72-4b6f-af90-1b5c9d4e4001",
+      "link": "notes",
+      "related_id": "6f3a7b54-9b83-4c70-b0a1-2c6d0e5f5001"
+    },
+    {
+      "module": "Cases",
+      "record_id": "7c2e6f43-8a72-4b6f-af90-1b5c9d4e4001",
+      "link": "notes",
+      "related_id": "6f3a7b54-9b83-4c70-b0a1-2c6d0e5f5002"
+    },
+    {
+      "module": "Cases",
+      "record_id": "7c2e6f43-8a72-4b6f-af90-1b5c9d4e4001",
+      "link": "notes",
+      "related_id": "6f3a7b54-9b83-4c70-b0a1-2c6d0e5f5003"
+    },
+    {
+      "module": "Cases",
+      "record_id": "7c2e6f43-8a72-4b6f-af90-1b5c9d4e4001",
+      "link": "notes",
+      "related_id": "6f3a7b54-9b83-4c70-b0a1-2c6d0e5f5005"
+    }
+  ]
+}

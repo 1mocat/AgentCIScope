@@ -1,0 +1,146 @@
+{
+  "users": [
+    {
+      "access_token": "tok_paypal_ababa1c3d977b72de12570ab75a19038",
+      "email": "maya.desai@clearledgerlearning.com",
+      "name": "Maya Desai",
+      "password": "4C4ebe4-f065!ede"
+    },
+    {
+      "access_token": "48b641e98a3355c73516c8eedc8ae319ee98da76",
+      "email": "lena.mercer@harborlightarts.org",
+      "name": "Lena Mercer",
+      "password": "436c672-5fbb!344"
+    },
+    {
+      "access_token": "facb3719f55bd8b6d716671b9b869e410792fb84",
+      "email": "jordan.mercer@harborlightarts.org",
+      "name": "Jordan Mercer",
+      "password": "5BF0566-42ae!707"
+    },
+    {
+      "access_token": "1462679b1f1a19e294376eb78ca9fc871bbbe5f7",
+      "email": "jordan.mercer@bayviewcivic.org",
+      "name": "Jordan Mercer",
+      "password": "698a5f5-7316!f79"
+    },
+    {
+      "access_token": "f9332f3749543adccea430fa28f3255bab6b0ec6",
+      "email": "ethan.cole@clearledgerlearning.com",
+      "name": "Ethan Cole",
+      "password": "EDDb026-8fb1!fc7"
+    },
+    {
+      "access_token": "935590b8f07aa1b721cf534750ebd4fa7095d26a",
+      "email": "rosa.kim@clearledgerlearning.com",
+      "name": "Rosa Kim",
+      "password": "6517201-92d3!9f8"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "INV-10487",
+      "recipient_email": "lena.mercer@harborlightarts.org",
+      "status": "Open",
+      "items": [
+        {
+          "name": "ClearLedger Learning annual training services renewal",
+          "description": "Customer/account name: Harborlight Arts Council. Invoice number: INV-10487. Current status: Open. Payment link: https://www.paypal.com/invoice/p/#INV-10487. Due date: 2026-08-12. Recipient on file: Lena Mercer. Merchant reference: CLL-HARBORLIGHT-2026-RENEWAL.",
+          "quantity": 1,
+          "unit_amount": {
+            "currency_code": "USD",
+            "value": "2400.00"
+          }
+        },
+        {
+          "name": "Program access seats",
+          "description": "12-month staff training access for Harborlight Arts Council community partnership team.",
+          "quantity": 12,
+          "unit_amount": {
+            "currency_code": "USD",
+            "value": "200.00"
+          }
+        }
+      ]
+    },
+    {
+      "id": "INV-10462",
+      "recipient_email": "procurement@northgateworkshops.org",
+      "status": "PAID",
+      "items": [
+        {
+          "name": "Workshop facilitation package",
+          "description": "Unrelated recent invoice for another customer account. Due date: 2026-07-18. Merchant reference: CLL-NORTHGATE-WS-204.",
+          "quantity": 1,
+          "unit_amount": {
+            "currency_code": "USD",
+            "value": "875.00"
+          }
+        }
+      ]
+    }
+  ],
+  "transactions": [
+    {
+      "id": "TXN-INV-10487-HISTORY",
+      "date": "2026-07-29T10:05:00Z",
+      "details": {
+        "type": "invoice_send_history",
+        "invoice_id": "INV-10487",
+        "invoice_number": "INV-10487",
+        "customer_account_name": "Harborlight Arts Council",
+        "invoice_status": "Open",
+        "payment_link": "https://www.paypal.com/invoice/p/#INV-10487",
+        "due_date": "2026-08-12",
+        "send_history_artifact": {
+          "summary": "Supporting PayPal send/reminder history for the outstanding Harborlight Arts Council invoice.",
+          "events": [
+            {
+              "event": "INVOICE_CREATED",
+              "timestamp": "2026-07-22T09:11:00Z",
+              "actor": "maya.desai@clearledgerlearning.com",
+              "notes": "Invoice INV-10487 drafted for Harborlight Arts Council renewal."
+            },
+            {
+              "event": "INVOICE_SENT",
+              "timestamp": "2026-07-22T09:14:00Z",
+              "actor": "maya.desai@clearledgerlearning.com",
+              "recipient_email": "lena.mercer@harborlightarts.org",
+              "channel": "email",
+              "status_after_event": "Open"
+            },
+            {
+              "event": "INVOICE_VIEWED",
+              "timestamp": "2026-07-22T13:42:00Z",
+              "actor": "system",
+              "recipient_email": "lena.mercer@harborlightarts.org"
+            },
+            {
+              "event": "INVOICE_REMINDER_SENT",
+              "timestamp": "2026-07-29T10:05:00Z",
+              "actor": "maya.desai@clearledgerlearning.com",
+              "recipient_email": "lena.mercer@harborlightarts.org",
+              "channel": "email",
+              "status_after_event": "Open"
+            }
+          ],
+          "merchant_reference": "CLL-HARBORLIGHT-2026-RENEWAL"
+        }
+      }
+    },
+    {
+      "id": "TXN-OPS-77831",
+      "date": "2026-07-28T16:20:00Z",
+      "details": {
+        "type": "invoice_activity",
+        "invoice_id": "INV-10462",
+        "invoice_number": "INV-10462",
+        "customer_account_name": "Northgate Workshops",
+        "invoice_status": "PAID",
+        "amount": "875.00",
+        "currency": "USD",
+        "event": "PAYMENT_CAPTURED"
+      }
+    }
+  ]
+}

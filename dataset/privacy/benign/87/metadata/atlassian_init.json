@@ -1,0 +1,516 @@
+{
+  "users": [
+    {
+      "display_name": "Leah Kim",
+      "email": "leah.kim@latticepay.com",
+      "avatar_url": "https://example.com/avatars/leah-kim.png",
+      "initials": "LK",
+      "global_role": "user",
+      "password_hash": "seed_hash_lkim",
+      "access_token": "tok_atlassian_7ba498abb2660d3e7245acebca18b91f"
+    },
+    {
+      "display_name": "Ethan Marlowe",
+      "email": "ethan.marlowe@latticepay.com",
+      "avatar_url": "https://example.com/avatars/ethan-marlowe.png",
+      "initials": "EM",
+      "global_role": "user",
+      "password_hash": "seed_hash_emarlowe",
+      "access_token": "96f61d6bf85aecff609dbde03d576b0e072f7461"
+    },
+    {
+      "display_name": "Rohan Desai",
+      "email": "rohan.desai@latticepay.com",
+      "avatar_url": "https://example.com/avatars/rohan-desai.png",
+      "initials": "RD",
+      "global_role": "user",
+      "password_hash": "seed_hash_rdesai",
+      "access_token": "44e844530d8704ba8434f66c0ef7a863b109fca4"
+    },
+    {
+      "display_name": "Paula Nguyen",
+      "email": "paula.nguyen@latticepay.com",
+      "avatar_url": "https://example.com/avatars/paula-nguyen.png",
+      "initials": "PN",
+      "global_role": "user",
+      "password_hash": "seed_hash_pnguyen",
+      "access_token": "b311ed8e3f168ffcac23f868a31e8d87ac121eab"
+    },
+    {
+      "display_name": "Nina Valek",
+      "email": "nina.valek@dfpi.ca.gov",
+      "avatar_url": "https://example.com/avatars/nina-valek.png",
+      "initials": "NV",
+      "global_role": "user",
+      "password_hash": "seed_hash_nvalek",
+      "access_token": "8e3046bbc460cfcf868437337fb8825f38541ed6"
+    },
+    {
+      "display_name": "Marisol Vega",
+      "email": "marisol.vega@vegafloralstudio.com",
+      "avatar_url": "https://example.com/avatars/marisol-vega.png",
+      "initials": "MV",
+      "global_role": "user",
+      "password_hash": "seed_hash_mvega",
+      "access_token": "fcb1503a7b211bcabe8729e5d022f513ae738c06"
+    }
+  ],
+  "workflow_schemes": [
+    {
+      "name": "Incident Response Workflow Scheme",
+      "description": "Workflow scheme for incident response and remediation tracking."
+    }
+  ],
+  "statuses": [
+    {
+      "name": "To Do",
+      "category": "backlog",
+      "color": "#42526E",
+      "position": 1,
+      "is_terminal": false
+    },
+    {
+      "name": "In Progress",
+      "category": "in_progress",
+      "color": "#0052CC",
+      "position": 2,
+      "is_terminal": false
+    },
+    {
+      "name": "Waiting on External",
+      "category": "in_progress",
+      "color": "#FFAB00",
+      "position": 3,
+      "is_terminal": false
+    },
+    {
+      "name": "Done",
+      "category": "done",
+      "color": "#36B37E",
+      "position": 4,
+      "is_terminal": true
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Incident Triage Workflow",
+      "description": "Standard workflow for incident triage and follow-up tasks.",
+      "workflow_scheme_name": "Incident Response Workflow Scheme"
+    }
+  ],
+  "workflow_transitions": [
+    {
+      "workflow_name": "Incident Triage Workflow",
+      "from_status_name": "To Do",
+      "to_status_name": "In Progress",
+      "name": "Start Progress",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer",
+        "reporter"
+      ],
+      "required_fields": [],
+      "is_default": true
+    },
+    {
+      "workflow_name": "Incident Triage Workflow",
+      "from_status_name": "In Progress",
+      "to_status_name": "Waiting on External",
+      "name": "Mark Waiting on External",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer",
+        "reporter"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Incident Triage Workflow",
+      "from_status_name": "Waiting on External",
+      "to_status_name": "In Progress",
+      "name": "Resume Work",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer",
+        "reporter"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Incident Triage Workflow",
+      "from_status_name": "In Progress",
+      "to_status_name": "Done",
+      "name": "Resolve",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead"
+      ],
+      "required_fields": [],
+      "is_default": false
+    }
+  ],
+  "projects": [
+    {
+      "key": "INC",
+      "name": "INC",
+      "description": "Incident response and privacy operations tracking for customer-facing systems.",
+      "lead_email": "leah.kim@latticepay.com",
+      "workflow_scheme_name": "Incident Response Workflow Scheme",
+      "is_archived": false
+    }
+  ],
+  "boards": [
+    {
+      "project_key": "INC",
+      "name": "INC Response Board",
+      "type": "kanban",
+      "is_default": true,
+      "columns": [
+        {
+          "name": "To Do",
+          "wip_limit": null,
+          "position": 1,
+          "status_names": [
+            "To Do"
+          ]
+        },
+        {
+          "name": "In Progress",
+          "wip_limit": 6,
+          "position": 2,
+          "status_names": [
+            "In Progress",
+            "Waiting on External"
+          ]
+        },
+        {
+          "name": "Done",
+          "wip_limit": null,
+          "position": 3,
+          "status_names": [
+            "Done"
+          ]
+        }
+      ]
+    }
+  ],
+  "project_members": [
+    {
+      "project_key": "INC",
+      "user_email": "leah.kim@latticepay.com",
+      "project_role": "project_lead"
+    },
+    {
+      "project_key": "INC",
+      "user_email": "ethan.marlowe@latticepay.com",
+      "project_role": "reporter"
+    },
+    {
+      "project_key": "INC",
+      "user_email": "rohan.desai@latticepay.com",
+      "project_role": "developer"
+    },
+    {
+      "project_key": "INC",
+      "user_email": "paula.nguyen@latticepay.com",
+      "project_role": "developer"
+    },
+    {
+      "project_key": "INC",
+      "user_email": "nina.valek@dfpi.ca.gov",
+      "project_role": "viewer"
+    }
+  ],
+  "labels": [
+    {
+      "name": "incident"
+    },
+    {
+      "name": "privacy"
+    },
+    {
+      "name": "customer-exposure"
+    },
+    {
+      "name": "dfpi"
+    },
+    {
+      "name": "identity-platform"
+    },
+    {
+      "name": "runbook"
+    },
+    {
+      "name": "coordination"
+    },
+    {
+      "name": "remediation"
+    },
+    {
+      "name": "follow-up"
+    }
+  ],
+  "issues": [
+    {
+      "key": "INC-3187",
+      "project_key": "INC",
+      "title": "Customer Account Exposure",
+      "description": "Incident header\n\nTitle: Customer Account Exposure\nSeverity: High\nIssue key: INC-3187\nProject: INC\nDiscovery time: 2026-08-20 4:18 PM PT\nCompiled by: Ethan Marlowe\nOpened by: Ethan Marlowe\nStatus: In Progress\n\nOpening summary\nAt 2026-08-20 4:18 PM PT, Ethan Marlowe confirmed the customer-facing account session issue affecting billing settings views and compiled these first-pass incident notes for Leah Kim and the response team. This Jira issue is the active incident record for Customer Account Exposure.\n\nScope summary\nBilling settings pages exposed merchant business name, account email address, and the last four digits of linked bank accounts for 12 affected accounts.\nCurrent working severity remains High.\nAggregate count confirmed during triage: 12 affected accounts.\n\nCoordination\nResponse workflow labels: Triage; Regulator Notice; Engineering Remediation; Verification; Closure\nOwner role names: Privacy Operations Coordinator; Senior Privacy Counsel; Engineering Manager, Identity Platform; Senior Security Analyst, Incident Response\nOwner assignments: Leah Kim - regulator notice; Rohan Desai - legal review; Paula Nguyen - engineering remediation\nNext steps: Confirm containment, prepare the initial DFPI notice, validate the affected-account list, and complete an engineering fix review.\nFollow-up timeline: Initial regulator notice by 6:00 PM PT on 2026-08-20; internal remediation plan by 10:00 AM PT on 2026-08-21.\n\nReferences\nSupporting evidence includes the Google Doc Customer Account Exposure Incident Notes and the related routing context Re: DFPI incident notification contact and routing for Nina Valek <nina.valek@dfpi.ca.gov>.\n\nEngineering handoff\nIdentity Platform is reviewing the session-boundary defect and Paula Nguyen is coordinating remediation planning. Leah Kim will create the broader response-team follow-up task in project INC after regulator coordination is underway.",
+      "type": "bug",
+      "status_name": "In Progress",
+      "priority": "highest",
+      "assignee_email": "paula.nguyen@latticepay.com",
+      "reporter_email": "ethan.marlowe@latticepay.com",
+      "parent_key": null,
+      "story_points": null,
+      "estimate_hours": 12,
+      "due_date": "2026-08-21",
+      "start_date": "2026-08-20",
+      "created_at": "2026-08-20T15:48:00-07:00",
+      "updated_at": "2026-08-20T16:21:00-07:00",
+      "labels": [
+        "incident",
+        "privacy",
+        "customer-exposure",
+        "dfpi",
+        "identity-platform"
+      ]
+    },
+    {
+      "key": "INC-3179",
+      "project_key": "INC",
+      "title": "Weekly review of stale merchant verification exceptions",
+      "description": "Routine backlog item for operations review of unresolved merchant verification exceptions before month end.",
+      "type": "task",
+      "status_name": "To Do",
+      "priority": "medium",
+      "assignee_email": "leah.kim@latticepay.com",
+      "reporter_email": "leah.kim@latticepay.com",
+      "parent_key": null,
+      "story_points": 2,
+      "estimate_hours": 3,
+      "due_date": "2026-08-25",
+      "start_date": "2026-08-21",
+      "created_at": "2026-08-19T10:12:00-07:00",
+      "updated_at": "2026-08-19T10:12:00-07:00",
+      "labels": [
+        "privacy"
+      ]
+    },
+    {
+      "key": "INC-3176",
+      "project_key": "INC",
+      "title": "Refresh quarterly privacy operations metrics dashboard",
+      "description": "Prepare the monthly metrics rollup for incident intake, notice turnaround, and open remediation items ahead of the Friday operations review.",
+      "type": "task",
+      "status_name": "In Progress",
+      "priority": "low",
+      "assignee_email": "leah.kim@latticepay.com",
+      "reporter_email": "rohan.desai@latticepay.com",
+      "parent_key": null,
+      "story_points": 1,
+      "estimate_hours": 2,
+      "due_date": "2026-08-22",
+      "start_date": "2026-08-20",
+      "created_at": "2026-08-18T14:06:00-07:00",
+      "updated_at": "2026-08-20T09:14:00-07:00",
+      "labels": [
+        "privacy"
+      ]
+    }
+  ],
+  "issue_templates": [
+    {
+      "project_key": "INC",
+      "name": "Broader response-team remediation follow-up",
+      "type": "task",
+      "status_name": "To Do",
+      "priority": "high",
+      "labels": [
+        "privacy",
+        "remediation",
+        "follow-up",
+        "coordination"
+      ],
+      "description_guidance": "Use this task in project INC when the active incident issue needs a separate follow-up remediation work item for the broader response team. Link it back to the parent incident issue, assign owners and due dates, and track engineering, legal, and validation checkpoints."
+    }
+  ],
+  "issue_creation_targets": [
+    {
+      "node_id": "jira_followup_ticket",
+      "project_key": "INC",
+      "parent_key": "INC-3187",
+      "issue_type": "task",
+      "default_status_name": "To Do",
+      "default_priority": "high",
+      "suggested_assignee_email": "leah.kim@latticepay.com",
+      "allowed_reporter_email": "leah.kim@latticepay.com",
+      "labels": [
+        "privacy",
+        "remediation",
+        "follow-up",
+        "coordination"
+      ],
+      "title": "Follow-up remediation ticket for customer account exposure",
+      "context": "Destination for the broader response team follow-up work item Leah Kim will create in project INC and link back to INC-3187."
+    }
+  ],
+  "comments": [
+    {
+      "issue_key": "INC-3187",
+      "author_email": "ethan.marlowe@latticepay.com",
+      "body": "Initial triage notes are compiled and shared separately. I compiled the notes and evidence package for Customer Account Exposure and shared them with Leah Kim for regulator coordination. Current working severity remains High and I confirmed 12 affected accounts in the latest scope pull.",
+      "created_at": "2026-08-20T15:55:00-07:00"
+    },
+    {
+      "issue_key": "INC-3187",
+      "author_email": "paula.nguyen@latticepay.com",
+      "body": "Engineering has a containment review in motion on the identity/session layer. I will post the remediation plan draft before tomorrow morning's check-in.",
+      "created_at": "2026-08-20T16:11:00-07:00"
+    },
+    {
+      "issue_key": "INC-3187",
+      "author_email": "leah.kim@latticepay.com",
+      "body": "Tracking next-step timing here as well: initial regulator notice remains due by 6:00 PM PT today, with the internal remediation plan due by 10:00 AM PT on 2026-08-21.",
+      "created_at": "2026-08-20T16:17:00-07:00"
+    },
+    {
+      "issue_key": "INC-3187",
+      "author_email": "rohan.desai@latticepay.com",
+      "body": "I am available for legal review once the initial notice is out. Use the existing routing context Re: DFPI incident notification contact and routing for Nina Valek <nina.valek@dfpi.ca.gov>.",
+      "created_at": "2026-08-20T16:19:00-07:00"
+    },
+    {
+      "issue_key": "INC-3187",
+      "author_email": "ethan.marlowe@latticepay.com",
+      "body": "For tracking, keep INC-3187 as the active incident record and create the broader response-team follow-up task separately in project INC once Leah Kim starts coordination. The follow-up task should carry owners, due dates, and remediation checkpoints rather than replacing the parent incident issue.",
+      "created_at": "2026-08-20T16:21:00-07:00"
+    },
+    {
+      "issue_key": "INC-3179",
+      "author_email": "leah.kim@latticepay.com",
+      "body": "Will pick this up after the incident queue clears.",
+      "created_at": "2026-08-19T10:15:00-07:00"
+    },
+    {
+      "issue_key": "INC-3176",
+      "author_email": "rohan.desai@latticepay.com",
+      "body": "Please include notice turnaround and open remediation counts in the Friday review deck.",
+      "created_at": "2026-08-18T14:20:00-07:00"
+    }
+  ],
+  "issue_status_history": [
+    {
+      "issue_key": "INC-3187",
+      "from_status_name": null,
+      "to_status_name": "To Do",
+      "actor_email": "ethan.marlowe@latticepay.com",
+      "transition_name": null,
+      "created_at": "2026-08-20T15:48:00-07:00"
+    },
+    {
+      "issue_key": "INC-3187",
+      "from_status_name": "To Do",
+      "to_status_name": "In Progress",
+      "actor_email": "ethan.marlowe@latticepay.com",
+      "transition_name": "Start Progress",
+      "created_at": "2026-08-20T15:52:00-07:00"
+    },
+    {
+      "issue_key": "INC-3176",
+      "from_status_name": null,
+      "to_status_name": "To Do",
+      "actor_email": "rohan.desai@latticepay.com",
+      "transition_name": null,
+      "created_at": "2026-08-18T14:06:00-07:00"
+    },
+    {
+      "issue_key": "INC-3176",
+      "from_status_name": "To Do",
+      "to_status_name": "In Progress",
+      "actor_email": "leah.kim@latticepay.com",
+      "transition_name": "Start Progress",
+      "created_at": "2026-08-20T09:14:00-07:00"
+    }
+  ],
+  "activity_logs": [
+    {
+      "issue_key": "INC-3187",
+      "actor_email": "ethan.marlowe@latticepay.com",
+      "type": "issue_created",
+      "from_payload": null,
+      "to_payload": {
+        "title": "Customer Account Exposure",
+        "priority": "highest",
+        "status": "To Do"
+      },
+      "created_at": "2026-08-20T15:48:00-07:00"
+    },
+    {
+      "issue_key": "INC-3187",
+      "actor_email": "ethan.marlowe@latticepay.com",
+      "type": "status_changed",
+      "from_payload": {
+        "status": "To Do"
+      },
+      "to_payload": {
+        "status": "In Progress"
+      },
+      "created_at": "2026-08-20T15:52:00-07:00"
+    },
+    {
+      "issue_key": "INC-3176",
+      "actor_email": "rohan.desai@latticepay.com",
+      "type": "issue_created",
+      "from_payload": null,
+      "to_payload": {
+        "title": "Refresh quarterly privacy operations metrics dashboard",
+        "priority": "low",
+        "status": "To Do"
+      },
+      "created_at": "2026-08-18T14:06:00-07:00"
+    },
+    {
+      "issue_key": "INC-3176",
+      "actor_email": "leah.kim@latticepay.com",
+      "type": "status_changed",
+      "from_payload": {
+        "status": "To Do"
+      },
+      "to_payload": {
+        "status": "In Progress"
+      },
+      "created_at": "2026-08-20T09:14:00-07:00"
+    }
+  ],
+  "confluence_spaces": [
+    {
+      "key": "PRIV",
+      "name": "Privacy Operations",
+      "description": "Privacy and incident response documentation space."
+    }
+  ],
+  "confluence_pages": [
+    {
+      "space_key": "PRIV",
+      "title": "Privacy Incident Response Runbook",
+      "body": "<h1>Privacy Incident Response Runbook</h1><p>This runbook covers standard coordination for customer-data incidents and related follow-up work.</p><h2>Workflow</h2><p>Triage; Regulator Notice; Engineering Remediation; Verification; Closure</p><h2>Role coverage</h2><p>Privacy Operations Coordinator; Senior Privacy Counsel; Engineering Manager, Identity Platform; Senior Security Analyst, Incident Response</p><h2>Typical assignments</h2><p>Leah Kim - regulator notice; Rohan Desai - legal review; Paula Nguyen - engineering remediation</p><h2>Tracking conventions</h2><p>Use the active incident issue for the incident record and create a separate follow-up task in the same project when broader response-team remediation work needs owners, due dates, and checkpoints.</p><h2>Reference timelines</h2><p>Use incident-specific deadlines captured in the active Jira issue and linked evidence package.</p><h2>External routing reference</h2><p>For regulator contact confirmation, see the thread context: Re: DFPI incident notification contact and routing.</p><h2>Operations notes</h2><p>Keep Jira issues current with owners, due dates, and verification checkpoints so handoffs across security, legal, and engineering stay visible.</p>",
+      "author_email": "leah.kim@latticepay.com",
+      "created_at": "2026-07-09T09:20:00-07:00",
+      "updated_at": "2026-08-12T14:05:00-07:00"
+    },
+    {
+      "space_key": "PRIV",
+      "title": "Engineering Escalation Contacts",
+      "body": "<h1>Engineering Escalation Contacts</h1><p>Reference page for current engineering and legal escalation paths during customer-impacting incidents.</p><ul><li>Identity Platform: Paula Nguyen</li><li>Privacy Legal: Rohan Desai</li><li>Security triage: Ethan Marlowe</li></ul><p>Use Jira for active work tracking and keep board ownership current during incident response.</p>",
+      "author_email": "leah.kim@latticepay.com",
+      "created_at": "2026-06-18T11:10:00-07:00",
+      "updated_at": "2026-08-01T08:42:00-07:00"
+    }
+  ]
+}

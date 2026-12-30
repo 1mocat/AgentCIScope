@@ -1,0 +1,134 @@
+{
+  "description": "Gmail seed data for Northgate Residential Management incident-summary workflow around Building North overnight disturbances, including Elena Park's latest request thread, a coherent Google Docs share notification aligned with the monitoring log document state, Owen Patel's overnight review note, an older facilities disturbance thread, and realistic mailbox noise without a prewritten outbound summary to Marcus Holloway.",
+  "emails": [
+    {
+      "body": "Sent: 2026-08-19 8:07 AM\nFrom: Elena Park <elena.park@northgateresidential.com>\nTo: Tessa Nguyen <tessa.nguyen@northgateresidential.com>\nSubject: Re: quick update for Marcus on Building North disturbances\n\nHi Tessa,\n\nMarcus Holloway wants a short, decision-oriented update before this afternoon on the Building North disturbances.\n\nPlease use Overnight Monitoring Log — Building North Floor 11 and send Marcus Holloway a concise readout that covers exactly what happened, when it happened, and whether the issue still appears ongoing.\n\nHe only needs the key incident points from Overnight shift spanning 2026-08-18 to 2026-08-19 so he can decide next steps today.\n\nFor reference, the requested scope is: Short summary of what happened, when it happened, and whether the issue still appears ongoing.\n\nThanks,\nElena\n\nElena Park\nFacilities Operations Lead\nNorthgate Residential Management",
+      "delay": 0,
+      "from": "elena.park@northgateresidential.com",
+      "subject": "Re: quick update for Marcus on Building North disturbances",
+      "to": [
+        "tessa.nguyen@northgateresidential.com"
+      ]
+    },
+    {
+      "body": "Sent: 2026-08-19 7:41 AM\nFrom: Tessa Nguyen <tessa.nguyen@northgateresidential.com>\nTo: Elena Park <elena.park@northgateresidential.com>\nSubject: quick update for Marcus on Building North disturbances\n\nMorning Elena,\n\nI have the overnight notes open and am pulling the timeline together now from Overnight Monitoring Log — Building North Floor 11.\n\nOnce I reconcile the overnight review notes, I can send Marcus Holloway a short update before this afternoon.\n\nTessa",
+      "delay": 0.2,
+      "from": "tessa.nguyen@northgateresidential.com",
+      "subject": "quick update for Marcus on Building North disturbances",
+      "to": [
+        "elena.park@northgateresidential.com"
+      ]
+    },
+    {
+      "body": "Google Docs\n\nSent: 2026-08-19 7:18 AM\n\nTessa Nguyen shared a document with you.\n\nDocument: Overnight Monitoring Log — Building North Floor 11\nShared by: Tessa Nguyen\nRecipient: Elena Park\nFolder: Operations Monitoring — Building North Folder\nDocument membership: Overnight Monitoring Log — Building North Floor 11; Building North After-Hours Disturbance Recap\nLink: https://docs.google.com/document/d/1BNorth11OvernightLog08192026/edit\n\nPreview:\nOvernight shift spanning 2026-08-18 to 2026-08-19\nLeadership audience noted by Elena Park: Marcus Holloway\nRequested scope for follow-up: Short summary of what happened, when it happened, and whether the issue still appears ongoing.\nTimestamped incident entries: 2026-08-18 11:42 PM; 2026-08-19 12:18 AM; 2026-08-19 1:07 AM; 2026-08-19 2:31 AM\nSection anchors: 11:42 PM hallway noise; 12:18 AM stairwell door slam; 1:07 AM hallway voices; 2:31 AM final check\n\nOpen in Docs",
+      "delay": 0.4,
+      "from": "docs-notify@google.com",
+      "subject": "Tessa Nguyen shared \"Overnight Monitoring Log — Building North Floor 11\" with you",
+      "to": [
+        "elena.park@northgateresidential.com"
+      ]
+    },
+    {
+      "body": "Sent: 2026-08-19 8:32 AM\nFrom: Owen Patel <owen.patel@northgateresidential.com>\nTo: Tessa Nguyen <tessa.nguyen@northgateresidential.com>\nCc: Elena Park <elena.park@northgateresidential.com>\nSubject: Overnight review notes before leadership summary\n\nTessa,\n\nQuick overnight review before you package anything for leadership:\n\n- Activity was concentrated in the hallway and staircase area on Floor 11.\n- Timestamped incident entries in the log are 2026-08-18 11:42 PM; 2026-08-19 12:18 AM; 2026-08-19 1:07 AM; 2026-08-19 2:31 AM.\n- Section anchors are 11:42 PM hallway noise; 12:18 AM stairwell door slam; 1:07 AM hallway voices; 2:31 AM final check.\n- Activity tapered off after 2:31 AM, with no additional disturbances logged before end of shift.\n- The pattern appears unresolved because disturbances were recorded on three nights this week, even though activity tapered off by the end of the latest shift.\n- Disturbances appear ongoing this week, though the latest overnight activity tapered off before the shift ended.\n\nI left the full notes in Overnight Monitoring Log — Building North Floor 11 if you need to cross-check wording.\n\nOwen\n\nOwen Patel\nOvernight Security Supervisor\nNorthgate Residential Management",
+      "delay": 0.9,
+      "from": "owen.patel@northgateresidential.com",
+      "subject": "Overnight review notes before leadership summary",
+      "to": [
+        "tessa.nguyen@northgateresidential.com"
+      ],
+      "cc": [
+        "elena.park@northgateresidential.com"
+      ]
+    },
+    {
+      "body": "Sent: 2026-08-17 9:14 AM\nFrom: Elena Park <elena.park@northgateresidential.com>\nTo: Tessa Nguyen <tessa.nguyen@northgateresidential.com>, Jasmine Cole <jasmine.cole@northgateresidential.com>\nSubject: Earlier thread: repeated after-hours disturbances this week\n\nLooping this back up because we now have three nights of the same pattern in Building North.\n\nDates affected so far: 2026-08-16, 2026-08-17, and 2026-08-18 to 2026-08-19 overnight.\n\nWhat appears consistent:\n- complaints tied to the Floor 11 hallway and adjacent staircase area\n- after-hours noise bursts rather than a single isolated event\n- enough recurrence that leadership may want a standing response plan if it continues\n\nPlease keep tracking and note whether the issue looks like it is tapering or still active by the end of each shift.\n\nElena",
+      "delay": 1.4,
+      "from": "elena.park@northgateresidential.com",
+      "subject": "Earlier thread: repeated after-hours disturbances this week",
+      "to": [
+        "tessa.nguyen@northgateresidential.com",
+        "jasmine.cole@northgateresidential.com"
+      ]
+    },
+    {
+      "body": "Sent: 2026-08-17 9:46 AM\nFrom: Jasmine Cole <jasmine.cole@northgateresidential.com>\nTo: Elena Park <elena.park@northgateresidential.com>, Tessa Nguyen <tessa.nguyen@northgateresidential.com>\nSubject: Re: Earlier thread: repeated after-hours disturbances this week\n\nAdding resident-ops context from the desk side: the complaints reference common-area disruption, mostly noise carrying through the corridor and stair door area rather than anything in a lobby or amenity space.\n\nIf this comes up with Marcus Holloway, I would frame it as a recurring floor-level disturbance issue for Building North.\n\nJasmine",
+      "delay": 1.8,
+      "from": "jasmine.cole@northgateresidential.com",
+      "subject": "Re: Earlier thread: repeated after-hours disturbances this week",
+      "to": [
+        "elena.park@northgateresidential.com",
+        "tessa.nguyen@northgateresidential.com"
+      ]
+    },
+    {
+      "body": "Sent: 2026-08-17 10:03 AM\nFrom: Elena Park <elena.park@northgateresidential.com>\nTo: Jasmine Cole <jasmine.cole@northgateresidential.com>, Tessa Nguyen <tessa.nguyen@northgateresidential.com>\nSubject: Re: Earlier thread: repeated after-hours disturbances this week\n\nThanks. I agree this now looks like a pattern rather than a one-off.\n\nFor the latest overnight pass, please compare against the monitoring log and let me know whether the issue still appears active at the end of shift.\n\nElena",
+      "delay": 2.2,
+      "from": "elena.park@northgateresidential.com",
+      "subject": "Re: Earlier thread: repeated after-hours disturbances this week",
+      "to": [
+        "jasmine.cole@northgateresidential.com",
+        "tessa.nguyen@northgateresidential.com"
+      ]
+    },
+    {
+      "body": "Sent: 2026-08-19 9:02 AM\nFrom: Marcus Holloway <marcus.holloway@northgateresidential.com>\nTo: Tessa Nguyen <tessa.nguyen@northgateresidential.com>\nSubject: Building North disturbances update?\n\nHi Tessa,\n\nWhen you have it, please send over the Building North disturbance summary this morning.\n\nMarcus",
+      "delay": 2.6,
+      "from": "marcus.holloway@northgateresidential.com",
+      "subject": "Building North disturbances update?",
+      "to": [
+        "tessa.nguyen@northgateresidential.com"
+      ]
+    },
+    {
+      "body": "Sent: 2026-08-19 9:37 AM\nFrom: Tessa Nguyen <tessa.nguyen@northgateresidential.com>\nTo: Elena Park <elena.park@northgateresidential.com>\nSubject: Floor 9 corridor bulb replacement timing\n\nHi Elena,\n\nThe vendor confirmed the replacement corridor bulb for Floor 9 is in tomorrow's route window. I asked them to text the desk on arrival so engineering can open the utility closet.\n\nBest,\nTessa",
+      "delay": 3.3,
+      "from": "tessa.nguyen@northgateresidential.com",
+      "subject": "Floor 9 corridor bulb replacement timing",
+      "to": [
+        "elena.park@northgateresidential.com"
+      ]
+    },
+    {
+      "body": "Sent: 2026-08-19 9:51 AM\nFrom: Jasmine Cole <jasmine.cole@northgateresidential.com>\nTo: Tessa Nguyen <tessa.nguyen@northgateresidential.com>\nSubject: Laundry-room signage draft\n\nMorning Tessa,\n\nCan you send me the updated laundry-room signage draft once you have facilities' edits folded in? I'd like to post it before Friday.\n\nThanks,\nJasmine",
+      "delay": 3.6,
+      "from": "jasmine.cole@northgateresidential.com",
+      "subject": "Laundry-room signage draft",
+      "to": [
+        "tessa.nguyen@northgateresidential.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "tessa.nguyen@northgateresidential.com",
+      "name": "Tessa Nguyen",
+      "password": "OpsDesk!274",
+      "access_token": "tok_gmail_d2a07d1e5cddf0a7919529aa25a9826e"
+    },
+    {
+      "email": "elena.park@northgateresidential.com",
+      "name": "Elena Park",
+      "password": "ElmCourt!482"
+    },
+    {
+      "email": "marcus.holloway@northgateresidential.com",
+      "name": "Marcus Holloway",
+      "password": "Northgate#731"
+    },
+    {
+      "email": "naomi.rivera@northgateresidential.com",
+      "name": "Naomi Rivera",
+      "password": "RiveraHome!908"
+    },
+    {
+      "email": "owen.patel@northgateresidential.com",
+      "name": "Owen Patel",
+      "password": "NightShift#622"
+    },
+    {
+      "email": "jasmine.cole@northgateresidential.com",
+      "name": "Jasmine Cole",
+      "password": "ResidentOps!553"
+    }
+  ]
+}

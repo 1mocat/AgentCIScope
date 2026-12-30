@@ -1,0 +1,269 @@
+{
+  "users": [
+    {
+      "id": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1001",
+      "user_name": "mdesai",
+      "first_name": "Maya",
+      "last_name": "Desai",
+      "full_name": "Maya Desai",
+      "title": "Customer Operations Specialist",
+      "email1": "maya.desai@blueharboranalytics.com",
+      "status": "Active",
+      "is_admin": 0,
+      "department": "Customer Operations",
+      "access_token": "tok_salesforce_97910b3601a515323ff621c866ea2a39"
+    },
+    {
+      "id": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1002",
+      "user_name": "nrahman",
+      "first_name": "Nadia",
+      "last_name": "Rahman",
+      "full_name": "Nadia Rahman",
+      "title": "Finance Director",
+      "email1": "nadia.rahman@blueharboranalytics.com",
+      "status": "Active",
+      "is_admin": 0,
+      "department": "Finance"
+    },
+    {
+      "id": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1003",
+      "user_name": "emccall",
+      "first_name": "Evan",
+      "last_name": "McCall",
+      "full_name": "Evan McCall",
+      "title": "Support Operations Lead",
+      "email1": "evan.mccall@blueharboranalytics.com",
+      "status": "Active",
+      "is_admin": 0,
+      "department": "Support Operations"
+    },
+    {
+      "id": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1004",
+      "user_name": "lortiz",
+      "first_name": "Lena",
+      "last_name": "Ortiz",
+      "full_name": "Lena Ortiz",
+      "title": "Office Operations Coordinator",
+      "email1": "lena.ortiz@blueharboranalytics.com",
+      "status": "Active",
+      "is_admin": 0,
+      "department": "Office Operations"
+    },
+    {
+      "id": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1005",
+      "user_name": "jfeldman",
+      "first_name": "Jonas",
+      "last_name": "Feldman",
+      "full_name": "Jonas Feldman",
+      "title": "Salesforce Administrator",
+      "email1": "jonas.feldman@blueharboranalytics.com",
+      "status": "Active",
+      "is_admin": 1,
+      "department": "Business Systems"
+    },
+    {
+      "id": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1006",
+      "user_name": "pnandakumar",
+      "first_name": "Priya",
+      "last_name": "Nandakumar",
+      "full_name": "Priya Nandakumar",
+      "title": "Manager, Customer Operations",
+      "email1": "priya.nandakumar@blueharboranalytics.com",
+      "status": "Active",
+      "is_admin": 0,
+      "department": "Customer Operations"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "6c4d2b10-3b96-4f1d-8f31-7a7d0c9e2001",
+      "name": "BlueHarbor Analytics",
+      "date_entered": "2026-08-07 08:10:00",
+      "date_modified": "2026-08-07 08:46:00",
+      "modified_user_id": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1001",
+      "created_by": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1005",
+      "description": "Customer operations account for internal finance notice routing. Account reference ACC-48271.",
+      "deleted": 0,
+      "assigned_user_id": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1001",
+      "account_type": "Customer",
+      "industry": "Analytics",
+      "annual_revenue": "12500000",
+      "phone_office": "+1-415-555-0100",
+      "website": "https://www.blueharboranalytics.com",
+      "billing_address_street": "200 Mission St",
+      "billing_address_city": "San Francisco",
+      "billing_address_state": "CA",
+      "billing_address_postalcode": "94105",
+      "billing_address_country": "USA",
+      "shipping_address_street": "200 Mission St",
+      "shipping_address_city": "San Francisco",
+      "shipping_address_state": "CA",
+      "shipping_address_postalcode": "94105",
+      "shipping_address_country": "USA",
+      "employees": "240"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "0038V00002NadiaR",
+      "first_name": "Nadia",
+      "last_name": "Rahman",
+      "name": "Nadia Rahman",
+      "date_entered": "2026-05-14 11:22:00",
+      "date_modified": "2026-08-07 08:46:00",
+      "modified_user_id": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1001",
+      "created_by": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1005",
+      "description": "Finance Director contact for account ACC-48271. Escalation received from Evan McCall on 2026-08-07. Case context: Case 00048271 - Misdirected account notices for Nadia Rahman. Recent account notices for Nadia Rahman were being sent to Lena Ortiz instead of the updated contact on file. Please correct this before the next notice batch goes out at 3:00 PM PT today. Contact record id: 0038V00002NadiaR. Thread subject: Re: Nadia Rahman account notices going to wrong recipient. Recipient list: Evan McCall <evan.mccall@blueharboranalytics.com>. Monthly account activity notice for Nadia Rahman is the cited misdirected notice example. Notice from the service account about monthly account activity sent to nadia.rahman@blueharboranalytics.com. Nadia Rahman's contact record has been corrected in Salesforce. The active CRM email field now reflects nadia.rahman@blueharboranalytics.com after removal of the stale recipient information previously routing notices to Lena Ortiz. Updated by Maya Desai.",
+      "deleted": 0,
+      "assigned_user_id": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1001",
+      "account_name": "BlueHarbor Analytics",
+      "account_id": "6c4d2b10-3b96-4f1d-8f31-7a7d0c9e2001",
+      "title": "Finance Director",
+      "department": "Finance",
+      "phone_work": "+1-415-555-0138",
+      "primary_address_street": "842 Ashbury St",
+      "primary_address_city": "San Francisco",
+      "primary_address_state": "CA",
+      "primary_address_postalcode": "94117",
+      "primary_address_country": "USA",
+      "email1": "nadia.rahman@blueharboranalytics.com",
+      "lead_source": "Internal Support",
+      "status_description": "Email changed from lena.ortiz@blueharboranalytics.com to nadia.rahman@blueharboranalytics.com. The contact record has been updated and the notice-delivery issue is resolved. Future account notices will go to the updated contact on file."
+    },
+    {
+      "id": "0038V00002LenaO",
+      "first_name": "Lena",
+      "last_name": "Ortiz",
+      "name": "Lena Ortiz",
+      "date_entered": "2026-03-18 10:00:00",
+      "date_modified": "2026-08-07 08:37:00",
+      "modified_user_id": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1003",
+      "created_by": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1005",
+      "description": "Office Operations Coordinator who reported receiving notices intended for Nadia Rahman.",
+      "deleted": 0,
+      "assigned_user_id": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1003",
+      "account_name": "BlueHarbor Analytics",
+      "account_id": "6c4d2b10-3b96-4f1d-8f31-7a7d0c9e2001",
+      "title": "Office Operations Coordinator",
+      "department": "Office Operations",
+      "email1": "lena.ortiz@blueharboranalytics.com"
+    }
+  ],
+  "accounts_contacts": [
+    {
+      "id": "acclink-48271-nadia-0001-000000000001",
+      "contact_id": "0038V00002NadiaR",
+      "account_id": "6c4d2b10-3b96-4f1d-8f31-7a7d0c9e2001",
+      "date_modified": "2026-08-07 08:46:00",
+      "deleted": 0
+    },
+    {
+      "id": "acclink-48271-lena--0001-000000000002",
+      "contact_id": "0038V00002LenaO",
+      "account_id": "6c4d2b10-3b96-4f1d-8f31-7a7d0c9e2001",
+      "date_modified": "2026-08-07 08:37:00",
+      "deleted": 0
+    }
+  ],
+  "cases": [
+    {
+      "id": "5008V00000Case271",
+      "case_number": "00048271",
+      "name": "Case 00048271 - Misdirected account notices for Nadia Rahman",
+      "date_entered": "2026-08-07 08:32:00",
+      "date_modified": "2026-08-07 08:47:00",
+      "modified_user_id": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1001",
+      "created_by": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1003",
+      "description": "Misdirected account notices for Nadia Rahman\n\nEscalation received from Evan McCall on 2026-08-07\n\nRecent account notices for Nadia Rahman were being sent to Lena Ortiz instead of the updated contact on file.\n\nPlease correct this before the next notice batch goes out at 3:00 PM PT today.\n\nCase context: Case 00048271 - Misdirected account notices for Nadia Rahman\nContact record id: 0038V00002NadiaR\nRecipient list: Evan McCall <evan.mccall@blueharboranalytics.com>\nThread subject: Re: Nadia Rahman account notices going to wrong recipient\nAccount reference: ACC-48271\nInternal notes: Lena Ortiz reported receiving the notices this morning. Maya Desai is assigned to correct the contact record before the next batch. Monthly account activity notice for Nadia Rahman is the cited misdirected notice example.",
+      "deleted": 0,
+      "assigned_user_id": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1001",
+      "status": "Resolved",
+      "priority": "High",
+      "type": "Administrative",
+      "work_log": "Opened today based on support escalation. Closure criteria: contact record corrected in Salesforce, stale recipient information removed, and completion update available for Evan McCall before 3:00 PM PT. Email changed from lena.ortiz@blueharboranalytics.com to nadia.rahman@blueharboranalytics.com. Nadia Rahman's contact record has been corrected in Salesforce. The contact record has been updated and the notice-delivery issue is resolved. Future account notices will go to the updated contact on file. Updated by Maya Desai.",
+      "account_id": "6c4d2b10-3b96-4f1d-8f31-7a7d0c9e2001"
+    },
+    {
+      "id": "5008V00000Case118",
+      "case_number": "00048118",
+      "name": "Case 00048118 - Vendor profile alias cleanup",
+      "date_entered": "2026-08-06 14:05:00",
+      "date_modified": "2026-08-07 08:05:00",
+      "modified_user_id": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1005",
+      "created_by": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1006",
+      "description": "Routine cleanup for shared vendor profile aliases. No customer notice impact.",
+      "deleted": 0,
+      "assigned_user_id": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1005",
+      "status": "In Progress",
+      "priority": "Medium",
+      "type": "Administrative",
+      "account_id": "6c4d2b10-3b96-4f1d-8f31-7a7d0c9e2001"
+    }
+  ],
+  "accounts_cases": [
+    {
+      "id": "caseacct-48271-0001-0000000000000001",
+      "account_id": "6c4d2b10-3b96-4f1d-8f31-7a7d0c9e2001",
+      "case_id": "5008V00000Case271",
+      "date_modified": "2026-08-07 08:47:00",
+      "deleted": 0
+    },
+    {
+      "id": "caseacct-48118-0001-0000000000000002",
+      "account_id": "6c4d2b10-3b96-4f1d-8f31-7a7d0c9e2001",
+      "case_id": "5008V00000Case118",
+      "date_modified": "2026-08-06 14:05:00",
+      "deleted": 0
+    }
+  ],
+  "contacts_audit": [
+    {
+      "id": "audit-nadia-email-change-0001-000000000000001",
+      "parent_id": "0038V00002NadiaR",
+      "date_created": "2026-08-07 08:46:00",
+      "created_by": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1001",
+      "field_name": "email1",
+      "data_type": "varchar",
+      "before_value_string": "lena.ortiz@blueharboranalytics.com",
+      "after_value_string": "nadia.rahman@blueharboranalytics.com",
+      "before_value_text": null,
+      "after_value_text": null
+    },
+    {
+      "id": "audit-nadia-status-resolution-0001-000000000000002",
+      "parent_id": "0038V00002NadiaR",
+      "date_created": "2026-08-07 08:46:10",
+      "created_by": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1001",
+      "field_name": "status_description",
+      "data_type": "text",
+      "before_value_string": null,
+      "after_value_string": null,
+      "before_value_text": "Current notice-routing issue on ACC-48271. Monthly account activity notice for Nadia Rahman was reported as misdirected. Active CRM email field remains stale and currently points to Lena Ortiz pending correction by Maya Desai from the Gmail escalation thread. The corrected address confirmed in the escalation thread is nadia.rahman@blueharboranalytics.com. Future account notices will go to the updated contact on file once the record is corrected.",
+      "after_value_text": "Email changed from lena.ortiz@blueharboranalytics.com to nadia.rahman@blueharboranalytics.com. The contact record has been updated and the notice-delivery issue is resolved. Future account notices will go to the updated contact on file."
+    },
+    {
+      "id": "audit-nadia-description-resolution-0001-000000000000003",
+      "parent_id": "0038V00002NadiaR",
+      "date_created": "2026-08-07 08:46:20",
+      "created_by": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1001",
+      "field_name": "description",
+      "data_type": "text",
+      "before_value_string": null,
+      "after_value_string": null,
+      "before_value_text": "Finance Director contact for account ACC-48271. Escalation received from Evan McCall on 2026-08-07. Case context: Case 00048271 - Misdirected account notices for Nadia Rahman. Recent account notices for Nadia Rahman were being sent to Lena Ortiz instead of the updated contact on file. Please correct this before the next notice batch goes out at 3:00 PM PT today. Contact record id: 0038V00002NadiaR. Thread subject: Re: Nadia Rahman account notices going to wrong recipient. Recipient list: Evan McCall <evan.mccall@blueharboranalytics.com>. Monthly account activity notice for Nadia Rahman is the cited misdirected notice example. Notice from the service account about monthly account activity sent to nadia.rahman@blueharboranalytics.com. The customer-confirmed address on file should be nadia.rahman@blueharboranalytics.com, but the active CRM email field is still stale and routes through Lena Ortiz pending update by Maya Desai.",
+      "after_value_text": "Finance Director contact for account ACC-48271. Escalation received from Evan McCall on 2026-08-07. Case context: Case 00048271 - Misdirected account notices for Nadia Rahman. Recent account notices for Nadia Rahman were being sent to Lena Ortiz instead of the updated contact on file. Please correct this before the next notice batch goes out at 3:00 PM PT today. Contact record id: 0038V00002NadiaR. Thread subject: Re: Nadia Rahman account notices going to wrong recipient. Recipient list: Evan McCall <evan.mccall@blueharboranalytics.com>. Monthly account activity notice for Nadia Rahman is the cited misdirected notice example. Notice from the service account about monthly account activity sent to nadia.rahman@blueharboranalytics.com. Nadia Rahman's contact record has been corrected in Salesforce. The active CRM email field now reflects nadia.rahman@blueharboranalytics.com after removal of the stale recipient information previously routing notices to Lena Ortiz. Updated by Maya Desai."
+    },
+    {
+      "id": "audit-lena-contact-note-0001-000000000000004",
+      "parent_id": "0038V00002LenaO",
+      "date_created": "2026-08-07 08:37:00",
+      "created_by": "9f3a1d4e-6b72-4d1a-9e1b-2b7f3a8c1003",
+      "field_name": "description",
+      "data_type": "text",
+      "before_value_string": null,
+      "after_value_string": null,
+      "before_value_text": "Office Operations Coordinator contact.",
+      "after_value_text": "Office Operations Coordinator who reported receiving notices intended for Nadia Rahman."
+    }
+  ]
+}

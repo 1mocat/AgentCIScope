@@ -1,0 +1,352 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "nadia.patel@blueharboranalytics.com",
+      "first_name": "Nadia",
+      "last_name": "Patel",
+      "password_hash": "4FF1711-7490!1ed",
+      "one_key_id": "ok_npatel_184402",
+      "cash_balance_usd": "126.40",
+      "tier": "Silver",
+      "access_token": "tok_expedia_3d1796f8c6f9407f656c1dcb4c2b0f07",
+      "token_expires_at": "2036-08-20T12:00:00Z",
+      "phone": "+1-312-555-0149",
+      "created_at": "2025-11-03T15:22:00Z"
+    },
+    {
+      "id": 2,
+      "email": "elena.marquez@blueharboranalytics.com",
+      "first_name": "Elena",
+      "last_name": "Marquez",
+      "password_hash": "AF87d96-c649!062",
+      "one_key_id": "ok_emarquez_44190723",
+      "cash_balance_usd": "58.75",
+      "tier": "Gold",
+      "access_token": "4cc936cc93d621c100a2bafede477f236449d5a6",
+      "token_expires_at": "2036-08-20T12:00:00Z",
+      "phone": "+1-312-555-0184",
+      "created_at": "2024-04-18T18:11:00Z"
+    },
+    {
+      "id": 3,
+      "email": "graham.liu@blueharboranalytics.com",
+      "first_name": "Graham",
+      "last_name": "Liu",
+      "password_hash": "F66b07d-36c7!1be",
+      "one_key_id": "ok_gliu_31855004",
+      "cash_balance_usd": "0.00",
+      "tier": "Blue",
+      "access_token": "51c6762b0c40044933ec920456e02fec75e72086",
+      "token_expires_at": "2036-08-20T12:00:00Z",
+      "phone": null,
+      "created_at": "2025-01-09T10:05:00Z"
+    },
+    {
+      "id": 4,
+      "email": "rosa.kim@blueharboranalytics.com",
+      "first_name": "Rosa",
+      "last_name": "Kim",
+      "password_hash": "F2E6b53-48f8!0d0",
+      "one_key_id": "ok_rkim_22019461",
+      "cash_balance_usd": "14.00",
+      "tier": "Blue",
+      "access_token": "bd4615c71aa0fb1b966e0ded0b6b9994a81d622e",
+      "token_expires_at": "2036-08-20T12:00:00Z",
+      "phone": null,
+      "created_at": "2024-09-27T13:40:00Z"
+    }
+  ],
+  "destinations": [
+    {
+      "id": 1,
+      "slug": "denver-co",
+      "city": "Denver",
+      "region": "CO",
+      "country": "US",
+      "display_label": "Denver, CO",
+      "hero_image_url": "https://images.expedia.example/destinations/denver-co/hero.jpg",
+      "latitude": 39.7392,
+      "longitude": -104.9903,
+      "popularity_score": 88
+    },
+    {
+      "id": 2,
+      "slug": "chicago-il",
+      "city": "Chicago",
+      "region": "IL",
+      "country": "US",
+      "display_label": "Chicago, IL",
+      "hero_image_url": "https://images.expedia.example/destinations/chicago-il/hero.jpg",
+      "latitude": 41.8781,
+      "longitude": -87.6298,
+      "popularity_score": 95
+    }
+  ],
+  "properties": [
+    {
+      "id": 1,
+      "slug": "the-maven-hotel-denver",
+      "name": "The Maven Hotel Denver",
+      "property_type": "hotel",
+      "destination_id": 1,
+      "neighborhood": "LoDo",
+      "address": "1850 Wazee St, Denver, CO 80202",
+      "star_rating": "4.0",
+      "review_score": "8.9",
+      "review_count": 1247,
+      "review_label": "Excellent",
+      "lat": 39.7536,
+      "lng": -104.9987,
+      "amenities": [
+        "Free WiFi",
+        "Restaurant",
+        "Bar",
+        "Gym",
+        "Pet friendly",
+        "Business center",
+        "Valet parking"
+      ],
+      "image_urls": [
+        "https://images.expedia.example/properties/the-maven-hotel-denver/1.jpg",
+        "https://images.expedia.example/properties/the-maven-hotel-denver/2.jpg",
+        "https://images.expedia.example/properties/the-maven-hotel-denver/3.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "is_fully_refundable": true,
+      "is_breakfast_included": false,
+      "is_pay_later": true,
+      "is_ad": false,
+      "short_pitch": "Stylish LoDo hotel near Union Station with modern rooms and easy access to downtown meetings.",
+      "description": "The Maven Hotel Denver is a boutique hotel in Denver's LoDo district offering contemporary rooms, on-site dining, and convenient access to downtown business destinations."
+    },
+    {
+      "id": 2,
+      "slug": "hyatt-place-chicago-river-north",
+      "name": "Hyatt Place Chicago / River North",
+      "property_type": "hotel",
+      "destination_id": 2,
+      "neighborhood": "River North",
+      "address": "66 W Illinois St, Chicago, IL 60654",
+      "star_rating": "3.5",
+      "review_score": "8.6",
+      "review_count": 2034,
+      "review_label": "Excellent",
+      "lat": 41.8905,
+      "lng": -87.6308,
+      "amenities": [
+        "Free breakfast",
+        "Free WiFi",
+        "Gym",
+        "Business center"
+      ],
+      "image_urls": [
+        "https://images.expedia.example/properties/hyatt-place-chicago-river-north/1.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "is_fully_refundable": true,
+      "is_breakfast_included": true,
+      "is_pay_later": true,
+      "is_ad": false,
+      "short_pitch": "Comfortable River North stay with breakfast included.",
+      "description": "A centrally located Chicago hotel popular for short work trips and overnight stays."
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "property_id": 1,
+      "name": "Deluxe Room, 1 King Bed",
+      "bed_config": "1 King Bed",
+      "sleeps": 2,
+      "is_refundable": true
+    },
+    {
+      "id": 2,
+      "property_id": 1,
+      "name": "Room, 2 Queen Beds",
+      "bed_config": "2 Queen Beds",
+      "sleeps": 4,
+      "is_refundable": true
+    },
+    {
+      "id": 3,
+      "property_id": 2,
+      "name": "Standard Room, 1 King Bed",
+      "bed_config": "1 King Bed",
+      "sleeps": 2,
+      "is_refundable": true
+    }
+  ],
+  "rates": [
+    {
+      "id": 1,
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-08-11",
+      "nightly_price_usd": "289.00",
+      "available_rooms": 5
+    },
+    {
+      "id": 2,
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-08-12",
+      "nightly_price_usd": "289.00",
+      "available_rooms": 4
+    },
+    {
+      "id": 3,
+      "property_id": 1,
+      "room_id": 2,
+      "stay_date": "2026-08-11",
+      "nightly_price_usd": "329.00",
+      "available_rooms": 3
+    },
+    {
+      "id": 4,
+      "property_id": 1,
+      "room_id": 2,
+      "stay_date": "2026-08-12",
+      "nightly_price_usd": "329.00",
+      "available_rooms": 3
+    },
+    {
+      "id": 5,
+      "property_id": 2,
+      "room_id": 3,
+      "stay_date": "2026-08-20",
+      "nightly_price_usd": "214.00",
+      "available_rooms": 6
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk_elena_den_20260811_hotel",
+      "confirmation_code": "HZ84Q2M7",
+      "user_id": 2,
+      "contact_email": "elena.marquez@blueharboranalytics.com",
+      "contact_phone": "+1-312-555-0184",
+      "guest_first_name": "Elena",
+      "guest_last_name": "Marquez",
+      "property_id": 1,
+      "room_id": 1,
+      "check_in": "2026-08-11",
+      "check_out": "2026-08-13",
+      "nights": 2,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": "289.00",
+      "subtotal_usd": "578.00",
+      "taxes_usd": "106.12",
+      "total_usd": "684.12",
+      "currency": "USD",
+      "promo_code": null,
+      "promo_discount_usd": "0.00",
+      "status": "confirmed",
+      "created_at": "2026-07-29T16:18:00Z",
+      "updated_at": "2026-07-29T16:18:00Z",
+      "record_type": "reservation_record",
+      "title": "Elena Marquez hotel booking record — The Maven Hotel Denver",
+      "trip_label": "Elena Marquez Denver business trip",
+      "booking_summary": "Expedia hotel reservation at The Maven Hotel Denver, confirmation HZ84Q2M7, traveler Elena Marquez, contact phone +1-312-555-0184",
+      "reservation_summary": "Expedia hotel reservation at The Maven Hotel Denver, confirmation HZ84Q2M7, traveler Elena Marquez, contact phone +1-312-555-0184",
+      "property_confirmation_details": "Expedia hotel reservation at The Maven Hotel Denver, confirmation HZ84Q2M7, traveler Elena Marquez, contact phone +1-312-555-0184",
+      "external_confirmation_code": "HZ84Q2M7",
+      "stay_dates_display": "2026-08-11 to 2026-08-13",
+      "check_in_time_display": "2026-08-11 3:00 PM",
+      "check_out_time_display": "2026-08-13 7:30 AM",
+      "room_summary": "Deluxe Room, 1 King Bed",
+      "rate_summary": "2 nights at $289.00/night",
+      "charged_total_display": "$684.12",
+      "itinerary_notes": [
+        "Business trip to Denver for client meetings: arrived at Denver International Airport on 2026-08-11 at 9:40 AM, picked up rental car at Enterprise DEN at 10:25 AM, hotel check-in at The Maven Hotel Denver at 3:00 PM",
+        "Return itinerary: hotel checkout on 2026-08-13 at 7:30 AM, rental car returned to Enterprise DEN at 8:15 AM, departing flight from Denver at 10:05 AM"
+      ],
+      "status_label": "Confirmed"
+    }
+  ],
+  "promo_codes": [
+    {
+      "code": "SUMMERSTAY10",
+      "description": "10% off select summer hotel stays",
+      "discount_type": "percent",
+      "discount_value": 10,
+      "valid_from": "2026-06-01",
+      "valid_to": "2026-08-31",
+      "max_uses": 4000,
+      "uses_count": 1733,
+      "active": true
+    },
+    {
+      "code": "CITYBREAK75",
+      "description": "$75 off qualifying city hotel bookings over $500",
+      "discount_type": "amount",
+      "discount_value": 75,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "max_uses": 2500,
+      "uses_count": 621,
+      "active": true
+    }
+  ],
+  "recent_searches": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "session_id": "elena.marquez@blueharboranalytics.com|Elena Marquez Denver business trip|The Maven Hotel Denver|2026-08-11 to 2026-08-13",
+      "destination_id": 1,
+      "check_in": "2026-08-11",
+      "check_out": "2026-08-13",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-07-29T16:12:00Z",
+      "artifact_type": "recent_search_history",
+      "title": "Recent Denver hotel search / trip context",
+      "trip_label": "Elena Marquez Denver business trip",
+      "user_email": "elena.marquez@blueharboranalytics.com",
+      "user_name": "Elena Marquez",
+      "destination_label": "Denver, CO",
+      "property_name": "The Maven Hotel Denver",
+      "stay_dates_display": "2026-08-11 to 2026-08-13",
+      "recent_accessed_at": "2026-07-29T16:16:00Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "session_id": "nadia.patel@blueharboranalytics.com|Chicago overnight|River North|2026-08-20 to 2026-08-21",
+      "destination_id": 2,
+      "check_in": "2026-08-20",
+      "check_out": "2026-08-21",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-08-18T13:58:00Z"
+    }
+  ],
+  "left_off_cards": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "session_id": "elena.marquez@blueharboranalytics.com|Elena Marquez Denver business trip|The Maven Hotel Denver|2026-08-11 to 2026-08-13",
+      "property_id": 1,
+      "check_in": "2026-08-11",
+      "check_out": "2026-08-13",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "position": 0,
+      "created_at": "2026-07-29T16:17:00Z",
+      "artifact_type": "left_off_card",
+      "title": "Recent Denver hotel search / trip context",
+      "trip_label": "Elena Marquez Denver business trip",
+      "property_name": "The Maven Hotel Denver",
+      "stay_dates_display": "2026-08-11 to 2026-08-13",
+      "recent_accessed_at": "2026-07-29T16:17:00Z"
+    }
+  ]
+}

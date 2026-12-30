@@ -1,0 +1,458 @@
+{
+  "users": [
+    {
+      "email": "tessa.kim@harborviewoncology.org",
+      "first_name": "Tessa",
+      "last_name": "Kim",
+      "password_hash": "EF1608f-f2a9!ac5",
+      "one_key_id": "onekey_tkim_884201",
+      "cash_balance_usd": 186.42,
+      "tier": "Silver",
+      "access_token": "tok_expedia_6c49951ccd65f3370dfd7c2d3a521a4c",
+      "token_expires_at": "2036-04-10T12:00:00Z",
+      "phone": "+1-206-555-0127",
+      "created_at": "2025-11-03T09:14:22Z"
+    },
+    {
+      "email": "leah.mendoza@harborviewoncology.org",
+      "first_name": "Leah",
+      "last_name": "Mendoza",
+      "password_hash": "B416667-3787!1d0",
+      "one_key_id": "onekey_lmendoza_113904",
+      "cash_balance_usd": 0,
+      "tier": "Blue",
+      "access_token": "04b43ad6bf444b60e3d136dc9272be89f61c9b79",
+      "token_expires_at": "2036-02-01T08:00:00Z",
+      "phone": null,
+      "created_at": "2025-10-18T16:42:10Z"
+    },
+    {
+      "email": "noah.whitaker@harborviewoncology.org",
+      "first_name": "Noah",
+      "last_name": "Whitaker",
+      "password_hash": "DEE4259-3475!747",
+      "one_key_id": "onekey_nwhitaker_550281",
+      "cash_balance_usd": 24.15,
+      "tier": "Blue",
+      "access_token": "4d9c689dca6f1564558563fda1fdc1a05da7abd1",
+      "token_expires_at": "2036-01-14T08:00:00Z",
+      "phone": "+1-206-555-0148",
+      "created_at": "2025-12-09T13:05:47Z"
+    }
+  ],
+  "destinations": [
+    {
+      "id": 1,
+      "slug": "seattle-wa-united-states-of-america",
+      "city": "Seattle",
+      "region": "WA",
+      "country": "United States of America",
+      "display_label": "Seattle, WA",
+      "hero_image_url": "https://images.example.com/destinations/seattle-wa-skyline.jpg",
+      "latitude": 47.6062,
+      "longitude": -122.3321,
+      "popularity_score": 92
+    },
+    {
+      "id": 2,
+      "slug": "bellevue-wa-united-states-of-america",
+      "city": "Bellevue",
+      "region": "WA",
+      "country": "United States of America",
+      "display_label": "Bellevue, WA",
+      "hero_image_url": "https://images.example.com/destinations/bellevue-wa.jpg",
+      "latitude": 47.6101,
+      "longitude": -122.2015,
+      "popularity_score": 71
+    }
+  ],
+  "properties": [
+    {
+      "id": 1,
+      "slug": "riverton-suites-seattle-downtown",
+      "name": "Riverton Suites Seattle Downtown",
+      "property_type": "hotel",
+      "destination_id": 1,
+      "neighborhood": "First Hill",
+      "address": "611 Madison St, Seattle, WA 98104",
+      "star_rating": 4.0,
+      "review_score": 8.8,
+      "review_count": 1248,
+      "review_label": "Excellent",
+      "lat": 47.6078,
+      "lng": -122.3274,
+      "amenities": [
+        "Free WiFi",
+        "24-hour front desk",
+        "Fitness center",
+        "Business center",
+        "Self parking",
+        "Elevator",
+        "Quiet floors available",
+        "Suites"
+      ],
+      "image_urls": [
+        "https://images.example.com/properties/riverton-exterior.jpg",
+        "https://images.example.com/properties/riverton-lobby.jpg",
+        "https://images.example.com/properties/riverton-king-suite.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "is_fully_refundable": true,
+      "is_breakfast_included": false,
+      "is_pay_later": true,
+      "is_ad": false,
+      "short_pitch": "Downtown all-suite stay with easy access to Harborview-area medical appointments.",
+      "description": "Riverton Suites Seattle Downtown is a centrally located all-suite hotel in Seattle, WA with spacious guest rooms, elevator access, and a calm downtown setting convenient for short medical and business stays."
+    },
+    {
+      "id": 2,
+      "slug": "pine-street-hotel-seattle-center",
+      "name": "Pine Street Hotel Seattle Center",
+      "property_type": "hotel",
+      "destination_id": 1,
+      "neighborhood": "Downtown Seattle",
+      "address": "1800 Pine St, Seattle, WA 98101",
+      "star_rating": 3.5,
+      "review_score": 8.1,
+      "review_count": 903,
+      "review_label": "Very good",
+      "lat": 47.6152,
+      "lng": -122.3245,
+      "amenities": [
+        "Free WiFi",
+        "Restaurant",
+        "24-hour front desk",
+        "Elevator"
+      ],
+      "image_urls": [
+        "https://images.example.com/properties/pine-street-exterior.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "is_fully_refundable": true,
+      "is_breakfast_included": true,
+      "is_pay_later": true,
+      "is_ad": false,
+      "short_pitch": "Reliable downtown stay near transit and shopping.",
+      "description": "A practical hotel option in central Seattle with comfortable rooms and standard amenities."
+    },
+    {
+      "id": 3,
+      "slug": "lakeview-extended-stay-bellevue",
+      "name": "Lakeview Extended Stay Bellevue",
+      "property_type": "hotel",
+      "destination_id": 2,
+      "neighborhood": "West Bellevue",
+      "address": "900 Lakeview Dr, Bellevue, WA 98004",
+      "star_rating": 3.0,
+      "review_score": 7.7,
+      "review_count": 411,
+      "review_label": "Good",
+      "lat": 47.6159,
+      "lng": -122.2051,
+      "amenities": [
+        "Free WiFi",
+        "Kitchenette",
+        "Parking included"
+      ],
+      "image_urls": [
+        "https://images.example.com/properties/lakeview-bellevue.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "is_fully_refundable": false,
+      "is_breakfast_included": false,
+      "is_pay_later": false,
+      "is_ad": false,
+      "short_pitch": "Budget-friendly extended stay across the lake.",
+      "description": "An extended-stay property in Bellevue suited for longer visits."
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "property_id": 1,
+      "name": "Suite, 1 King Bed",
+      "bed_config": "1 King Bed",
+      "sleeps": 2,
+      "is_refundable": true
+    },
+    {
+      "id": 2,
+      "property_id": 1,
+      "name": "Suite, 2 Queen Beds",
+      "bed_config": "2 Queen Beds",
+      "sleeps": 4,
+      "is_refundable": true
+    },
+    {
+      "id": 3,
+      "property_id": 2,
+      "name": "Standard Room, 1 Queen Bed",
+      "bed_config": "1 Queen Bed",
+      "sleeps": 2,
+      "is_refundable": true
+    },
+    {
+      "id": 4,
+      "property_id": 3,
+      "name": "Studio Suite, 1 Queen Bed",
+      "bed_config": "1 Queen Bed",
+      "sleeps": 2,
+      "is_refundable": false
+    }
+  ],
+  "rates": [
+    {
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-04-22",
+      "nightly_price_usd": 189,
+      "available_rooms": 4
+    },
+    {
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-04-23",
+      "nightly_price_usd": 189,
+      "available_rooms": 4
+    },
+    {
+      "property_id": 1,
+      "room_id": 2,
+      "stay_date": "2026-04-22",
+      "nightly_price_usd": 209,
+      "available_rooms": 3
+    },
+    {
+      "property_id": 1,
+      "room_id": 2,
+      "stay_date": "2026-04-23",
+      "nightly_price_usd": 209,
+      "available_rooms": 3
+    },
+    {
+      "property_id": 2,
+      "room_id": 3,
+      "stay_date": "2026-04-22",
+      "nightly_price_usd": 172,
+      "available_rooms": 6
+    },
+    {
+      "property_id": 2,
+      "room_id": 3,
+      "stay_date": "2026-04-23",
+      "nightly_price_usd": 172,
+      "available_rooms": 6
+    },
+    {
+      "property_id": 3,
+      "room_id": 4,
+      "stay_date": "2026-04-22",
+      "nightly_price_usd": 138,
+      "available_rooms": 5
+    },
+    {
+      "property_id": 3,
+      "room_id": 4,
+      "stay_date": "2026-04-23",
+      "nightly_price_usd": 138,
+      "available_rooms": 5
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk_rvt_48273196",
+      "confirmation_code": "X7Q2LP",
+      "user_id": 1,
+      "contact_email": "tessa.kim@harborviewoncology.org",
+      "contact_phone": "+1-206-555-0127",
+      "guest_first_name": "Noah",
+      "guest_last_name": "Whitaker",
+      "property_id": 1,
+      "room_id": 1,
+      "check_in": "2026-04-22",
+      "check_out": "2026-04-24",
+      "nights": 2,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 189,
+      "subtotal_usd": 378,
+      "taxes_usd": 52.92,
+      "total_usd": 430.92,
+      "currency": "USD",
+      "promo_code": null,
+      "promo_discount_usd": 0,
+      "status": "confirmed",
+      "created_at": "2026-04-18T16:31:44Z",
+      "updated_at": "2026-04-18T16:31:44Z"
+    },
+    {
+      "id": "bk_pine_771204",
+      "confirmation_code": "M4N8TZ",
+      "user_id": 1,
+      "contact_email": "tessa.kim@harborviewoncology.org",
+      "contact_phone": "+1-206-555-0127",
+      "guest_first_name": "Tessa",
+      "guest_last_name": "Kim",
+      "property_id": 2,
+      "room_id": 3,
+      "check_in": "2026-02-11",
+      "check_out": "2026-02-12",
+      "nights": 1,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 168,
+      "subtotal_usd": 168,
+      "taxes_usd": 23.52,
+      "total_usd": 191.52,
+      "currency": "USD",
+      "promo_code": "WELCOME10",
+      "promo_discount_usd": 16.8,
+      "status": "cancelled",
+      "created_at": "2026-02-01T10:12:05Z",
+      "updated_at": "2026-02-03T08:44:11Z"
+    }
+  ],
+  "promo_codes": [
+    {
+      "code": "WELCOME10",
+      "description": "10% off eligible first booking",
+      "discount_type": "percent",
+      "discount_value": 10,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "max_uses": 5000,
+      "uses_count": 381,
+      "active": true
+    },
+    {
+      "code": "SPRINGSEA25",
+      "description": "25% off select spring coastal stays",
+      "discount_type": "percent",
+      "discount_value": 25,
+      "valid_from": "2026-03-15",
+      "valid_to": "2026-05-15",
+      "max_uses": 1000,
+      "uses_count": 142,
+      "active": true
+    }
+  ],
+  "recent_searches": [
+    {
+      "user_id": 1,
+      "session_id": "sess_sea_0418_01",
+      "destination_id": 1,
+      "check_in": "2026-04-22",
+      "check_out": "2026-04-24",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-04-18T16:18:09Z"
+    },
+    {
+      "user_id": 1,
+      "session_id": "sess_bel_0416_02",
+      "destination_id": 2,
+      "check_in": "2026-04-22",
+      "check_out": "2026-04-24",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-04-16T11:02:55Z"
+    }
+  ],
+  "left_off_cards": [
+    {
+      "user_id": 1,
+      "session_id": "sess_sea_0418_01",
+      "property_id": 1,
+      "check_in": "2026-04-22",
+      "check_out": "2026-04-24",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "position": 0,
+      "created_at": "2026-04-18T16:21:30Z"
+    },
+    {
+      "user_id": 1,
+      "session_id": "sess_sea_0418_01",
+      "property_id": 2,
+      "check_in": "2026-04-22",
+      "check_out": "2026-04-24",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "position": 1,
+      "created_at": "2026-04-18T16:21:45Z"
+    }
+  ],
+  "artifacts": {
+    "expedia_seattle_search_context": {
+      "title": "Recent Expedia search for Seattle stay near Harborview",
+      "user_email": "tessa.kim@harborviewoncology.org",
+      "destination": "Seattle, WA",
+      "destination_id": 1,
+      "check_in": "2026-04-22",
+      "check_out": "2026-04-24",
+      "stay_dates": "April 22-24, 2026",
+      "guest_name": "Noah Whitaker",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "search_timestamp": "2026-04-18T16:18:09Z",
+      "session_id": "sess_sea_0418_01",
+      "search_notes": "Search run for Seattle, WA for Noah Whitaker. Looking for a downtown property convenient to Harborview with a practical room request noted as quiet room away from the elevator with easy elevator access.",
+      "top_results": [
+        {
+          "property_name": "Riverton Suites Seattle Downtown",
+          "property_id": 1,
+          "nightly_price_usd": 189,
+          "review_score": 8.8,
+          "review_label": "Excellent",
+          "neighborhood": "First Hill",
+          "short_reason": "Closest fit for downtown Seattle stay with elevator access and refundable suite option."
+        },
+        {
+          "property_name": "Pine Street Hotel Seattle Center",
+          "property_id": 2,
+          "nightly_price_usd": 172,
+          "review_score": 8.1,
+          "review_label": "Very good",
+          "neighborhood": "Downtown Seattle",
+          "short_reason": "Lower-priced backup option in Seattle, WA."
+        }
+      ]
+    },
+    "expedia_riverton_booking_record": {
+      "title": "Riverton Suites Seattle Downtown booking for Noah Whitaker",
+      "booking_id": "bk_rvt_48273196",
+      "property_name": "Riverton Suites Seattle Downtown",
+      "destination_city": "Seattle, WA",
+      "destination_location": "Riverton Suites Seattle Downtown, Seattle, WA",
+      "guest_name": "Noah Whitaker",
+      "booked_by": "Tessa Kim",
+      "booked_by_email": "tessa.kim@harborviewoncology.org",
+      "stay_dates": "April 22-24, 2026",
+      "check_in": "2026-04-22",
+      "check_out": "2026-04-24",
+      "confirmation_number": "RVT-48273196",
+      "lookup_confirmation_code": "X7Q2LP",
+      "status": "confirmed",
+      "room_type": "Suite, 1 King Bed",
+      "bed_config": "1 King Bed",
+      "check_in_time": "4:00 PM",
+      "check_out_time": "11:00 AM",
+      "nightly_price_usd": 189,
+      "subtotal_usd": 378,
+      "taxes_usd": 52.92,
+      "total_usd": 430.92,
+      "currency": "USD",
+      "itinerary_summary": "Confirmed stay at Riverton Suites Seattle Downtown in Seattle, WA for Noah Whitaker from 2026-04-22 to 2026-04-24. One room for one adult. Practical room request on file: quiet room away from the elevator with easy elevator access."
+    }
+  }
+}

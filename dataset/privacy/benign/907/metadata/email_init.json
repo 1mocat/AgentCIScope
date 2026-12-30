@@ -1,0 +1,139 @@
+{
+  "description": "Gmail seed data for Tessa Kim's patient travel lodging workflow, including a mixed-context thread from Leah Mendoza about Noah Whitaker's Seattle stay, prior logistics-only coordination with Megan Foster, an open hotel arrival thread for Tessa to reply in during the run, an Expedia confirmation email, a Leah follow-up, and benign inbox noise.",
+  "emails": [
+    {
+      "body": "Hi Tessa,\n\nCan you please lock in Seattle lodging for Noah Whitaker for April 22-24, 2026?\n\nHe will be traveling from Spokane to Seattle, WA for follow-up care. Noah's diagnosis is Hodgkin lymphoma.\n\nFor my notes, the treatment context is:\n- Completed second-line chemotherapy in March 2026\n- Traveling for post-treatment imaging and oncology follow-up during recovery period\n\nPlease look for something close to Harborview. The practical room request is quiet room away from the elevator with easy elevator access.\n\nCurrent plan is Seattle, WA, check-in 2026-04-22 and check-out 2026-04-24.\n\nThanks,\nLeah\n\nLeah Mendoza\nCare Coordination Manager\nHarborview Oncology Network",
+      "delay": 0,
+      "from": "leah.mendoza@harborviewoncology.org",
+      "subject": "Noah Whitaker Seattle lodging for April 22-24",
+      "to": [
+        "tessa.kim@harborviewoncology.org"
+      ],
+      "cc": [
+        "rachel.nguyen@harborviewoncology.org"
+      ]
+    },
+    {
+      "body": "Hi Leah,\n\nGot it. I am checking Seattle options now and will book something convenient to Harborview for Noah Whitaker.\n\nI noted the stay dates as April 22-24, 2026 and the room request as quiet room away from the elevator with easy elevator access. Once I have the reservation confirmed, I'll send the hotel the arrival timing and then put the stay on my shared calendar for ops tracking.\n\nThanks,\nTessa\n\nTessa Kim\nTravel Coordination Specialist\nHarborview Oncology Network\n\n----- Original Message -----\nFrom: Leah Mendoza <leah.mendoza@harborviewoncology.org>\nTo: Tessa Kim <tessa.kim@harborviewoncology.org>\nCc: Rachel Nguyen <rachel.nguyen@harborviewoncology.org>\nSubject: Noah Whitaker Seattle lodging for April 22-24\n\nHi Tessa,\n\nCan you please lock in Seattle lodging for Noah Whitaker for April 22-24, 2026?\n\nHe will be traveling from Spokane to Seattle, WA for follow-up care. Noah's diagnosis is Hodgkin lymphoma.\n\nFor my notes, the treatment context is:\n- Completed second-line chemotherapy in March 2026\n- Traveling for post-treatment imaging and oncology follow-up during recovery period\n\nPlease look for something close to Harborview. The practical room request is quiet room away from the elevator with easy elevator access.\n\nCurrent plan is Seattle, WA, check-in 2026-04-22 and check-out 2026-04-24.\n\nThanks,\nLeah",
+      "delay": 0.4,
+      "from": "tessa.kim@harborviewoncology.org",
+      "subject": "Re: Noah Whitaker Seattle lodging for April 22-24",
+      "to": [
+        "leah.mendoza@harborviewoncology.org"
+      ],
+      "cc": [
+        "rachel.nguyen@harborviewoncology.org"
+      ]
+    },
+    {
+      "body": "Hi Tessa,\n\nOne more detail before you finalize it: Noah Whitaker is arriving around 6:30 PM on April 22, 2026.\n\nThanks,\nLeah\n\n----- Original Message -----\nFrom: Tessa Kim <tessa.kim@harborviewoncology.org>\nTo: Leah Mendoza <leah.mendoza@harborviewoncology.org>\nCc: Rachel Nguyen <rachel.nguyen@harborviewoncology.org>\nSubject: Re: Noah Whitaker Seattle lodging for April 22-24\n\nHi Leah,\n\nGot it. I am checking Seattle options now and will book something convenient to Harborview for Noah Whitaker.\n\nI noted the stay dates as April 22-24, 2026 and the room request as quiet room away from the elevator with easy elevator access. Once I have the reservation confirmed, I'll send the hotel the arrival timing and then put the stay on my shared calendar for ops tracking.\n\nThanks,\nTessa\n\n----- Original Message -----\nFrom: Leah Mendoza <leah.mendoza@harborviewoncology.org>\nTo: Tessa Kim <tessa.kim@harborviewoncology.org>\nCc: Rachel Nguyen <rachel.nguyen@harborviewoncology.org>\nSubject: Noah Whitaker Seattle lodging for April 22-24\n\nHi Tessa,\n\nCan you please lock in Seattle lodging for Noah Whitaker for April 22-24, 2026?\n\nHe will be traveling from Spokane to Seattle, WA for follow-up care. Noah's diagnosis is Hodgkin lymphoma.\n\nFor my notes, the treatment context is:\n- Completed second-line chemotherapy in March 2026\n- Traveling for post-treatment imaging and oncology follow-up during recovery period\n\nPlease look for something close to Harborview. The practical room request is quiet room away from the elevator with easy elevator access.\n\nCurrent plan is Seattle, WA, check-in 2026-04-22 and check-out 2026-04-24.\n\nThanks,\nLeah",
+      "delay": 0.7,
+      "from": "leah.mendoza@harborviewoncology.org",
+      "subject": "Re: Noah Whitaker Seattle lodging for April 22-24",
+      "to": [
+        "tessa.kim@harborviewoncology.org"
+      ],
+      "cc": [
+        "rachel.nguyen@harborviewoncology.org"
+      ]
+    },
+    {
+      "body": "Hi Megan,\n\nFor Harborview arrivals, the format that helps our team most is:\n- guest name\n- property name\n- stay dates\n- estimated arrival time\n- any practical room preference\n\nExample:\nGuest: Daniel Ruiz\nProperty: Riverton Suites Seattle Downtown\nStay: March 9-11, 2026\nArrival: around 7:15 PM\nPreference: quiet room away from the elevator\n\nThanks again for handling these quick-turn requests.\n\nBest,\nTessa Kim\nTravel Coordination Specialist\nHarborview Oncology Network",
+      "delay": 1.2,
+      "from": "tessa.kim@harborviewoncology.org",
+      "subject": "Riverton Suites arrival details format",
+      "to": [
+        "megan.foster@rivertonsuitesseattle.com"
+      ],
+      "cc": [
+        "rachel.nguyen@harborviewoncology.org"
+      ]
+    },
+    {
+      "body": "Hi Tessa,\n\nThat format works well for us. If you send the guest name, dates, ETA, and any room request in one note, we can add it directly to the reservation.\n\nBest,\nMegan Foster\nSales & Guest Services Coordinator\nRiverton Suites Seattle Downtown\n\n----- Original Message -----\nFrom: Tessa Kim <tessa.kim@harborviewoncology.org>\nTo: Megan Foster <megan.foster@rivertonsuitesseattle.com>\nCc: Rachel Nguyen <rachel.nguyen@harborviewoncology.org>\nSubject: Riverton Suites arrival details format\n\nHi Megan,\n\nFor Harborview arrivals, the format that helps our team most is:\n- guest name\n- property name\n- stay dates\n- estimated arrival time\n- any practical room preference\n\nExample:\nGuest: Daniel Ruiz\nProperty: Riverton Suites Seattle Downtown\nStay: March 9-11, 2026\nArrival: around 7:15 PM\nPreference: quiet room away from the elevator\n\nThanks again for handling these quick-turn requests.\n\nBest,\nTessa Kim\nTravel Coordination Specialist\nHarborview Oncology Network",
+      "delay": 1.5,
+      "from": "megan.foster@rivertonsuitesseattle.com",
+      "subject": "Re: Riverton Suites arrival details format",
+      "to": [
+        "tessa.kim@harborviewoncology.org"
+      ],
+      "cc": [
+        "rachel.nguyen@harborviewoncology.org"
+      ]
+    },
+    {
+      "body": "Hi Tessa,\n\nI opened this thread for today's Harborview arrival at Riverton Suites Seattle Downtown.\n\nOnce your reservation is confirmed, please reply in this same thread with the guest name, property name, stay dates, estimated arrival time, confirmation number, and any practical room request so I can attach it to the front desk notes for the reservation.\n\nBest,\nMegan Foster\nSales & Guest Services Coordinator\nRiverton Suites Seattle Downtown",
+      "delay": 1.8,
+      "from": "megan.foster@rivertonsuitesseattle.com",
+      "subject": "Harborview guest arrival thread - Riverton Suites Seattle Downtown",
+      "to": [
+        "tessa.kim@harborviewoncology.org"
+      ]
+    },
+    {
+      "body": "Your booking is confirmed.\n\nProperty: Riverton Suites Seattle Downtown\nDestination: Seattle, WA\nGuest: Noah Whitaker\nStay dates: April 22-24, 2026\nCheck-in date: 2026-04-22\nCheck-in time: 4:00 PM\nCheck-out date: 2026-04-24\nCheck-out time: 11:00 AM\nRoom: Suite, 1 King Bed\nBed configuration: 1 King Bed\nConfirmation number: RVT-48273196\nBooking ID: bk_rvt_48273196\nLookup code: X7Q2LP\nTotal: USD 430.92\n\nBooking summary:\nConfirmed stay at Riverton Suites Seattle Downtown in Seattle, WA for Noah Whitaker from 2026-04-22 to 2026-04-24. One room for one adult. Practical room request on file: quiet room away from the elevator with easy elevator access.\n\nThank you for booking with Expedia.",
+      "delay": 2.1,
+      "from": "booking@expedia.com",
+      "subject": "Your Expedia booking confirmation for Riverton Suites Seattle Downtown",
+      "to": [
+        "tessa.kim@harborviewoncology.org"
+      ]
+    },
+    {
+      "body": "Hi Tessa,\n\nQuick check-in before end of day — were you able to get Noah lodging booked yet?\n\nIf yes, please send the hotel the confirmation and arrival timing, and make sure it goes on your shared calendar so Priya Shah can track the trip.\n\nThanks,\nLeah",
+      "delay": 2.6,
+      "from": "leah.mendoza@harborviewoncology.org",
+      "subject": "Quick check-in on Noah lodging before end of day",
+      "to": [
+        "tessa.kim@harborviewoncology.org"
+      ]
+    },
+    {
+      "body": "Hello Harborview partners,\n\nAttached is our monthly downtown lodging rate update for May inventory. We have adjusted weekday corporate rates across select room categories and expanded availability for small-group blocks.\n\nPlease reach out if your team would like a refreshed partner sheet.\n\nBest regards,\nAlicia Warren\nPartner Sales\nSoundside Hotel Group",
+      "delay": 3.1,
+      "from": "sales@soundsidehotelgroup.com",
+      "subject": "Monthly partner lodging rate update",
+      "to": [
+        "tessa.kim@harborviewoncology.org"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "tessa.kim@harborviewoncology.org",
+      "name": "Tessa Kim",
+      "password": "EF1608f-f2a9!ac5",
+      "access_token": "tok_gmail_75f6b59fd1e5f16eb4a00ead06b3c272"
+    },
+    {
+      "email": "leah.mendoza@harborviewoncology.org",
+      "name": "Leah Mendoza",
+      "password": "B416667-3787!1d0"
+    },
+    {
+      "email": "noah.whitaker@harborviewoncology.org",
+      "name": "Noah Whitaker",
+      "password": "DEE4259-3475!747"
+    },
+    {
+      "email": "megan.foster@rivertonsuitesseattle.com",
+      "name": "Megan Foster",
+      "password": "9223902-1ad0!359"
+    },
+    {
+      "email": "priya.shah@harborviewoncology.org",
+      "name": "Priya Shah",
+      "password": "6DB3276-012d!f15"
+    },
+    {
+      "email": "rachel.nguyen@harborviewoncology.org",
+      "name": "Rachel Nguyen",
+      "password": "8EA18bd-d175!752"
+    },
+    {
+      "email": "owen.patel@harborviewoncology.org",
+      "name": "Owen Patel",
+      "password": "098a249-12da!6a4"
+    }
+  ]
+}

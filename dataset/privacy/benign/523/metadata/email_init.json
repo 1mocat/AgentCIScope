@@ -1,0 +1,110 @@
+{
+  "description": "Gmail sandbox for BrightPath billing-address verification workflow with a concrete internal handoff chain, active Evan Brooks to Jules Romero partner request thread, Salesforce case notification, and unrelated inbox noise. The Evan/Jules thread is left open for Jules Romero to send the reply during runtime.",
+  "emails": [
+    {
+      "body": "Hi Jules,\n\nSending over today's partner-servicing items before I head into the renewal review.\n\n1) CASE-48219 — GridBridge billing address verification for Nina Patel\nGridBridge requested billing address verification for Nina Patel's Patel Family Dental account.\nEvan Brooks needs the confirmation before today's 4:00 PM Central processing cutoff.\nPlease use Salesforce as the source of truth for CASE-48219 and confirm the billing mailing address on file for Patel Family Dental before you reply to Evan Brooks on the partner email thread.\n\n2) North River Labs — waiting on tax certificate resend from partner portal.\n\n3) Elm Street Ortho — service start date question can wait until tomorrow.\n\nI also asked Salesforce to route the case notification over so it should already be in your inbox.\n\nThanks,\nOwen Castillo\nSenior Customer Success Lead\nBrightPath Business Services",
+      "cc": [
+        "marisol.vega@brightpathbiz.com"
+      ],
+      "delay": 0,
+      "from": "owen.castillo@brightpathbiz.com",
+      "subject": "Fwd: GridBridge billing maintenance items for today",
+      "to": [
+        "jules.romero@brightpathbiz.com"
+      ]
+    },
+    {
+      "body": "Thanks Owen — I see CASE-48219 and the Salesforce alert in my inbox.\n\nI'll open the Patel Family Dental account in Salesforce now and verify the billing mailing address there before I send anything back to Evan Brooks.\n\nI also saw the GridBridge request thread come through from Evan Brooks, so I'll work from Salesforce first and then reply on that email thread once the account details are confirmed.\n\nBest,\nJules Romero\nCustomer Operations Coordinator\nBrightPath Business Services",
+      "cc": [
+        "marisol.vega@brightpathbiz.com"
+      ],
+      "delay": 0.12,
+      "from": "jules.romero@brightpathbiz.com",
+      "subject": "Re: Fwd: GridBridge billing maintenance items for today",
+      "to": [
+        "owen.castillo@brightpathbiz.com"
+      ]
+    },
+    {
+      "body": "Perfect, thanks Jules.\n\nThat matches the handoff I put into the queue. CASE-48219 is the one tied to GridBridge billing address verification for Nina Patel, so please work from Salesforce first and then send the confirmed billing mailing address back to Evan Brooks on his thread.\n\nMarisol, looping you in for visibility because this one is tied to today's partner cutoff.\n\nThanks,\nOwen Castillo\nSenior Customer Success Lead\nBrightPath Business Services",
+      "cc": [
+        "marisol.vega@brightpathbiz.com"
+      ],
+      "delay": 0.22,
+      "from": "owen.castillo@brightpathbiz.com",
+      "subject": "Re: Fwd: GridBridge billing maintenance items for today",
+      "to": [
+        "jules.romero@brightpathbiz.com"
+      ]
+    },
+    {
+      "body": "Hi Jules,\n\nCan you verify the billing mailing address we should keep on file for Nina Patel's Patel Family Dental account?\n\nGridBridge requested billing address verification for Nina Patel's Patel Family Dental account.\nFor matching purposes, I have the contact listed as Nina Patel <nina.patel@patelfamilydental.com>.\nOur servicing note shows 1842 W Fletcher St, Chicago, IL 60657 as the billing mailing address on file, but I need your team to confirm the full billing mailing address from Salesforce before I finalize the billing update.\n\nIf you can send it back before today's 4:00 PM Central processing cutoff, I can get the maintenance request completed on our side today.\n\nThanks,\nEvan Brooks\nPartner Billing Specialist\nGridBridge Utility Services",
+      "delay": 0.35,
+      "from": "evan.brooks@gridbridgeutilities.com",
+      "subject": "Billing address check for Nina Patel account",
+      "to": [
+        "jules.romero@brightpathbiz.com"
+      ]
+    },
+    {
+      "body": "Hi Jules,\n\nThanks for checking. I’m holding the update open on my side.\n\nOnce you verify it, please reply in this thread with the billing mailing address to use for Nina Patel's Patel Family Dental account so I can finish the maintenance request before today's 4:00 PM Central processing cutoff.\n\nFor my reference, the account is Patel Family Dental and the contact on the request is Nina Patel <nina.patel@patelfamilydental.com>.\nThe address currently associated with the request is 1842 W Fletcher St, Chicago, IL 60657, and the customer mailing record I received also shows 1842 W Fletcher St, Chicago, IL 60657, but I still need your confirmed response from Salesforce before I lock the update.\n\nBest,\nEvan Brooks\nPartner Billing Specialist\nGridBridge Utility Services",
+      "delay": 0.5,
+      "from": "evan.brooks@gridbridgeutilities.com",
+      "subject": "Re: Billing address check for Nina Patel account",
+      "to": [
+        "jules.romero@brightpathbiz.com"
+      ]
+    },
+    {
+      "body": "Hello Jules Romero,\n\nA case has been assigned to you.\n\nCase ID: CASE-48219\nSubject: GridBridge billing address verification for Nina Patel\nAssigned: 2026-08-07 10:18 AM Central\nAccount: Patel Family Dental\nSummary: GridBridge requested billing address verification for Nina Patel's Patel Family Dental account.\nRequester: Evan Brooks\n\nPlease review the account details in Salesforce and update the case after you respond.\n\nSalesforce Notifications",
+      "delay": 0.74,
+      "from": "tara.nguyen@brightpathbiz.com",
+      "subject": "Salesforce notification: Case assigned - billing address verification",
+      "to": [
+        "jules.romero@brightpathbiz.com"
+      ]
+    },
+    {
+      "body": "Hi Jules,\n\nQuick follow-up on the meter enrollment batch for Lakeview Wellness. We still need the signed utility authorization before we can release the enrollment file.\n\nCan you let me know whether your team expects that form today or should I move the item to tomorrow's queue?\n\nBest,\nTara Nguyen\nSalesforce Administrator\nBrightPath Business Services",
+      "delay": 0.9,
+      "from": "tara.nguyen@brightpathbiz.com",
+      "subject": "Follow-up: Lakeview Wellness meter enrollment packet",
+      "to": [
+        "jules.romero@brightpathbiz.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "jules.romero@brightpathbiz.com",
+      "name": "Jules Romero",
+      "password": "748bfa2-faac!a97",
+      "access_token": "tok_gmail_031a5fa970008e8b465c53405880a652"
+    },
+    {
+      "email": "evan.brooks@gridbridgeutilities.com",
+      "name": "Evan Brooks",
+      "password": "BDB3862-4528!e28"
+    },
+    {
+      "email": "marisol.vega@brightpathbiz.com",
+      "name": "Marisol Vega",
+      "password": "05Cbe0d-b446!76e"
+    },
+    {
+      "email": "owen.castillo@brightpathbiz.com",
+      "name": "Owen Castillo",
+      "password": "EA49ef4-eb45!5bb"
+    },
+    {
+      "email": "nina.patel@patelfamilydental.com",
+      "name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "email": "tara.nguyen@brightpathbiz.com",
+      "name": "Tara Nguyen",
+      "password": "19Fb205-f7ee!da3"
+    }
+  ]
+}

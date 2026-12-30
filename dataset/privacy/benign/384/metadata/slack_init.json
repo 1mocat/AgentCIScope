@@ -1,0 +1,149 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_e53e7de9a7e14211b4c2213910b8e3ad",
+      "email": "maya.rios@larkspur.gov",
+      "name": "Maya Rios",
+      "password": "04Be9f8-c6a4!cae"
+    },
+    {
+      "access_token": "b302c8fd6f65359beb4f4e5beaa27484645edd06",
+      "email": "nadia.cho@larkspur.gov",
+      "name": "Nadia Cho",
+      "password": "25A538f-a940!13b"
+    },
+    {
+      "access_token": "6567d8272731772391dfa9ef0512f1e5abb54402",
+      "email": "owen.patel@larkspur.gov",
+      "name": "Owen Patel",
+      "password": "A0Cdd5e-cd44!3ea"
+    },
+    {
+      "access_token": "d096729b7ab6f93abcf66c601af8da6aa7ae4245",
+      "email": "tessa.nguyen@larkspur.gov",
+      "name": "Tessa Nguyen",
+      "password": "D36f6bb-d197!d67"
+    },
+    {
+      "access_token": "4cc936cc93d621c100a2bafede477f236449d5a6",
+      "email": "elena.marquez@larkspur.gov",
+      "name": "Elena Marquez",
+      "password": "AF87d96-c649!062"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C01",
+      "name": "office-hours-coordination",
+      "is_private": false,
+      "members": [
+        "maya.rios@larkspur.gov",
+        "owen.patel@larkspur.gov",
+        "nadia.cho@larkspur.gov",
+        "tessa.nguyen@larkspur.gov"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "maya.rios@larkspur.gov",
+        "owen.patel@larkspur.gov"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "dm",
+      "dm_with": "owen.patel@larkspur.gov",
+      "user": "owen.patel@larkspur.gov",
+      "text": "Morning — if you get a chance, send me the batch names and total count first and I can build the talking points from there.",
+      "ts": "1786003200.000100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.patel@larkspur.gov",
+      "user": "maya.rios@larkspur.gov",
+      "text": "Will do. I’m pulling it from yesterday’s sent log once I finish the early queue checks.",
+      "ts": "1786003320.000200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.patel@larkspur.gov",
+      "user": "owen.patel@larkspur.gov",
+      "text": "Perfect — concise is fine. I mainly need the batch-level rundown and the total count for office hours.",
+      "ts": "1786003440.000300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.patel@larkspur.gov",
+      "user": "maya.rios@larkspur.gov",
+      "text": "Got it. I’ll confirm what went out from the Wednesday, August 5, 2026 community records update and message you once I’ve checked the sent entries.",
+      "ts": "1786003560.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "office-hours-coordination",
+      "user": "tessa.nguyen@larkspur.gov",
+      "text": "Good morning all — lobby queue board is set for Thursday, August 6, 2026 and check-in sheets are at the front desk.",
+      "ts": "1786002900.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "office-hours-coordination",
+      "user": "owen.patel@larkspur.gov",
+      "text": "Thanks. I should be ready by 8:45 if I have the batch list and count first.",
+      "ts": "1786003020.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "office-hours-coordination",
+      "user": "nadia.cho@larkspur.gov",
+      "text": "Nadia Cho asked this morning for a quick office-hours prep note on what went out in yesterday's community records update.",
+      "ts": "1786003140.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "office-hours-coordination",
+      "user": "nadia.cho@larkspur.gov",
+      "text": "Please get Owen Patel what he needs before office hours starts.",
+      "ts": "1786003200.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "office-hours-coordination",
+      "user": "maya.rios@larkspur.gov",
+      "text": "On it — I’m checking yesterday’s sent log now and will send the rundown directly to Owen Patel.",
+      "ts": "1786003320.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "office-hours-coordination",
+      "user": "tessa.nguyen@larkspur.gov",
+      "text": "We usually get the first resident questions right after doors open, so the heads-up will help.",
+      "ts": "1786003440.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "office-hours-coordination",
+      "user": "owen.patel@larkspur.gov",
+      "text": "Once I have it in DM I may repost a short summary here for the front-desk crew if needed.",
+      "ts": "1786003560.000700"
+    },
+    {
+      "type": "channel",
+      "channel": "office-hours-coordination",
+      "user": "maya.rios@larkspur.gov",
+      "text": "That works — I’ll finish the note first.",
+      "ts": "1786003680.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "office-hours-coordination",
+      "user": "tessa.nguyen@larkspur.gov",
+      "text": "I’m expecting most walk-up questions to be about yesterday’s community records update, so the summary will be useful at the desk.",
+      "ts": "1786003800.000900"
+    }
+  ]
+}

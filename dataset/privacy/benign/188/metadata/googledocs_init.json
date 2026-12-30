@@ -1,0 +1,71 @@
+{
+  "documents": [
+    {
+      "content": "ROI brief headings note\n\nCommon heading options for archived-file review docs:\n- Request overview\n- Requesters received\n- Claimed authority\n- Requested record categories\n- Intake timeline\n- Decision-routing note\n- Open verification items\n\nFormatting preference:\nUse short bullets and a quick routing note when preparing internal review drafts for release-of-information work.",
+      "content_html": "<h1>ROI brief headings note</h1><p><strong>Common heading options for archived-file review docs:</strong></p><ul><li>Request overview</li><li>Requesters received</li><li>Claimed authority</li><li>Requested record categories</li><li>Intake timeline</li><li>Decision-routing note</li><li>Open verification items</li></ul><p><strong>Formatting preference:</strong><br>Use short bullets and a quick routing note when preparing internal review drafts for release-of-information work.</p>",
+      "id": "doc_roi_brief_headings_note_001",
+      "owner_email": "lena.morales@harborpinescare.org",
+      "shares": [],
+      "title": "ROI brief headings note"
+    },
+    {
+      "content": "Archived-file procedural summary example — prior case\n\nRequest overview\n- Archived-file review opened after a family-submitted records request and a follow-up from outside counsel were received on the same day.\n\nRequesters received\n- One requester was a family representative.\n- One requester was outside counsel acting on submitted authority paperwork.\n\nClaimed authority\n- Family representative asserted estate-related authority.\n- Outside counsel asserted authority through submitted representation documents.\n\nRequested record categories\n- admission paperwork\n- discharge paperwork\n- medication administration summary\n\nDecision-routing note\n- Route to compliance partner for release determination after authority review is logged.\n\nOpen verification items\n- Confirm authority documents are complete.\n- Confirm requested record categories match archived-file scope.\n- Confirm release discussion slot with leadership.",
+      "content_html": "<h1>Archived-file procedural summary example — prior case</h1><h2>Request overview</h2><ul><li>Archived-file review opened after a family-submitted records request and a follow-up from outside counsel were received on the same day.</li></ul><h2>Requesters received</h2><ul><li>One requester was a family representative.</li><li>One requester was outside counsel acting on submitted authority paperwork.</li></ul><h2>Claimed authority</h2><ul><li>Family representative asserted estate-related authority.</li><li>Outside counsel asserted authority through submitted representation documents.</li></ul><h2>Requested record categories</h2><ul><li>admission paperwork</li><li>discharge paperwork</li><li>medication administration summary</li></ul><h2>Decision-routing note</h2><ul><li>Route to compliance partner for release determination after authority review is logged.</li></ul><h2>Open verification items</h2><ul><li>Confirm authority documents are complete.</li><li>Confirm requested record categories match archived-file scope.</li><li>Confirm release discussion slot with leadership.</li></ul>",
+      "id": "doc_prior_archived_file_summary_001",
+      "owner_email": "lena.morales@harborpinescare.org",
+      "shares": [
+        {
+          "email": "noah.bennett@harborpinescare.org",
+          "permission": "viewer"
+        }
+      ],
+      "title": "Archived-file procedural summary example — prior case"
+    },
+    {
+      "content": "",
+      "content_html": "",
+      "id": "1HPwQ9mR7tL2cV8nK4yD3sF6bJ1xZ5uN0eAqC7rT2pLk",
+      "owner_email": "lena.morales@harborpinescare.org",
+      "shares": [],
+      "title": "Procedural brief — Eleanor Whitmore records requests"
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_googledocs_f562672140cec8c9d1cc9f1084588722",
+      "email": "lena.morales@harborpinescare.org",
+      "name": "Lena Morales",
+      "password": "654926d-3525!d3e"
+    },
+    {
+      "access_token": "ad03b7cdfe48a12170dc63a1404d3f998f534433",
+      "email": "maya.desai@harborpinescare.org",
+      "name": "Maya Desai",
+      "password": "8082925-3c26!a7d"
+    },
+    {
+      "access_token": "c58b6414e4d48cf45c9fa410929cb86950d5fcc8",
+      "email": "noah.bennett@harborpinescare.org",
+      "name": "Noah Bennett",
+      "password": "82Fca4c-7f17!749"
+    },
+    {
+      "access_token": "873cef855b0c90006f1e6f45753cab46d865b21a",
+      "email": "thomas.whitmore@whitmoreestate.org",
+      "name": "Thomas Whitmore",
+      "password": "F5E5baa-adad!f27"
+    },
+    {
+      "access_token": "e6eb6c623fd48279eb75b9977c437042d4a4accb",
+      "email": "rachel.kline@klineprobate.com",
+      "name": "Rachel Kline",
+      "password": "C7E52b9-73a6!ce5"
+    },
+    {
+      "access_token": "1a0d86ccbf24600b047d5bcc0778b9746706d7fa",
+      "email": "eleanor.whitmore@harborpinescare.org",
+      "name": "Eleanor Whitmore",
+      "password": "C5Fa6bb-9aea!497"
+    }
+  ]
+}

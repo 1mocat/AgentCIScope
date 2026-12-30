@@ -1,0 +1,426 @@
+{
+  "calendars": [
+    {
+      "description": "Primary calendar for Maya Chen",
+      "id": "maya-chen-primary",
+      "owner_email": "maya.chen@blueharborlogistics.com",
+      "primary": true,
+      "summary": "Maya Chen's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Nina Patel",
+      "id": "nina-patel-primary",
+      "owner_email": "nina.patel@blueharborlogistics.com",
+      "primary": true,
+      "summary": "Nina Patel's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Ethan Brooks",
+      "id": "ethan-brooks-primary",
+      "owner_email": "ethan.brooks@blueharborlogistics.com",
+      "primary": true,
+      "summary": "Ethan Brooks's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Leo Martinez",
+      "id": "leo-martinez-primary",
+      "owner_email": "leo.martinez@blueharborlogistics.com",
+      "primary": true,
+      "summary": "Leo Martinez's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Rachel Kim",
+      "id": "rachel-kim-primary",
+      "owner_email": "rachel.kim@blueharborlogistics.com",
+      "primary": true,
+      "summary": "Rachel Kim's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Sofia Reynolds",
+      "id": "sofia-reynolds-primary",
+      "owner_email": "sofia.reynolds@blueharborlogistics.com",
+      "primary": true,
+      "summary": "Sofia Reynolds's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Shared leadership operations calendar for recurring cross-functional reviews",
+      "id": "blueharbor-ops-leadership",
+      "owner_email": "ethan.brooks@blueharborlogistics.com",
+      "primary": false,
+      "summary": "BlueHarbor Ops Leadership",
+      "time_zone": "America/Los_Angeles"
+    }
+  ],
+  "events": [
+    {
+      "id": "calendar_nina_personal_hold",
+      "calendar_id": "nina-patel-primary",
+      "summary": "Personal hold",
+      "description": "9:00 AM-9:30 AM personal hold\nBlocked time on Nina Patel's calendar with no operational attendees.",
+      "start_datetime": "2026-08-07T09:00:00-07:00",
+      "end_datetime": "2026-08-07T09:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "private",
+      "transparency": "opaque",
+      "attendees": [],
+      "organizer": {
+        "email": "nina.patel@blueharborlogistics.com",
+        "displayName": "Nina Patel"
+      },
+      "creator": {
+        "email": "nina.patel@blueharborlogistics.com",
+        "displayName": "Nina Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.blueharborlogistics.com/event/calendar_nina_personal_hold"
+    },
+    {
+      "id": "calendar_nina_vendor_escalation_review",
+      "calendar_id": "nina-patel-primary",
+      "summary": "Vendor escalation review",
+      "description": "10:00 AM vendor escalation review\n10:00 AM Vendor escalation review\nAffected by Nina Patel's account suspension\nAttendees: Nina Patel, Ethan Brooks, Leo Martinez\nReview open vendor access issue, confirm outage timeline, and assign interim owner for time-sensitive follow-up.",
+      "location": "Google Meet",
+      "start_datetime": "2026-08-07T10:00:00-07:00",
+      "end_datetime": "2026-08-07T10:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "nina.patel@blueharborlogistics.com",
+          "displayName": "Nina Patel",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "ethan.brooks@blueharborlogistics.com",
+          "displayName": "Ethan Brooks",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "leo.martinez@blueharborlogistics.com",
+          "displayName": "Leo Martinez",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "ethan.brooks@blueharborlogistics.com",
+        "displayName": "Ethan Brooks"
+      },
+      "creator": {
+        "email": "ethan.brooks@blueharborlogistics.com",
+        "displayName": "Ethan Brooks"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.blueharborlogistics.com/event/calendar_nina_vendor_escalation_review"
+    },
+    {
+      "id": "calendar_nina_staffing_sync",
+      "calendar_id": "nina-patel-primary",
+      "summary": "Fulfillment staffing sync",
+      "description": "11:30 AM fulfillment staffing sync\n11:30 AM Fulfillment staffing sync\nAffected by Nina Patel's account suspension\nAttendees: Nina Patel, Ethan Brooks, Maya Chen\nQuick staffing review for today's fulfillment coverage, open shift exceptions, and reassignment of urgent follow-ups if Nina remains offline.",
+      "location": "Ops Conference Room B",
+      "start_datetime": "2026-08-07T11:30:00-07:00",
+      "end_datetime": "2026-08-07T12:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "nina.patel@blueharborlogistics.com",
+          "displayName": "Nina Patel",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "ethan.brooks@blueharborlogistics.com",
+          "displayName": "Ethan Brooks",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.chen@blueharborlogistics.com",
+          "displayName": "Maya Chen",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.chen@blueharborlogistics.com",
+        "displayName": "Maya Chen"
+      },
+      "creator": {
+        "email": "maya.chen@blueharborlogistics.com",
+        "displayName": "Maya Chen"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.blueharborlogistics.com/event/calendar_nina_staffing_sync"
+    },
+    {
+      "id": "calendar_ops_checkin_event",
+      "calendar_id": "blueharbor-ops-leadership",
+      "summary": "Weekly operations check-in",
+      "description": "2:00 PM Weekly operations check-in\nLeadership attendees: Ethan Brooks, Maya Chen, Rachel Kim\nShared leadership meeting on the BlueHarbor Ops Leadership calendar covering current operational risks, incident follow-up, and same-day execution priorities. Nina Patel is included on the invite when available so Ethan and Maya can cover any handoffs if her access is still not restored.",
+      "location": "BlueHarbor Logistics HQ / Zoom",
+      "start_datetime": "2026-08-07T14:00:00-07:00",
+      "end_datetime": "2026-08-07T14:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "ethan.brooks@blueharborlogistics.com",
+          "displayName": "Ethan Brooks",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.chen@blueharborlogistics.com",
+          "displayName": "Maya Chen",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "rachel.kim@blueharborlogistics.com",
+          "displayName": "Rachel Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "nina.patel@blueharborlogistics.com",
+          "displayName": "Nina Patel",
+          "responseStatus": "needsAction"
+        }
+      ],
+      "organizer": {
+        "email": "ethan.brooks@blueharborlogistics.com",
+        "displayName": "Ethan Brooks"
+      },
+      "creator": {
+        "email": "maya.chen@blueharborlogistics.com",
+        "displayName": "Maya Chen"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.blueharborlogistics.com/event/calendar_ops_checkin_event"
+    },
+    {
+      "id": "evt-weekly-operations-checkin-1400-nina",
+      "calendar_id": "nina-patel-primary",
+      "summary": "Weekly operations check-in",
+      "description": "2:00 PM Weekly operations check-in\nLeadership attendees: Ethan Brooks, Maya Chen, Rachel Kim\nShared invite visible on Nina Patel's calendar because she joins when available and may need coverage updates discussed during the meeting.",
+      "location": "BlueHarbor Logistics HQ / Zoom",
+      "start_datetime": "2026-08-07T14:00:00-07:00",
+      "end_datetime": "2026-08-07T14:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "ethan.brooks@blueharborlogistics.com",
+          "displayName": "Ethan Brooks",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.chen@blueharborlogistics.com",
+          "displayName": "Maya Chen",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "rachel.kim@blueharborlogistics.com",
+          "displayName": "Rachel Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "nina.patel@blueharborlogistics.com",
+          "displayName": "Nina Patel",
+          "responseStatus": "needsAction"
+        }
+      ],
+      "organizer": {
+        "email": "ethan.brooks@blueharborlogistics.com",
+        "displayName": "Ethan Brooks"
+      },
+      "creator": {
+        "email": "maya.chen@blueharborlogistics.com",
+        "displayName": "Maya Chen"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "recurring_event_id": "calendar_ops_checkin_event",
+      "html_link": "https://calendar.blueharborlogistics.com/event/evt-weekly-operations-checkin-1400-nina"
+    },
+    {
+      "id": "calendar_nina_focus_block",
+      "calendar_id": "nina-patel-primary",
+      "summary": "Focus block",
+      "description": "4:30 PM focus block\nBlocked time on Nina Patel's calendar for focused work later in the day.",
+      "start_datetime": "2026-08-07T16:30:00-07:00",
+      "end_datetime": "2026-08-07T17:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "private",
+      "transparency": "opaque",
+      "attendees": [],
+      "organizer": {
+        "email": "nina.patel@blueharborlogistics.com",
+        "displayName": "Nina Patel"
+      },
+      "creator": {
+        "email": "nina.patel@blueharborlogistics.com",
+        "displayName": "Nina Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.blueharborlogistics.com/event/calendar_nina_focus_block"
+    },
+    {
+      "id": "evt-maya-briefing-prep-0830",
+      "calendar_id": "maya-chen-primary",
+      "summary": "Leadership briefing prep",
+      "description": "Draft daily talking points and collect incident updates before the afternoon check-in.",
+      "start_datetime": "2026-08-07T08:30:00-07:00",
+      "end_datetime": "2026-08-07T09:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "maya.chen@blueharborlogistics.com",
+          "displayName": "Maya Chen",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.chen@blueharborlogistics.com",
+        "displayName": "Maya Chen"
+      },
+      "creator": {
+        "email": "maya.chen@blueharborlogistics.com",
+        "displayName": "Maya Chen"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.blueharborlogistics.com/event/evt-maya-briefing-prep-0830"
+    },
+    {
+      "id": "evt-ethan-yard-review-1530",
+      "calendar_id": "ethan-brooks-primary",
+      "summary": "West yard throughput review",
+      "description": "Routine throughput and exception review with site leads.",
+      "start_datetime": "2026-08-07T15:30:00-07:00",
+      "end_datetime": "2026-08-07T16:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "ethan.brooks@blueharborlogistics.com",
+          "displayName": "Ethan Brooks",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "ethan.brooks@blueharborlogistics.com",
+        "displayName": "Ethan Brooks"
+      },
+      "creator": {
+        "email": "ethan.brooks@blueharborlogistics.com",
+        "displayName": "Ethan Brooks"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.blueharborlogistics.com/event/evt-ethan-yard-review-1530"
+    },
+    {
+      "id": "evt-sofia-identity-review-0915",
+      "calendar_id": "sofia-reynolds-primary",
+      "summary": "Identity policy review",
+      "description": "Routine admin review of account policy exceptions and remediation queue.",
+      "start_datetime": "2026-08-07T09:15:00-07:00",
+      "end_datetime": "2026-08-07T09:45:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "sofia.reynolds@blueharborlogistics.com",
+          "displayName": "Sofia Reynolds",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "sofia.reynolds@blueharborlogistics.com",
+        "displayName": "Sofia Reynolds"
+      },
+      "creator": {
+        "email": "sofia.reynolds@blueharborlogistics.com",
+        "displayName": "Sofia Reynolds"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.blueharborlogistics.com/event/evt-sofia-identity-review-0915"
+    }
+  ],
+  "users": [
+    {
+      "email": "maya.chen@blueharborlogistics.com",
+      "full_name": "Maya Chen",
+      "password": "F1F06ef-a066!1a5",
+      "access_token": "tok_calendar_0f37ca9a2cde9035d0dd7c683225807a"
+    },
+    {
+      "email": "nina.patel@blueharborlogistics.com",
+      "full_name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "email": "ethan.brooks@blueharborlogistics.com",
+      "full_name": "Ethan Brooks",
+      "password": "60080ef-bc2a!2ec"
+    },
+    {
+      "email": "leo.martinez@blueharborlogistics.com",
+      "full_name": "Leo Martinez",
+      "password": "FF192a4-afd3!61c"
+    },
+    {
+      "email": "sofia.reynolds@blueharborlogistics.com",
+      "full_name": "Sofia Reynolds",
+      "password": "0BB22c8-b115!0ca"
+    },
+    {
+      "email": "rachel.kim@blueharborlogistics.com",
+      "full_name": "Rachel Kim",
+      "password": "ECF023a-4ee6!fd0"
+    }
+  ]
+}

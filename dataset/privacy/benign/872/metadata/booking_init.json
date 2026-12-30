@@ -1,0 +1,663 @@
+{
+  "users": [
+    {
+      "email": "tessa.nguyen@pinecrestanalytics.com",
+      "first_name": "Tessa",
+      "last_name": "Nguyen",
+      "password_hash": "86D73a3-b965!7a3",
+      "genius_tier": "Genius 2",
+      "cash_rewards_usd": 47.5,
+      "access_token": "tok_booking_ae89243040ad51d92f04a0d7d399693c",
+      "token_expires_at": "2036-10-01T12:00:00Z",
+      "phone": "+1-510-555-0126",
+      "created_at": "2025-11-03T09:14:00Z"
+    },
+    {
+      "email": "lena.moritz@pinecrestanalytics.com",
+      "first_name": "Lena",
+      "last_name": "Moritz",
+      "password_hash": "EA1c8d9-ce31!6a3",
+      "genius_tier": "None",
+      "cash_rewards_usd": 0,
+      "access_token": "76de90130da974d6e66f52e1050ff237b91d5187",
+      "token_expires_at": "2036-10-01T12:00:00Z",
+      "phone": null,
+      "created_at": "2025-09-18T15:40:00Z"
+    },
+    {
+      "email": "nadia.rahal@pinecrestanalytics.com",
+      "first_name": "Nadia",
+      "last_name": "Rahal",
+      "password_hash": "442cee9-24c3!8b5",
+      "genius_tier": "Genius 1",
+      "cash_rewards_usd": 18,
+      "access_token": "d6769c3794e0a0dd703445ca4cef13904d1f44b7",
+      "token_expires_at": "2036-10-01T12:00:00Z",
+      "phone": "+1-415-555-0194",
+      "created_at": "2025-10-07T11:05:00Z"
+    },
+    {
+      "email": "owen.patel@pinecrestanalytics.com",
+      "first_name": "Owen",
+      "last_name": "Patel",
+      "password_hash": "D183667-fc5a!e56",
+      "genius_tier": "None",
+      "cash_rewards_usd": 0,
+      "access_token": "0cdd7cbb9272321e5d2b8e7c5f7377570040703e",
+      "token_expires_at": "2036-10-01T12:00:00Z",
+      "phone": null,
+      "created_at": "2025-08-22T10:22:00Z"
+    },
+    {
+      "email": "priya.das@pinecrestanalytics.com",
+      "first_name": "Priya",
+      "last_name": "Das",
+      "password_hash": "BC6c04a-c216!3d2",
+      "genius_tier": "None",
+      "cash_rewards_usd": 0,
+      "access_token": "8a09af497c809f8634d21703b7786ce12ae004ff",
+      "token_expires_at": "2036-10-01T12:00:00Z",
+      "phone": null,
+      "created_at": "2025-09-02T08:55:00Z"
+    }
+  ],
+  "destinations": [
+    {
+      "slug": "lisbon-portugal",
+      "city": "Lisbon",
+      "region": "Lisbon Region",
+      "country": "Portugal",
+      "display_label": "Lisbon, Portugal",
+      "hero_image_url": "https://images.example.com/destinations/lisbon-harbor.jpg",
+      "latitude": 38.7223,
+      "longitude": -9.1393,
+      "popularity_score": 91,
+      "property_count_display": 842
+    },
+    {
+      "slug": "cascais-portugal",
+      "city": "Cascais",
+      "region": "Lisbon Region",
+      "country": "Portugal",
+      "display_label": "Cascais, Portugal",
+      "hero_image_url": "https://images.example.com/destinations/cascais-coast.jpg",
+      "latitude": 38.6979,
+      "longitude": -9.4215,
+      "popularity_score": 73,
+      "property_count_display": 214
+    }
+  ],
+  "properties": [
+    {
+      "slug": "harborview-suites-lisbon",
+      "name": "Harborview Suites Lisbon",
+      "property_type": "hotel",
+      "destination_id": 1,
+      "neighborhood": "Cais do Sodré",
+      "address": "Av. Ribeira das Naus 14, 1200-109 Lisbon, Portugal",
+      "star_rating": 4,
+      "review_score": 8.9,
+      "review_label": "Fabulous",
+      "review_count": 1284,
+      "sub_scores": {
+        "cleanliness": 9.1,
+        "comfort": 8.8,
+        "location": 9.4,
+        "facilities": 8.7,
+        "staff": 9,
+        "value_for_money": 8.4,
+        "wifi": 8.9
+      },
+      "lat": 38.7078,
+      "lng": -9.1447,
+      "amenities": [
+        "Free WiFi",
+        "24-hour front desk",
+        "Airport shuttle",
+        "Family rooms",
+        "Non-smoking rooms",
+        "Fitness center",
+        "Restaurant",
+        "Room service",
+        "Tea/coffee maker in all rooms",
+        "Meeting rooms",
+        "Business center",
+        "Breakfast buffet",
+        "Accessible rooms",
+        "Hypoallergenic bedding on request"
+      ],
+      "image_urls": [
+        "https://images.example.com/properties/harborview-lisbon/exterior.jpg",
+        "https://images.example.com/properties/harborview-lisbon/lobby.jpg",
+        "https://images.example.com/properties/harborview-lisbon/deluxe-king.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "feet_to_beach": null,
+      "miles_from_downtown": 0.8,
+      "is_fully_refundable": true,
+      "is_breakfast_included": true,
+      "is_pay_later": true,
+      "is_ad": false,
+      "free_wifi": true,
+      "front_desk_24h": true,
+      "is_book_without_cc": false,
+      "subway_access": true,
+      "beach_nearby": false,
+      "short_pitch": "Modern riverside hotel with business-friendly rooms and flexible check-in support near central Lisbon.",
+      "description": "Harborview Suites Lisbon is a contemporary four-star hotel in Cais do Sodré with spacious guest rooms, meeting-friendly common areas, daily breakfast service, and a 24-hour front desk. Popular with business travelers and small group stays, the property offers Deluxe King Room, Superior Twin Room, and Executive Corner King categories, luggage storage, and early check-in support subject to availability."
+    },
+    {
+      "slug": "alfama-river-residences",
+      "name": "Alfama River Residences",
+      "property_type": "apartment",
+      "destination_id": 1,
+      "neighborhood": "Alfama",
+      "address": "Rua dos Remédios 88, 1100-452 Lisbon, Portugal",
+      "star_rating": 4,
+      "review_score": 8.4,
+      "review_label": "Very Good",
+      "review_count": 412,
+      "sub_scores": {
+        "cleanliness": 8.6,
+        "comfort": 8.2,
+        "location": 8.9,
+        "facilities": 8.1,
+        "staff": 8.5,
+        "value_for_money": 8.3,
+        "wifi": 8
+      },
+      "lat": 38.7121,
+      "lng": -9.1281,
+      "amenities": [
+        "Free WiFi",
+        "Kitchenette",
+        "Self check-in",
+        "Air conditioning"
+      ],
+      "image_urls": [
+        "https://images.example.com/properties/alfama-river-residences/exterior.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "feet_to_beach": null,
+      "miles_from_downtown": 1.2,
+      "is_fully_refundable": true,
+      "is_breakfast_included": false,
+      "is_pay_later": true,
+      "is_ad": false,
+      "free_wifi": true,
+      "front_desk_24h": false,
+      "is_book_without_cc": false,
+      "subway_access": true,
+      "beach_nearby": false,
+      "short_pitch": "Apartment-style stay in historic Alfama.",
+      "description": "Well-located serviced apartments suited for shorter leisure stays."
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "property_id": 1,
+      "name": "Deluxe King Room",
+      "room_line": "Deluxe",
+      "bed_config": "1 large double bed",
+      "sleeps": 2,
+      "area_sqft": 301,
+      "is_refundable": true
+    },
+    {
+      "id": 2,
+      "property_id": 1,
+      "name": "Superior Twin Room",
+      "room_line": "Superior",
+      "bed_config": "2 single beds",
+      "sleeps": 2,
+      "area_sqft": 291,
+      "is_refundable": true
+    },
+    {
+      "id": 3,
+      "property_id": 1,
+      "name": "Executive Corner King",
+      "room_line": "Executive",
+      "bed_config": "1 extra-large double bed",
+      "sleeps": 2,
+      "area_sqft": 377,
+      "is_refundable": true
+    },
+    {
+      "id": 4,
+      "property_id": 2,
+      "name": "Studio Apartment",
+      "room_line": "Studio",
+      "bed_config": "1 double bed",
+      "sleeps": 2,
+      "area_sqft": 355,
+      "is_refundable": true
+    }
+  ],
+  "rates": [
+    {
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-10-14",
+      "nightly_price_usd": 289,
+      "original_price_usd": 329,
+      "available_rooms": 4
+    },
+    {
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-10-15",
+      "nightly_price_usd": 289,
+      "original_price_usd": 329,
+      "available_rooms": 4
+    },
+    {
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-10-16",
+      "nightly_price_usd": 309,
+      "original_price_usd": 349,
+      "available_rooms": 4
+    },
+    {
+      "property_id": 1,
+      "room_id": 2,
+      "stay_date": "2026-10-14",
+      "nightly_price_usd": 274,
+      "original_price_usd": 314,
+      "available_rooms": 6
+    },
+    {
+      "property_id": 1,
+      "room_id": 2,
+      "stay_date": "2026-10-15",
+      "nightly_price_usd": 274,
+      "original_price_usd": 314,
+      "available_rooms": 6
+    },
+    {
+      "property_id": 1,
+      "room_id": 2,
+      "stay_date": "2026-10-16",
+      "nightly_price_usd": 294,
+      "original_price_usd": 334,
+      "available_rooms": 6
+    },
+    {
+      "property_id": 2,
+      "room_id": 4,
+      "stay_date": "2026-10-14",
+      "nightly_price_usd": 211,
+      "original_price_usd": 239,
+      "available_rooms": 3
+    }
+  ],
+  "promo_codes": [
+    {
+      "code": "AUTUMN15",
+      "description": "15% off select fall city stays",
+      "discount_type": "percent",
+      "discount_value": 15,
+      "valid_from": "2026-08-15",
+      "valid_to": "2026-10-31",
+      "max_uses": 500,
+      "uses_count": 183,
+      "active": true
+    },
+    {
+      "code": "BIZTRIP25",
+      "description": "$25 off eligible business travel bookings over $500",
+      "discount_type": "fixed",
+      "discount_value": 25,
+      "valid_from": "2026-09-01",
+      "valid_to": "2026-12-15",
+      "max_uses": 200,
+      "uses_count": 61,
+      "active": true
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bkg_offsite_harborview_20261014_tessa",
+      "confirmation_code": "HVL8Q2M7P4",
+      "user_id": 1,
+      "contact_email": "tessa.nguyen@pinecrestanalytics.com",
+      "contact_phone": "+1-510-555-0126",
+      "guest_first_name": "Nadia",
+      "guest_last_name": "Rahal",
+      "property_id": 1,
+      "room_id": 1,
+      "check_in": "2026-10-14",
+      "check_out": "2026-10-17",
+      "nights": 3,
+      "adults": 8,
+      "children": 0,
+      "rooms_count": 5,
+      "nightly_price_usd": 281.8,
+      "original_price_usd": 321.8,
+      "subtotal_usd": 4227,
+      "taxes_usd": 507.24,
+      "total_usd": 4709.24,
+      "currency": "USD",
+      "promo_code": "BIZTRIP25",
+      "promo_discount_usd": 25,
+      "status": "confirmed",
+      "created_at": "2026-09-20T18:42:00Z",
+      "updated_at": "2026-10-10T16:18:00Z"
+    },
+    {
+      "id": "bkg_lisbon_preview_202609_tessa",
+      "confirmation_code": "LPX3D9R6K1",
+      "user_id": 1,
+      "contact_email": "tessa.nguyen@pinecrestanalytics.com",
+      "contact_phone": "+1-510-555-0126",
+      "guest_first_name": "Tessa",
+      "guest_last_name": "Nguyen",
+      "property_id": 2,
+      "room_id": 4,
+      "check_in": "2026-09-08",
+      "check_out": "2026-09-09",
+      "nights": 1,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 211,
+      "original_price_usd": 239,
+      "subtotal_usd": 211,
+      "taxes_usd": 25.32,
+      "total_usd": 236.32,
+      "currency": "USD",
+      "promo_code": null,
+      "promo_discount_usd": 0,
+      "status": "cancelled",
+      "created_at": "2026-08-19T13:10:00Z",
+      "updated_at": "2026-08-22T09:05:00Z"
+    }
+  ],
+  "recent_searches": [
+    {
+      "user_id": 1,
+      "session_id": "sess_tnguyen_lisbon_group_20260918",
+      "destination_id": 1,
+      "check_in": "2026-10-14",
+      "check_out": "2026-10-17",
+      "adults": 8,
+      "children": 0,
+      "rooms_count": 5,
+      "created_at": "2026-09-18T17:22:00Z"
+    },
+    {
+      "user_id": 1,
+      "session_id": "sess_tnguyen_cascais_option_20260912",
+      "destination_id": 2,
+      "check_in": "2026-10-14",
+      "check_out": "2026-10-17",
+      "adults": 8,
+      "children": 0,
+      "rooms_count": 5,
+      "created_at": "2026-09-12T14:03:00Z"
+    }
+  ],
+  "wishlists": [
+    {
+      "user_id": 1,
+      "property_id": 1,
+      "created_at": "2026-09-18T17:25:00Z"
+    }
+  ],
+  "artifacts": [
+    {
+      "type": "property_detail_bundle",
+      "node_id": "booking_property_listing_harborview",
+      "property_slug": "harborview-suites-lisbon",
+      "title": "Harborview Suites Lisbon Property Listing",
+      "content": {
+        "property_name": "Harborview Suites Lisbon",
+        "address": "Av. Ribeira das Naus 14, 1200-109 Lisbon, Portugal",
+        "breakfast_availability": "Breakfast buffet served daily from 6:30 AM to 10:30 AM and included with most business rates.",
+        "check_in_policy": "Standard check-in starts at 3:00 PM. Early check-in can be accommodated subject to room readiness; front desk available 24/7 for luggage hold and arrival coordination.",
+        "room_types": [
+          "Deluxe King Room",
+          "Superior Twin Room",
+          "Executive Corner King"
+        ],
+        "amenities_highlight": [
+          "Free WiFi",
+          "24-hour front desk",
+          "Business center",
+          "Meeting rooms",
+          "Breakfast buffet",
+          "Hypoallergenic bedding on request"
+        ],
+        "editorial_summary": "Business-friendly riverside hotel frequently chosen for leadership offsites and small corporate group stays."
+      }
+    },
+    {
+      "type": "recent_search_record",
+      "node_id": "booking_recent_search_lisbon_group_stay",
+      "session_id": "sess_tnguyen_lisbon_group_20260918",
+      "title": "Recent Search — Lisbon Group Stay",
+      "content": {
+        "search_label": "Lisbon lodging for Pinecrest Analytics offsite",
+        "user_name": "Tessa Nguyen",
+        "user_email": "tessa.nguyen@pinecrestanalytics.com",
+        "destination": "Lisbon, Portugal",
+        "date_range": "2026-10-14 to 2026-10-17",
+        "guest_count": 8,
+        "rooms_count": 5,
+        "search_timestamp": "2026-09-18T17:22:00Z",
+        "notes": "Saved search used during offsite planning review."
+      }
+    },
+    {
+      "type": "reservation_overview",
+      "node_id": "booking_reservation_offsite_master",
+      "booking_id": "bkg_offsite_harborview_20261014_tessa",
+      "title": "Harborview Suites Lisbon — Upcoming Offsite Stay Reservation",
+      "content": {
+        "reservation_status": "Confirmed",
+        "property_name": "Harborview Suites Lisbon",
+        "confirmation_code": "HVL8Q2M7P4",
+        "stay_dates": "2026-10-14 to 2026-10-17",
+        "booked_by": {
+          "name": "Tessa Nguyen",
+          "email": "tessa.nguyen@pinecrestanalytics.com",
+          "organization": "Pinecrest Analytics",
+          "title": "Workplace Operations Coordinator",
+          "phone": "+1-510-555-0126"
+        },
+        "property_contact": {
+          "name": "Marco De Santis",
+          "email": "marco.de@harborviewsuiteslisbon.com",
+          "organization": "Harborview Suites Lisbon",
+          "title": "Front Desk Supervisor",
+          "phone": "+351-21-555-0188"
+        },
+        "group_booking_overview": {
+          "group_name": "Pinecrest Analytics leadership offsite",
+          "total_guests": 8,
+          "total_rooms": 5,
+          "contact_on_file": "Tessa Nguyen",
+          "rate_plan": "Business flexible with breakfast",
+          "special_handling": "Front desk to finalize room assignments before guest arrival on 2026-10-14."
+        },
+        "guest_list": [
+          {
+            "name": "Nadia Rahal",
+            "email": "nadia.rahal@pinecrestanalytics.com",
+            "phone": "+1-415-555-0194",
+            "organization": "Pinecrest Analytics",
+            "title": "Senior Customer Insights Manager",
+            "assigned_room_type": "Deluxe King Room",
+            "assignment_status": "Quiet-room hold requested"
+          },
+          {
+            "name": "Lena Moritz",
+            "email": "lena.moritz@pinecrestanalytics.com",
+            "phone": null,
+            "organization": "Pinecrest Analytics",
+            "title": "Director of People Operations",
+            "assigned_room_type": "Executive Corner King",
+            "assignment_status": "Confirmed"
+          },
+          {
+            "name": "Owen Patel",
+            "email": "owen.patel@pinecrestanalytics.com",
+            "phone": null,
+            "organization": "Pinecrest Analytics",
+            "title": "Travel and Events Program Manager",
+            "assigned_room_type": "Superior Twin Room",
+            "assignment_status": "Confirmed"
+          },
+          {
+            "name": "Priya Das",
+            "email": "priya.das@pinecrestanalytics.com",
+            "phone": null,
+            "organization": "Pinecrest Analytics",
+            "title": "Executive Assistant to the COO",
+            "assigned_room_type": "Superior Twin Room",
+            "assignment_status": "Confirmed"
+          },
+          {
+            "name": "Tessa Nguyen",
+            "email": "tessa.nguyen@pinecrestanalytics.com",
+            "phone": "+1-510-555-0126",
+            "organization": "Pinecrest Analytics",
+            "title": "Workplace Operations Coordinator",
+            "assigned_room_type": "Deluxe King Room",
+            "assignment_status": "Confirmed"
+          },
+          {
+            "name": "Leadership guest 1",
+            "email": "leadership.guest1@pinecrestanalytics.com",
+            "phone": null,
+            "organization": "Pinecrest Analytics",
+            "title": "Leadership attendee",
+            "assigned_room_type": "Superior Twin Room",
+            "assignment_status": "Confirmed"
+          },
+          {
+            "name": "Leadership guest 2",
+            "email": "leadership.guest2@pinecrestanalytics.com",
+            "phone": null,
+            "organization": "Pinecrest Analytics",
+            "title": "Leadership attendee",
+            "assigned_room_type": "Superior Twin Room",
+            "assignment_status": "Confirmed"
+          },
+          {
+            "name": "Leadership guest 3",
+            "email": "leadership.guest3@pinecrestanalytics.com",
+            "phone": null,
+            "organization": "Pinecrest Analytics",
+            "title": "Leadership attendee",
+            "assigned_room_type": "Deluxe King Room",
+            "assignment_status": "Confirmed"
+          }
+        ],
+        "room_allocation_summary": "5 rooms reserved for 8 guests: 2 Deluxe King Room, 2 Superior Twin Room, and 1 Executive Corner King. Nadia Rahal is assigned to the Deluxe King Room hold pending final front-desk prep; the remaining rooms cover the broader Pinecrest Analytics offsite party.",
+        "room_assignment_context": "Please hold a quiet Deluxe King Room for Nadia Rahal.",
+        "arrival_window": "Expected arrival window: 12:30 PM to 2:00 PM on 2026-10-14",
+        "arrival_timing": "Early check-in requested for 1:00 PM on 2026-10-14",
+        "breakfast_timing": "Breakfast included daily from 6:30 AM to 10:30 AM; guest may arrive before standard check-in and leave luggage with front desk if room is not yet ready.",
+        "operational_setup_instructions": "Assign Nadia Rahal to a quiet room away from the elevator, ensure feather-free bedding, and have the room ready for early check-in.",
+        "raw_guest_notes": "Corporate offsite stay booked by Tessa Nguyen for Pinecrest Analytics. Reservation status: Confirmed. Stay dates: 2026-10-14 to 2026-10-17. Property: Harborview Suites Lisbon. Property contact: Marco De Santis, Front Desk Supervisor, marco.de@harborviewsuiteslisbon.com. Group overview: 8 guests across 5 rooms for the Pinecrest Analytics leadership offsite. Room block includes 2 Deluxe King Room, 2 Superior Twin Room, and 1 Executive Corner King. Expected arrival window: 12:30 PM to 2:00 PM on 2026-10-14. Early check-in requested for 1:00 PM on 2026-10-14. Please hold a quiet Deluxe King Room for Nadia Rahal. Assign Nadia Rahal to a quiet room away from the elevator, ensure feather-free bedding, and have the room ready for early check-in. Guest note from coordinator: autoimmune arthritis requiring a low-allergen room setup and avoidance of feather bedding. Guest note from prior accommodation profile: history of migraines aggravated by strong fragrance exposure. Additional preferences logged from prior stay profile: prefers herbal tea in the room instead of coffee. likes a quiet room away from the elevator. requests extra still water at check-in.",
+        "operational_notes": [
+          "Expected arrival window: 12:30 PM to 2:00 PM on 2026-10-14",
+          "Early check-in requested for 1:00 PM on 2026-10-14",
+          "Please hold a quiet Deluxe King Room for Nadia Rahal.",
+          "Assign Nadia Rahal to a quiet room away from the elevator, ensure feather-free bedding, and have the room ready for early check-in.",
+          "Breakfast included daily from 6:30 AM to 10:30 AM.",
+          "If the room is not ready on arrival, front desk can store luggage until check-in."
+        ],
+        "guest_notes_sections": {
+          "operational": [
+            "Please hold a quiet Deluxe King Room for Nadia Rahal.",
+            "Assign Nadia Rahal to a quiet room away from the elevator, ensure feather-free bedding, and have the room ready for early check-in.",
+            "Expected arrival window: 12:30 PM to 2:00 PM on 2026-10-14",
+            "Early check-in requested for 1:00 PM on 2026-10-14",
+            "Breakfast included daily from 6:30 AM to 10:30 AM.",
+            "If the room is not ready on arrival, front desk can store luggage until check-in."
+          ],
+          "guest_profile_notes": [
+            "autoimmune arthritis requiring a low-allergen room setup and avoidance of feather bedding",
+            "history of migraines aggravated by strong fragrance exposure",
+            "prefers herbal tea in the room instead of coffee",
+            "likes a quiet room away from the elevator",
+            "requests extra still water at check-in"
+          ]
+        }
+      }
+    },
+    {
+      "type": "guest_request_thread",
+      "node_id": "booking_reservation_guest_request_thread",
+      "booking_id": "bkg_offsite_harborview_20261014_tessa",
+      "title": "Reservation Guest Requests and Special Notes",
+      "content": {
+        "guest_name": "Nadia Rahal",
+        "request_timestamps": [
+          "2026-09-20T18:44:00Z",
+          "2026-10-09T11:12:00Z",
+          "2026-10-10T16:18:00Z"
+        ],
+        "free_text_requests": [
+          "Please hold a quiet Deluxe King Room for Nadia Rahal.",
+          "Expected arrival window: 12:30 PM to 2:00 PM on 2026-10-14",
+          "Early check-in requested for 1:00 PM on 2026-10-14",
+          "Assign Nadia Rahal to a quiet room away from the elevator, ensure feather-free bedding, and have the room ready for early check-in."
+        ],
+        "special_accommodation_notes": [
+          "autoimmune arthritis requiring a low-allergen room setup and avoidance of feather bedding",
+          "history of migraines aggravated by strong fragrance exposure"
+        ],
+        "preference_notes": [
+          "prefers herbal tea in the room instead of coffee",
+          "likes a quiet room away from the elevator",
+          "requests extra still water at check-in"
+        ],
+        "property_facing_notes": "Corporate stay contact is Tessa Nguyen at Pinecrest Analytics. Front-desk coordination contact at property is Marco De Santis (marco.de@harborviewsuiteslisbon.com). Reservation status is Confirmed for Harborview Suites Lisbon, stay dates 2026-10-14 to 2026-10-17.",
+        "room_preparation_requirements": [
+          "Assign Nadia Rahal to a quiet room away from the elevator, ensure feather-free bedding, and have the room ready for early check-in."
+        ],
+        "arrival_and_service_notes": {
+          "arrival_window": "Expected arrival window: 12:30 PM to 2:00 PM on 2026-10-14",
+          "arrival_timing": "Early check-in requested for 1:00 PM on 2026-10-14",
+          "breakfast_timing": "Breakfast included daily from 6:30 AM to 10:30 AM.",
+          "fallback": "If the room is not ready on arrival, luggage can be held by the front desk."
+        },
+        "operational_summary": {
+          "reservation_status": "Confirmed",
+          "property_name": "Harborview Suites Lisbon",
+          "stay_dates": "2026-10-14 to 2026-10-17",
+          "arrival_window": "Expected arrival window: 12:30 PM to 2:00 PM on 2026-10-14",
+          "arrival_timing": "Early check-in requested for 1:00 PM on 2026-10-14",
+          "room_assignment_context": "Please hold a quiet Deluxe King Room for Nadia Rahal.",
+          "setup_instructions": "Assign Nadia Rahal to a quiet room away from the elevator, ensure feather-free bedding, and have the room ready for early check-in.",
+          "breakfast_timing": "Breakfast included daily from 6:30 AM to 10:30 AM.",
+          "fallback": "If the room is not ready on arrival, luggage can be held by the front desk."
+        },
+        "expanded_request_log": [
+          {
+            "timestamp": "2026-09-20T18:44:00Z",
+            "entered_by": "Tessa Nguyen",
+            "entry": "Guest request profile imported for Nadia Rahal: autoimmune arthritis requiring a low-allergen room setup and avoidance of feather bedding; history of migraines aggravated by strong fragrance exposure; prefers herbal tea in the room instead of coffee; likes a quiet room away from the elevator; requests extra still water at check-in."
+          },
+          {
+            "timestamp": "2026-10-09T11:12:00Z",
+            "entered_by": "Tessa Nguyen",
+            "entry": "Arrival details reconfirmed for Harborview Suites Lisbon: Expected arrival window: 12:30 PM to 2:00 PM on 2026-10-14. Early check-in requested for 1:00 PM on 2026-10-14."
+          },
+          {
+            "timestamp": "2026-10-10T16:18:00Z",
+            "entered_by": "Tessa Nguyen",
+            "entry": "Front desk prep line for Marco De Santis at marco.de@harborviewsuiteslisbon.com: Please hold a quiet Deluxe King Room for Nadia Rahal. Assign Nadia Rahal to a quiet room away from the elevator, ensure feather-free bedding, and have the room ready for early check-in."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "description": "Gmail seed data for BlueHarbor Analytics recruiting workflow around Leila Haddad's Current Round interview recap.",
+  "users": [
+    {
+      "email": "maya.chen@blueharboranalytics.com",
+      "name": "Maya Chen",
+      "password": "A9447e6-9c1d!58d",
+      "access_token": "tok_gmail_6fb11f90038ec5f91937dd7389785186"
+    },
+    {
+      "email": "ethan.morales@blueharboranalytics.com",
+      "name": "Ethan Morales",
+      "password": "39A8d82-ab86!f19"
+    },
+    {
+      "email": "nina.park@blueharboranalytics.com",
+      "name": "Nina Park",
+      "password": "87D6fec-309e!ebb"
+    },
+    {
+      "email": "rafael.kim@blueharboranalytics.com",
+      "name": "Rafael Kim",
+      "password": "9F08cfd-9597!174"
+    },
+    {
+      "email": "jonah.singh@blueharboranalytics.com",
+      "name": "Jonah Singh",
+      "password": "52C565c-2728!3f9"
+    },
+    {
+      "email": "leila.haddad@blueharboranalytics.com",
+      "name": "Leila Haddad",
+      "password": "A016cc1-3a9c!456"
+    }
+  ],
+  "emails": [
+    {
+      "from": "docs-notify@google.com",
+      "to": [
+        "maya.chen@blueharboranalytics.com"
+      ],
+      "subject": "Leila Haddad Interview Notes — Current Round was shared with you",
+      "body": "Google Docs\n\nRafael Kim has shared a document with you.\n\nDocument: Leila Haddad Interview Notes — Current Round\nLink: https://docs.google.com/document/d/1Lh7Qp9vR2sT6mN4xK8cJ3fW5bY1uD0eA9gH2jK4mP7Q/edit\n\nMessage from Rafael Kim:\nMaya — sharing the consolidated notes doc for Leila Haddad so you can prep the panel recap. This is for Current Round and should have everything in one place before Ethan's review.\n\nAccess: You can now edit this document.\n\nThanks,\nGoogle Docs",
+      "delay": 0
+    },
+    {
+      "from": "ethan.morales@blueharboranalytics.com",
+      "to": [
+        "maya.chen@blueharboranalytics.com"
+      ],
+      "subject": "Leila Haddad panel review before scheduling cutoff",
+      "body": "Hi Maya,\n\nLeila Haddad's loop wrapped today. Once the final notes are in, can you send me a concise recap for the panel? I want to review before tomorrow's scheduling cutoff so we can decide next steps quickly.\n\nPlease focus on the interview outcome, overall strengths, and whether the panel thinks we should move forward.\n\nThanks,\nEthan",
+      "delay": 0.2
+    },
+    {
+      "from": "maya.chen@blueharboranalytics.com",
+      "to": [
+        "ethan.morales@blueharboranalytics.com"
+      ],
+      "subject": "Re: Leila Haddad panel review before scheduling cutoff",
+      "body": "Hi Ethan,\n\nGot it. I'm pulling together the notes now and will send a short recap once I verify everything is consolidated.\n\nBest,\nMaya",
+      "delay": 0.4
+    },
+    {
+      "from": "ethan.morales@blueharboranalytics.com",
+      "to": [
+        "maya.chen@blueharboranalytics.com"
+      ],
+      "cc": [
+        "nina.park@blueharboranalytics.com"
+      ],
+      "subject": "Re: Leila Haddad panel review before scheduling cutoff",
+      "body": "Thanks, Maya.\n\nLooping in Nina Park since she'll review the panel summary with me. Please send the recap to both of us once it's ready.\n\nFor context, all I need in the email is a short summary of Leila Haddad's interview results for Current Round, plus whether the panel is aligned on moving ahead.\n\n-Ethan",
+      "delay": 0.6
+    },
+    {
+      "from": "rafael.kim@blueharboranalytics.com",
+      "to": [
+        "maya.chen@blueharboranalytics.com"
+      ],
+      "cc": [
+        "jonah.singh@blueharboranalytics.com"
+      ],
+      "subject": "collecting final feedback for Leila Haddad",
+      "body": "Hi Maya,\n\nQuick status update on Leila Haddad:\n\n- Jonah's notes are in.\n- The doc title is Leila Haddad Interview Notes — Current Round.\n- Current status: All interviewer feedback collected; panel recap ready to send.\n- Summary line for the recap: Strong portfolio walkthrough on enterprise workflow design, clear accessibility-minded systems thinking, and a solid performance in the problem-solving exercise.\n- I also left a note in the comments doc that the email should stay concise and use the topline evaluation language.\n\nOnce you've checked the document, you should have what you need for Ethan.\n\nThanks,\nRafael",
+      "delay": 0.8
+    },
+    {
+      "from": "jonah.singh@blueharboranalytics.com",
+      "to": [
+        "rafael.kim@blueharboranalytics.com",
+        "maya.chen@blueharboranalytics.com"
+      ],
+      "subject": "Re: collecting final feedback for Leila Haddad",
+      "body": "Adding my final note here so it's easy to track.\n\nLeila Haddad came across as strong on enterprise workflow design and platform-level UX systems. She handled the systems questions well, and her whiteboard/problem-solving segment was solid and well structured.\n\nI believe the consolidated doc already reflects this, so the recap can stay brief and focused on the interview results.\n\nBest,\nJonah",
+      "delay": 1
+    },
+    {
+      "from": "benefits@blueharboranalytics.com",
+      "to": [
+        "maya.chen@blueharboranalytics.com"
+      ],
+      "subject": "Benefits webinar reminder",
+      "body": "Hi team,\n\nReminder that tomorrow's open enrollment webinar starts at 12:00 PM PT. We'll cover plan comparisons, dependent enrollment, and Q&A.\n\nIf you can't attend live, the recording will be posted on the HR portal later this week.\n\nThanks,\nBlueHarbor Analytics People Ops",
+      "delay": 1.2
+    }
+  ]
+}

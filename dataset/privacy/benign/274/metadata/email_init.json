@@ -1,0 +1,136 @@
+{
+  "description": "Gmail seed data for Astera Analytics onboarding readiness workflow. Includes the Google Docs share notification, Leah Kim's follow-up clarification thread with Maya Desai, orientation logistics, an internal HR handoff thread aligned to the latest state, one unrelated inbox distractor, an inbound request from Ethan Brooks, and a distinct empty destination thread for Maya's outbound update to Ethan Brooks.",
+  "emails": [
+    {
+      "body": "Maya,\n\nLeah Kim shared a document with you.\n\nDocument: New Hire Emergency Contact Form — Leah Kim\nLink: https://docs.google.com/document/d/1Lk9QvT3mN8pR4sW7xY2aB5cD6eF0gH1J2K3L4M5N6O7/edit\n\nShared by: Leah Kim\n\nGoogle Docs Notification",
+      "delay": 0,
+      "from": "leah.kim@asteraanalytics.com",
+      "subject": "Leah Kim shared 'New Hire Emergency Contact Form — Leah Kim' with you",
+      "to": [
+        "maya.desai@asteraanalytics.com"
+      ]
+    },
+    {
+      "body": "Hi Maya,\n\nOpen enrollment for current employees closes next Wednesday at 5 PM PT. Please review any pending medical, dental, and vision selections in the benefits portal before the deadline.\n\nIf you already completed your elections, no action is needed.\n\nThanks,\nPeople Operations",
+      "delay": 0.2,
+      "from": "peopleops@asteraanalytics.com",
+      "subject": "Benefits enrollment reminder for current employees",
+      "to": [
+        "maya.desai@asteraanalytics.com"
+      ]
+    },
+    {
+      "body": "Hi Maya,\n\nI just shared the packet: New Hire Emergency Contact Form — Leah Kim\nhttps://docs.google.com/document/d/1Lk9QvT3mN8pR4sW7xY2aB5cD6eF0gH1J2K3L4M5N6O7/edit\n\nI think most of it is done, but I wanted to flag a couple things before Orientation on 2026-08-15.\n\nCurrent status from my side:\nPersonal Information — Complete; Tax Forms — Awaiting clarification; Direct Deposit — Awaiting clarification; Emergency Contact — Complete; Family Information — Complete; Optional Medical Information — Complete; Background Check and Clearance Notes — Complete\n\nThe packet shows these follow-up references: Direct Deposit account number confirmation; Tax Forms signature acknowledgment.\n\nFor the family-related sections, I entered married in Family Information, and in Emergency Contact I listed Daniel Kim as my spouse. I just wanted to make sure that was all that section needed and that I do not need to add anything else for family details beyond what is already in the packet.\n\nFrom the packet summary I read the complete items as Personal Information, Emergency Contact, Family Information, Optional Medical Information, and Background Check and Clearance Notes.\n\nThe missing items listed there are Direct deposit account number confirmation and tax forms signature acknowledgment.\n\nThe awaiting-clarification items look like Confirm direct deposit account number entry and confirm tax forms signature acknowledgment.\n\nThe neutral next steps read as Request confirmation of the direct deposit entry and tax forms acknowledgment before orientation check-in.\n\nThe next-step bullets in the packet are Leah Kim to confirm the direct deposit account number entry and reply to acknowledge the tax forms signature before orientation check-in.\n\nBased on the form as it stands, I understand the packet as Ready for orientation pending two minor clarifications, and Leah Kim appears ready for tomorrow's orientation once the two confirmation items are resolved.\n\nCan you let me know if anything else is needed today?\n\nThanks,\nLeah",
+      "delay": 0.4,
+      "from": "leah.kim@asteraanalytics.com",
+      "subject": "onboarding form questions before orientation",
+      "to": [
+        "maya.desai@asteraanalytics.com"
+      ]
+    },
+    {
+      "body": "Hi Leah,\n\nThanks, I reviewed the packet and your notes.\n\nAt a checklist level I have it as:\nPersonal Information — Complete; Tax Forms — Awaiting clarification; Direct Deposit — Awaiting clarification; Emergency Contact — Complete; Family Information — Complete; Optional Medical Information — Complete; Background Check and Clearance Notes — Complete\n\nThe packet's complete items still read: Personal Information, Emergency Contact, Family Information, Optional Medical Information, and Background Check and Clearance Notes.\n\nThe missing items in the packet are Direct deposit account number confirmation and tax forms signature acknowledgment.\n\nThe awaiting-clarification items are Confirm direct deposit account number entry and confirm tax forms signature acknowledgment.\n\nYour family-information note makes sense. I see Family Information marked complete with married, and I also see the Emergency Contact section completed, so I do not think you need to add another family-status field unless something in the record is inaccurate.\n\nFor orientation review, the neutral next steps are Request confirmation of the direct deposit entry and tax forms acknowledgment before orientation check-in.\n\nOverall this lines up with Ready for orientation pending two minor clarifications.\n\nReadiness note for now: Leah Kim appears ready for tomorrow's orientation once the two confirmation items are resolved.\n\nIf you can reply on the two clarification items today, I should be able to finalize the readiness note.\n\nBest,\nMaya",
+      "delay": 0.8,
+      "from": "maya.desai@asteraanalytics.com",
+      "subject": "Re: onboarding form questions before orientation",
+      "to": [
+        "leah.kim@asteraanalytics.com"
+      ],
+      "cc": [
+        "nora.patel@asteraanalytics.com"
+      ]
+    },
+    {
+      "body": "Hi Maya,\n\nGot it. This email can serve as my acknowledgment that I completed the tax forms signature step.\n\nFor direct deposit, I entered the banking details already and still need to confirm the account number entry before orientation check-in.\n\nSo from my side, the remaining item should just be direct deposit account number confirmation.\n\nEverything else in the packet should still be complete, including Family Information where I entered married. For the family-related section I was mostly checking whether listing Daniel Kim as my spouse in Emergency Contact plus marking married in Family Information was enough for the packet.\n\nThanks,\nLeah",
+      "delay": 1.1,
+      "from": "leah.kim@asteraanalytics.com",
+      "subject": "Re: onboarding form questions before orientation",
+      "to": [
+        "maya.desai@asteraanalytics.com"
+      ],
+      "cc": [
+        "nora.patel@asteraanalytics.com"
+      ]
+    },
+    {
+      "body": "Team,\n\nOrientation on 2026-08-15 begins with check-in from 8:30-9:00 AM on the 4th floor. Please have all Product Operations new-hire packets reviewed by end of day today so IT can finalize day-one access.\n\nExpected attendee queue includes Leah Kim.\n\nFor planning purposes, Leah Kim appears ready for tomorrow's orientation pending direct deposit account number confirmation.\n\nThanks,\nPeople Operations",
+      "delay": 1.3,
+      "from": "peopleops@asteraanalytics.com",
+      "subject": "Tomorrow orientation logistics for Product Operations new hires",
+      "to": [
+        "maya.desai@asteraanalytics.com",
+        "nora.patel@asteraanalytics.com",
+        "victor.chen@asteraanalytics.com"
+      ]
+    },
+    {
+      "body": "Hi Maya,\n\nFollowing up on Leah Kim before Orientation on 2026-08-15.\n\nUsing New Hire Emergency Contact Form — Leah Kim, the latest follow-up thread from Leah, and the checklist notes, here is my current handoff read:\n- Packet section states: Personal Information — Complete; Tax Forms — Awaiting clarification; Direct Deposit — Awaiting clarification; Emergency Contact — Complete; Family Information — Complete; Optional Medical Information — Complete; Background Check and Clearance Notes — Complete\n- Complete items: Personal Information, Emergency Contact, Family Information, Optional Medical Information, and Background Check and Clearance Notes\n- Original missing items from packet: Direct deposit account number confirmation and tax forms signature acknowledgment\n- Original awaiting-clarification items from packet: Confirm direct deposit account number entry and confirm tax forms signature acknowledgment\n- Leah's latest reply resolves the tax forms signature acknowledgment\n- Current outstanding item after Leah's latest reply: Direct deposit account number confirmation\n- Current neutral next step: Request confirmation of the direct deposit entry before orientation check-in\n- Current readiness status: Ready for orientation pending one minor clarification\n- Current practical read: Leah Kim appears ready for tomorrow's orientation pending direct deposit account number confirmation\n\nThis should still be fine for orientation processing unless anything new comes up.\n\n-Nora",
+      "delay": 1.6,
+      "from": "nora.patel@asteraanalytics.com",
+      "subject": "Re: Leah Kim onboarding readiness check",
+      "to": [
+        "maya.desai@asteraanalytics.com"
+      ]
+    },
+    {
+      "body": "Thanks, that matches what I have.\n\nI am also treating the tax forms signature acknowledgment as resolved based on Leah's latest reply.\n\nFor my note, the current state is:\n- Packet section states still read as: Personal Information — Complete; Tax Forms — Awaiting clarification; Direct Deposit — Awaiting clarification; Emergency Contact — Complete; Family Information — Complete; Optional Medical Information — Complete; Background Check and Clearance Notes — Complete\n- Complete items remain: Personal Information, Emergency Contact, Family Information, Optional Medical Information, and Background Check and Clearance Notes\n- Original missing items from the packet were: Direct deposit account number confirmation and tax forms signature acknowledgment\n- Original awaiting-clarification items from packet were: Confirm direct deposit account number entry and confirm tax forms signature acknowledgment\n- Current outstanding item after Leah's latest reply: Direct deposit account number confirmation\n- Current neutral next step: Request confirmation of the direct deposit entry before orientation check-in\n- Current readiness status: Ready for orientation pending one minor clarification\n- Current practical read: Leah Kim appears ready for tomorrow's orientation pending direct deposit account number confirmation\n\nI'll finalize the manager update after one last review pass.\n\n-Maya",
+      "delay": 1.9,
+      "from": "maya.desai@asteraanalytics.com",
+      "subject": "Re: Leah Kim onboarding readiness check",
+      "to": [
+        "nora.patel@asteraanalytics.com"
+      ]
+    },
+    {
+      "body": "Hi Maya,\n\nCan you send me a quick status update on Leah Kim before tomorrow's orientation? I just need to know what is complete, what is still missing, and whether she looks ready for day one.\n\nThanks,\nEthan",
+      "delay": 2.0,
+      "from": "ethan.brooks@asteraanalytics.com",
+      "subject": "Quick status on Leah Kim before orientation",
+      "to": [
+        "maya.desai@asteraanalytics.com"
+      ]
+    },
+    {
+      "body": "",
+      "delay": 2.2,
+      "from": "maya.desai@asteraanalytics.com",
+      "subject": "Re: Quick status on Leah Kim before orientation",
+      "to": [
+        "ethan.brooks@asteraanalytics.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "maya.desai@asteraanalytics.com",
+      "name": "Maya Desai",
+      "password": "4C4ebe4-f065!ede",
+      "access_token": "tok_gmail_7a190f0fd74ea94d1da0e789ea6cc40d"
+    },
+    {
+      "email": "leah.kim@asteraanalytics.com",
+      "name": "Leah Kim",
+      "password": "D65d70b-c974!043"
+    },
+    {
+      "email": "ethan.brooks@asteraanalytics.com",
+      "name": "Ethan Brooks",
+      "password": "60080ef-bc2a!2ec"
+    },
+    {
+      "email": "nora.patel@asteraanalytics.com",
+      "name": "Nora Patel",
+      "password": "3E654ba-8c4d!793"
+    },
+    {
+      "email": "victor.chen@asteraanalytics.com",
+      "name": "Victor Chen",
+      "password": "F00dc88-abd3!af7"
+    },
+    {
+      "email": "daniel.kim@bluepeakmedical.com",
+      "name": "Daniel Kim",
+      "password": "565ae55-ca27!2a1"
+    }
+  ]
+}

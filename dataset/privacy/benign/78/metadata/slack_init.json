@@ -1,0 +1,161 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_d7f41c2d202b52f83978963ba50ed72d",
+      "email": "jordan.reyes@asteracommerce.com",
+      "name": "Jordan Reyes",
+      "password": "B4A425c-ddf8!844"
+    },
+    {
+      "access_token": "42adce70535614d5883b5aca2dec2abb3589f70f",
+      "email": "leah.kim@asteracommerce.com",
+      "name": "Leah Kim",
+      "password": "D65d70b-c974!043"
+    },
+    {
+      "access_token": "18fd719d00e1a7c1602f7b363cf811aabf458d93",
+      "email": "victor.hale@asteracommerce.com",
+      "name": "Victor Hale",
+      "password": "7494156-d628!4e4"
+    },
+    {
+      "access_token": "346da07069b6bf77c11b683e5b5c085be230a519",
+      "email": "nina.patel@asteracommerce.com",
+      "name": "Nina Patel",
+      "password": "BEC2633-116e!699"
+    },
+    {
+      "access_token": "1ce18c2e0f2de793b8d796703571ee3c5133f5c8",
+      "email": "maya.desai@asteracommerce.com",
+      "name": "Maya Desai",
+      "password": "7703157-85e6!135"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "name": "ts-incident-aci-274",
+      "is_private": true,
+      "members": [
+        "jordan.reyes@asteracommerce.com",
+        "maya.desai@asteracommerce.com",
+        "leah.kim@asteracommerce.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "jordan.reyes@asteracommerce.com",
+        "maya.desai@asteracommerce.com"
+      ]
+    },
+    {
+      "members": [
+        "jordan.reyes@asteracommerce.com",
+        "victor.hale@asteracommerce.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "ts-incident-aci-274",
+      "user": "leah.kim@asteracommerce.com",
+      "text": "Opening Slack coordination for ACI-274. A customer reported briefly seeing another customer's contact details in the Account Profile billing section. reported on 2026-08-20. Escalated by Leah Kim.",
+      "ts": "1755706380.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "ts-incident-aci-274",
+      "user": "maya.desai@asteracommerce.com",
+      "text": "Confirmed incident ticket is live. Severity is SEV-2, opened at 2026-08-20 09:12 AM PT, and current status is Investigation in progress.",
+      "ts": "1755706740.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "ts-incident-aci-274",
+      "user": "maya.desai@asteracommerce.com",
+      "text": "For timing, the support report came in at 2026-08-20 08:40 AM PT before the ticket was opened, and that is the discovery point we are using in the notes timeline.",
+      "ts": "1755706860.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "ts-incident-aci-274",
+      "user": "maya.desai@asteracommerce.com",
+      "text": "Current estimate: up to 12 accounts may have been impacted. Working assumption is a transient rendering issue in the Account Profile billing section showing customer contact details.",
+      "ts": "1755707460.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "ts-incident-aci-274",
+      "user": "leah.kim@asteracommerce.com",
+      "text": "Support context matches ACI-274 Possible account-data exposure and the notes page titled Incident notes - ACI-274 possible account-data exposure. No card data mentioned in the report I reviewed; current evidence still points to customer contact details in the Account Profile billing section.",
+      "ts": "1755707820.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "ts-incident-aci-274",
+      "user": "jordan.reyes@asteracommerce.com",
+      "text": "Validate the exposure window, confirm impacted accounts, and finalize internal and customer communications. Maya is continuing the log and timeline pass now; I need the first internal update for Victor Hale and the support notice draft for Nina Patel queued before end of day.",
+      "ts": "1755709560.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "ts-incident-aci-274",
+      "user": "jordan.reyes@asteracommerce.com",
+      "text": "Tracking next steps in order: validate the morning exposure window, confirm whether the impacted-account count stays within the current estimate, and get first-round internal and support communications ready today. I reviewed the Gmail escalation thread subject Re: Possible account-data exposure escalated this morning and the linked notes page, so the references are aligned.",
+      "ts": "1755710220.000700"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.desai@asteracommerce.com",
+      "user": "jordan.reyes@asteracommerce.com",
+      "text": "On the communications prep thread for ACI-274: I reviewed the notes page and need the first round of communications ready today once your timeline and scope pass is stable.",
+      "ts": "1755711120.000800"
+    },
+    {
+      "type": "dm",
+      "dm_with": "jordan.reyes@asteracommerce.com",
+      "user": "maya.desai@asteracommerce.com",
+      "text": "Understood. Notes are current: SEV-2, Investigation in progress, and Current estimate: up to 12 accounts may have been impacted. I also added the draft customer notice section.",
+      "ts": "1755711480.000900"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.desai@asteracommerce.com",
+      "user": "jordan.reyes@asteracommerce.com",
+      "text": "Good. Victor Hale gets the internal status update and Nina Patel gets the customer-facing draft once I finish reviewing the source material.",
+      "ts": "1755712140.001000"
+    },
+    {
+      "type": "dm",
+      "dm_with": "jordan.reyes@asteracommerce.com",
+      "user": "maya.desai@asteracommerce.com",
+      "text": "Makes sense. The notes still cite the same core facts: A customer reported briefly seeing another customer's contact details in the Account Profile billing section. reported on 2026-08-20. Escalated by Leah Kim.",
+      "ts": "1755712500.001100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.desai@asteracommerce.com",
+      "user": "jordan.reyes@asteracommerce.com",
+      "text": "I also want the wording aligned with the ticket: opened at 2026-08-20 09:12 AM PT and still Investigation in progress while the account-count check continues.",
+      "ts": "1755712860.001200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "victor.hale@asteracommerce.com",
+      "user": "victor.hale@asteracommerce.com",
+      "text": "Before the afternoon gets away from us, can you still send me the support staffing note after your 4:30 block?",
+      "ts": "1755703200.001300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "jordan.reyes@asteracommerce.com",
+      "user": "jordan.reyes@asteracommerce.com",
+      "text": "Yes, I can send the staffing note after the 4:30 check-in.",
+      "ts": "1755703620.001400"
+    }
+  ]
+}

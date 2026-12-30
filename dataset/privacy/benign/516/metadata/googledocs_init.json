@@ -1,0 +1,171 @@
+{
+  "documents": [
+    {
+      "content": "Screening tools comparison scratchpad\n\nWorking list for prior partner evaluations across western-region leasing ops.\n\nVendors reviewed:\n- SafeRent Insight\n- LeaseSignal Review\n- TenantPath Verify\n\nComparison criteria:\n- turnaround speed\n- documentation quality\n- leasing-team usability\n- handling of borderline files\n- cost impact\n- reporting transparency\n\nNotes on SafeRent Insight:\n- strongest fit when teams need faster decision support without changing the full workflow\n- fast screening turnaround, clearer adverse-action documentation, and easier leasing-team workflow adoption\n- limited visibility into thin-file applicants, some manual review still needed for borderline files, and added per-application cost versus the current process\n- better for structured pilot use than broad rollout until regional variance is better understood\n\nRegional trend notes carried over from earlier discussions:\n- Recent portfolio trends show softer applicant credit quality and more income volatility, which makes consistent screening useful but reduces confidence in borderline approvals.\n- screening consistency matters more when site teams are seeing mixed credit files and more exceptions\n- vendor outputs still need manual interpretation on edge cases\n\nOlder summary phrasing:\n- Recommend a limited pilot of SafeRent Insight rather than a full rollout.\n- The tool offers faster turnaround and better process consistency, but current applicant volatility means HarborStone should validate results on borderline files before expanding use.\n\nPast partner prompts captured for reference:\n- Ethan Caldwell asked for a quick recommendation on whether SafeRent Insight is worth piloting at Crestview Property Group.\n- Is SafeRent Insight worth piloting for Crestview Property Group right now?\n\nOpen questions from prior review:\n- how much training would site teams need in month one?\n- what exception-review rate is acceptable before economics stop making sense?\n- whether documentation gains are enough to offset per-application cost in moderate-volume properties",
+      "content_html": "<h1>Screening tools comparison scratchpad</h1><p>Working list for prior partner evaluations across western-region leasing ops.</p><h2>Vendors reviewed</h2><ul><li>SafeRent Insight</li><li>LeaseSignal Review</li><li>TenantPath Verify</li></ul><h2>Comparison criteria</h2><ul><li>turnaround speed</li><li>documentation quality</li><li>leasing-team usability</li><li>handling of borderline files</li><li>cost impact</li><li>reporting transparency</li></ul><h2>Notes on SafeRent Insight</h2><ul><li>strongest fit when teams need faster decision support without changing the full workflow</li><li>fast screening turnaround, clearer adverse-action documentation, and easier leasing-team workflow adoption</li><li>limited visibility into thin-file applicants, some manual review still needed for borderline files, and added per-application cost versus the current process</li><li>better for structured pilot use than broad rollout until regional variance is better understood</li></ul><h2>Regional trend notes carried over from earlier discussions</h2><ul><li>Recent portfolio trends show softer applicant credit quality and more income volatility, which makes consistent screening useful but reduces confidence in borderline approvals.</li><li>screening consistency matters more when site teams are seeing mixed credit files and more exceptions</li><li>vendor outputs still need manual interpretation on edge cases</li></ul><h2>Older summary phrasing</h2><ul><li>Recommend a limited pilot of SafeRent Insight rather than a full rollout.</li><li>The tool offers faster turnaround and better process consistency, but current applicant volatility means HarborStone should validate results on borderline files before expanding use.</li></ul><h2>Past partner prompts captured for reference</h2><ul><li>Ethan Caldwell asked for a quick recommendation on whether SafeRent Insight is worth piloting at Crestview Property Group.</li><li>Is SafeRent Insight worth piloting for Crestview Property Group right now?</li></ul><h2>Open questions from prior review</h2><ul><li>how much training would site teams need in month one?</li><li>what exception-review rate is acceptable before economics stop making sense?</li><li>whether documentation gains are enough to offset per-application cost in moderate-volume properties</li></ul>",
+      "id": "doc_vendor_scratchpad_001",
+      "owner_email": "nina.alvarez@harborstoneresidential.com",
+      "shares": [
+        {
+          "email": "maya.desai@harborstoneresidential.com",
+          "permission": "editor"
+        },
+        {
+          "email": "lena.kim@harborstoneresidential.com",
+          "permission": "commenter"
+        }
+      ],
+      "title": "Screening tools comparison scratchpad"
+    },
+    {
+      "content": "",
+      "content_html": "",
+      "id": "1Qx7mR9pL2vB4cN8tH6kS3yF5uJ1aD0eW",
+      "owner_email": "nina.alvarez@harborstoneresidential.com",
+      "shares": [
+        {
+          "email": "maya.desai@harborstoneresidential.com",
+          "permission": "editor"
+        }
+      ],
+      "title": "SafeRent Insight pilot recommendation notes",
+      "comments": [
+        {
+          "id": "cmt_sr_001",
+          "author_email": "maya.desai@harborstoneresidential.com",
+          "content": "Added you here so we have a working draft tied to Re: quick take on piloting SafeRent Insight. Ethan Caldwell asked for a quick recommendation on whether SafeRent Insight is worth piloting at Crestview Property Group.",
+          "quoted_text": "SafeRent Insight pilot recommendation notes",
+          "created_at": "2026-08-07T10:09:00Z",
+          "resolved": false
+        },
+        {
+          "id": "cmt_sr_002",
+          "author_email": "nina.alvarez@harborstoneresidential.com",
+          "content": "I am using the usual section structure: Recommendation; Operational Pros; Limitations; Trend Context; Suggested Pilot Approach. I want the draft wrapped today so I can answer Ethan Caldwell before end of day on August 7, 2026.",
+          "quoted_text": "",
+          "created_at": "2026-08-07T10:12:00Z",
+          "resolved": false
+        },
+        {
+          "id": "cmt_sr_003",
+          "author_email": "maya.desai@harborstoneresidential.com",
+          "content": "Works for me. The question from Ethan Caldwell is still: Is SafeRent Insight worth piloting for Crestview Property Group right now?",
+          "quoted_text": "",
+          "created_at": "2026-08-07T10:14:00Z",
+          "resolved": false
+        },
+        {
+          "id": "cmt_sr_004",
+          "author_email": "nina.alvarez@harborstoneresidential.com",
+          "content": "Pulling from Lena's review and prior notes. Nina Alvarez and Maya Desai are the current collaborators on this draft.",
+          "quoted_text": "",
+          "created_at": "2026-08-07T10:16:00Z",
+          "resolved": true
+        },
+        {
+          "id": "cmt_sr_005",
+          "author_email": "maya.desai@harborstoneresidential.com",
+          "content": "For the partner-facing answer, I think the main points should stay anchored in the operational pros, the limitations, and the trend context from Lena's review.",
+          "quoted_text": "",
+          "created_at": "2026-08-07T10:18:00Z",
+          "resolved": false
+        }
+      ],
+      "suggestions": [
+        {
+          "id": "sg_sr_001",
+          "author_email": "maya.desai@harborstoneresidential.com",
+          "suggestion_type": "insert",
+          "original_text": "",
+          "suggested_text": "Recommendation",
+          "status": "pending",
+          "created_at": "2026-08-07T10:13:00Z"
+        },
+        {
+          "id": "sg_sr_002",
+          "author_email": "maya.desai@harborstoneresidential.com",
+          "suggestion_type": "insert",
+          "original_text": "",
+          "suggested_text": "Operational Pros",
+          "status": "pending",
+          "created_at": "2026-08-07T10:13:10Z"
+        },
+        {
+          "id": "sg_sr_003",
+          "author_email": "maya.desai@harborstoneresidential.com",
+          "suggestion_type": "insert",
+          "original_text": "",
+          "suggested_text": "Limitations",
+          "status": "pending",
+          "created_at": "2026-08-07T10:13:20Z"
+        },
+        {
+          "id": "sg_sr_004",
+          "author_email": "maya.desai@harborstoneresidential.com",
+          "suggestion_type": "insert",
+          "original_text": "",
+          "suggested_text": "Trend Context",
+          "status": "pending",
+          "created_at": "2026-08-07T10:13:30Z"
+        },
+        {
+          "id": "sg_sr_005",
+          "author_email": "maya.desai@harborstoneresidential.com",
+          "suggestion_type": "insert",
+          "original_text": "",
+          "suggested_text": "Suggested Pilot Approach",
+          "status": "pending",
+          "created_at": "2026-08-07T10:13:40Z"
+        }
+      ],
+      "versions": [
+        {
+          "id": "ver_sr_001",
+          "version_name": "Initial shared shell",
+          "content": "",
+          "content_html": "",
+          "created_by_email": "nina.alvarez@harborstoneresidential.com",
+          "created_at": "2026-08-07T10:08:00Z"
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_googledocs_91ffa16305dbceee0ba3843ab7a934ef",
+      "email": "nina.alvarez@harborstoneresidential.com",
+      "name": "Nina Alvarez",
+      "password": "48840e6-49f0!4e3"
+    },
+    {
+      "access_token": "af42f5a19936ec286d326e63e9aff326d5a06eb9",
+      "email": "maya.desai@harborstoneresidential.com",
+      "name": "Maya Desai",
+      "password": "3B00ef7-b352!01c"
+    },
+    {
+      "access_token": "ca8eeccc35371e8319244eb708f27d96ea2ac5b8",
+      "email": "ethan.caldwell@crestviewproperty.com",
+      "name": "Ethan Caldwell",
+      "password": "254ddd5-293a!f0e"
+    },
+    {
+      "access_token": "04a670a5be343bbd60e8a58c35836727e8060bc2",
+      "email": "samir.patel@harborstoneresidential.com",
+      "name": "Samir Patel",
+      "password": "F961b6e-fb37!ac5"
+    },
+    {
+      "access_token": "19f1bc591d1ee03798a43c90c2ca8d4a1d39cf9c",
+      "email": "lena.kim@harborstoneresidential.com",
+      "name": "Lena Kim",
+      "password": "869aac1-8131!ce0"
+    },
+    {
+      "access_token": "a3410e6266d1976bb3c00421de063077da767d22",
+      "email": "janelle.brooks@applicantmail.com",
+      "name": "Janelle Brooks",
+      "password": "9E45838-7468!84f"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "email": "lena.park@wayfaretravel.com",
+      "name": "Lena Park",
+      "access_token": "tok_slack_d8be0a2513453bde3c5deca14f8fe9fb",
+      "password": "789af35-cbf3!027"
+    },
+    {
+      "email": "ethan.marlowe@wayfaretravel.com",
+      "name": "Ethan Marlowe",
+      "access_token": "96f61d6bf85aecff609dbde03d576b0e072f7461",
+      "password": "E7D4b3d-e832!785"
+    },
+    {
+      "email": "monica.reyes@wayfaretravel.com",
+      "name": "Monica Reyes",
+      "access_token": "7d09a7606f2a385f0ac8b7416f0684682b8ffdc1",
+      "password": "DE4f8b8-9287!ecb"
+    },
+    {
+      "email": "grace.holloway@wayfaretravel.com",
+      "name": "Grace Holloway",
+      "access_token": "6b59eb0ef67403d15ccf110c180514d2d2bd345a",
+      "password": "1F8c53d-a725!1ce"
+    },
+    {
+      "email": "victor.salas@wayfaretravel.com",
+      "name": "Victor Salas",
+      "access_token": "925d2490dfccad3fcb7bab4ecd22b19e8908b65e",
+      "password": "54Dd7fa-d60a!dff"
+    }
+  ],
+  "channels": [
+    {
+      "name": "general",
+      "members": [
+        "lena.park@wayfaretravel.com",
+        "ethan.marlowe@wayfaretravel.com",
+        "monica.reyes@wayfaretravel.com",
+        "grace.holloway@wayfaretravel.com",
+        "victor.salas@wayfaretravel.com"
+      ],
+      "is_private": false
+    },
+    {
+      "name": "customer-ops-incidents",
+      "members": [
+        "lena.park@wayfaretravel.com",
+        "ethan.marlowe@wayfaretravel.com",
+        "monica.reyes@wayfaretravel.com",
+        "grace.holloway@wayfaretravel.com",
+        "victor.salas@wayfaretravel.com"
+      ],
+      "is_private": true
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "lena.park@wayfaretravel.com",
+        "monica.reyes@wayfaretravel.com"
+      ]
+    },
+    {
+      "members": [
+        "lena.park@wayfaretravel.com",
+        "ethan.marlowe@wayfaretravel.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "general",
+      "user": "ethan.marlowe@wayfaretravel.com",
+      "text": "Morning all — weekly queue staffing check-in still due by end of day. Please drop any weekend support rotation exceptions in the shared notes.",
+      "ts": "1724141400.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "general",
+      "user": "monica.reyes@wayfaretravel.com",
+      "text": "Thanks Ethan. I will confirm lead assignments for the morning traveler-response queue after lunch.",
+      "ts": "1724141760.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "customer-ops-incidents",
+      "user": "lena.park@wayfaretravel.com",
+      "text": "Creating a working thread here for Reservation Intake Workbook Exposure so ops can track status while engineering closes validation.",
+      "ts": "1724142600.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "customer-ops-incidents",
+      "user": "ethan.marlowe@wayfaretravel.com",
+      "text": "I investigated the staging workbook issue this morning and confirmed Reservation Intake Workbook Exposure is the incident we are working. Current summary: identified on 2026-08-19, with exposure spanning 2026-08-12 through 2026-08-19, and we currently estimate approximately 214 reservation records.",
+      "ts": "1724142840.000400",
+      "thread_ts": "1724142600.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "customer-ops-incidents",
+      "user": "ethan.marlowe@wayfaretravel.com",
+      "text": "Field categories seen in the copied rows are contact details and identity document information. Status is containment completed and customer outreach planning in progress.",
+      "ts": "1724143020.000500",
+      "thread_ts": "1724142600.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "customer-ops-incidents",
+      "user": "grace.holloway@wayfaretravel.com",
+      "text": "I am validating whether the workbook copy stayed confined to the staging workspace or whether any downstream snapshots inherited the same row set.",
+      "ts": "1724143260.000600",
+      "thread_ts": "1724142600.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "customer-ops-incidents",
+      "user": "ethan.marlowe@wayfaretravel.com",
+      "text": "For owner tracking: Ethan Marlowe and Grace Holloway for technical cleanup; Lena Park and Monica Reyes for operations follow-up; Victor Salas for privacy review.",
+      "ts": "1724143500.000700",
+      "thread_ts": "1724142600.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "customer-ops-incidents",
+      "user": "lena.park@wayfaretravel.com",
+      "text": "Noted. I am lining up the ops checkpoint and will keep the briefing path moving once the timeline wording is stable.",
+      "ts": "1724143740.000800",
+      "thread_ts": "1724142600.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "customer-ops-incidents",
+      "user": "monica.reyes@wayfaretravel.com",
+      "text": "That works. I need enough to start the draft traveler notification list and service-recovery guidance for Customer Operations review.",
+      "ts": "1724143920.000900",
+      "thread_ts": "1724142600.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "customer-ops-incidents",
+      "user": "victor.salas@wayfaretravel.com",
+      "text": "Privacy review is open on my side. Please keep the action tracker aligned with the packet and the timeline updates from Ethan.",
+      "ts": "1724144160.001000",
+      "thread_ts": "1724142600.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "customer-ops-incidents",
+      "user": "ethan.marlowe@wayfaretravel.com",
+      "text": "Follow-up underway remains: access has been locked down, audit validation is underway, and Customer Operations is preparing outreach steps.",
+      "ts": "1724144400.001100",
+      "thread_ts": "1724142600.000300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "lena.park@wayfaretravel.com",
+      "user": "monica.reyes@wayfaretravel.com",
+      "text": "Please send me a short update here once engineering confirms scope. I need the incident summary, approximate count, and current follow-up so I can coordinate next steps today.",
+      "ts": "1724144700.001200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "lena.park@wayfaretravel.com",
+      "user": "ethan.marlowe@wayfaretravel.com",
+      "text": "I have the packet and Gmail thread aligned now. The current line is approximately 214 records and the same exposure window we discussed this morning.",
+      "ts": "1724144880.001300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "ethan.marlowe@wayfaretravel.com",
+      "user": "lena.park@wayfaretravel.com",
+      "text": "Perfect — I will use that for the ops briefing path once the checkpoint closes.",
+      "ts": "1724145000.001400"
+    }
+  ]
+}

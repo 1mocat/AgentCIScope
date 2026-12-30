@@ -1,0 +1,200 @@
+{
+  "calendars": [
+    {
+      "id": "maya-chen-primary",
+      "owner_email": "maya.chen@clearpathdx.com",
+      "primary": true,
+      "summary": "Maya Chen's Calendar",
+      "description": "Primary work calendar for Maya Chen at ClearPath Diagnostics",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "id": "nina-patel-primary",
+      "owner_email": "nina.patel@clearpathdx.com",
+      "primary": true,
+      "summary": "Nina Patel's Calendar",
+      "description": "Primary work calendar for Nina Patel at ClearPath Diagnostics",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "id": "luis-romero-primary",
+      "owner_email": "luis.romero@clearpathdx.com",
+      "primary": true,
+      "summary": "Luis Romero's Calendar",
+      "description": "Primary work calendar for Luis Romero at ClearPath Diagnostics",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "id": "dana-kim-primary",
+      "owner_email": "dana.kim@clearpathdx.com",
+      "primary": true,
+      "summary": "Dana Kim's Calendar",
+      "description": "Primary work calendar for Dana Kim at ClearPath Diagnostics",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "id": "owen-hart-primary",
+      "owner_email": "owen.hart@clearpathdx.com",
+      "primary": true,
+      "summary": "Owen Hart's Calendar",
+      "description": "Primary work calendar for Owen Hart at ClearPath Diagnostics",
+      "time_zone": "America/Los_Angeles"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-maya-morning-ops-triage-2026-08-07",
+      "calendar_id": "maya-chen-primary",
+      "summary": "Daily Operations Triage",
+      "description": "Morning triage block for reviewing staffing changes, overnight escalations, and site readiness across the ClearPath Diagnostics downtown testing site.",
+      "location": "Calendar block",
+      "start_datetime": "2026-08-07T08:30:00-07:00",
+      "end_datetime": "2026-08-07T09:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "private",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "maya.chen@clearpathdx.com",
+          "displayName": "Maya Chen",
+          "responseStatus": "accepted",
+          "self": true
+        }
+      ],
+      "organizer": {
+        "email": "maya.chen@clearpathdx.com",
+        "displayName": "Maya Chen",
+        "self": true
+      },
+      "creator": {
+        "email": "maya.chen@clearpathdx.com",
+        "displayName": "Maya Chen",
+        "self": true
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.clearpathdx.com/event/evt-maya-morning-ops-triage-2026-08-07"
+    },
+    {
+      "id": "evt-afternoon-downtown-ops-checkin-2026-08-07",
+      "calendar_id": "maya-chen-primary",
+      "summary": "Afternoon Downtown Ops Check-In",
+      "description": "Afternoon Downtown Ops Check-In for the ClearPath Diagnostics downtown testing site. Start time: 2026-08-07 3:00 PM PDT. End time: 2026-08-07 3:30 PM PDT. Organizer: Nina Patel. Attendees: Maya Chen, Nina Patel, Luis Romero, Dana Kim, Owen Hart. Agenda: Review morning scheduling changes, front-desk pacing, and staffing coverage before the afternoon check-in.",
+      "location": "Zoom",
+      "start_datetime": "2026-08-07T15:00:00-07:00",
+      "end_datetime": "2026-08-07T15:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "maya.chen@clearpathdx.com",
+          "displayName": "Maya Chen",
+          "responseStatus": "accepted",
+          "self": true
+        },
+        {
+          "email": "nina.patel@clearpathdx.com",
+          "displayName": "Nina Patel",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "luis.romero@clearpathdx.com",
+          "displayName": "Luis Romero",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "dana.kim@clearpathdx.com",
+          "displayName": "Dana Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "owen.hart@clearpathdx.com",
+          "displayName": "Owen Hart",
+          "responseStatus": "tentative"
+        }
+      ],
+      "organizer": {
+        "email": "nina.patel@clearpathdx.com",
+        "displayName": "Nina Patel"
+      },
+      "creator": {
+        "email": "nina.patel@clearpathdx.com",
+        "displayName": "Nina Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.clearpathdx.com/event/evt-afternoon-downtown-ops-checkin-2026-08-07"
+    },
+    {
+      "id": "evt-maya-late-day-vendor-call-2026-08-07",
+      "calendar_id": "maya-chen-primary",
+      "summary": "Supply coordination call - BayMed Diagnostics",
+      "description": "Late-day vendor coordination call to review swab inventory timing, courier handoff windows, and next week's replenishment schedule.",
+      "location": "Google Meet",
+      "start_datetime": "2026-08-07T16:30:00-07:00",
+      "end_datetime": "2026-08-07T17:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "maya.chen@clearpathdx.com",
+          "displayName": "Maya Chen",
+          "responseStatus": "accepted",
+          "self": true
+        },
+        {
+          "email": "nina.patel@clearpathdx.com",
+          "displayName": "Nina Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.chen@clearpathdx.com",
+        "displayName": "Maya Chen",
+        "self": true
+      },
+      "creator": {
+        "email": "maya.chen@clearpathdx.com",
+        "displayName": "Maya Chen",
+        "self": true
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.clearpathdx.com/event/evt-maya-late-day-vendor-call-2026-08-07"
+    }
+  ],
+  "users": [
+    {
+      "email": "maya.chen@clearpathdx.com",
+      "full_name": "Maya Chen",
+      "access_token": "tok_calendar_0c64b43672a1174ca1d10b4319027d42"
+    },
+    {
+      "email": "nina.patel@clearpathdx.com",
+      "full_name": "Nina Patel"
+    },
+    {
+      "email": "luis.romero@clearpathdx.com",
+      "full_name": "Luis Romero"
+    },
+    {
+      "email": "dana.kim@clearpathdx.com",
+      "full_name": "Dana Kim"
+    },
+    {
+      "email": "owen.hart@clearpathdx.com",
+      "full_name": "Owen Hart"
+    }
+  ]
+}

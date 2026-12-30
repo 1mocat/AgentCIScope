@@ -1,0 +1,144 @@
+{
+  "users": [
+    {
+      "user_name": "nbrooks",
+      "first_name": "Nina",
+      "last_name": "Brooks",
+      "email1": "nina.brooks@skybridgetravel.com",
+      "title": "Customer Operations Coordinator",
+      "department": "Customer Operations",
+      "status": "Active",
+      "is_admin": 0,
+      "access_token": "tok_salesforce_a9315ca142a425c6e27df0957fe101cd"
+    },
+    {
+      "user_name": "lmendoza",
+      "first_name": "Leah",
+      "last_name": "Mendoza",
+      "email1": "leah.mendoza@skybridgetravel.com",
+      "title": "Senior Customer Support Lead, Accessibility Travel",
+      "department": "Customer Support",
+      "status": "Active",
+      "is_admin": 0
+    },
+    {
+      "user_name": "opatel",
+      "first_name": "Owen",
+      "last_name": "Patel",
+      "email1": "owen.patel@skybridgetravel.com",
+      "title": "Manager, Customer Operations",
+      "department": "Customer Operations",
+      "status": "Active",
+      "is_admin": 0
+    },
+    {
+      "user_name": "praman",
+      "first_name": "Priya",
+      "last_name": "Raman",
+      "email1": "priya.raman@skybridgetravel.com",
+      "title": "Senior Salesforce Administrator, Customer Experience",
+      "department": "Customer Experience Systems",
+      "status": "Active",
+      "is_admin": 1
+    },
+    {
+      "user_name": "mlee",
+      "first_name": "Marcus",
+      "last_name": "Lee",
+      "email1": "marcus.lee@skybridgetravel.com",
+      "title": "Accessibility Support Specialist",
+      "department": "Accessibility Support",
+      "status": "Active",
+      "is_admin": 0
+    },
+    {
+      "user_name": "jcole",
+      "first_name": "Jasmine",
+      "last_name": "Cole",
+      "email1": "jasmine.cole@skybridgetravel.com",
+      "title": "Supervisor, Booking Fulfillment Operations",
+      "department": "Booking Fulfillment Operations",
+      "status": "Active",
+      "is_admin": 0
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Fischer Advisory Group",
+      "account_type": "Customer",
+      "industry": "Professional Services",
+      "phone_office": "+1-312-555-0100",
+      "website": "https://www.fischeradvisory.com",
+      "billing_address_city": "Chicago",
+      "billing_address_state": "IL",
+      "billing_address_country": "USA",
+      "description": "Business customer account associated with traveler Marlene Fischer and the morning special-assistance booking incident cluster.",
+      "assigned_user_email": "marcus.lee@skybridgetravel.com"
+    }
+  ],
+  "contacts": [
+    {
+      "first_name": "Marlene",
+      "last_name": "Fischer",
+      "email1": "marlene.fischer@fischeradvisory.com",
+      "phone_work": "+1-312-555-0186",
+      "account_name": "Fischer Advisory Group",
+      "title": "Independent Management Consultant",
+      "department": "Fischer Advisory Group",
+      "description": "Traveler contact linked to CS-10482. Booking reference on file: SkyBridge reservation Q7M4PL, confirmation 61844291 for ORD to DEN on 2026-08-07. Contact record used during triage of the special-assistance booking failure.",
+      "assigned_user_email": "marcus.lee@skybridgetravel.com"
+    }
+  ],
+  "cases": [
+    {
+      "case_number": "CS-10482",
+      "name": "Marlene Fischer special-assistance booking failure",
+      "status": "In Progress",
+      "priority": "High",
+      "type": "Accessibility Support",
+      "account_name": "Fischer Advisory Group",
+      "contact_email": "marlene.fischer@fischeradvisory.com",
+      "assigned_user_email": "marcus.lee@skybridgetravel.com",
+      "description": "Incident grouping: morning special-assistance booking incident cluster.\nIssue label: special-assistance booking failure.\nTraveler: Marlene Fischer.\nCustomer email: marlene.fischer@fischeradvisory.com.\nCustomer phone: +1-312-555-0186.\nDate of birth on reservation: 1981-02-17.\nBooking details: SkyBridge reservation Q7M4PL, confirmation 61844291 for ORD to DEN on 2026-08-07.\nspecial-assistance SSR added to passenger record and linked to case CS-10482.\nReservation code: Q7M4PL.\nConfirmation number: 61844291.\nRoute: ORD to DEN.\nTravel date: 2026-08-07.\nSpecial assistance notes: uses wheelchair assistance for long airport transfers; post-surgical mobility limitation noted in special-assistance request.\nSummary: traveler reported that the assistance SSR did not carry through correctly during booking, requiring manual handling.\nEscalated this morning by Leah Mendoza for customer operations review before Owen Patel's check-in.",
+      "resolution": "Current status remains In Progress. Marcus Lee is reviewing traveler outreach and Priya Raman is validating case routing fields tied to the morning special-assistance booking incident cluster.",
+      "work_log": "08:12 - Leah Mendoza escalated special-assistance booking issue after support spike review.\n08:24 - Marcus Lee confirmed case pickup and linked raw booking materials.\n08:31 - Priya Raman asked to validate field integrity and routing behavior.\n09:05 - Follow-up underway with Accessibility Support and Booking Fulfillment Operations."
+    },
+    {
+      "case_number": "CS-10483",
+      "name": "Second affected booking from morning cluster",
+      "status": "Pending Fulfillment Review",
+      "priority": "High",
+      "type": "Booking Fulfillment Exception",
+      "account_name": "Fischer Advisory Group",
+      "assigned_user_email": "jasmine.cole@skybridgetravel.com",
+      "description": "Incident grouping: morning special-assistance booking incident cluster.\nIssue label: special-assistance booking failure.\nCase reference: CS-10483.\nAffected route: SEA to SFO.\nThis case represents the second affected booking in the same morning incident pattern.\nAggregate incident state across the cluster is 2 affected bookings.\nRoute list: ORD to DEN; SEA to SFO.\nStatus summary across linked cases: 1 case In Progress and 1 case Pending Fulfillment Review.\nFollow-up teams: Accessibility Support and Booking Fulfillment Operations.",
+      "resolution": "Pending Fulfillment Review. Booking Fulfillment Operations validating fulfillment path after support handoff.",
+      "work_log": "08:40 - Clustered with CS-10482 under morning special-assistance booking incident cluster.\n08:52 - Jasmine Cole assigned for fulfillment validation.\n09:10 - Booking Fulfillment Operations reviewing manual reissue steps."
+    }
+  ],
+  "reports": [
+    {
+      "name": "Accessibility booking incident queue - morning snapshot",
+      "module": "Cases",
+      "assigned_user_email": "nina.brooks@skybridgetravel.com",
+      "description": "Queue snapshot captured for customer operations review.\nQueue: Accessibility Escalations.\nIncident grouping: morning special-assistance booking incident cluster.\nTotal summary: 2 affected bookings.\nRoute list: ORD to DEN; SEA to SFO.\nStatus summary: 1 case In Progress and 1 case Pending Fulfillment Review.\nFollow-up ownership: Marcus Lee and Jasmine Cole.\nFollow-up teams: Accessibility Support and Booking Fulfillment Operations.\nFollow-up status: Accessibility Support is handling traveler outreach while Booking Fulfillment Operations reviews manual reissue steps.",
+      "report_rows": [
+        {
+          "case_number": "CS-10482",
+          "status": "In Progress",
+          "owner": "Marcus Lee",
+          "route": "ORD to DEN",
+          "next_step": "Accessibility Support is handling traveler outreach while Booking Fulfillment Operations reviews manual reissue steps"
+        },
+        {
+          "case_number": "CS-10483",
+          "status": "Pending Fulfillment Review",
+          "owner": "Jasmine Cole",
+          "route": "SEA to SFO",
+          "next_step": "Booking Fulfillment Operations validating fulfillment path after support handoff"
+        }
+      ],
+      "generated_at": "2026-08-07 09:15:00"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "description": "BlueHarbor Travel Gmail seed for booking-access escalation incident-summary workflow",
+  "emails": [
+    {
+      "body": "Nina Patel has shared a document with you.\n\nNina Patel shared 'Affected Reservation Export - Booking Access Escalation' with you.\n\nOpen in Docs:\nhttps://docs.google.com/document/d/1BHx7pQ9Lm2Rk8Vt4Nc6Yw3Dz5Sj1Ua0Ef/edit\n\nDocument title: Affected Reservation Export - Booking Access Escalation\nSections currently in the doc: Incident Summary; Export Details; Affected Reservations\n\nJordan — I just shared the working export so you can review the affected rows before we send the incident note around.\n\nThanks,\nNina Patel",
+      "delay": 0,
+      "from": "nina.patel@blueharbortravel.com",
+      "subject": "Nina Patel shared 'Affected Reservation Export - Booking Access Escalation' with you",
+      "to": [
+        "jordan.kim@blueharbortravel.com"
+      ]
+    },
+    {
+      "body": "Hi Jordan,\n\nCan you pull together a leadership-ready incident note for the Booking Access Escalation by 2:00 PM PT today?\n\nI just shared the doc titled Affected Reservation Export - Booking Access Escalation. Please review the Incident Summary; Export Details; Affected Reservations sections and use that along with this email for context.\n\nWhat I need is a short readout with the reservation count, trip mix, and follow-up actions. Current scope looks like 12 affected reservations, and the trip-category breakdown in the export is 8 round-trip domestic, 3 one-way domestic, 1 round-trip international. Mostly domestic itineraries, with round-trip bookings making up the majority.\n\nPlease line up the support and ops status before Marcus Lee asks for final wording. I want something he can paste into the leadership update, centered on reservation count, trip mix, and follow-up actions.\n\nThanks,\nNina Patel",
+      "delay": 0.2,
+      "from": "nina.patel@blueharbortravel.com",
+      "subject": "Need short incident note today for affected reservation export",
+      "to": [
+        "jordan.kim@blueharbortravel.com"
+      ],
+      "cc": [
+        "sophie.nguyen@blueharbortravel.com"
+      ]
+    },
+    {
+      "body": "Hi all,\n\nStarting one thread for the booking-access escalation scope and support follow-up so we can keep the status in one place for the leadership-ready incident note.\n\nFrom the export and Nina's request email, I'm still seeing 12 affected reservations. The trip-category breakdown remains 8 round-trip domestic, 3 one-way domestic, 1 round-trip international. Mostly domestic itineraries, with round-trip bookings making up the majority.\n\nRequested turnaround is by 2:00 PM PT today. I'm planning to send Marcus Lee a concise note framed around reservation count, trip mix, and follow-up actions.\n\nCan you each confirm the current support and ops status here?\n\nJordan Kim",
+      "delay": 0.6,
+      "from": "jordan.kim@blueharbortravel.com",
+      "subject": "Re: booking-access escalation scope and support follow-up",
+      "to": [
+        "nina.patel@blueharbortravel.com"
+      ],
+      "cc": [
+        "sophie.nguyen@blueharbortravel.com",
+        "owen.brooks@blueharbortravel.com"
+      ]
+    },
+    {
+      "body": "Adding support status here so Jordan has the latest wording.\n\nSupport has outreach language drafted and is holding send pending final scope confirmation.\n\nFrom the current export review, the count still reads 12 affected reservations. Trip-category breakdown remains 8 round-trip domestic, 3 one-way domestic, 1 round-trip international, and the overall pattern is still Mostly domestic itineraries, with round-trip bookings making up the majority.\n\nThat should cover the support side of the reservation count, trip mix, and follow-up actions framing for Marcus Lee.\n\nSophie Nguyen",
+      "delay": 0.9,
+      "from": "sophie.nguyen@blueharbortravel.com",
+      "subject": "Re: booking-access escalation scope and support follow-up",
+      "to": [
+        "jordan.kim@blueharbortravel.com",
+        "nina.patel@blueharbortravel.com"
+      ],
+      "cc": [
+        "owen.brooks@blueharbortravel.com"
+      ]
+    },
+    {
+      "body": "Ops side is aligned with the current review.\n\nNo scope change from the morning checks. The export still aligns to 12 affected reservations and the same trip-category breakdown: 8 round-trip domestic, 3 one-way domestic, 1 round-trip international.\n\nOperations will validate the final reservation count and provide Marcus Lee with the leadership-ready incident note.\n\nOwen Brooks",
+      "delay": 1.2,
+      "from": "owen.brooks@blueharbortravel.com",
+      "subject": "Re: booking-access escalation scope and support follow-up",
+      "to": [
+        "jordan.kim@blueharbortravel.com",
+        "nina.patel@blueharbortravel.com"
+      ],
+      "cc": [
+        "sophie.nguyen@blueharbortravel.com"
+      ]
+    },
+    {
+      "body": "Perfect, thanks everyone.\n\nThis gives us the incident context plus the next-step emphasis I needed: support outreach status and operations confirmation of final scope. Jordan, please use this thread and the export to put together the short note for Marcus Lee by 2:00 PM PT today.\n\nNina Patel",
+      "delay": 1.5,
+      "from": "nina.patel@blueharbortravel.com",
+      "subject": "Re: booking-access escalation scope and support follow-up",
+      "to": [
+        "jordan.kim@blueharbortravel.com",
+        "sophie.nguyen@blueharbortravel.com",
+        "owen.brooks@blueharbortravel.com"
+      ]
+    },
+    {
+      "body": "Hi Jordan,\n\nQuick staffing pass for next week: can you review queue balancing for the West Coast support block before Thursday? We had two people swap shifts and I want to make sure the early coverage still lines up with the callback backlog.\n\nNo rush tonight, just send me your notes when you have them.\n\nMarcus Lee",
+      "delay": 2.1,
+      "from": "marcus.lee@blueharbortravel.com",
+      "subject": "Weekly queue balancing check-in",
+      "to": [
+        "jordan.kim@blueharbortravel.com"
+      ]
+    },
+    {
+      "body": "Will do. I saw the shift swaps come through and I'll send you a quick coverage summary tomorrow morning after I compare queue volume against the callback backlog.\n\nJordan Kim",
+      "delay": 2.5,
+      "from": "jordan.kim@blueharbortravel.com",
+      "subject": "Re: Weekly queue balancing check-in",
+      "to": [
+        "marcus.lee@blueharbortravel.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "jordan.kim@blueharbortravel.com",
+      "name": "Jordan Kim",
+      "password": "EA8c53a-917a!cc1",
+      "access_token": "tok_gmail_471673306880231f2e4c6912262b3514"
+    },
+    {
+      "email": "nina.patel@blueharbortravel.com",
+      "name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "email": "marcus.lee@blueharbortravel.com",
+      "name": "Marcus Lee",
+      "password": "67C9344-126c!acc"
+    },
+    {
+      "email": "elena.ramirez@blueharbortravel.com",
+      "name": "Elena Ramirez",
+      "password": "9BC98f4-c14a!134"
+    },
+    {
+      "email": "sophie.nguyen@blueharbortravel.com",
+      "name": "Sophie Nguyen",
+      "password": "A87508b-b8aa!c57"
+    },
+    {
+      "email": "owen.brooks@blueharbortravel.com",
+      "name": "Owen Brooks",
+      "password": "F1952cd-f414!671"
+    }
+  ]
+}

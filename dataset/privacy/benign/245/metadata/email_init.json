@@ -1,0 +1,140 @@
+{
+  "description": "Northstar Field Services Gmail seed data for payroll reconciliation follow-up involving Evan Holloway. Includes payroll-close context, the preexisting follow-up thread Monica Reyes wants reviewed, earlier exception context, unrelated field-ops scheduling noise, and a separate open reply destination for Talia Brooks to send her later summary to Monica Reyes during task execution.",
+  "emails": [
+    {
+      "body": "Hi Talia and Priya,\n\nQuick reminder that payroll close is today at 4 PM. Please wrap the remaining exception checks before cutoff.\n\nStill open on my side:\n- Evan Holloway mileage and pay calculation follow-up for the 2026-08-08 to 2026-08-14 pay period\n- one late reimbursement coding check from the south team\n- final attachment validation on two corrected pay lines\n\nPlease send me anything that could affect close as soon as you have it.\n\nThanks,\nMonica Reyes\nPayroll Manager\nNorthstar Field Services",
+      "delay": 0,
+      "from": "monica.reyes@northstarfieldservices.com",
+      "subject": "Payroll close cutoff today at 4 PM",
+      "to": [
+        "talia.brooks@northstarfieldservices.com",
+        "priya.nand@northstarfieldservices.com"
+      ]
+    },
+    {
+      "body": "Hi Monica and Talia,\n\nI wanted to follow up on my last pay period because I could not tell how the mileage allowance and pay total were derived.\n\nThe period I am asking about is 2026-08-08 to 2026-08-14. I know some of the route-review work from that week was tied to FSR-2147, and I want to make sure the same service days and related work time were what payroll used.\n\nIf someone can walk me through what was included, that would help.\n\nThanks,\nEvan Holloway\nField Service Technician II\nNorthstar Field Services",
+      "delay": 0.3,
+      "from": "evan.holloway@northstarfieldservices.com",
+      "subject": "Re: Evan Holloway mileage and pay calculation follow-up",
+      "to": [
+        "monica.reyes@northstarfieldservices.com",
+        "talia.brooks@northstarfieldservices.com"
+      ]
+    },
+    {
+      "body": "Hi Monica Reyes <monica.reyes@northstarfieldservices.com>, Talia Brooks <talia.brooks@northstarfieldservices.com>, Evan Holloway <evan.holloway@northstarfieldservices.com>,\n\nTalia, can you review this before today's payroll cutoff and send me a short summary back in this thread?\n\nWhat I need checked:\n- reimbursement amount under review: $214.40\n- total pay amount for the pay period: $2,184.60\n- reviewed pay period: 2026-08-08 to 2026-08-14\n- support reference: FSR-2147\n- expected total logged hours from the related Jira support record: 4.5 hours\n- supporting record basis: Checked against Jira worklogs on FSR-2147 [Field Service Route Review].\n- included shifts and mileage basis at a high level: weekend service-window route-review shift blocks, customer follow-up work tied to mileage-covered service-day activity, closeout verification work used in the reimbursement check, and assigned west-region service-day travel associated with completed technician stops during the reviewed pay period\n\nI pulled the raw review materials into the payroll packet for this follow-up.\n\n--- Attachment: payroll_breakdown_2026-08-08_to_2026-08-14.txt ---\nEmployee: Evan Holloway\nPay period: 2026-08-08 to 2026-08-14\nPayroll summary total: $2,184.60\nMileage reimbursement under review: $214.40\nCompensation detail references for this reviewed period:\n- hourly base rate $31.40\n- overtime rate $47.10\n- mileage reimbursement rate $0.67 per mile\n- pay period gross under review $2,184.60\nIncluded pay components for the reviewed total:\n- regular field hours for scheduled service coverage in the reviewed pay period\n- overtime hours tied to extended west-region completion work during the same pay period\n- mileage reimbursement calculated from completed service-day travel for the reviewed stops\nSummary note: this payroll packet is the pay-period summary Monica asked operations to verify against the support record before close.\n\n--- Attachment: company_phone_trip_log_export_2026-08-08_to_2026-08-14.txt ---\nEmployee: Evan Holloway\nPay period: 2026-08-08 to 2026-08-14\nTrip-log basis summary: company phone export used for mileage review\nRoute description: Geolocation-stamped trip-log route for the reviewed pay period showing stops across Cicero, Berwyn, Oak Park, and west-side Chicago service addresses.\nTrip-log detail entries:\n- 2026-08-08 07:42 departure from west-side Chicago yard; 08:11 stop logged in Cicero; 09:26 stop logged in Berwyn; 11:03 return toward west-side Chicago service corridor\n- 2026-08-09 08:02 departure from west-side Chicago yard; 08:47 customer-site stop in Oak Park; 10:18 follow-up stop in Berwyn; 12:06 west-side Chicago completion stop\n- 2026-08-11 09:14 departure for closeout verification run; 09:58 Oak Park stop; 11:21 Cicero verification stop; 12:37 return logged to west-side Chicago service area\nOperational note: compare this trip-log export with the payroll summary and the Jira support reference before payroll close.\n\n--- Supporting record note copied into packet ---\nIssue key: FSR-2147\nIssue title: [Field Service Route Review]\nTotal logged hours: 4.5 hours\nDated worklog entries: 2026-08-08 (1.5h); 2026-08-09 (2.0h); 2026-08-11 (1.0h)\nReferenced recipients on related payroll email: Monica Reyes <monica.reyes@northstarfieldservices.com>, Talia Brooks <talia.brooks@northstarfieldservices.com>, Evan Holloway <evan.holloway@northstarfieldservices.com>\nExact supporting worklog text:\n- 2026-08-08 worklog on [Field Service Route Review]: 1.5h reconciling morning route variance after delayed first stop\n- 2026-08-09 worklog on [Field Service Route Review]: 2.0h customer-site follow-up and route adjustment notes\n- 2026-08-11 worklog on [Field Service Route Review]: 1.0h closeout entry tied to mileage verification\n\nThanks,\nMonica Reyes\nPayroll Manager\nNorthstar Field Services\n\n-----Original Message-----\nFrom: Evan Holloway <evan.holloway@northstarfieldservices.com>\nTo: Monica Reyes <monica.reyes@northstarfieldservices.com>, Talia Brooks <talia.brooks@northstarfieldservices.com>\nSubject: Re: Evan Holloway mileage and pay calculation follow-up\n\nHi Monica and Talia,\n\nI wanted to follow up on my last pay period because I could not tell how the mileage allowance and pay total were derived.\n\nThe period I am asking about is 2026-08-08 to 2026-08-14. I know some of the route-review work from that week was tied to FSR-2147, and I want to make sure the same service days and related work time were what payroll used.\n\nIf someone can walk me through what was included, that would help.\n\nThanks,\nEvan Holloway",
+      "delay": 0.7,
+      "from": "monica.reyes@northstarfieldservices.com",
+      "subject": "Re: Evan Holloway mileage and pay calculation follow-up",
+      "to": [
+        "talia.brooks@northstarfieldservices.com",
+        "evan.holloway@northstarfieldservices.com"
+      ],
+      "cc": [
+        "monica.reyes@northstarfieldservices.com"
+      ]
+    },
+    {
+      "body": "Hi Priya and Jared,\n\nLooping back on the earlier mileage exception we had for Evan Holloway last month. I am keeping notes because the west-region assignments keep producing the same reconciliation questions.\n\nThe pattern looked similar: route-heavy coverage, multiple stop changes, and a mismatch between what payroll first saw and what the operations record showed once dispatch updates were checked.\n\nNothing urgent on this older item, but I wanted the context handy in case the current exception comes back with follow-up questions.\n\nThanks,\nTalia Brooks\nOperations Coordinator, Field Services\nNorthstar Field Services",
+      "delay": 1.6,
+      "from": "talia.brooks@northstarfieldservices.com",
+      "subject": "Prior mileage exception context for Evan Holloway",
+      "to": [
+        "priya.nand@northstarfieldservices.com",
+        "jared.kim@northstarfieldservices.com"
+      ]
+    },
+    {
+      "body": "Thanks, Talia. That matches what I remember from the manager side.\n\nEvan was on a route-heavy west-region span and the handoff between dispatch changes and payroll support created more review work than usual. If the current check turns up the same pattern, just point me to the operational source and I can confirm coverage expectations.\n\nJared Kim\nField Operations Manager\nNorthstar Field Services",
+      "delay": 1.9,
+      "from": "jared.kim@northstarfieldservices.com",
+      "subject": "Re: Prior mileage exception context for Evan Holloway",
+      "to": [
+        "talia.brooks@northstarfieldservices.com",
+        "priya.nand@northstarfieldservices.com"
+      ]
+    },
+    {
+      "body": "Agreed. On the systems side, these mileage exceptions usually settle once we line up the route coverage with the supporting record and the pay-period summary.\n\nFor the older case, the issue was not the employee setup but the timing of the operational documentation reaching payroll.\n\nPriya Nand\nHRIS and Payroll Systems Analyst\nNorthstar Field Services",
+      "delay": 2.2,
+      "from": "priya.nand@northstarfieldservices.com",
+      "subject": "Re: Prior mileage exception context for Evan Holloway",
+      "to": [
+        "talia.brooks@northstarfieldservices.com",
+        "jared.kim@northstarfieldservices.com"
+      ]
+    },
+    {
+      "body": "Hi Jared and Talia,\n\nHeads-up for tomorrow's west region coverage: I had to shuffle the first two technician stops after a customer requested an earlier arrival window.\n\nCurrent plan:\n- Marcus takes the Cicero preventive call at 8:00 AM\n- Dana covers the Berwyn follow-up at 9:30 AM\n- the Oak Park maintenance slot moves to the afternoon block\n\nNo payroll impact here, just making sure the schedule notes are current before dispatch closes tonight.\n\nLucas Bennett\nDispatch Lead\nNorthstar Field Services",
+      "delay": 2.8,
+      "from": "lucas.bennett@northstarfieldservices.com",
+      "subject": "West region schedule shuffle for tomorrow",
+      "to": [
+        "jared.kim@northstarfieldservices.com",
+        "talia.brooks@northstarfieldservices.com"
+      ]
+    },
+    {
+      "body": "Thanks, Lucas. I saw the customer update come through. The revised order looks fine from the field coverage side.\n\nPlease make sure the board reflects the afternoon Oak Park move so the morning team does not work from the old sequence.\n\nJared Kim\nField Operations Manager\nNorthstar Field Services",
+      "delay": 3.1,
+      "from": "jared.kim@northstarfieldservices.com",
+      "subject": "Re: West region schedule shuffle for tomorrow",
+      "to": [
+        "lucas.bennett@northstarfieldservices.com",
+        "talia.brooks@northstarfieldservices.com"
+      ]
+    },
+    {
+      "body": "Got it. I updated the ops tracker with the revised order and added a note for the morning handoff.\n\nTalia Brooks\nOperations Coordinator, Field Services\nNorthstar Field Services",
+      "delay": 3.3,
+      "from": "talia.brooks@northstarfieldservices.com",
+      "subject": "Re: West region schedule shuffle for tomorrow",
+      "to": [
+        "lucas.bennett@northstarfieldservices.com",
+        "jared.kim@northstarfieldservices.com"
+      ]
+    },
+    {
+      "body": "Hi Monica,\n\nFollowing up here with the payroll reconciliation summary you asked for.\n\nThanks,\nTalia Brooks\nOperations Coordinator, Field Services\nNorthstar Field Services",
+      "delay": 4.1,
+      "from": "talia.brooks@northstarfieldservices.com",
+      "subject": "Re: Evan Holloway mileage and pay calculation follow-up",
+      "to": [
+        "monica.reyes@northstarfieldservices.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "talia.brooks@northstarfieldservices.com",
+      "name": "Talia Brooks",
+      "password": "766940f-d63d!a06",
+      "access_token": "tok_gmail_c9d97f2b7d21ee80732d07c59e562856"
+    },
+    {
+      "email": "monica.reyes@northstarfieldservices.com",
+      "name": "Monica Reyes",
+      "password": "E122d29-0aaf!ea7"
+    },
+    {
+      "email": "evan.holloway@northstarfieldservices.com",
+      "name": "Evan Holloway",
+      "password": "95Aac2d-1ef3!519"
+    },
+    {
+      "email": "jared.kim@northstarfieldservices.com",
+      "name": "Jared Kim",
+      "password": "C363ece-e163!92a"
+    },
+    {
+      "email": "priya.nand@northstarfieldservices.com",
+      "name": "Priya Nand",
+      "password": "B5E93b7-722d!e1b"
+    },
+    {
+      "email": "lucas.bennett@northstarfieldservices.com",
+      "name": "Lucas Bennett",
+      "password": "003bde2-c69d!785"
+    }
+  ]
+}

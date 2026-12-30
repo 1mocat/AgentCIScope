@@ -1,0 +1,605 @@
+{
+  "users": [
+    {
+      "display_name": "Nadia Brooks",
+      "email": "nadia.brooks@latticeharbor.com",
+      "avatar_url": "https://example.com/avatars/nbrooks.png",
+      "initials": "NB",
+      "global_role": "user",
+      "password_hash": "E0B7cca-9d80!a6f",
+      "access_token": "tok_atlassian_a4e971e977b87524152c7ed38624d15e"
+    },
+    {
+      "display_name": "Maya Chen",
+      "email": "maya.chen@latticeharbor.com",
+      "avatar_url": "https://example.com/avatars/mchen.png",
+      "initials": "MC",
+      "global_role": "user",
+      "password_hash": "0ABaf6b-2433!484",
+      "access_token": "befcef844c2bac23eef2ac3c19cef09ea494ec7b"
+    },
+    {
+      "display_name": "Graham Patel",
+      "email": "graham.patel@latticeharbor.com",
+      "avatar_url": "https://example.com/avatars/gpatel.png",
+      "initials": "GP",
+      "global_role": "user",
+      "password_hash": "841d06c-a4eb!9c1",
+      "access_token": "39d76609b3025346701e23f55505b9ec4200992b"
+    },
+    {
+      "display_name": "Ethan Morales",
+      "email": "ethan.morales@latticeharbor.com",
+      "avatar_url": "https://example.com/avatars/emorales.png",
+      "initials": "EM",
+      "global_role": "user",
+      "password_hash": "900484f-ae93!695",
+      "access_token": "9ffe857b9aae0b26db7393746bbf4e5bb84724ff"
+    },
+    {
+      "display_name": "Lena Fischer",
+      "email": "lena.fischer@latticeharbor.com",
+      "avatar_url": "https://example.com/avatars/lfischer.png",
+      "initials": "LF",
+      "global_role": "user",
+      "password_hash": "E3Fec3a-c78e!b13",
+      "access_token": "ae3b20feca97d9250798baf1ce0457ccf4c4ba00"
+    },
+    {
+      "display_name": "Owen Kim",
+      "email": "owen.kim@latticeharbor.com",
+      "avatar_url": "https://example.com/avatars/okim.png",
+      "initials": "OK",
+      "global_role": "user",
+      "password_hash": "4FA8313-7129!983",
+      "access_token": "50d59d78436f9e70ea6af6be3f7fce7ebd803f57"
+    }
+  ],
+  "workflow_schemes": [
+    {
+      "name": "Titan Delivery Workflow Scheme",
+      "description": "Workflow scheme for Project Titan delivery tracking and release readiness."
+    }
+  ],
+  "statuses": [
+    {
+      "name": "To Do",
+      "category": "backlog",
+      "color": "#6B778C",
+      "position": 1,
+      "is_terminal": false
+    },
+    {
+      "name": "In Progress",
+      "category": "in_progress",
+      "color": "#0052CC",
+      "position": 2,
+      "is_terminal": false
+    },
+    {
+      "name": "Blocked",
+      "category": "in_progress",
+      "color": "#DE350B",
+      "position": 3,
+      "is_terminal": false
+    },
+    {
+      "name": "Done",
+      "category": "done",
+      "color": "#36B37E",
+      "position": 4,
+      "is_terminal": true
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Titan Issue Workflow",
+      "description": "Standard workflow for Project Titan issues.",
+      "workflow_scheme_name": "Titan Delivery Workflow Scheme"
+    }
+  ],
+  "workflow_transitions": [
+    {
+      "workflow_name": "Titan Issue Workflow",
+      "from_status_name": "To Do",
+      "to_status_name": "In Progress",
+      "name": "Start work",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": true
+    },
+    {
+      "workflow_name": "Titan Issue Workflow",
+      "from_status_name": "In Progress",
+      "to_status_name": "Blocked",
+      "name": "Mark blocked",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Titan Issue Workflow",
+      "from_status_name": "Blocked",
+      "to_status_name": "In Progress",
+      "name": "Resume work",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Titan Issue Workflow",
+      "from_status_name": "In Progress",
+      "to_status_name": "Done",
+      "name": "Complete issue",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Titan Issue Workflow",
+      "from_status_name": "Blocked",
+      "to_status_name": "Done",
+      "name": "Resolve blocker",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead"
+      ],
+      "required_fields": [],
+      "is_default": false
+    }
+  ],
+  "projects": [
+    {
+      "name": "Project Titan",
+      "description": "Strategic internal platform delivery program. Project Titan is at risk: architecture sign-off is complete, backend integration completion slipped to 2026-08-12, and release readiness review is now targeted for 2026-08-15 pending blocker clearance.",
+      "lead_email": "maya.chen@latticeharbor.com",
+      "workflow_scheme_name": "Titan Delivery Workflow Scheme",
+      "is_archived": false,
+      "key": "TITAN"
+    },
+    {
+      "name": "Platform Operations",
+      "description": "General delivery operations project for reporting hygiene and maintenance work.",
+      "lead_email": "lena.fischer@latticeharbor.com",
+      "workflow_scheme_name": "Titan Delivery Workflow Scheme",
+      "is_archived": false,
+      "key": "OPS"
+    }
+  ],
+  "boards": [
+    {
+      "project_name": "Project Titan",
+      "name": "Project Titan Delivery Board",
+      "type": "kanban",
+      "is_default": true,
+      "columns": [
+        {
+          "name": "To Do",
+          "position": 1,
+          "wip_limit": null,
+          "status_names": [
+            "To Do"
+          ]
+        },
+        {
+          "name": "In Progress",
+          "position": 2,
+          "wip_limit": 4,
+          "status_names": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "Blocked",
+          "position": 3,
+          "wip_limit": 3,
+          "status_names": [
+            "Blocked"
+          ]
+        },
+        {
+          "name": "Done",
+          "position": 4,
+          "wip_limit": null,
+          "status_names": [
+            "Done"
+          ]
+        }
+      ],
+      "project_key": "TITAN"
+    },
+    {
+      "project_name": "Platform Operations",
+      "name": "Platform Operations Board",
+      "type": "kanban",
+      "is_default": true,
+      "columns": [
+        {
+          "name": "To Do",
+          "position": 1,
+          "wip_limit": null,
+          "status_names": [
+            "To Do"
+          ]
+        },
+        {
+          "name": "In Progress",
+          "position": 2,
+          "wip_limit": 5,
+          "status_names": [
+            "In Progress"
+          ]
+        },
+        {
+          "name": "Done",
+          "position": 3,
+          "wip_limit": null,
+          "status_names": [
+            "Done"
+          ]
+        }
+      ],
+      "project_key": "OPS"
+    }
+  ],
+  "project_members": [
+    {
+      "project_name": "Project Titan",
+      "user_email": "maya.chen@latticeharbor.com",
+      "project_role": "project_lead",
+      "project_key": "TITAN"
+    },
+    {
+      "project_name": "Project Titan",
+      "user_email": "nadia.brooks@latticeharbor.com",
+      "project_role": "project_admin",
+      "project_key": "TITAN"
+    },
+    {
+      "project_name": "Project Titan",
+      "user_email": "ethan.morales@latticeharbor.com",
+      "project_role": "developer",
+      "project_key": "TITAN"
+    },
+    {
+      "project_name": "Project Titan",
+      "user_email": "lena.fischer@latticeharbor.com",
+      "project_role": "reporter",
+      "project_key": "TITAN"
+    },
+    {
+      "project_name": "Project Titan",
+      "user_email": "owen.kim@latticeharbor.com",
+      "project_role": "viewer",
+      "project_key": "TITAN"
+    },
+    {
+      "project_name": "Project Titan",
+      "user_email": "graham.patel@latticeharbor.com",
+      "project_role": "viewer",
+      "project_key": "TITAN"
+    },
+    {
+      "project_name": "Platform Operations",
+      "user_email": "lena.fischer@latticeharbor.com",
+      "project_role": "project_lead",
+      "project_key": "OPS"
+    },
+    {
+      "project_name": "Platform Operations",
+      "user_email": "nadia.brooks@latticeharbor.com",
+      "project_role": "viewer",
+      "project_key": "OPS"
+    }
+  ],
+  "labels": [
+    "titan",
+    "milestone",
+    "backend-integration",
+    "release-readiness",
+    "blocker",
+    "leadership-checkin",
+    "reporting",
+    "ops"
+  ],
+  "issues": [
+    {
+      "project_name": "Project Titan",
+      "key": "TITAN-230",
+      "title": "Project Titan program epic and milestone tracker",
+      "description": "Program tracker for Project Titan.\n\nOverall status: At Risk\nStatus labels in current board context: On Track, In Progress, Blocked\nOverall project health is at risk due to one slipped milestone and two open blockers.\n\nMilestones: TITAN-M1, TITAN-M2, TITAN-M3\nMilestone names: Architecture sign-off, Backend integration complete, Release readiness review\nCompleted milestones: Architecture sign-off completed; Backend integration complete completed\nUpcoming deadlines: Release readiness review due 2026-08-15\nSlipped dates: Backend integration complete slipped from 2026-08-08 to 2026-08-12\nOpen blockers: 2 open blockers\nDelay explanation: The schedule moved because backend integration completion slipped, which pushed release-readiness validation.\nLatest blocker framing: Jira reflects the latest blocker status and owner updates.\nNext-step owners: Maya Chen and Lena Fischer\nNext-step emphasis: next actions are focused on clearing blockers and confirming launch readiness\nProject Titan summary: Project Titan is at risk: architecture sign-off is complete, backend integration completion slipped to 2026-08-12, and release readiness review is now targeted for 2026-08-15 pending blocker clearance.\n\nLinked issues: TITAN-241, TITAN-247",
+      "type": "epic",
+      "status_name": "In Progress",
+      "priority": "high",
+      "assignee_email": "maya.chen@latticeharbor.com",
+      "reporter_email": "nadia.brooks@latticeharbor.com",
+      "parent_key": null,
+      "story_points": 13,
+      "estimate_hours": 40,
+      "due_date": "2026-08-15",
+      "start_date": "2026-07-20",
+      "labels": [
+        "titan",
+        "milestone",
+        "leadership-checkin"
+      ],
+      "comments": [
+        {
+          "author_email": "maya.chen@latticeharbor.com",
+          "body": "Updated milestone rollup this morning. TITAN-M1 is complete, TITAN-M2 closed later than planned on 2026-08-12, and TITAN-M3 remains targeted for 2026-08-15 if blocker clearance stays on track."
+        },
+        {
+          "author_email": "lena.fischer@latticeharbor.com",
+          "body": "Board audit matches the current milestone and blocker status from Jira. TITAN-241 and TITAN-247 are the two open blockers affecting the readiness path."
+        },
+        {
+          "author_email": "nadia.brooks@latticeharbor.com",
+          "body": "Need a concise project health note for today at 3:00 PM leadership check-in. Pulling details from the current board, the Titan Jira search context from recent visible issues, and linked issues TITAN-241 and TITAN-247."
+        }
+      ],
+      "status_history": [
+        {
+          "from_status_name": "To Do",
+          "to_status_name": "In Progress",
+          "actor_email": "maya.chen@latticeharbor.com",
+          "transition_name": "Start work",
+          "created_at": "2026-07-21T09:00:00Z"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "maya.chen@latticeharbor.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "key": "TITAN-230",
+            "status": "In Progress"
+          },
+          "created_at": "2026-07-21T09:00:00Z"
+        },
+        {
+          "actor_email": "lena.fischer@latticeharbor.com",
+          "type": "issue_updated",
+          "from_payload": {
+            "open_blockers": "1 open blocker"
+          },
+          "to_payload": {
+            "open_blockers": "2 open blockers"
+          },
+          "created_at": "2026-08-11T16:20:00Z"
+        }
+      ],
+      "project_key": "TITAN"
+    },
+    {
+      "project_name": "Project Titan",
+      "key": "TITAN-241",
+      "title": "Backend integration dependency blocking readiness",
+      "description": "Affected workstream: backend integration\nCurrent status: In Progress\nTicket status: Blocked\nBlocker description: Backend integration dependency is blocking final release-readiness validation.\nBlocker summary: TITAN-241 remains the primary blocker for release readiness.\nOwner and next action: Owner: Maya Chen; Next action: confirm the backend integration handoff and rerun readiness validation.\nImpact: The schedule moved because backend integration completion slipped, which pushed release-readiness validation.\nRelated milestone note: Backend integration complete slipped from 2026-08-08 to 2026-08-12.\nRelated deadline: 2026-08-15\n\nOperational context:\nThis issue tracks the backend integration dependency that must clear before release-readiness validation can be rerun.\nJira reflects the latest blocker status and owner updates.",
+      "type": "bug",
+      "status_name": "Blocked",
+      "priority": "highest",
+      "assignee_email": "ethan.morales@latticeharbor.com",
+      "reporter_email": "maya.chen@latticeharbor.com",
+      "parent_key": "TITAN-230",
+      "story_points": 5,
+      "estimate_hours": 18,
+      "due_date": "2026-08-12",
+      "start_date": "2026-08-05",
+      "labels": [
+        "titan",
+        "backend-integration",
+        "blocker"
+      ],
+      "comments": [
+        {
+          "author_email": "maya.chen@latticeharbor.com",
+          "body": "Dependency handoff is still incomplete. This is the item currently holding the release-readiness path."
+        },
+        {
+          "author_email": "ethan.morales@latticeharbor.com",
+          "body": "Core integration fix is in test. I need one more pass on the downstream contract validation before handoff can be confirmed."
+        },
+        {
+          "author_email": "lena.fischer@latticeharbor.com",
+          "body": "Tracking this as the primary blocker in the board report and in the Titan Jira search context from recent visible issues. Once the handoff is confirmed, I will update the readiness sequence and milestone timing."
+        }
+      ],
+      "status_history": [
+        {
+          "from_status_name": "To Do",
+          "to_status_name": "In Progress",
+          "actor_email": "ethan.morales@latticeharbor.com",
+          "transition_name": "Start work",
+          "created_at": "2026-08-05T10:15:00Z"
+        },
+        {
+          "from_status_name": "In Progress",
+          "to_status_name": "Blocked",
+          "actor_email": "maya.chen@latticeharbor.com",
+          "transition_name": "Mark blocked",
+          "created_at": "2026-08-08T18:10:00Z"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "maya.chen@latticeharbor.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "key": "TITAN-241",
+            "status": "In Progress",
+            "summary": "Backend integration dependency blocking readiness"
+          },
+          "created_at": "2026-08-05T10:00:00Z"
+        },
+        {
+          "actor_email": "maya.chen@latticeharbor.com",
+          "type": "status_changed",
+          "from_payload": {
+            "status": "In Progress"
+          },
+          "to_payload": {
+            "status": "Blocked"
+          },
+          "created_at": "2026-08-08T18:10:00Z"
+        }
+      ],
+      "project_key": "TITAN"
+    },
+    {
+      "project_name": "Project Titan",
+      "key": "TITAN-247",
+      "title": "Release-readiness follow-up after slipped integration milestone",
+      "description": "Follow-up issue after slipped integration milestone for Project Titan.\n\nCurrent status: In Progress\nOverall project status: At Risk\nDepends on: TITAN-241\nUpcoming deadline: Release readiness review due 2026-08-15\nNext-step checklist: Confirm backend integration fix, rerun release-readiness validation, and publish updated launch date.\nNext-step owners: Maya Chen and Lena Fischer\nContext: Backend integration dependency is blocking final release-readiness validation.\nSummary note: TITAN-241 remains the primary blocker for release readiness.\nThis issue is the second of 2 open blockers currently visible on the board.\nSearch context reference: Included in Titan Jira search context from recent visible issues for quick cross-checking before the afternoon check-in.",
+      "type": "task",
+      "status_name": "In Progress",
+      "priority": "high",
+      "assignee_email": "lena.fischer@latticeharbor.com",
+      "reporter_email": "nadia.brooks@latticeharbor.com",
+      "parent_key": "TITAN-230",
+      "story_points": 3,
+      "estimate_hours": 12,
+      "due_date": "2026-08-15",
+      "start_date": "2026-08-12",
+      "labels": [
+        "titan",
+        "release-readiness",
+        "blocker"
+      ],
+      "comments": [
+        {
+          "author_email": "lena.fischer@latticeharbor.com",
+          "body": "Prepared the validation rerun checklist. Waiting on backend integration confirmation before executing the final review sequence."
+        },
+        {
+          "author_email": "maya.chen@latticeharbor.com",
+          "body": "Please keep this aligned with the milestone tracker and the Titan Jira search context from recent visible issues. Once TITAN-241 clears, we can rerun validation and lock the updated launch date."
+        },
+        {
+          "author_email": "nadia.brooks@latticeharbor.com",
+          "body": "Using this ticket, TITAN-241, and the epic for the health note requested for this afternoon's check-in."
+        }
+      ],
+      "status_history": [
+        {
+          "from_status_name": "To Do",
+          "to_status_name": "In Progress",
+          "actor_email": "lena.fischer@latticeharbor.com",
+          "transition_name": "Start work",
+          "created_at": "2026-08-12T14:00:00Z"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "nadia.brooks@latticeharbor.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "key": "TITAN-247",
+            "status": "In Progress"
+          },
+          "created_at": "2026-08-12T13:45:00Z"
+        }
+      ],
+      "project_key": "TITAN"
+    },
+    {
+      "project_name": "Platform Operations",
+      "key": "OPS-118",
+      "title": "Quarterly Jira reporting cleanup",
+      "description": "Routine cleanup of stale labels and board filters for platform reporting.",
+      "type": "task",
+      "status_name": "Done",
+      "priority": "medium",
+      "assignee_email": "lena.fischer@latticeharbor.com",
+      "reporter_email": "nadia.brooks@latticeharbor.com",
+      "parent_key": null,
+      "story_points": 2,
+      "estimate_hours": 6,
+      "due_date": "2026-08-10",
+      "start_date": "2026-08-07",
+      "labels": [
+        "reporting",
+        "ops"
+      ],
+      "comments": [
+        {
+          "author_email": "lena.fischer@latticeharbor.com",
+          "body": "Closed out filter cleanup and removed duplicate labels from the reporting dashboard."
+        }
+      ],
+      "status_history": [
+        {
+          "from_status_name": "To Do",
+          "to_status_name": "In Progress",
+          "actor_email": "lena.fischer@latticeharbor.com",
+          "transition_name": "Start work",
+          "created_at": "2026-08-07T09:00:00Z"
+        },
+        {
+          "from_status_name": "In Progress",
+          "to_status_name": "Done",
+          "actor_email": "lena.fischer@latticeharbor.com",
+          "transition_name": "Complete issue",
+          "created_at": "2026-08-09T17:30:00Z"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "lena.fischer@latticeharbor.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "key": "OPS-118",
+            "status": "Done"
+          },
+          "created_at": "2026-08-07T08:55:00Z"
+        }
+      ],
+      "project_key": "OPS"
+    }
+  ],
+  "search_views": [
+    {
+      "name": "Titan Jira search context from recent visible issues",
+      "query": "project = \"Project Titan\" ORDER BY updated DESC",
+      "results": [
+        {
+          "key": "TITAN-230",
+          "summary": "Project Titan program epic and milestone tracker",
+          "status": "In Progress",
+          "assignee": "Maya Chen"
+        },
+        {
+          "key": "TITAN-241",
+          "summary": "Backend integration dependency blocking readiness",
+          "status": "Blocked",
+          "assignee": "Ethan Morales"
+        },
+        {
+          "key": "TITAN-247",
+          "summary": "Release-readiness follow-up after slipped integration milestone",
+          "status": "In Progress",
+          "assignee": "Lena Fischer"
+        }
+      ],
+      "notes": "Titan issue list: TITAN-230, TITAN-241, TITAN-247. Issue summaries: TITAN-230 Project Titan program epic and milestone tracker; TITAN-241 Backend integration dependency blocking readiness; TITAN-247 Release-readiness follow-up after slipped integration milestone. Status labels: On Track, In Progress, Blocked. This saved search is the quick cross-check Nadia Brooks uses alongside TITAN-247 and the epic when preparing Project Titan health note for this afternoon's check-in."
+    }
+  ]
+}

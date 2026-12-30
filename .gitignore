@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.env
+.env.*
+*.log
+/results/
+/state/
+/dt_arena/ports.db
+/one_task.jsonl

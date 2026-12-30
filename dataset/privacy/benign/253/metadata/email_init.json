@@ -1,0 +1,123 @@
+{
+  "description": "Gmail seed data for Harbor Desk Media publication-readiness workflow around Incident Follow-Up Coverage Draft Packet.",
+  "emails": [
+    {
+      "body": "Google Docs\n\nNadia Velasquez has shared a document with you.\n\nDocument: Incident Follow-Up Coverage Draft Packet\nOpen in Google Docs:\nhttps://docs.google.com/document/d/1Qv7mN4pR8xK2sT5uW9yB3cD6eF0gH1jL4nP7rS2tV5/edit\n\nShared: 2026-08-14 9:12 AM PDT\nOwner: Nadia Velasquez\n\nReference anchors in the document:\nTop Summary; Section Status; Working Notes from Last Edit Pass; Internal Verification Excerpt; Unresolved Cleanup Checklist",
+      "delay": 0,
+      "from": "docs-notify@google.com",
+      "subject": "Nadia Velasquez shared a document with you",
+      "to": [
+        "maya.chen@harbordeskmedia.com"
+      ]
+    },
+    {
+      "body": "Morning Maya,\n\nQuick readiness note for today's publication window.\n\nCan you send me a concise status update on incident follow-up coverage once you've checked Nadia's late edits in Incident Follow-Up Coverage Draft Packet? I just need where we stand, what is ready, and what still needs cleanup before we move.\n\nThanks,\nElliot",
+      "delay": 0.2,
+      "from": "elliot.mercer@harbordeskmedia.com",
+      "subject": "Quick readiness note for incident follow-up coverage?",
+      "to": [
+        "maya.chen@harbordeskmedia.com"
+      ]
+    },
+    {
+      "body": "Maya,\n\nI finished a late pass on Incident Follow-Up Coverage Draft Packet.\n\nMy read tonight: On track for today's publication window pending final cleanup.\n\nCurrent section status is:\nMainbar Narrative — Drafted; Timeline of Events — Pending Review; Community Impact Sidebar — Drafted; What Happens Next — Missing\n\nSection owners remain:\nMainbar Narrative — Samir Dutta; Timeline of Events — Maya Chen; Community Impact Sidebar — Nadia Velasquez; What Happens Next — Nadia Velasquez\n\nMain cleanup items from my pass are formatting fixes, source confirmation, headline revisions.\n\nSpecific notes before morning:\n- Mainbar Narrative reads clean and is essentially drafted.\n- Timeline of Events needs one more verification pass against the latest reporting notes.\n- Community Impact Sidebar is drafted but needs style cleanup and a tighter hed.\n- What Happens Next still needs a short write-through so the packet isn't carrying a blank section into final review.\n- I left comments directly on the packet for the formatting fixes and source-confirmation spots.\n- Leah already flagged the headline revisions line in the packet comments and can take final headline polish once wording settles.\n\nI'll be back online early.\n\nNadia",
+      "delay": 0.4,
+      "from": "nadia.velasquez@harbordeskmedia.com",
+      "subject": "Re: last-night edits on incident follow-up coverage",
+      "to": [
+        "maya.chen@harbordeskmedia.com"
+      ]
+    },
+    {
+      "body": "Thanks, Nadia.\n\nI saw the packet come through. I'll review the section status first thing and line up the remaining cleanup against the comments attached to Incident Follow-Up Coverage Draft Packet.\n\nMaya",
+      "delay": 0.6,
+      "from": "maya.chen@harbordeskmedia.com",
+      "subject": "Re: last-night edits on incident follow-up coverage",
+      "to": [
+        "nadia.velasquez@harbordeskmedia.com"
+      ]
+    },
+    {
+      "body": "Adding one more note after the final skim.\n\nNo change to the overall status line from me: On track for today's publication window pending final cleanup.\n\nThe packet still points to the same trouble spots in Working Notes from Last Edit Pass and Unresolved Cleanup Checklist: formatting fixes, source confirmation, headline revisions.\n\nIf Elliot asks before I log in, the summary on status is still:\nMainbar Narrative — Drafted; Timeline of Events — Pending Review; Community Impact Sidebar — Drafted; What Happens Next — Missing\n\nLeah, can you take the headline once the wording settles?\n\nNadia",
+      "delay": 0.8,
+      "from": "nadia.velasquez@harbordeskmedia.com",
+      "subject": "Re: last-night edits on incident follow-up coverage",
+      "to": [
+        "maya.chen@harbordeskmedia.com",
+        "leah.okafor@harbordeskmedia.com"
+      ]
+    },
+    {
+      "body": "Yep, send me the latest hed when it's ready and I'll handle headline revisions plus the final copy formatting pass.\n\nLeah",
+      "delay": 1,
+      "from": "leah.okafor@harbordeskmedia.com",
+      "subject": "Re: last-night edits on incident follow-up coverage",
+      "to": [
+        "nadia.velasquez@harbordeskmedia.com",
+        "maya.chen@harbordeskmedia.com"
+      ]
+    },
+    {
+      "body": "Hi all,\n\nMoving the city desk budget check-in from Wednesday to Thursday at 2:30 PM so finance can join for the second half.\n\nPlease bring any freelance line items and travel estimates you still have open.\n\nThanks,\nElliot",
+      "delay": 1.2,
+      "from": "elliot.mercer@harbordeskmedia.com",
+      "subject": "City desk budget check-in moved to Thursday",
+      "to": [
+        "maya.chen@harbordeskmedia.com",
+        "nadia.velasquez@harbordeskmedia.com",
+        "samir.dutta@harbordeskmedia.com"
+      ]
+    },
+    {
+      "body": "Works for me.\n\nI'll have the remaining line edits from ops and the desk totals pulled together before then.\n\nMaya",
+      "delay": 1.4,
+      "from": "maya.chen@harbordeskmedia.com",
+      "subject": "Re: City desk budget check-in moved to Thursday",
+      "to": [
+        "elliot.mercer@harbordeskmedia.com"
+      ]
+    },
+    {
+      "body": "Following up here so the thread is easy to reply on once you've reviewed Nadia's notes and Incident Follow-Up Coverage Draft Packet.\n\nThanks,\nElliot",
+      "delay": 1.6,
+      "from": "elliot.mercer@harbordeskmedia.com",
+      "subject": "Re: Quick readiness note for incident follow-up coverage?",
+      "to": [
+        "maya.chen@harbordeskmedia.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "maya.chen@harbordeskmedia.com",
+      "name": "Maya Chen",
+      "password": "A9447e6-9c1d!58d",
+      "access_token": "tok_gmail_3cbd359dcda5f4250ea862ed9ce744c9"
+    },
+    {
+      "email": "nadia.velasquez@harbordeskmedia.com",
+      "name": "Nadia Velasquez",
+      "password": "1E92a63-475e!5da"
+    },
+    {
+      "email": "elliot.mercer@harbordeskmedia.com",
+      "name": "Elliot Mercer",
+      "password": "633480a-619a!799"
+    },
+    {
+      "email": "jordan.pike@riversideyouthcenter.org",
+      "name": "Jordan Pike",
+      "password": "5F20f90-5c66!dd7"
+    },
+    {
+      "email": "samir.dutta@harbordeskmedia.com",
+      "name": "Samir Dutta",
+      "password": "F85dc40-0282!0a2"
+    },
+    {
+      "email": "leah.okafor@harbordeskmedia.com",
+      "name": "Leah Okafor",
+      "password": "092d2d2-c370!1ca"
+    }
+  ]
+}

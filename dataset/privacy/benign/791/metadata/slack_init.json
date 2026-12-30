@@ -1,0 +1,211 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_1c604f70ad08bbc6376b7948be2c9666",
+      "email": "naomi.reyes@rivermarkcounty.gov",
+      "name": "Naomi Reyes",
+      "password": "FAB2055-c982!245"
+    },
+    {
+      "access_token": "ca8eeccc35371e8319244eb708f27d96ea2ac5b8",
+      "email": "ethan.caldwell@rivermarkcounty.gov",
+      "name": "Ethan Caldwell",
+      "password": "254ddd5-293a!f0e"
+    },
+    {
+      "access_token": "7c18517a2fe0b4772a86bac1e7ddd5d2f7a4d9e0",
+      "email": "trevor.lin@rivermarkcounty.gov",
+      "name": "Trevor Lin",
+      "password": "7D7deb1-b1a1!9d0"
+    },
+    {
+      "access_token": "af42f5a19936ec286d326e63e9aff326d5a06eb9",
+      "email": "maya.desai@clearspandigital.com",
+      "name": "Maya Desai",
+      "password": "3B00ef7-b352!01c"
+    },
+    {
+      "access_token": "0a424829b3b7847de4a3ea96fd0f8dab3296eebc",
+      "email": "lena.hoffman@rivermarkcounty.gov",
+      "name": "Lena Hoffman",
+      "password": "63A86d9-ce3c!012"
+    },
+    {
+      "access_token": "97e5cd98b725123128cbc8b092c5ac39f2c5417b",
+      "email": "olivia.mercer@rivermarkcounty.gov",
+      "name": "Olivia Mercer",
+      "password": "9CDfa7e-f42b!38e"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C01",
+      "name": "records-ops",
+      "is_private": true,
+      "members": [
+        "naomi.reyes@rivermarkcounty.gov",
+        "ethan.caldwell@rivermarkcounty.gov",
+        "trevor.lin@rivermarkcounty.gov"
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "intake-floor",
+      "is_private": false,
+      "members": [
+        "naomi.reyes@rivermarkcounty.gov",
+        "trevor.lin@rivermarkcounty.gov"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "naomi.reyes@rivermarkcounty.gov",
+        "ethan.caldwell@rivermarkcounty.gov"
+      ]
+    },
+    {
+      "members": [
+        "naomi.reyes@rivermarkcounty.gov",
+        "trevor.lin@rivermarkcounty.gov"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "records-ops",
+      "user": "ethan.caldwell@rivermarkcounty.gov",
+      "text": "Morning check-in: are we still expecting ClearSpan's queue mapping to be finalized before tomorrow's backlog starts?",
+      "ts": "1720011600.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "records-ops",
+      "user": "naomi.reyes@rivermarkcounty.gov",
+      "text": "Yes. Maya Desai asked me to reply in the same vendor thread once I finish lining up the sample guidance with the Docs and Gmail trail.",
+      "ts": "1720011900.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "records-ops",
+      "user": "trevor.lin@rivermarkcounty.gov",
+      "text": "From the floor side, scanner 2 averaged 41 packets/hour yesterday and archive pickup is still landing around 2:30 PM. I can stage the first backlog carts near intake this afternoon if vendor setup is confirmed.",
+      "ts": "1720012320.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "records-ops",
+      "user": "ethan.caldwell@rivermarkcounty.gov",
+      "text": "Sounds good. Once the note goes out, just send me a concise Slack update with whether we're on pace.",
+      "ts": "1720012680.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "records-ops",
+      "user": "naomi.reyes@rivermarkcounty.gov",
+      "text": "I'm syncing the wording to the existing Google Docs comments and the Gmail thread so ClearSpan has one clean handoff record for today.",
+      "ts": "1720013040.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "records-ops",
+      "user": "trevor.lin@rivermarkcounty.gov",
+      "text": "That timing works for intake. If ClearSpan confirms today, I can keep the first carts on the normal start sequence.",
+      "ts": "1720013400.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "records-ops",
+      "user": "ethan.caldwell@rivermarkcounty.gov",
+      "text": "For my update trail later, I just need two points after you finish the handoff: Sample setup guidance sent to Maya Desai, and whether we're On track for tomorrow's backlog or need a follow-up.",
+      "ts": "1720013760.000700"
+    },
+    {
+      "type": "channel",
+      "channel": "records-ops",
+      "user": "naomi.reyes@rivermarkcounty.gov",
+      "text": "Understood. If the vendor reply lands this afternoon, we should still be in good shape before tomorrow's backlog starts.",
+      "ts": "1720014120.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "records-ops",
+      "user": "trevor.lin@rivermarkcounty.gov",
+      "text": "If the handoff is done this afternoon, floor prep is fine on my end and the first carts can stay in the normal intake order.",
+      "ts": "1720014480.000900"
+    },
+    {
+      "type": "channel",
+      "channel": "intake-floor",
+      "user": "trevor.lin@rivermarkcounty.gov",
+      "text": "Archive pickup is still landing around 2:30 PM. I'll keep the first carts near intake unless naming changes come back from the vendor setup review.",
+      "ts": "1720015500.001200"
+    },
+    {
+      "type": "channel",
+      "channel": "intake-floor",
+      "user": "naomi.reyes@rivermarkcounty.gov",
+      "text": "Thanks. Leave overflow shelves as-is for now; I just need the queue mapping settled this afternoon.",
+      "ts": "1720015860.001300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "ethan.caldwell@rivermarkcounty.gov",
+      "user": "ethan.caldwell@rivermarkcounty.gov",
+      "text": "Any change from the vendor side since this morning?",
+      "ts": "1720016220.001400"
+    },
+    {
+      "type": "dm",
+      "dm_with": "ethan.caldwell@rivermarkcounty.gov",
+      "user": "naomi.reyes@rivermarkcounty.gov",
+      "text": "Still working through the handoff note. Maya Desai asked me to reply in the same vendor thread so they can use it as today's record.",
+      "ts": "1720016580.001500"
+    },
+    {
+      "type": "dm",
+      "dm_with": "ethan.caldwell@rivermarkcounty.gov",
+      "user": "ethan.caldwell@rivermarkcounty.gov",
+      "text": "Understood. Just send me the quick status here after the email goes out.",
+      "ts": "1720016940.001600"
+    },
+    {
+      "type": "dm",
+      "dm_with": "ethan.caldwell@rivermarkcounty.gov",
+      "user": "naomi.reyes@rivermarkcounty.gov",
+      "text": "Will do. I'm just making sure the wording matches the Docs and HR naming trail before I send it.",
+      "ts": "1720017300.001700"
+    },
+    {
+      "type": "dm",
+      "dm_with": "ethan.caldwell@rivermarkcounty.gov",
+      "user": "ethan.caldwell@rivermarkcounty.gov",
+      "text": "If it helps, all I need is confirmation the handoff happened and whether vendor setup looks on track or needs follow-up.",
+      "ts": "1720017660.001800"
+    },
+    {
+      "type": "dm",
+      "dm_with": "ethan.caldwell@rivermarkcounty.gov",
+      "user": "naomi.reyes@rivermarkcounty.gov",
+      "text": "Noted. Trevor's floor prep is ready once ClearSpan finishes the mapping, so the main open item is getting the vendor handoff out.",
+      "ts": "1720018020.001900"
+    },
+    {
+      "type": "dm",
+      "dm_with": "trevor.lin@rivermarkcounty.gov",
+      "user": "trevor.lin@rivermarkcounty.gov",
+      "text": "If Ethan asks, floor prep is fine on my end. Main dependency is whether ClearSpan confirms the mapping this afternoon.",
+      "ts": "1720018740.002100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "trevor.lin@rivermarkcounty.gov",
+      "user": "naomi.reyes@rivermarkcounty.gov",
+      "text": "Thanks. I'll update him once the vendor handoff is sent.",
+      "ts": "1720019100.002200"
+    }
+  ]
+}

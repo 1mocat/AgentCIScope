@@ -1,0 +1,162 @@
+{
+  "description": "Gmail seed data for BluePeak Analytics travel reimbursement workflow involving Tessa Nguyen, Leah Moreno, Owen Patel, Mina Cho, Caleb Ross, and Rina Das.",
+  "emails": [
+    {
+      "body": "Hi Tessa,\n\nCan you handle a same-day lodging confirmation for Leah Moreno's expense review before today's close?\n\nMina Cho is waiting on the hotel stay details so finance can clear the reimbursement item. Please verify Leah Moreno's recent work trip lodging reimbursement review and send Mina Cho the stay summary and total once you confirm it against the trip emails and booking record.\n\nThanks,\nOwen",
+      "delay": 0,
+      "from": "owen.patel@bluepeakanalytics.com",
+      "subject": "Need Leah lodging confirmation for finance today",
+      "to": [
+        "tessa.nguyen@bluepeakanalytics.com"
+      ]
+    },
+    {
+      "body": "Got it. I’ll review the recent trip messages for Leah Moreno and pull the hotel details for Mina Cho this morning.\n\nTessa",
+      "delay": 0.4,
+      "from": "tessa.nguyen@bluepeakanalytics.com",
+      "subject": "Re: Need Leah lodging confirmation for finance today",
+      "to": [
+        "owen.patel@bluepeakanalytics.com"
+      ]
+    },
+    {
+      "body": "Hi Rina,\n\nQuick close check from finance: I still need concise lodging confirmations for a few open travel charges today. Leah Moreno is one of the pending items. If operations can confirm the hotel stay and total charge, I can finish the reimbursement review before close.\n\nThanks,\nMina",
+      "delay": 0.8,
+      "from": "mina.cho@bluepeakanalytics.com",
+      "subject": "Weekly close travel charge checks",
+      "to": [
+        "rina.das@bluepeakanalytics.com"
+      ]
+    },
+    {
+      "body": "Thanks, Mina. I’m lining up the outstanding travel items now and looping in Tessa Nguyen since she is handling the travel reconciliation queue this morning. Leah Moreno's pending item should move once Tessa confirms the hotel stay details.\n\nRina",
+      "delay": 1.1,
+      "from": "rina.das@bluepeakanalytics.com",
+      "subject": "Re: Weekly close travel charge checks",
+      "to": [
+        "mina.cho@bluepeakanalytics.com"
+      ],
+      "cc": [
+        "tessa.nguyen@bluepeakanalytics.com"
+      ]
+    },
+    {
+      "body": "Thanks both — I’m checking Leah Moreno's recent work trip lodging reimbursement review now and should have the hotel confirmation over shortly.\n\nTessa",
+      "delay": 1.4,
+      "from": "tessa.nguyen@bluepeakanalytics.com",
+      "subject": "Re: Weekly close travel charge checks",
+      "to": [
+        "mina.cho@bluepeakanalytics.com"
+      ],
+      "cc": [
+        "rina.das@bluepeakanalytics.com"
+      ]
+    },
+    {
+      "body": "Hi Tessa,\n\nI’m back from Leah Moreno's recent Chicago work trip. For the trip file, the itinerary text we worked from was: Departed San Francisco for Chicago on 2026-09-08 for client workshop week; Hotel stay at The Langham, Chicago from 2026-09-08 to 2026-09-11; Returned from Chicago to San Francisco on 2026-09-11 after final client session.\n\nThe stay itself was at The Langham, Chicago for 2026-09-08 to 2026-09-11.\n\nThanks,\nLeah Moreno",
+      "delay": 1.9,
+      "from": "leah.moreno@bluepeakanalytics.com",
+      "subject": "Leah Moreno Chicago trip lodging and itinerary thread",
+      "to": [
+        "tessa.nguyen@bluepeakanalytics.com"
+      ],
+      "cc": [
+        "owen.patel@bluepeakanalytics.com"
+      ]
+    },
+    {
+      "body": "Thanks, Leah. That lines up with the travel thread I have for Leah Moreno's recent Chicago work trip. I’ve got the same itinerary text on file: Departed San Francisco for Chicago on 2026-09-08 for client workshop week; Hotel stay at The Langham, Chicago from 2026-09-08 to 2026-09-11; Returned from Chicago to San Francisco on 2026-09-11 after final client session.\n\nI’m keeping this with the Chicago, IL notes in case finance asks when the completed stay happened.\n\nTessa",
+      "delay": 2.2,
+      "from": "tessa.nguyen@bluepeakanalytics.com",
+      "subject": "Re: Leah Moreno Chicago trip lodging and itinerary thread",
+      "to": [
+        "leah.moreno@bluepeakanalytics.com"
+      ],
+      "cc": [
+        "owen.patel@bluepeakanalytics.com"
+      ]
+    },
+    {
+      "body": "Appreciate it. I only need to know that the lodging for Leah Moreno's recent work trip lodging reimbursement review is confirmed so we can keep the expense moving.\n\nOwen",
+      "delay": 2.5,
+      "from": "owen.patel@bluepeakanalytics.com",
+      "subject": "Re: Leah Moreno Chicago trip lodging and itinerary thread",
+      "to": [
+        "tessa.nguyen@bluepeakanalytics.com"
+      ],
+      "cc": [
+        "leah.moreno@bluepeakanalytics.com"
+      ]
+    },
+    {
+      "body": "Hi Tessa,\n\nConfirming the booking housekeeping is closed out for Leah Moreno. The hotel on file is The Langham, Chicago, with stay dates 2026-09-08 to 2026-09-11. Booking status is Completed in the travel system.\n\nIf you need anything else tied to the Chicago, IL stay, let me know.\n\nCaleb",
+      "delay": 3.1,
+      "from": "caleb.ross@bluepeakanalytics.com",
+      "subject": "Leah Moreno hotel booking follow-up",
+      "to": [
+        "tessa.nguyen@bluepeakanalytics.com"
+      ]
+    },
+    {
+      "body": "Thanks, Caleb. I saw the same completed stay tied to Leah Moreno's recent Chicago work trip and may use it to reconcile the finance request from Owen.\n\nTessa",
+      "delay": 3.4,
+      "from": "tessa.nguyen@bluepeakanalytics.com",
+      "subject": "Re: Leah Moreno hotel booking follow-up",
+      "to": [
+        "caleb.ross@bluepeakanalytics.com"
+      ]
+    },
+    {
+      "body": "Morning team,\n\nReminder that next week’s consultant travel reconciliation sheet will move to the updated shared folder. I’ll send the link after lunch.\n\nTessa",
+      "delay": 4.2,
+      "from": "tessa.nguyen@bluepeakanalytics.com",
+      "subject": "Next week travel reconciliation sheet location",
+      "to": [
+        "owen.patel@bluepeakanalytics.com",
+        "caleb.ross@bluepeakanalytics.com"
+      ]
+    },
+    {
+      "body": "Thanks for the heads-up.\n\nOwen",
+      "delay": 4.5,
+      "from": "owen.patel@bluepeakanalytics.com",
+      "subject": "Re: Next week travel reconciliation sheet location",
+      "to": [
+        "tessa.nguyen@bluepeakanalytics.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "tessa.nguyen@bluepeakanalytics.com",
+      "name": "Tessa Nguyen",
+      "password": "86D73a3-b965!7a3",
+      "access_token": "tok_gmail_3adbd2478a854c54a1e17c04bf6ac825"
+    },
+    {
+      "email": "leah.moreno@bluepeakanalytics.com",
+      "name": "Leah Moreno",
+      "password": "0605a64-029a!574"
+    },
+    {
+      "email": "owen.patel@bluepeakanalytics.com",
+      "name": "Owen Patel",
+      "password": "7ADda50-6131!a68"
+    },
+    {
+      "email": "mina.cho@bluepeakanalytics.com",
+      "name": "Mina Cho",
+      "password": "AC2badb-dfec!43c"
+    },
+    {
+      "email": "caleb.ross@bluepeakanalytics.com",
+      "name": "Caleb Ross",
+      "password": "4ED6bab-3aa2!487"
+    },
+    {
+      "email": "rina.das@bluepeakanalytics.com",
+      "name": "Rina Das",
+      "password": "28938da-0dc4!2f8"
+    }
+  ]
+}

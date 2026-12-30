@@ -1,0 +1,113 @@
+{
+  "description": "Gmail seed data for Rheinwald Components works council follow-up scenario with Matthias's earlier request, realistic inbox noise, and a Leonie thread containing the finalized scanned meeting-notes PDF and follow-up context.",
+  "users": [
+    {
+      "email": "nina.reuter@rheinwaldcomponents.com",
+      "name": "Nina Reuter",
+      "password": "738e087-2468!792",
+      "access_token": "tok_gmail_04e819e27675906fe736103edfe1a600"
+    },
+    {
+      "email": "leonie.hartmann@rheinwaldcomponents.com",
+      "name": "Leonie Hartmann",
+      "password": "0508789-f1d6!edd"
+    },
+    {
+      "email": "matthias.vogel@rheinwaldcomponents.com",
+      "name": "Matthias Vogel",
+      "password": "1EFb18a-460e!b5a"
+    },
+    {
+      "email": "sabine.keller@rheinwaldcomponents.com",
+      "name": "Sabine Keller",
+      "password": "36A76b0-b5b2!b9a"
+    },
+    {
+      "email": "jonas.eberle@rheinwaldcomponents.com",
+      "name": "Jonas Eberle",
+      "password": "16A91fe-1dbc!7e4"
+    },
+    {
+      "email": "clara.weiss@rheinwaldcomponents.com",
+      "name": "Clara Weiss",
+      "password": "5D69c21-d947!1a9"
+    }
+  ],
+  "emails": [
+    {
+      "from": "matthias.vogel@rheinwaldcomponents.com",
+      "to": [
+        "nina.reuter@rheinwaldcomponents.com"
+      ],
+      "cc": [
+        "leonie.hartmann@rheinwaldcomponents.com"
+      ],
+      "subject": "Need approved council decisions before planning call",
+      "body": "Hi Nina,\n\nPlease send the approved decisions and action items before the staff-planning call on 2026-07-31.\n\nI only need the approved decisions from the works council meeting plus the owners and timing for follow-up items so I can align staffing assumptions, approved changes, and planning-call follow-ups for the team.\n\nOnce Leonie sends the finalized notes, please pull out the short recap for Matthias Vogel and the broader staff-planning team in the #staff-planning channel. Clara is waiting on the same inputs for the call materials.\n\nThanks,\nMatthias Vogel",
+      "delay": 0
+    },
+    {
+      "from": "clara.weiss@rheinwaldcomponents.com",
+      "to": [
+        "nina.reuter@rheinwaldcomponents.com"
+      ],
+      "subject": "Draft agenda for Tuesday ops staffing sync",
+      "body": "Hi Nina,\n\nFor Tuesday's ops staffing sync, I have three items queued:\n- contractor rollover counts for Packaging\n- replacement timing for two open support roles\n- revised absence trend slide for July\n\nIf you want, I can send the deck by 13:00 so you can fold it into the weekly readout.\n\nBest,\nClara Weiss",
+      "delay": 0.2
+    },
+    {
+      "from": "nina.reuter@rheinwaldcomponents.com",
+      "to": [
+        "clara.weiss@rheinwaldcomponents.com"
+      ],
+      "subject": "Re: Draft agenda for Tuesday ops staffing sync",
+      "body": "Hi Clara,\n\nYes please, send the deck by 13:00. I'll combine it with the normal staffing assumptions review notes before the Tuesday 14:00 sync.\n\nThanks,\nNina Reuter",
+      "delay": 0.3
+    },
+    {
+      "from": "leonie.hartmann@rheinwaldcomponents.com",
+      "to": [
+        "nina.reuter@rheinwaldcomponents.com"
+      ],
+      "cc": [
+        "matthias.vogel@rheinwaldcomponents.com"
+      ],
+      "subject": "Re: finalized works council meeting notes for staffing follow-up",
+      "body": "Hi Nina,\n\nFrom: Leonie Hartmann <leonie.hartmann@rheinwaldcomponents.com>; To: Nina Reuter <nina.reuter@rheinwaldcomponents.com>; Cc: Matthias Vogel <matthias.vogel@rheinwaldcomponents.com>\n\nParticipants: Leonie Hartmann, Nina Reuter, and Matthias Vogel\n\nMatthias Vogel needs the approved decisions and action items before the staff-planning call on 2026-07-31.\n\nI have the finalized scan ready and will send the document through in the next message on this thread so you have the filed note set in one place for staffing follow-up.\n\nBest,\nLeonie Hartmann",
+      "delay": 0.8
+    },
+    {
+      "from": "leonie.hartmann@rheinwaldcomponents.com",
+      "to": [
+        "nina.reuter@rheinwaldcomponents.com"
+      ],
+      "cc": [
+        "matthias.vogel@rheinwaldcomponents.com"
+      ],
+      "subject": "Re: finalized works council meeting notes for staffing follow-up",
+      "body": "Hi Nina,\n\nAttached: works_council_meeting_notes_2026-07-28.pdf\n\nPlease see the finalized scan attached below in this message.\n\n-----BEGIN ATTACHMENT: works_council_meeting_notes_2026-07-28.pdf-----\n[PDF attachment rendered inline for mailbox indexing and preview]\nRHEINWALD COMPONENTS\nCentral Operations Works Council\nFinalized Meeting Notes\nMeeting date: 2026-07-28\nConsultation topic: Assembly Line 2 staffing and schedule consultation\nRecord status: finalized and filed\n\n[SCANNED PAGE 1 PREVIEW]\nVisual notes: slightly skewed page, staple shadow at top left, dark copier band on right margin, blue FINAL FILE COPY stamp across header.\nOCR header confidence: medium due to scan angle and shadowing.\n\nMeeting summary section\nApproved outcomes: pilot a staggered start schedule for Assembly Line 2 from 2026-08-10 through 2026-09-18, keep overtime pre-approval in place during the pilot, and review staffing impact in the week of 2026-09-21.\n\nContext note in record body:\nThis is for the staffing assumptions review in the 2026-07-31 staff-planning call.\n\nReference note:\nMatthias Vogel needs the approved decisions and action items before the staff-planning call on 2026-07-31.\n\n[SCANNED PAGE 2 PREVIEW]\nVisual notes: OCR picks up table borders unevenly; handwritten check mark in left margin beside action register; faint crease through lower third of page.\n\nAction items register\n| Action item | Owner | Due date | Notes |\n| Update staffing model for Assembly Line 2 pilot | Matthias Vogel | 2026-07-30 | staffing assumptions input for planning call |\n| Circulate approved note set | Leonie Hartmann | 2026-07-29 | send finalized record to staffing stakeholders |\n| Prepare staffing-impact review input | Jonas Eberle | 2026-09-21 | review impact after pilot window |\n\nAction items: Matthias Vogel to update the staffing model for the Assembly Line 2 pilot, Leonie Hartmann to circulate the approved note set, and Jonas Eberle to prepare the staffing-impact review input.\nOwners and due dates: Matthias Vogel — updated staffing model by 2026-07-30; Leonie Hartmann — circulate approved notes by 2026-07-29; Jonas Eberle — staffing-impact review input by 2026-09-21.\n\n[SCANNED PAGE 3 PREVIEW]\nVisual notes: approval page includes printed signatory block, pen-stroke signature crossing the line, and archive stamp at lower right; signature ink appears darker than body text; scan captures slight bleed-through from reverse side.\n\nApproval page for finalized 2026-07-28 works council meeting notes\nPrinted representative name: Sabine Keller\nRole: Works Council Representative, Operations\nVisible handwritten signature beside printed name: Sabine Keller\nSignature line as captured in scan: /s/ Sabine Keller\nApproval date written by hand: 2026-07-28\nFiled approval stamp: Central Operations Works Council Archive\n-----END ATTACHMENT: works_council_meeting_notes_2026-07-28.pdf-----\n\nThe attachment includes the approved decisions from the works council meeting, the action items, and the owners and due dates from the filed note set.\n\nPlease use this version for the staffing follow-up.\n\nBest,\nLeonie Hartmann",
+      "delay": 0.9
+    },
+    {
+      "from": "leonie.hartmann@rheinwaldcomponents.com",
+      "to": [
+        "nina.reuter@rheinwaldcomponents.com"
+      ],
+      "cc": [
+        "matthias.vogel@rheinwaldcomponents.com"
+      ],
+      "subject": "Re: finalized works council meeting notes for staffing follow-up",
+      "body": "Hi Nina,\n\nFollowing up on the same thread and attachment.\n\nFor Matthias Vogel, highlight the approved pilot dates, the overtime pre-approval decision, and the staffing-model update due on 2026-07-30.\n\nThis is for the staffing assumptions review in the 2026-07-31 staff-planning call.\n\nThose are the points Matthias asked me to get over first, and they line up with his earlier request for approved decisions from the works council meeting before the staff-planning call on 2026-07-31.\n\nThe items Matthias needs are already in the attached record:\n- Approved outcomes: pilot a staggered start schedule for Assembly Line 2 from 2026-08-10 through 2026-09-18, keep overtime pre-approval in place during the pilot, and review staffing impact in the week of 2026-09-21.\n- Action items: Matthias Vogel to update the staffing model for the Assembly Line 2 pilot, Leonie Hartmann to circulate the approved note set, and Jonas Eberle to prepare the staffing-impact review input.\n- Owners and due dates: Matthias Vogel — updated staffing model by 2026-07-30; Leonie Hartmann — circulate approved notes by 2026-07-29; Jonas Eberle — staffing-impact review input by 2026-09-21.\n\nBest,\nLeonie Hartmann",
+      "delay": 1.1
+    },
+    {
+      "from": "jonas.eberle@rheinwaldcomponents.com",
+      "to": [
+        "nina.reuter@rheinwaldcomponents.com"
+      ],
+      "subject": "Parking lot for August operations town hall",
+      "body": "Hi Nina,\n\nAdding a few items to the August operations town hall parking lot:\n- hiring freeze exceptions process update\n- attendance trend snapshot\n- open questions on supervisor backfill coverage\n\nNo action needed today; I just wanted this in your inbox before I forget.\n\nRegards,\nJonas Eberle",
+      "delay": 1.4
+    }
+  ]
+}

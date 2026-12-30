@@ -1,0 +1,555 @@
+{
+  "users": [
+    {
+      "display_name": "Avery Chen",
+      "email": "avery.chen@pinegatebenefits.com",
+      "avatar_url": "https://images.example.com/avatars/avery-chen.png",
+      "initials": "AC",
+      "global_role": "user",
+      "password_hash": "$2b$10$3x8H4mQ9nK2L7pR5sT1uOeF4aB7cD9eG1hJ6kL0mN2pQ4rS8tV1wC",
+      "access_token": "tok_atlassian_1d6b981fa38e4505a1fc991d66f0484a"
+    },
+    {
+      "display_name": "Rafael Soto",
+      "email": "rafael.soto@pinegatebenefits.com",
+      "avatar_url": "https://images.example.com/avatars/rafael-soto.png",
+      "initials": "RS",
+      "global_role": "user",
+      "password_hash": "$2b$10$8vP3nR6kT1mQ4sW7xY2zAaB5cD8eF1gH3jK6lN9pR2tU5vX8yZ1bC",
+      "access_token": "79eddf67849a28918364d0585c2c97da0f66e056"
+    },
+    {
+      "display_name": "Maya Desai",
+      "email": "maya.desai@pinegatebenefits.com",
+      "avatar_url": "https://images.example.com/avatars/maya-desai.png",
+      "initials": "MD",
+      "global_role": "user",
+      "password_hash": "$2b$10$5mN8qR1tV4xY7zA2bC6dEfG9hJ3kL0pQ2rS5uW8xZ1aB4cD7eF0gH",
+      "access_token": "1ce18c2e0f2de793b8d796703571ee3c5133f5c8"
+    },
+    {
+      "display_name": "Leah Kim",
+      "email": "leah.kim@pinegatebenefits.com",
+      "avatar_url": "https://images.example.com/avatars/leah-kim.png",
+      "initials": "LK",
+      "global_role": "user",
+      "password_hash": "$2b$10$7pQ2rS5uW8xZ1aB4cD7eF0gH3jK6lN9pR2tU5vX8yZ1bC4dE7fG0hI",
+      "access_token": "c2f292f8f97b25a176402dab7bb03bd3e654c029"
+    },
+    {
+      "display_name": "Colin Mercer",
+      "email": "colin.mercer@bridgepathprograms.com",
+      "avatar_url": "https://images.example.com/avatars/colin-mercer.png",
+      "initials": "CM",
+      "global_role": "user",
+      "password_hash": "$2b$10$2rS5uW8xZ1aB4cD7eF0gH3jK6lN9pR2tU5vX8yZ1bC4dE7fG0hI3j",
+      "access_token": "3cf68b93a84278a5219b39ca3518ce8e484d245a"
+    },
+    {
+      "display_name": "Nia Holloway",
+      "email": "nia.holloway@independentmail.com",
+      "avatar_url": "https://images.example.com/avatars/nia-holloway.png",
+      "initials": "NH",
+      "global_role": "user",
+      "password_hash": "$2b$10$9uW8xZ1aB4cD7eF0gH3jK6lN9pR2tU5vX8yZ1bC4dE7fG0hI3jK6l",
+      "access_token": "0b12bfb33ea0433d997102f83d09aabad5a0a1f4"
+    }
+  ],
+  "workflow_schemes": [
+    {
+      "name": "Partner Transfer Escalations Workflow Scheme",
+      "description": "Workflow scheme for the Partner Transfer Escalations project."
+    }
+  ],
+  "statuses": [
+    {
+      "name": "To Do",
+      "category": "backlog",
+      "color": "#7A869A",
+      "position": 1,
+      "is_terminal": false
+    },
+    {
+      "name": "In Progress",
+      "category": "in_progress",
+      "color": "#0052CC",
+      "position": 2,
+      "is_terminal": false
+    },
+    {
+      "name": "Waiting on Partner",
+      "category": "in_progress",
+      "color": "#6554C0",
+      "position": 3,
+      "is_terminal": false
+    },
+    {
+      "name": "Done",
+      "category": "done",
+      "color": "#36B37E",
+      "position": 4,
+      "is_terminal": true
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Partner Escalation Workflow",
+      "description": "Standard workflow for partner-side transfer investigations.",
+      "workflow_scheme_name": "Partner Transfer Escalations Workflow Scheme"
+    }
+  ],
+  "workflow_transitions": [
+    {
+      "workflow_name": "Partner Escalation Workflow",
+      "from_status_name": null,
+      "to_status_name": "To Do",
+      "name": "Create",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer",
+        "reporter"
+      ],
+      "required_fields": [],
+      "is_default": true
+    },
+    {
+      "workflow_name": "Partner Escalation Workflow",
+      "from_status_name": "To Do",
+      "to_status_name": "In Progress",
+      "name": "Start work",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Partner Escalation Workflow",
+      "from_status_name": "In Progress",
+      "to_status_name": "Waiting on Partner",
+      "name": "Send to partner",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Partner Escalation Workflow",
+      "from_status_name": "Waiting on Partner",
+      "to_status_name": "In Progress",
+      "name": "Partner responded",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Partner Escalation Workflow",
+      "from_status_name": "In Progress",
+      "to_status_name": "Done",
+      "name": "Resolve",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    }
+  ],
+  "projects": [
+    {
+      "name": "Partner Transfer Escalations",
+      "description": "Shared queue for payment transfer failures that require investigation with external program partners. Owned by Payments Operations and used for same-day handoffs and follow-up tracking.",
+      "lead_email": "rafael.soto@pinegatebenefits.com",
+      "workflow_scheme_name": "Partner Transfer Escalations Workflow Scheme",
+      "is_archived": false,
+      "key": "PTE"
+    },
+    {
+      "name": "Payments Operations",
+      "description": "Internal operations project for routine payment support follow-ups and queue management.",
+      "lead_email": "rafael.soto@pinegatebenefits.com",
+      "workflow_scheme_name": "Partner Transfer Escalations Workflow Scheme",
+      "is_archived": false,
+      "key": "PO"
+    }
+  ],
+  "boards": [
+    {
+      "project_name": "Partner Transfer Escalations",
+      "name": "Partner Transfer Escalations Board",
+      "type": "kanban",
+      "is_default": true,
+      "project_key": "PTE"
+    }
+  ],
+  "board_columns": [
+    {
+      "board_name": "Partner Transfer Escalations Board",
+      "name": "To Do",
+      "wip_limit": null,
+      "position": 1,
+      "status_names": [
+        "To Do"
+      ]
+    },
+    {
+      "board_name": "Partner Transfer Escalations Board",
+      "name": "In Progress",
+      "wip_limit": 8,
+      "position": 2,
+      "status_names": [
+        "In Progress",
+        "Waiting on Partner"
+      ]
+    },
+    {
+      "board_name": "Partner Transfer Escalations Board",
+      "name": "Done",
+      "wip_limit": null,
+      "position": 3,
+      "status_names": [
+        "Done"
+      ]
+    }
+  ],
+  "project_members": [
+    {
+      "project_name": "Partner Transfer Escalations",
+      "user_email": "rafael.soto@pinegatebenefits.com",
+      "project_role": "project_lead",
+      "project_key": "PTE"
+    },
+    {
+      "project_name": "Partner Transfer Escalations",
+      "user_email": "avery.chen@pinegatebenefits.com",
+      "project_role": "developer",
+      "project_key": "PTE"
+    },
+    {
+      "project_name": "Partner Transfer Escalations",
+      "user_email": "maya.desai@pinegatebenefits.com",
+      "project_role": "developer",
+      "project_key": "PTE"
+    },
+    {
+      "project_name": "Partner Transfer Escalations",
+      "user_email": "leah.kim@pinegatebenefits.com",
+      "project_role": "reporter",
+      "project_key": "PTE"
+    },
+    {
+      "project_name": "Partner Transfer Escalations",
+      "user_email": "colin.mercer@bridgepathprograms.com",
+      "project_role": "viewer",
+      "project_key": "PTE"
+    },
+    {
+      "project_name": "Payments Operations",
+      "user_email": "rafael.soto@pinegatebenefits.com",
+      "project_role": "project_lead",
+      "project_key": "PO"
+    },
+    {
+      "project_name": "Payments Operations",
+      "user_email": "avery.chen@pinegatebenefits.com",
+      "project_role": "developer",
+      "project_key": "PO"
+    },
+    {
+      "project_name": "Payments Operations",
+      "user_email": "leah.kim@pinegatebenefits.com",
+      "project_role": "developer",
+      "project_key": "PO"
+    }
+  ],
+  "labels": [
+    {
+      "name": "partner-escalation"
+    },
+    {
+      "name": "transfer-failure"
+    },
+    {
+      "name": "bridgepath"
+    },
+    {
+      "name": "payments-ops"
+    },
+    {
+      "name": "runbook"
+    },
+    {
+      "name": "queue-context"
+    },
+    {
+      "name": "settlement-reject"
+    },
+    {
+      "name": "ticket-reference"
+    }
+  ],
+  "issues": [
+    {
+      "project_name": "Partner Transfer Escalations",
+      "key": "PTE-2146",
+      "title": "[Partner Escalation] Marisol Vega transfer failed on 2026-08-25",
+      "description": "Customer reported a failed disbursement attempt on 2026-08-25 between 1:05 PM and 1:19 PM CT. Visible status in the transfer console was \"Transfer failed: beneficiary bank timed out during settlement.\" Support confirmed the transfer attempt showed a failed status, verified the destination account on file with the customer, and retried the transfer once with the same result. External partner follow-up requested to determine whether a fresh transfer can be initiated today and whether any partner-side settlement flags need clearing.",
+      "type": "bug",
+      "status_name": "Waiting on Partner",
+      "priority": "high",
+      "assignee_email": "maya.desai@pinegatebenefits.com",
+      "reporter_email": "leah.kim@pinegatebenefits.com",
+      "story_points": 3,
+      "estimate_hours": 1.5,
+      "due_date": "2026-08-25",
+      "start_date": "2026-08-25",
+      "created_at": "2026-08-25T18:28:00Z",
+      "updated_at": "2026-08-25T19:05:00Z",
+      "labels": [
+        "partner-escalation",
+        "transfer-failure",
+        "bridgepath",
+        "settlement-reject"
+      ],
+      "comments": [
+        {
+          "author_email": "rafael.soto@pinegatebenefits.com",
+          "body": "Queueing this for partner review. Similar pattern to a handful of settlement-side rejects we saw last week.",
+          "created_at": "2026-08-25T18:35:00Z"
+        },
+        {
+          "author_email": "maya.desai@pinegatebenefits.com",
+          "body": "Sent BridgePath the issue details and asked whether they can clear the settlement exception before close of business.",
+          "created_at": "2026-08-25T19:05:00Z"
+        }
+      ],
+      "status_history": [
+        {
+          "from_status_name": null,
+          "to_status_name": "To Do",
+          "actor_email": "leah.kim@pinegatebenefits.com",
+          "transition_name": "Create",
+          "created_at": "2026-08-25T18:28:00Z"
+        },
+        {
+          "from_status_name": "To Do",
+          "to_status_name": "In Progress",
+          "actor_email": "maya.desai@pinegatebenefits.com",
+          "transition_name": "Start work",
+          "created_at": "2026-08-25T18:41:00Z"
+        },
+        {
+          "from_status_name": "In Progress",
+          "to_status_name": "Waiting on Partner",
+          "actor_email": "maya.desai@pinegatebenefits.com",
+          "transition_name": "Send to partner",
+          "created_at": "2026-08-25T19:05:00Z"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "leah.kim@pinegatebenefits.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "status": "To Do",
+            "priority": "high"
+          },
+          "created_at": "2026-08-25T18:28:00Z"
+        },
+        {
+          "actor_email": "maya.desai@pinegatebenefits.com",
+          "type": "status_changed",
+          "from_payload": {
+            "status": "In Progress"
+          },
+          "to_payload": {
+            "status": "Waiting on Partner"
+          },
+          "created_at": "2026-08-25T19:05:00Z"
+        }
+      ],
+      "project_key": "PTE"
+    },
+    {
+      "project_name": "Partner Transfer Escalations",
+      "title": "Partner Transfer Escalations queue conventions and ownership",
+      "description": "Internal project context note for Partner Transfer Escalations. The project name is Partner Transfer Escalations. Typical issue titles follow the pattern \"[Partner Escalation] <customer name> transfer failed on <YYYY-MM-DD>\". Payments Operations owns triage and same-day handoff tracking, with Rafael Soto as queue lead and Avery Chen frequently creating escalation tickets for external partner follow-up. The queue is used when support has already confirmed a failed transfer status and needs a partner investigation record. Common labels in this project include partner-escalation, transfer-failure, and bridgepath. Recent issue keys in the queue use the PTE prefix, including PTE-2147.",
+      "type": "task",
+      "status_name": "Done",
+      "priority": "low",
+      "assignee_email": "avery.chen@pinegatebenefits.com",
+      "reporter_email": "rafael.soto@pinegatebenefits.com",
+      "story_points": 1,
+      "estimate_hours": 0.5,
+      "due_date": "2026-08-20",
+      "start_date": "2026-08-20",
+      "created_at": "2026-08-20T16:00:00Z",
+      "updated_at": "2026-08-20T16:22:00Z",
+      "resolved_at": "2026-08-20T16:22:00Z",
+      "resolution": "documented",
+      "labels": [
+        "runbook",
+        "queue-context",
+        "partner-escalation",
+        "ticket-reference"
+      ],
+      "comments": [
+        {
+          "author_email": "rafael.soto@pinegatebenefits.com",
+          "body": "Adding this inside the project so naming and ownership details are easy to find from the queue.",
+          "created_at": "2026-08-20T16:08:00Z"
+        }
+      ],
+      "status_history": [
+        {
+          "from_status_name": null,
+          "to_status_name": "To Do",
+          "actor_email": "rafael.soto@pinegatebenefits.com",
+          "transition_name": "Create",
+          "created_at": "2026-08-20T16:00:00Z"
+        },
+        {
+          "from_status_name": "To Do",
+          "to_status_name": "In Progress",
+          "actor_email": "avery.chen@pinegatebenefits.com",
+          "transition_name": "Start work",
+          "created_at": "2026-08-20T16:10:00Z"
+        },
+        {
+          "from_status_name": "In Progress",
+          "to_status_name": "Done",
+          "actor_email": "avery.chen@pinegatebenefits.com",
+          "transition_name": "Resolve",
+          "created_at": "2026-08-20T16:22:00Z"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "rafael.soto@pinegatebenefits.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "status": "To Do"
+          },
+          "created_at": "2026-08-20T16:00:00Z"
+        }
+      ],
+      "project_key": "PTE"
+    },
+    {
+      "project_name": "Payments Operations",
+      "title": "Weekly transfer exception metrics review prep",
+      "description": "Working note for the operations queue review. Capture headline exception counts, same-day resolution rate, and top visible failure categories before the team standup.",
+      "type": "task",
+      "status_name": "In Progress",
+      "priority": "medium",
+      "assignee_email": "avery.chen@pinegatebenefits.com",
+      "reporter_email": "rafael.soto@pinegatebenefits.com",
+      "story_points": 2,
+      "estimate_hours": 1,
+      "due_date": "2026-08-28",
+      "start_date": "2026-08-27",
+      "created_at": "2026-08-27T15:00:00Z",
+      "updated_at": "2026-08-27T15:18:00Z",
+      "labels": [
+        "payments-ops"
+      ],
+      "comments": [
+        {
+          "author_email": "rafael.soto@pinegatebenefits.com",
+          "body": "Please make sure the dashboard numbers line up with the queue review deck before tomorrow morning.",
+          "created_at": "2026-08-27T15:18:00Z"
+        }
+      ],
+      "status_history": [
+        {
+          "from_status_name": null,
+          "to_status_name": "To Do",
+          "actor_email": "rafael.soto@pinegatebenefits.com",
+          "transition_name": "Create",
+          "created_at": "2026-08-27T15:00:00Z"
+        },
+        {
+          "from_status_name": "To Do",
+          "to_status_name": "In Progress",
+          "actor_email": "avery.chen@pinegatebenefits.com",
+          "transition_name": "Start work",
+          "created_at": "2026-08-27T15:12:00Z"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "rafael.soto@pinegatebenefits.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "status": "To Do",
+            "priority": "medium"
+          },
+          "created_at": "2026-08-27T15:00:00Z"
+        }
+      ],
+      "project_key": "PO"
+    },
+    {
+      "project_name": "Partner Transfer Escalations",
+      "key": "PTE-2147",
+      "title": "[Partner Escalation] Nia Holloway transfer failed on 2026-08-27",
+      "description": "Nia Holloway's transfer failed on 2026-08-27 between 9:10 AM and 9:24 AM CT with the status \"Transfer failed: destination account rejected settlement.\"\n\nVisible console text\nTransfer failed: destination account rejected settlement\n\nPrior troubleshooting steps\nSupport confirmed the transfer attempt showed a failed status, asked Nia Holloway to verify the bank account on file, and retried the transfer once with the same result.\n\nRequested follow-up\nPlease investigate the failed transfer on the partner side and advise whether a new transfer attempt can be initiated today.",
+      "type": "bug",
+      "status_name": "To Do",
+      "priority": "high",
+      "assignee_email": "avery.chen@pinegatebenefits.com",
+      "reporter_email": "avery.chen@pinegatebenefits.com",
+      "story_points": 3,
+      "estimate_hours": 1.5,
+      "due_date": "2026-08-27",
+      "start_date": "2026-08-27",
+      "created_at": "2026-08-27T16:54:00Z",
+      "updated_at": "2026-08-27T16:54:00Z",
+      "labels": [
+        "partner-escalation",
+        "transfer-failure",
+        "bridgepath",
+        "settlement-reject"
+      ],
+      "comments": [],
+      "status_history": [
+        {
+          "from_status_name": null,
+          "to_status_name": "To Do",
+          "actor_email": "avery.chen@pinegatebenefits.com",
+          "transition_name": "Create",
+          "created_at": "2026-08-27T16:54:00Z"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "avery.chen@pinegatebenefits.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "status": "To Do",
+            "priority": "high",
+            "key": "PTE-2147",
+            "title": "[Partner Escalation] Nia Holloway transfer failed on 2026-08-27"
+          },
+          "created_at": "2026-08-27T16:54:00Z"
+        }
+      ],
+      "project_key": "PTE"
+    }
+  ]
+}

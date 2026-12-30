@@ -1,0 +1,132 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_43bb949934b395f4c61b668b6374d34e",
+      "email": "maya.chen@crestline.com",
+      "name": "Maya Chen",
+      "password": "F1F06ef-a066!1a5"
+    },
+    {
+      "access_token": "ae741850c9964db93f4d02b5defe24d8b88c2fae",
+      "email": "leah.sethi@crestline.com",
+      "name": "Leah Sethi",
+      "password": "F08fbd3-56aa!79e"
+    },
+    {
+      "access_token": "633f129674670b32dcfa4982ae73158d04ee31ce",
+      "email": "owen.park@crestline.com",
+      "name": "Owen Park",
+      "password": "EE6c480-c02e!b76"
+    },
+    {
+      "access_token": "3c8048e3ffb4ce892ea1c9025ae0bd7d64ea787b",
+      "email": "rina.patel@crestline.com",
+      "name": "Rina Patel",
+      "password": "2A7b08d-193e!0db"
+    },
+    {
+      "access_token": "56158bbc31118dad903b5db01e8fe7491e3f45f6",
+      "email": "ethan.brooks@crestline.com",
+      "name": "Ethan Brooks",
+      "password": "72942f3-0311!edf"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "name": "privacy-ops",
+      "is_private": true,
+      "members": [
+        "maya.chen@crestline.com",
+        "leah.sethi@crestline.com",
+        "owen.park@crestline.com",
+        "rina.patel@crestline.com"
+      ]
+    },
+    {
+      "id": "C002",
+      "name": "support-queue",
+      "is_private": false,
+      "members": [
+        "maya.chen@crestline.com",
+        "owen.park@crestline.com",
+        "rina.patel@crestline.com",
+        "ethan.brooks@crestline.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "maya.chen@crestline.com",
+        "leah.sethi@crestline.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "dm",
+      "user": "leah.sethi@crestline.com",
+      "dm_with": "maya.chen@crestline.com",
+      "text": "Morning Maya — I may need a quick written recap later today if any new complaint needs privacy review.",
+      "ts": "1715685600.000100"
+    },
+    {
+      "type": "dm",
+      "user": "maya.chen@crestline.com",
+      "dm_with": "leah.sethi@crestline.com",
+      "text": "Sounds good. I’m working through the queue now and can send a short note once I’ve reviewed the latest escalations.",
+      "ts": "1715685900.000200"
+    },
+    {
+      "type": "dm",
+      "user": "leah.sethi@crestline.com",
+      "dm_with": "maya.chen@crestline.com",
+      "text": "Perfect — concise summary plus ticket key is easiest for me before the check-in.",
+      "ts": "1715686020.000300"
+    },
+    {
+      "type": "dm",
+      "user": "maya.chen@crestline.com",
+      "dm_with": "leah.sethi@crestline.com",
+      "text": "Will do. I’ll send it here once the Jira item is created.",
+      "ts": "1715686085.000350"
+    },
+    {
+      "type": "channel",
+      "user": "owen.park@crestline.com",
+      "channel": "privacy-ops",
+      "text": "Queue note for this morning: support sent over a few escalations, including one customer complaint about data requested during the subscription signup flow. Looks like privacy ops should take first pass.",
+      "ts": "1715686500.000400"
+    },
+    {
+      "type": "channel",
+      "user": "maya.chen@crestline.com",
+      "channel": "privacy-ops",
+      "text": "I’m picking that one up now. It appears to involve the subscription signup flow and billing onboarding, so I’ll review and route if needed.",
+      "ts": "1715686740.000500"
+    },
+    {
+      "type": "channel",
+      "user": "rina.patel@crestline.com",
+      "channel": "privacy-ops",
+      "text": "From a trust perspective, I’m seeing more questions lately about signup-flow clarity as a category, though this one sounds specifically tied to onboarding prompts.",
+      "ts": "1715686980.000600"
+    },
+    {
+      "type": "channel",
+      "user": "leah.sethi@crestline.com",
+      "channel": "privacy-ops",
+      "text": "Thanks. Please keep me posted directly once there’s a case opened so I have the reference for this afternoon.",
+      "ts": "1715687140.000650"
+    },
+    {
+      "type": "channel",
+      "user": "owen.park@crestline.com",
+      "channel": "privacy-ops",
+      "text": "Separate item: the duplicate refund complaint from yesterday was resolved, so no follow-up needed there.",
+      "ts": "1715687700.000900"
+    }
+  ]
+}

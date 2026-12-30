@@ -1,0 +1,138 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_88a3164184a7a410987f63886573ed28",
+      "email": "naomi.chen@riverviewusd.org",
+      "name": "Naomi Chen",
+      "password": "5E356c1-81b2!e3a"
+    },
+    {
+      "access_token": "ce0322565fcc8cc767079aae6d946e75d89c0133",
+      "email": "lena.morales@riverviewusd.org",
+      "name": "Lena Morales",
+      "password": "9BDdcd2-67f7!523"
+    },
+    {
+      "access_token": "79719e7b6e9d96894d51a9d88ccd155bc60ea9b2",
+      "email": "dr.evan@riverviewusd.org",
+      "name": "Dr. Evan Whitaker",
+      "password": "6AB3fc1-df95!498"
+    },
+    {
+      "access_token": "3d5256524c3e59a29e24f9ae809138d8abb531d2",
+      "email": "tara.singh@riverviewusd.org",
+      "name": "Tara Singh",
+      "password": "1A38406-705b!aa1"
+    },
+    {
+      "access_token": "443225ccdc38db795b65044b88729763d9da239f",
+      "email": "monica.hale@riverviewusd.org",
+      "name": "Monica Hale",
+      "password": "1387ac7-f140!802"
+    },
+    {
+      "access_token": "0ea0976146743c02d3d242c297e32b2b9ad6f6d7",
+      "email": "gregory.phelps@riverviewusd.org",
+      "name": "Gregory Phelps",
+      "password": "292b0aa-bade!f6c"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C01WEBUPDATES",
+      "name": "web-updates",
+      "is_private": false,
+      "members": [
+        "naomi.chen@riverviewusd.org",
+        "lena.morales@riverviewusd.org",
+        "tara.singh@riverviewusd.org"
+      ]
+    },
+    {
+      "id": "C01LEADUPDATES",
+      "name": "leadership-updates",
+      "is_private": true,
+      "members": [
+        "dr.evan@riverviewusd.org",
+        "naomi.chen@riverviewusd.org",
+        "lena.morales@riverviewusd.org",
+        "tara.singh@riverviewusd.org",
+        "gregory.phelps@riverviewusd.org"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "naomi.chen@riverviewusd.org",
+        "dr.evan@riverviewusd.org"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "dm",
+      "dm_with": "dr.evan@riverviewusd.org",
+      "user": "dr.evan@riverviewusd.org",
+      "text": "Naomi, for District Updates Page Refresh and similar website refreshes, please send me a quick Slack heads-up before the page goes live. I mainly want approval state, what routine items are in scope, and any immediate follow-up after publication.",
+      "ts": "1786161900.000100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "dr.evan@riverviewusd.org",
+      "user": "naomi.chen@riverviewusd.org",
+      "text": "Will do — I’ll review District Updates Page Refresh Packet — Today and the related Gmail thread first, then send you a short update here before go-live.",
+      "ts": "1786162200.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "web-updates",
+      "user": "lena.morales@riverviewusd.org",
+      "text": "I just finished consolidating District Updates Page Refresh Packet — Today with the related routing notes for 2026-08-08. Naomi, once you’ve reviewed the packet and thread, you’ll have what you need for the director heads-up before go-live.",
+      "ts": "1786182120.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "web-updates",
+      "user": "tara.singh@riverviewusd.org",
+      "text": "On the page side, I’m keeping the live order aligned to the outline: New Appointments, Open Roles, then Effective Date Updates. Timing is still Today by 3:30 PM if final verification stays clean.",
+      "ts": "1786182660.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "web-updates",
+      "user": "naomi.chen@riverviewusd.org",
+      "text": "Thanks — I’m doing a final read-through this morning so I can track the refresh cleanly before it goes live. Current status from the thread is Approved to post today.",
+      "ts": "1786183560.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "web-updates",
+      "user": "lena.morales@riverviewusd.org",
+      "text": "For my notes, the routine staffing-update scope is New appointments, open roles, effective date updates, and one staff-change handling item.",
+      "ts": "1786184580.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "web-updates",
+      "user": "tara.singh@riverviewusd.org",
+      "text": "Once it posts, the normal follow-up on my side is: After publication, verify the district updates page, confirm links and effective dates, and send Tara Singh the live URL.",
+      "ts": "1786185540.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "web-updates",
+      "user": "tara.singh@riverviewusd.org",
+      "text": "Separate web item for later: after this refresh, I still need to spot-check the front-end render and make sure the section spacing looks right on mobile.",
+      "ts": "1786187100.000700"
+    },
+    {
+      "type": "channel",
+      "channel": "web-updates",
+      "user": "lena.morales@riverviewusd.org",
+      "text": "Unrelated follow-up for this afternoon: can we also confirm the board agenda hero image swap still looks right on mobile before Friday’s upload?",
+      "ts": "1786188600.000900"
+    }
+  ]
+}

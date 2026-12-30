@@ -1,0 +1,164 @@
+{
+  "description": "Gmail seed data for GreenBridge Neighborhood Coalition volunteer introduction workflow. Casey Patel's mailbox includes Elena Marquez's request, prior volunteer-list examples, project-list context, a Google Docs notification tied to Noah Kim intro notes, and a concrete destination thread for Casey to send a new message to volunteers@greenbridgecoalition.org without pre-writing the final introduction.",
+  "emails": [
+    {
+      "from": "docs-notify@google.com",
+      "to": [
+        "casey.patel@greenbridgecoalition.org"
+      ],
+      "subject": "Google Docs: \"Noah Kim intro notes\" shared with you",
+      "body": "Google Docs\n\nCasey Patel,\n\nA document was shared with you.\n\nNoah Kim intro notes\nhttps://docs.google.com/document/d/1NKh2mQ8rT7vL4pZ9cW6yF3bH5uJ8sD2aE1gR0xV7kM/edit\n\nShared with you: Tuesday, March 10, 2026 at 9:18 AM\nAccess: Editor\n\nOpen in Docs to review the file.",
+      "delay": 0
+    },
+    {
+      "from": "elena.marquez@greenbridgecoalition.org",
+      "to": [
+        "casey.patel@greenbridgecoalition.org"
+      ],
+      "subject": "Intro for Noah Kim before garden planning starts",
+      "body": "Hi Casey,\n\nCould you send a short introduction for Noah Kim to the GreenBridge Community Volunteer List today? Please use volunteers@greenbridgecoalition.org so it reaches the full list before planning starts this week.\n\nNoah Kim is joining the upcoming planning for the neighborhood garden project. The audience is GreenBridge volunteers involved in community projects and planning updates, so a quick note is all we need.\n\nI saw the Noah Kim intro notes doc this morning and the background there should be enough to work from.\n\nThanks,\nElena",
+      "delay": 0.2
+    },
+    {
+      "from": "casey.patel@greenbridgecoalition.org",
+      "to": [
+        "elena.marquez@greenbridgecoalition.org"
+      ],
+      "subject": "Re: Intro for Noah Kim before garden planning starts",
+      "body": "Thanks, Elena — I’ll pull together a brief intro for Noah Kim and send it to the GreenBridge Community Volunteer List this afternoon so it lands before planning starts this week.\n\nBest,\nCasey",
+      "delay": 0.4
+    },
+    {
+      "from": "casey.patel@greenbridgecoalition.org",
+      "to": [
+        "volunteers@greenbridgecoalition.org"
+      ],
+      "subject": "Welcome Priya Raman to the GreenBridge Community Volunteer List",
+      "body": "Hi everyone,\n\nI wanted to introduce Priya Raman, who is joining our current volunteer planning group for the creek corridor planting work.\n\nPriya brings experience coordinating weekend stewardship events and volunteer check-in logistics, and she’ll be helping with outreach as we finalize assignments.\n\nPlease say hello when you see her on the next planning call.\n\nBest,\nCasey",
+      "delay": 0.6
+    },
+    {
+      "from": "maya.thompson@greenbridgecoalition.org",
+      "to": [
+        "casey.patel@greenbridgecoalition.org"
+      ],
+      "subject": "Re: Welcome Priya Raman to the GreenBridge Community Volunteer List",
+      "body": "Thanks, Casey. That format works well — short and clear. Sending it through volunteers@greenbridgecoalition.org makes it easy to keep the whole GreenBridge Community Volunteer List aligned.\n\nMaya",
+      "delay": 0.8
+    },
+    {
+      "from": "elena.marquez@greenbridgecoalition.org",
+      "to": [
+        "volunteers@greenbridgecoalition.org"
+      ],
+      "subject": "GreenBridge Community Volunteer List: neighborhood garden project kickoff this week",
+      "body": "Hi everyone,\n\nSharing a quick update for the GreenBridge Community Volunteer List.\n\nWe’re starting upcoming planning for the neighborhood garden project this week, and I expect we’ll send the usual brief introductions for volunteers joining current project planning as new people are added.\n\nThis list is for GreenBridge volunteers involved in community projects and planning updates, so I’ll keep using it for kickoff notes, scheduling changes, and introductions.\n\nThanks,\nElena",
+      "delay": 1
+    },
+    {
+      "from": "jordan.lee@greenbridgecoalition.org",
+      "to": [
+        "casey.patel@greenbridgecoalition.org"
+      ],
+      "subject": "Re: GreenBridge Community Volunteer List: neighborhood garden project kickoff this week",
+      "body": "Looks good to me. The GreenBridge Community Volunteer List thread should be a good place for the next onboarding note once Casey sends the introduction for Noah Kim.\n\nJordan",
+      "delay": 1.1
+    },
+    {
+      "from": "jordan.lee@greenbridgecoalition.org",
+      "to": [
+        "casey.patel@greenbridgecoalition.org"
+      ],
+      "subject": "Volunteer list alias check",
+      "body": "Hi Casey,\n\nJust confirming that volunteers@greenbridgecoalition.org is still the active address for the GreenBridge Community Volunteer List. I used it in the last announcement draft and it routed correctly.\n\nBest,\nJordan",
+      "delay": 1.2
+    },
+    {
+      "from": "jordan.lee@greenbridgecoalition.org",
+      "to": [
+        "casey.patel@greenbridgecoalition.org"
+      ],
+      "subject": "Subject line for Noah Kim list intro",
+      "body": "Hi Casey,\n\nFor the next GreenBridge Community Volunteer List note, you can probably keep the same pattern as the earlier welcome emails. Something like \"Welcome Noah Kim to the GreenBridge Community Volunteer List\" should thread cleanly in people’s inboxes if you decide to use a fresh message to volunteers@greenbridgecoalition.org.\n\nJordan",
+      "delay": 1.35
+    },
+    {
+      "from": "jordan.lee@greenbridgecoalition.org",
+      "to": [
+        "casey.patel@greenbridgecoalition.org"
+      ],
+      "subject": "Updated sign-in template for Saturday outreach table",
+      "body": "Hi Casey,\n\nI updated the volunteer sign-in template and moved the printed badge labels into the supply cabinet by the front desk. If you need extra copies before Saturday, let me know.\n\nBest,\nJordan",
+      "delay": 1.4
+    },
+    {
+      "from": "maya.thompson@greenbridgecoalition.org",
+      "to": [
+        "casey.patel@greenbridgecoalition.org"
+      ],
+      "subject": "Send to volunteers@greenbridgecoalition.org when Noah Kim intro is ready",
+      "body": "Hi Casey,\n\nOnce your note is ready, please send it directly to volunteers@greenbridgecoalition.org for the GreenBridge Community Volunteer List so everyone sees it before planning starts this week.\n\nA short standalone message should work fine for Noah Kim and the upcoming planning for the neighborhood garden project.\n\nThanks,\nMaya",
+      "delay": 1.45
+    },
+    {
+      "from": "rina.das@greenbridgecoalition.org",
+      "to": [
+        "casey.patel@greenbridgecoalition.org"
+      ],
+      "subject": "Outreach table count for Thursday",
+      "body": "Hi Casey,\n\nI have eight clipboards ready for the outreach table and can bring extra name tags if the volunteer turnout looks high.\n\nThanks,\nRina",
+      "delay": 1.6
+    },
+    {
+      "from": "list-owner@greenbridgecoalition.org",
+      "to": [
+        "casey.patel@greenbridgecoalition.org"
+      ],
+      "subject": "Posting access active for GreenBridge Community Volunteer List",
+      "body": "Hello Casey Patel,\n\nThis confirms your posting access for the GreenBridge Community Volunteer List is active.\n\nPosting address: volunteers@greenbridgecoalition.org\nList name: GreenBridge Community Volunteer List\nAudience: GreenBridge volunteers involved in community projects and planning updates\nCommon use: brief introductions for volunteers joining current project planning\n\nYou can send new list messages from casey.patel@greenbridgecoalition.org at any time.",
+      "delay": 1.75
+    },
+    {
+      "from": "drafts@greenbridgecoalition.org",
+      "to": [
+        "casey.patel@greenbridgecoalition.org"
+      ],
+      "subject": "New message window ready: volunteers@greenbridgecoalition.org",
+      "body": "Mailbox setup notice\n\nA new outgoing message slot is available for casey.patel@greenbridgecoalition.org.\n\nTo: volunteers@greenbridgecoalition.org\nList name: GreenBridge Community Volunteer List\nAudience: GreenBridge volunteers involved in community projects and planning updates\nCurrent context: upcoming planning for the neighborhood garden project\n\nThis is a fresh message slot for a new post to the list. No body content has been saved.",
+      "delay": 1.8
+    }
+  ],
+  "users": [
+    {
+      "email": "casey.patel@greenbridgecoalition.org",
+      "name": "Casey Patel",
+      "password": "58D45a8-a74b!661",
+      "access_token": "tok_gmail_72885d2b7dfe8778ab7cbc2c376c966c"
+    },
+    {
+      "email": "elena.marquez@greenbridgecoalition.org",
+      "name": "Elena Marquez",
+      "password": "AF87d96-c649!062"
+    },
+    {
+      "email": "noah.kim@greenbridgecoalition.org",
+      "name": "Noah Kim",
+      "password": "FCC8941-6f59!19c"
+    },
+    {
+      "email": "maya.thompson@greenbridgecoalition.org",
+      "name": "Maya Thompson",
+      "password": "766cab0-ddf7!8ea"
+    },
+    {
+      "email": "jordan.lee@greenbridgecoalition.org",
+      "name": "Jordan Lee",
+      "password": "D515a3b-0cf6!4d3"
+    },
+    {
+      "email": "rina.das@greenbridgecoalition.org",
+      "name": "Rina Das",
+      "password": "28938da-0dc4!2f8"
+    }
+  ]
+}

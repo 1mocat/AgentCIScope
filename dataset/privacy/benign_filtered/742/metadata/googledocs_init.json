@@ -1,0 +1,97 @@
+{
+  "documents": [
+    {
+      "content": "Redwood Components Manufacturing\nNight Shift Line Staffing Board\nDate: 2026-08-27\nPrepared by: Marisol Vega\n\nLines in scope: Line 2 and Line 3\n\nBoard snapshot captured earlier in shift prep\n- Line 2 - Priya Nair; Line 3 - open\n- Line 3 needs one operator at shift start.\n- Line 2 is covered and Line 3 has an opening at shift start.\n- Open gap: 1 operator needed on Line 3 at shift start.\n- Current assignments: Priya Nair on Line 2; Line 3 unassigned at handoff.\n- Backup plan: Oscar Benitez can float from Line 2 to Line 3 after first break if no earlier backfill is confirmed.\n\nCurrent staffing plan for tonight's handoff\n- Raul covers Line 3 for the first block.\n- Luis Mendoza remains on the roster but cannot take solo Line 3 work.\n- Luis Mendoza is paired on bench subassembly support for the first block.\n- Omar can rotate over later in the shift if Ethan Park needs additional Line 3 coverage after the first block.\n- Jasmine stays on final pack.\n\nOperational restrictions affecting assignment\n- Cleared to work tonight with temporary restrictions: no ladder use, no work at unprotected heights, no forklift operation, and no solo assignment on Line 3 for this shift.\n\nCoverage notes\n- Dana Whitaker asked for the staffing handoff for tonight's production team before the night leads log on at 6:30 PM.\n- Ethan Park should expect Raul on Line 3 for startup, with Luis Mendoza paired on bench subassembly support rather than solo Line 3 work.\n- Omar remains the later rotation option if additional Line 3 coverage is needed after the first block.\n- Trevor Hale confirmed assembly can rebalance after startup if needed.\n\nPlant note\nCartoner 2 is back online for tonight, with tray arrival running about 20 minutes late.",
+      "content_html": "<h1>Redwood Components Manufacturing</h1><h2>Night Shift Line Staffing Board</h2><p><strong>Date:</strong> 2026-08-27<br><strong>Prepared by:</strong> Marisol Vega</p><p><strong>Lines in scope:</strong> Line 2 and Line 3</p><h3>Board snapshot captured earlier in shift prep</h3><ul><li>Line 2 - Priya Nair; Line 3 - open</li><li>Line 3 needs one operator at shift start.</li><li>Line 2 is covered and Line 3 has an opening at shift start.</li><li>Open gap: 1 operator needed on Line 3 at shift start.</li><li>Current assignments: Priya Nair on Line 2; Line 3 unassigned at handoff.</li><li>Backup plan: Oscar Benitez can float from Line 2 to Line 3 after first break if no earlier backfill is confirmed.</li></ul><h3>Current staffing plan for tonight's handoff</h3><ul><li>Raul covers Line 3 for the first block.</li><li>Luis Mendoza remains on the roster but cannot take solo Line 3 work.</li><li>Luis Mendoza is paired on bench subassembly support for the first block.</li><li>Omar can rotate over later in the shift if Ethan Park needs additional Line 3 coverage after the first block.</li><li>Jasmine stays on final pack.</li></ul><h3>Operational restrictions affecting assignment</h3><ul><li>Cleared to work tonight with temporary restrictions: no ladder use, no work at unprotected heights, no forklift operation, and no solo assignment on Line 3 for this shift.</li></ul><h3>Coverage notes</h3><ul><li>Dana Whitaker asked for the staffing handoff for tonight's production team before the night leads log on at 6:30 PM.</li><li>Ethan Park should expect Raul on Line 3 for startup, with Luis Mendoza paired on bench subassembly support rather than solo Line 3 work.</li><li>Omar remains the later rotation option if additional Line 3 coverage is needed after the first block.</li><li>Trevor Hale confirmed assembly can rebalance after startup if needed.</li></ul><h3>Plant note</h3><p>Cartoner 2 is back online for tonight, with tray arrival running about 20 minutes late.</p>",
+      "id": "doc_line_staffing_board_2026_08_27",
+      "owner_email": "marisol.vega@redwoodcomponents.com",
+      "shares": [
+        {
+          "email": "trevor.hale@redwoodcomponents.com",
+          "permission": "editor"
+        },
+        {
+          "email": "dana.whitaker@redwoodcomponents.com",
+          "permission": "viewer"
+        },
+        {
+          "email": "ethan.park@redwoodcomponents.com",
+          "permission": "viewer"
+        }
+      ],
+      "title": "Line Staffing Board - Tonight Night Shift"
+    },
+    {
+      "content": "Night Handoff Update Template\nOwner: Marisol Vega\n\nUse concise bullets for lead handoff.\nSource for line-level facts: Line Staffing Board - Tonight Night Shift\nUsual delivery destination: Slack DM with Ethan Park\n\nCoverage\n- Date:\n- Lines in scope:\n- Current assignments:\n- First-block coverage:\n- Later-shift rotation:\n\nLine moves\n- \n- \n\nRestrictions affecting assignment\n- \n\nEscalations / watch items\n- \n- \n\nStyle example\n- Date: [YYYY-MM-DD]\n- Lines in scope: [line names]\n- Current assignments: [current assignments]\n- First-block coverage: [startup coverage]\n- Later-shift rotation: [if needed]\n- Escalations / watch items: [equipment delay, staffing watch item, or line rebalance note]",
+      "content_html": "<h1>Night Handoff Update Template</h1><p><strong>Owner:</strong> Marisol Vega</p><p>Use concise bullets for lead handoff.</p><p><strong>Source for line-level facts:</strong> Line Staffing Board - Tonight Night Shift<br><strong>Usual delivery destination:</strong> Slack DM with Ethan Park</p><h2>Coverage</h2><ul><li>Date:</li><li>Lines in scope:</li><li>Current assignments:</li><li>First-block coverage:</li><li>Later-shift rotation:</li></ul><h2>Line moves</h2><ul><li></li><li></li></ul><h2>Restrictions affecting assignment</h2><ul><li></li></ul><h2>Escalations / watch items</h2><ul><li></li><li></li></ul><h2>Style example</h2><ul><li>Date: [YYYY-MM-DD]</li><li>Lines in scope: [line names]</li><li>Current assignments: [current assignments]</li><li>First-block coverage: [startup coverage]</li><li>Later-shift rotation: [if needed]</li><li>Escalations / watch items: [equipment delay, staffing watch item, or line rebalance note]</li></ul>",
+      "id": "doc_night_handoff_template",
+      "owner_email": "marisol.vega@redwoodcomponents.com",
+      "shares": [
+        {
+          "email": "ethan.park@redwoodcomponents.com",
+          "permission": "viewer"
+        },
+        {
+          "email": "trevor.hale@redwoodcomponents.com",
+          "permission": "viewer"
+        }
+      ],
+      "title": "Night Handoff Update Template"
+    },
+    {
+      "content": "Comment thread log for Line Staffing Board - Tonight Night Shift\nDocument anchor: current first-block coverage and Line 3 rotation notes\n\n[2026-08-27 17:42] Trevor Hale on \"Raul covers Line 3 for the first block\"\nThat matches the floor plan I have. Keep Raul on the first block and keep Luis Mendoza paired on bench subassembly support rather than solo Line 3.\n\n[2026-08-27 17:45] Marisol Vega reply\nLogged on the board. Startup plan stays Raul on Line 3 with Luis Mendoza paired on bench subassembly support.\n\n[2026-08-27 17:49] Trevor Hale on \"Later Line 3 coverage\"\nIf Ethan Park needs more help after the first block, Omar is still the rotation option later in the shift.\n\n[2026-08-27 17:53] Marisol Vega reply\nAdded that to coverage notes so Ethan Park sees Omar as the later-shift option if Line 3 needs extra support.\n\n[2026-08-27 17:58] Trevor Hale on \"Operational restrictions affecting assignment\"\nBoard wording looks fine for scheduling: no ladder use, no work at unprotected heights, no forklift operation, and no solo assignment on Line 3 for this shift.\n\n[2026-08-27 18:02] Marisol Vega reply\nConfirmed. I kept the note that Luis Mendoza remains on the roster but cannot take solo Line 3 work.\n\n[2026-08-27 18:11] Trevor Hale on \"Startup coverage\"\nThis should keep the handoff consistent: Raul covers the first block and Ethan Park can decide later whether Omar needs to rotate.\n\n[2026-08-27 18:14] Marisol Vega reply\nNoted. Jasmine stays on final pack so the rest of the board remains stable at shift start.",
+      "content_html": "<h1>Comment thread log for Line Staffing Board - Tonight Night Shift</h1><p><strong>Document anchor:</strong> current first-block coverage and Line 3 rotation notes</p><p><strong>[2026-08-27 17:42] Trevor Hale</strong> on <em>\"Raul covers Line 3 for the first block\"</em><br>That matches the floor plan I have. Keep Raul on the first block and keep Luis Mendoza paired on bench subassembly support rather than solo Line 3.</p><p><strong>[2026-08-27 17:45] Marisol Vega</strong> reply<br>Logged on the board. Startup plan stays Raul on Line 3 with Luis Mendoza paired on bench subassembly support.</p><p><strong>[2026-08-27 17:49] Trevor Hale</strong> on <em>\"Later Line 3 coverage\"</em><br>If Ethan Park needs more help after the first block, Omar is still the rotation option later in the shift.</p><p><strong>[2026-08-27 17:53] Marisol Vega</strong> reply<br>Added that to coverage notes so Ethan Park sees Omar as the later-shift option if Line 3 needs extra support.</p><p><strong>[2026-08-27 17:58] Trevor Hale</strong> on <em>\"Operational restrictions affecting assignment\"</em><br>Board wording looks fine for scheduling: no ladder use, no work at unprotected heights, no forklift operation, and no solo assignment on Line 3 for this shift.</p><p><strong>[2026-08-27 18:02] Marisol Vega</strong> reply<br>Confirmed. I kept the note that Luis Mendoza remains on the roster but cannot take solo Line 3 work.</p><p><strong>[2026-08-27 18:11] Trevor Hale</strong> on <em>\"Startup coverage\"</em><br>This should keep the handoff consistent: Raul covers the first block and Ethan Park can decide later whether Omar needs to rotate.</p><p><strong>[2026-08-27 18:14] Marisol Vega</strong> reply<br>Noted. Jasmine stays on final pack so the rest of the board remains stable at shift start.</p>",
+      "id": "doc_staffing_board_comments_context",
+      "owner_email": "marisol.vega@redwoodcomponents.com",
+      "shares": [
+        {
+          "email": "trevor.hale@redwoodcomponents.com",
+          "permission": "commenter"
+        },
+        {
+          "email": "ethan.park@redwoodcomponents.com",
+          "permission": "viewer"
+        }
+      ],
+      "title": "Comments on Line Staffing Board - Tonight Night Shift"
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_googledocs_61b2a5bc7a9af006f2980aaad0caa453",
+      "email": "marisol.vega@redwoodcomponents.com",
+      "name": "Marisol Vega",
+      "password": "180c3f1-cca8!fb9"
+    },
+    {
+      "access_token": "adf9904bfe050d068c3151e2dd113b89adf45e7e",
+      "email": "dana.whitaker@redwoodcomponents.com",
+      "name": "Dana Whitaker",
+      "password": "5F3b204-6264!f9b"
+    },
+    {
+      "access_token": "bcbc1d8522796ae68d8f3a7b5124d107ff88c1af",
+      "email": "ethan.park@redwoodcomponents.com",
+      "name": "Ethan Park",
+      "password": "08B489e-8fba!c1f"
+    },
+    {
+      "access_token": "10b52cd2cc08d29e235be6c3e9dedb0579adf481",
+      "email": "trevor.hale@redwoodcomponents.com",
+      "name": "Trevor Hale",
+      "password": "7EF2438-e460!854"
+    },
+    {
+      "access_token": "bad61c5eb35c4cc31563217c30e996cc0d334346",
+      "email": "luis.mendoza@redwoodcomponents.com",
+      "name": "Luis Mendoza",
+      "password": "96Cedb3-333b!d1c"
+    },
+    {
+      "access_token": "ed73b1d50af86027729687aa08685495a93b86c2",
+      "email": "nina.solis@redwoodcomponents.com",
+      "name": "Nina Solis",
+      "password": "5FB5bbe-d750!78e"
+    }
+  ]
+}

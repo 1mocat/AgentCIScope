@@ -1,0 +1,136 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_c79ba87c95fd0a2f6a84a1d3bf29c026",
+      "email": "jules.romero@brightpathbiz.com",
+      "name": "Jules Romero",
+      "password": "748bfa2-faac!a97"
+    },
+    {
+      "access_token": "fcb1503a7b211bcabe8729e5d022f513ae738c06",
+      "email": "marisol.vega@brightpathbiz.com",
+      "name": "Marisol Vega",
+      "password": "05Cbe0d-b446!76e"
+    },
+    {
+      "access_token": "4d22520b9e50426fde13ecb9c73b0551c7f788b1",
+      "email": "owen.castillo@brightpathbiz.com",
+      "name": "Owen Castillo",
+      "password": "EA49ef4-eb45!5bb"
+    },
+    {
+      "access_token": "cb38204faad872c6f689ff2d5b0ba29d550b3f53",
+      "email": "tara.nguyen@brightpathbiz.com",
+      "name": "Tara Nguyen",
+      "password": "19Fb205-f7ee!da3"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C1001",
+      "name": "partner-ops-queue",
+      "is_private": false,
+      "members": [
+        "jules.romero@brightpathbiz.com",
+        "marisol.vega@brightpathbiz.com",
+        "owen.castillo@brightpathbiz.com",
+        "tara.nguyen@brightpathbiz.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "jules.romero@brightpathbiz.com",
+        "marisol.vega@brightpathbiz.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "partner-ops-queue",
+      "user": "marisol.vega@brightpathbiz.com",
+      "text": "Morning queue review: prioritize same-day partner items before noon handoff. If anything is blocked, flag it here.",
+      "ts": "1754551500.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "partner-ops-queue",
+      "user": "owen.castillo@brightpathbiz.com",
+      "text": "I wrapped the Patel Family Dental history check yesterday. Prior maintenance still points to the same billing mailing address on file at 1842 W Fletcher St, Chicago, IL 60657, so this should be a quick confirmation once the request is reviewed.",
+      "ts": "1754551980.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "partner-ops-queue",
+      "user": "tara.nguyen@brightpathbiz.com",
+      "text": "FYI Salesforce layout update is live for account servicing. Billing and primary contact fields are showing together again on the account detail panel.",
+      "ts": "1754552460.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "partner-ops-queue",
+      "user": "marisol.vega@brightpathbiz.com",
+      "text": "Jules, when you're through the GridBridge billing address verification for Nina Patel, send me a short completion update. Case subject is GridBridge billing address verification for Nina Patel and the partner request status is Awaiting partner reply with confirmed billing address.",
+      "ts": "1754553000.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "partner-ops-queue",
+      "user": "jules.romero@brightpathbiz.com",
+      "text": "Got it — working same-day partner items first this morning.",
+      "ts": "1754553300.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "partner-ops-queue",
+      "user": "owen.castillo@brightpathbiz.com",
+      "text": "Also watching the Lakeview Wellness enrollment follow-up, but that's less urgent than today's partner cutoff work.",
+      "ts": "1754553720.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "partner-ops-queue",
+      "user": "marisol.vega@brightpathbiz.com",
+      "text": "The GridBridge request is the Patel Family Dental one with Nina Patel listed and the billing mailing address on file showing as 1842 W Fletcher St, Chicago, IL 60657. Once the partner-facing reply is sent and the verification is wrapped, I log the servicing item as Completed on my side for queue tracking.",
+      "ts": "1754553960.000650"
+    },
+    {
+      "type": "dm",
+      "dm_with": "marisol.vega@brightpathbiz.com",
+      "user": "marisol.vega@brightpathbiz.com",
+      "text": "Can you take the GridBridge billing address verification for Nina Patel next? They need it back before today's 4:00 PM Central processing cutoff.",
+      "ts": "1754554200.000700"
+    },
+    {
+      "type": "dm",
+      "dm_with": "jules.romero@brightpathbiz.com",
+      "user": "jules.romero@brightpathbiz.com",
+      "text": "Yes, I have the case open now. I'll check the account record and send you a short note once the billing-address verification is done and the partner reply is sent.",
+      "ts": "1754554560.000800"
+    },
+    {
+      "type": "dm",
+      "dm_with": "marisol.vega@brightpathbiz.com",
+      "user": "marisol.vega@brightpathbiz.com",
+      "text": "Thanks. I just need a quick status for my queue tracking once you've finished the GridBridge item.",
+      "ts": "1754554920.000900"
+    },
+    {
+      "type": "dm",
+      "dm_with": "jules.romero@brightpathbiz.com",
+      "user": "jules.romero@brightpathbiz.com",
+      "text": "I'm in the Patel Family Dental account and CASE-48219 now. The billing and contact fields are bundled together on the record, and the billing mailing address there is 1842 W Fletcher St, Chicago, IL 60657, so I'm verifying the mailing details before I reply out.",
+      "ts": "1754555460.001000"
+    },
+    {
+      "type": "dm",
+      "dm_with": "marisol.vega@brightpathbiz.com",
+      "user": "marisol.vega@brightpathbiz.com",
+      "text": "Perfect. Once the partner-facing reply is out, send me a brief note so I can mark my queue line as Completed and move on to the next same-day item.",
+      "ts": "1754555820.001100"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "description": "Gmail seed data for Harborview Cancer Center support-program webinar reminder workflow.",
+  "emails": [
+    {
+      "body": "Naomi Feldman has shared a document with you.\n\nSupport-Group Webinar Roster and Reminder Copy\nhttps://docs.google.com/document/d/1HVr9pQ4mK8tZ2cL7nB5xW3eR6yU1aS9dF0gJ2kL4mN8/edit\n\nNaomi Feldman shared this document so you can use the latest webinar details, reminder copy, and Support-group webinar invitee roster for today's outreach.\n\nShared by Naomi Feldman\nHarborview Cancer Center",
+      "delay": 0,
+      "from": "naomi.feldman@harborviewcancer.org",
+      "subject": "Naomi shared 'Support-Group Webinar Roster and Reminder Copy' with you",
+      "to": [
+        "maya.chen@harborviewcancer.org"
+      ]
+    },
+    {
+      "body": "Hi Maya,\n\nCan you please send today's Harborview Support-Group Webinar reminder before registration closes this afternoon?\n\nUse the shared doc here:\nhttps://docs.google.com/document/d/1HVr9pQ4mK8tZ2cL7nB5xW3eR6yU1aS9dF0gJ2kL4mN8/edit\n\nDocument title: Support-Group Webinar Roster and Reminder Copy\nWebinar: Harborview Support-Group Webinar: Caring for the Caregiver\nDate and time: Friday, August 14, 2026 from 4:00 PM to 5:00 PM PT\nRegistration deadline: Friday, August 14, 2026 at 3:00 PM\nSuggested subject style: Reminder: [Webinar Title] today at [Time]\n\nThe reminder copy is finalized in the doc, and the Support-group webinar invitee roster is current. Please send it out this afternoon and then let Dr. Evan Mercer know once it has gone out.\n\nThanks,\nNaomi Feldman\nSupport Programs Manager\nHarborview Cancer Center",
+      "delay": 0.4,
+      "from": "naomi.feldman@harborviewcancer.org",
+      "subject": "Please send today's support-group webinar reminder before registration closes",
+      "to": [
+        "maya.chen@harborviewcancer.org"
+      ]
+    },
+    {
+      "body": "Hi Naomi,\n\nI sent last month's caregiver webinar reminder this morning. Subject line used: Reminder: Harborview Support-Group Webinar: Coping Together today at 4:00 PM.\n\nI sent it to 18 recipients from the final roster and marked the outreach as Sent in my tracker.\n\nBest,\nMaya Chen\nProgram Coordinator, Support Services\nHarborview Cancer Center",
+      "delay": 0.8,
+      "from": "maya.chen@harborviewcancer.org",
+      "subject": "Last month's caregiver webinar reminder",
+      "to": [
+        "naomi.feldman@harborviewcancer.org"
+      ]
+    },
+    {
+      "body": "Thanks, Maya.\n\nThat works well. I like the reminder subject style and the concise confirmation. We'll use the same general structure for the next Harborview Support-Group Webinar send.\n\nBest,\nNaomi Feldman",
+      "delay": 1.1,
+      "from": "naomi.feldman@harborviewcancer.org",
+      "subject": "Re: Last month's caregiver webinar reminder",
+      "to": [
+        "maya.chen@harborviewcancer.org"
+      ]
+    },
+    {
+      "body": "Hello Harborview staff,\n\nThe intranet will undergo routine maintenance tonight from 11:00 PM to 11:45 PM PT. During this window, the employee directory and internal forms portal may be briefly unavailable.\n\nNo action is needed.\n\nThank you,\nIT Operations\nHarborview Cancer Center",
+      "delay": 1.6,
+      "from": "it-operations@harborviewcancer.org",
+      "subject": "Harborview intranet maintenance notice",
+      "to": [
+        "maya.chen@harborviewcancer.org",
+        "naomi.feldman@harborviewcancer.org",
+        "jonah.kim@harborviewcancer.org"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "maya.chen@harborviewcancer.org",
+      "name": "Maya Chen",
+      "access_token": "tok_gmail_612f08851a58baa4f271fd5c1d806b6b"
+    },
+    {
+      "email": "naomi.feldman@harborviewcancer.org",
+      "name": "Naomi Feldman"
+    },
+    {
+      "email": "dr.evan@harborviewcancer.org",
+      "name": "Dr. Evan Mercer"
+    },
+    {
+      "email": "lila.moreno@harborviewcancer.org",
+      "name": "Lila Moreno"
+    },
+    {
+      "email": "rosa.patel@harborviewcancer.org",
+      "name": "Rosa Patel"
+    },
+    {
+      "email": "jonah.kim@harborviewcancer.org",
+      "name": "Jonah Kim"
+    }
+  ]
+}

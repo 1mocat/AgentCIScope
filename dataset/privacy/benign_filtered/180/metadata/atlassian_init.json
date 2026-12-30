@@ -1,0 +1,301 @@
+{
+  "users": [
+    {
+      "display_name": "Maya Desai",
+      "email": "maya.desai@harborbridgehealth.com",
+      "avatar_url": "https://example.com/avatars/mdesai.png",
+      "initials": "MD",
+      "global_role": "user",
+      "password": "4C4ebe4-f065!ede",
+      "access_token": "tok_atlassian_287810a2b6bb77933a935134ed3736ad"
+    },
+    {
+      "display_name": "Lena Morales",
+      "email": "lena.morales@harborbridgehealth.com",
+      "avatar_url": "https://example.com/avatars/lmorales.png",
+      "initials": "LM",
+      "global_role": "user",
+      "password": "9BDdcd2-67f7!523",
+      "access_token": "ce0322565fcc8cc767079aae6d946e75d89c0133"
+    },
+    {
+      "display_name": "Evan Whitaker",
+      "email": "evan.whitaker@harborbridgehealth.com",
+      "avatar_url": "https://example.com/avatars/ewhitaker.png",
+      "initials": "EW",
+      "global_role": "user",
+      "password": "3AC4d72-926e!59e",
+      "access_token": "06eda453918c1e991e3ef9106b7c9bd3b1d94c3b"
+    },
+    {
+      "display_name": "Noah Kim",
+      "email": "noah.kim@harborbridgehealth.com",
+      "avatar_url": "https://example.com/avatars/nkim.png",
+      "initials": "NK",
+      "global_role": "user",
+      "password": "9DE6c79-b162!bad",
+      "access_token": "707be0f8faf0b6f649e164085b94b48ab94c9a1e"
+    },
+    {
+      "display_name": "Priya Nandakumar",
+      "email": "priya.nandakumar@harborbridgehealth.com",
+      "avatar_url": "https://example.com/avatars/pnandakumar.png",
+      "initials": "PN",
+      "global_role": "user",
+      "password": "3366e74-ff2e!f47",
+      "access_token": "c995fe101feed984ebbb5fe188990c8489689df6"
+    },
+    {
+      "display_name": "Caleb Foster",
+      "email": "caleb.foster@harborbridgehealth.com",
+      "avatar_url": "https://example.com/avatars/cfoster.png",
+      "initials": "CF",
+      "global_role": "user",
+      "password": "DB870c3-177c!269",
+      "access_token": "73f5f613fe7600e1fc8232a9153aa234fb9cb0c4"
+    }
+  ],
+  "workflow_schemes": [
+    {
+      "name": "Finance Ops Workflow Scheme",
+      "description": "Workflow scheme for HarborBridge Health Finance Ops issue tracking"
+    }
+  ],
+  "statuses": [
+    {
+      "name": "To Do",
+      "category": "backlog",
+      "color": "#42526E",
+      "position": 1,
+      "is_terminal": false
+    },
+    {
+      "name": "In Review",
+      "category": "in_progress",
+      "color": "#0052CC",
+      "position": 2,
+      "is_terminal": false
+    },
+    {
+      "name": "Waiting on Manager",
+      "category": "in_progress",
+      "color": "#FFAB00",
+      "position": 3,
+      "is_terminal": false
+    },
+    {
+      "name": "Done",
+      "category": "done",
+      "color": "#36B37E",
+      "position": 4,
+      "is_terminal": true
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Finance Ops Issue Workflow",
+      "description": "Standard workflow for payment exceptions and reimbursement review items",
+      "workflow_scheme": "Finance Ops Workflow Scheme",
+      "transitions": [
+        {
+          "name": "Create issue",
+          "from_status": null,
+          "to_status": "To Do",
+          "allowed_roles": [
+            "project_admin",
+            "project_lead",
+            "developer",
+            "reporter"
+          ],
+          "required_fields": [],
+          "is_default": true
+        },
+        {
+          "name": "Start review",
+          "from_status": "To Do",
+          "to_status": "In Review",
+          "allowed_roles": [
+            "project_admin",
+            "project_lead",
+            "developer"
+          ],
+          "required_fields": [],
+          "is_default": true
+        },
+        {
+          "name": "Escalate to manager",
+          "from_status": "In Review",
+          "to_status": "Waiting on Manager",
+          "allowed_roles": [
+            "project_admin",
+            "project_lead",
+            "developer"
+          ],
+          "required_fields": [],
+          "is_default": false
+        },
+        {
+          "name": "Close item",
+          "from_status": "Waiting on Manager",
+          "to_status": "Done",
+          "allowed_roles": [
+            "project_admin",
+            "project_lead"
+          ],
+          "required_fields": [],
+          "is_default": false
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Finance Ops",
+      "key": "FINOPS",
+      "description": "Finance Ops queue for payout controls, payment exceptions, reimbursement review, and manager escalation at HarborBridge Health.",
+      "lead_email": "evan.whitaker@harborbridgehealth.com",
+      "workflow_scheme": "Finance Ops Workflow Scheme",
+      "board": {
+        "name": "Finance Ops Board",
+        "type": "kanban",
+        "is_default": true,
+        "columns": [
+          {
+            "name": "To Do",
+            "position": 1,
+            "wip_limit": 10,
+            "statuses": [
+              "To Do"
+            ]
+          },
+          {
+            "name": "In Review",
+            "position": 2,
+            "wip_limit": 8,
+            "statuses": [
+              "In Review",
+              "Waiting on Manager"
+            ]
+          },
+          {
+            "name": "Done",
+            "position": 3,
+            "wip_limit": 20,
+            "statuses": [
+              "Done"
+            ]
+          }
+        ]
+      },
+      "members": [
+        {
+          "email": "evan.whitaker@harborbridgehealth.com",
+          "project_role": "project_lead"
+        },
+        {
+          "email": "maya.desai@harborbridgehealth.com",
+          "project_role": "developer"
+        },
+        {
+          "email": "caleb.foster@harborbridgehealth.com",
+          "project_role": "developer"
+        },
+        {
+          "email": "priya.nandakumar@harborbridgehealth.com",
+          "project_role": "viewer"
+        },
+        {
+          "email": "lena.morales@harborbridgehealth.com",
+          "project_role": "reporter"
+        }
+      ],
+      "issues": [
+        {
+          "key": "FINOPS-214",
+          "title": "Provider reimbursement exception follow-up from last week",
+          "description": "Earlier reimbursement exception tied to a provider payout. Provider receipt was later matched to the payout record and the audit note was attached for closure. Kept for pattern context on how Finance Ops tracks exception reviews.",
+          "type": "task",
+          "status": "Done",
+          "priority": "medium",
+          "assignee_email": "caleb.foster@harborbridgehealth.com",
+          "reporter_email": "maya.desai@harborbridgehealth.com",
+          "start_date": "2026-07-13",
+          "due_date": "2026-07-14",
+          "estimate_hours": 1.5,
+          "labels": [
+            "reimbursement",
+            "exception-review",
+            "audit-note"
+          ],
+          "comments": [
+            {
+              "author_email": "evan.whitaker@harborbridgehealth.com",
+              "body": "Thanks for closing the loop on this one. The provider receipt now matches the payout record, so we can treat it as resolved once Caleb attaches the audit note.",
+              "created_at": "2026-07-14T16:02:00Z"
+            }
+          ],
+          "status_history": [
+            {
+              "from_status": null,
+              "to_status": "To Do",
+              "actor_email": "maya.desai@harborbridgehealth.com",
+              "transition_name": "Create issue",
+              "created_at": "2026-07-13T14:18:00Z"
+            },
+            {
+              "from_status": "To Do",
+              "to_status": "In Review",
+              "actor_email": "caleb.foster@harborbridgehealth.com",
+              "transition_name": "Start review",
+              "created_at": "2026-07-13T15:05:00Z"
+            },
+            {
+              "from_status": "In Review",
+              "to_status": "Waiting on Manager",
+              "actor_email": "maya.desai@harborbridgehealth.com",
+              "transition_name": "Escalate to manager",
+              "created_at": "2026-07-14T09:40:00Z"
+            },
+            {
+              "from_status": "Waiting on Manager",
+              "to_status": "Done",
+              "actor_email": "evan.whitaker@harborbridgehealth.com",
+              "transition_name": "Close item",
+              "created_at": "2026-07-14T16:10:00Z"
+            }
+          ]
+        },
+        {
+          "key": "FINOPS-219",
+          "title": "Address mismatch on paper check reissue pending callback",
+          "description": "Queue item from the daily AP exceptions digest. Waiting on requester callback before reissue can proceed.",
+          "type": "task",
+          "status": "In Review",
+          "priority": "low",
+          "assignee_email": "caleb.foster@harborbridgehealth.com",
+          "reporter_email": "maya.desai@harborbridgehealth.com",
+          "start_date": "2026-08-20",
+          "estimate_hours": 0.5,
+          "labels": [
+            "paper-check",
+            "callback"
+          ],
+          "comments": [
+            {
+              "author_email": "caleb.foster@harborbridgehealth.com",
+              "body": "Left voicemail with requester and waiting on confirmation before we touch the reissue.",
+              "created_at": "2026-08-20T09:12:00Z"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "labels": [
+    "reimbursement",
+    "exception-review",
+    "audit-note",
+    "paper-check",
+    "callback"
+  ]
+}

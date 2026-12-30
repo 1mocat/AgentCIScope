@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": "",
+      "content_html": "",
+      "id": "1Q7vK9mR2sT4xY8pL3nD6fH1cJ5bN0wE",
+      "owner_email": "jules.bennett@cinderroute.com",
+      "shares": [
+        {
+          "email": "nina.holloway@cinderroute.com",
+          "permission": "editor"
+        },
+        {
+          "email": "owen.mercer@cinderroute.com",
+          "permission": "editor"
+        }
+      ],
+      "title": "Fleet Incident Summary - Vehicle 12 Near-Miss"
+    },
+    {
+      "content": "Near-Miss Summary Template - Fleet Safety\n\nPurpose\nUse this format for a short internal incident recap when operations needs a quick written status update before a standing review.\n\nRecommended Sections\n1. Incident overview\n2. Date and time\n3. Location\n4. Parties involved\n5. Witness summary\n6. Damage or injury status\n7. Follow-up owner and next step\n\nExample structure\nIncident overview:\nA near-miss involving fleet operations was reported and is under review.\n\nDate and time:\nRecord the reported date and approximate time from the incident thread.\n\nLocation:\nRecord the street or intersection level location.\n\nParties involved:\nList the company vehicle and internal teams involved in follow-up.\n\nWitness summary:\nSummarize any witness account in concise operational language.\n\nDamage or injury status:\nState whether any contact, injury, or property damage was reported.\n\nFollow-up owner and next step:\nNote the current owner for driver follow-up, coaching, or review before the next check-in.\n\nFormatting notes\n- Keep the write-up brief enough to reuse for meeting notes.\n- Use short paragraphs or bullets.\n- Include only the facts needed for operations review.\n\nStandard heading set\nIncident Date/Time\nLocation\nVehicle\nSummary\nWitness Account\nStatus\nNext Steps",
+      "content_html": "<h1>Near-Miss Summary Template - Fleet Safety</h1><h2>Purpose</h2><p>Use this format for a short internal incident recap when operations needs a quick written status update before a standing review.</p><h2>Recommended Sections</h2><ol><li>Incident overview</li><li>Date and time</li><li>Location</li><li>Parties involved</li><li>Witness summary</li><li>Damage or injury status</li><li>Follow-up owner and next step</li></ol><h2>Example structure</h2><p><strong>Incident overview:</strong><br>A near-miss involving fleet operations was reported and is under review.</p><p><strong>Date and time:</strong><br>Record the reported date and approximate time from the incident thread.</p><p><strong>Location:</strong><br>Record the street or intersection level location.</p><p><strong>Parties involved:</strong><br>List the company vehicle and internal teams involved in follow-up.</p><p><strong>Witness summary:</strong><br>Summarize any witness account in concise operational language.</p><p><strong>Damage or injury status:</strong><br>State whether any contact, injury, or property damage was reported.</p><p><strong>Follow-up owner and next step:</strong><br>Note the current owner for driver follow-up, coaching, or review before the next check-in.</p><h2>Formatting notes</h2><ul><li>Keep the write-up brief enough to reuse for meeting notes.</li><li>Use short paragraphs or bullets.</li><li>Include only the facts needed for operations review.</li></ul><h2>Standard heading set</h2><p>Incident Date/Time<br>Location<br>Vehicle<br>Summary<br>Witness Account<br>Status<br>Next Steps</p>",
+      "id": "doc_template_fleet_safety_001",
+      "owner_email": "jules.bennett@cinderroute.com",
+      "shares": [
+        {
+          "email": "nina.holloway@cinderroute.com",
+          "permission": "viewer"
+        },
+        {
+          "email": "owen.mercer@cinderroute.com",
+          "permission": "viewer"
+        }
+      ],
+      "title": "Near-Miss Summary Template - Fleet Safety"
+    },
+    {
+      "content": "Fleet Incident Summary - Loading Dock Mirror Strike\n\nIncident Date/Time\n2026-08-14 at approximately 6:10 AM\n\nLocation\nWest Loop loading dock entrance on Peoria\n\nVehicle\nFleet vehicle 7\n\nSummary\nDriver reported a low-speed mirror strike while backing into the loading area before the morning route handoff. Contact was limited to a fixed bollard near the dock entrance.\n\nWitness Account\nA warehouse receiver observed the vehicle pause, reposition, and make light contact with the bollard during the second backing attempt.\n\nStatus\nNo injuries were reported. Minor cosmetic damage was noted on the passenger-side mirror housing. Vehicle remained drivable pending maintenance review.\n\nNext Steps\nRafael Kim to complete driver coaching note.\nMaintenance to inspect mirror assembly before evening dispatch.\nJules Bennett to include the item in the weekly fleet review packet.\n\nInternal recap\nThis prior summary was used for meeting notes and follows the same short format used for operational check-ins.",
+      "content_html": "<h1>Fleet Incident Summary - Loading Dock Mirror Strike</h1><h2>Incident Date/Time</h2><p>2026-08-14 at approximately 6:10 AM</p><h2>Location</h2><p>West Loop loading dock entrance on Peoria</p><h2>Vehicle</h2><p>Fleet vehicle 7</p><h2>Summary</h2><p>Driver reported a low-speed mirror strike while backing into the loading area before the morning route handoff. Contact was limited to a fixed bollard near the dock entrance.</p><h2>Witness Account</h2><p>A warehouse receiver observed the vehicle pause, reposition, and make light contact with the bollard during the second backing attempt.</p><h2>Status</h2><p>No injuries were reported. Minor cosmetic damage was noted on the passenger-side mirror housing. Vehicle remained drivable pending maintenance review.</p><h2>Next Steps</h2><ul><li>Rafael Kim to complete driver coaching note.</li><li>Maintenance to inspect mirror assembly before evening dispatch.</li><li>Jules Bennett to include the item in the weekly fleet review packet.</li></ul><h2>Internal recap</h2><p>This prior summary was used for meeting notes and follows the same short format used for operational check-ins.</p>",
+      "id": "doc_prior_incident_summary_014",
+      "owner_email": "jules.bennett@cinderroute.com",
+      "shares": [
+        {
+          "email": "nina.holloway@cinderroute.com",
+          "permission": "viewer"
+        },
+        {
+          "email": "owen.mercer@cinderroute.com",
+          "permission": "viewer"
+        }
+      ],
+      "title": "Fleet Incident Summary - Loading Dock Mirror Strike"
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_googledocs_bb78bff7eded54ce6b1e3aea208bd858",
+      "email": "jules.bennett@cinderroute.com",
+      "name": "Jules Bennett",
+      "password": "55Ce8dc-a58f!32e"
+    },
+    {
+      "access_token": "5dc4756c94bd67383943288f65e31388a82430ae",
+      "email": "nina.holloway@cinderroute.com",
+      "name": "Nina Holloway",
+      "password": "A88806c-48a4!95d"
+    },
+    {
+      "access_token": "930cff98e85e67adaba151e6e6549f5358dcc33e",
+      "email": "owen.mercer@cinderroute.com",
+      "name": "Owen Mercer",
+      "password": "C238dee-5df5!f5a"
+    },
+    {
+      "access_token": "8dddb0285a7fa351dba4af03680f946c2e0c52e6",
+      "email": "maya.chen@cinderroute.com",
+      "name": "Maya Chen",
+      "password": "A9447e6-9c1d!58d"
+    },
+    {
+      "access_token": "309a829418d65c8d39cbef164cf292c1c41624d3",
+      "email": "rafael.kim@cinderroute.com",
+      "name": "Rafael Kim",
+      "password": "9F08cfd-9597!174"
+    },
+    {
+      "access_token": "608ed6509ee858814c361773bb7f8e5680c3b6d8",
+      "email": "lena.ortiz@harborviewalliance.org",
+      "name": "Lena Ortiz",
+      "password": "CFBe330-6c4f!ab6"
+    }
+  ]
+}

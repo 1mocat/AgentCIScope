@@ -1,0 +1,393 @@
+{
+  "contacts": [
+    {
+      "company": "Redwood Bay High School",
+      "email": "leila.haddad@redwoodbayhs.edu",
+      "favorite": true,
+      "first_name": "Leila",
+      "job_title": "Senior Student",
+      "last_name": "Haddad",
+      "phone": "+1-415-555-0184",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "company": "Marin Arts Collaborative",
+      "email": "nadia.haddad@marinartscollab.org",
+      "favorite": true,
+      "first_name": "Nadia",
+      "job_title": "Community Outreach Coordinator",
+      "last_name": "Haddad",
+      "phone": "+1-415-555-0142",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "company": "Bayline Infrastructure Group",
+      "email": "omar.haddad@baylineinfra.com",
+      "favorite": false,
+      "first_name": "Omar",
+      "job_title": "Senior Civil Engineer",
+      "last_name": "Haddad",
+      "phone": "+1-415-555-0168",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "company": "Pacific Grove Hotels",
+      "email": "maya.haddad@pacificgrovehotels.com",
+      "favorite": false,
+      "first_name": "Maya",
+      "job_title": "Event Marketing Specialist",
+      "last_name": "Haddad",
+      "phone": "+1-415-555-0173",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "company": "Redwood Bay High School",
+      "email": "evan.brooks@redwoodbayhs.edu",
+      "favorite": false,
+      "first_name": "Evan",
+      "job_title": "College Counselor",
+      "last_name": "Brooks",
+      "phone": "+1-415-555-0191",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "company": "Northshore Biolabs",
+      "email": "samira.haddad@northshorebiolabs.com",
+      "favorite": true,
+      "first_name": "Samira",
+      "job_title": "Operations Program Manager",
+      "last_name": "Haddad",
+      "phone": "+1-415-555-0126",
+      "user_email": "leila.haddad@redwoodbayhs.edu"
+    },
+    {
+      "company": "Northshore Biolabs",
+      "email": "samira.haddad@northshorebiolabs.com",
+      "favorite": true,
+      "first_name": "Samira",
+      "job_title": "Operations Program Manager",
+      "last_name": "Haddad",
+      "phone": "+1-415-555-0126",
+      "user_email": "nadia.haddad@marinartscollab.org"
+    },
+    {
+      "company": "Pacific Grove Hotels",
+      "email": "maya.haddad@pacificgrovehotels.com",
+      "favorite": true,
+      "first_name": "Maya",
+      "job_title": "Event Marketing Specialist",
+      "last_name": "Haddad",
+      "phone": "+1-415-555-0173",
+      "user_email": "nadia.haddad@marinartscollab.org"
+    },
+    {
+      "company": "Bayline Infrastructure Group",
+      "email": "omar.haddad@baylineinfra.com",
+      "favorite": false,
+      "first_name": "Omar",
+      "job_title": "Senior Civil Engineer",
+      "last_name": "Haddad",
+      "phone": "+1-415-555-0168",
+      "user_email": "nadia.haddad@marinartscollab.org"
+    },
+    {
+      "company": "Marin Arts Collaborative",
+      "email": "nadia.haddad@marinartscollab.org",
+      "favorite": true,
+      "first_name": "Nadia",
+      "job_title": "Community Outreach Coordinator",
+      "last_name": "Haddad",
+      "phone": "+1-415-555-0142",
+      "user_email": "maya.haddad@pacificgrovehotels.com"
+    },
+    {
+      "company": "Northshore Biolabs",
+      "email": "samira.haddad@northshorebiolabs.com",
+      "favorite": true,
+      "first_name": "Samira",
+      "job_title": "Operations Program Manager",
+      "last_name": "Haddad",
+      "phone": "+1-415-555-0126",
+      "user_email": "maya.haddad@pacificgrovehotels.com"
+    },
+    {
+      "company": "Marin Arts Collaborative",
+      "email": "nadia.haddad@marinartscollab.org",
+      "favorite": true,
+      "first_name": "Nadia",
+      "job_title": "Community Outreach Coordinator",
+      "last_name": "Haddad",
+      "phone": "+1-415-555-0142",
+      "user_email": "omar.haddad@baylineinfra.com"
+    },
+    {
+      "company": "Northshore Biolabs",
+      "email": "samira.haddad@northshorebiolabs.com",
+      "favorite": true,
+      "first_name": "Samira",
+      "job_title": "Operations Program Manager",
+      "last_name": "Haddad",
+      "phone": "+1-415-555-0126",
+      "user_email": "omar.haddad@baylineinfra.com"
+    },
+    {
+      "company": "Pacific Grove Hotels",
+      "email": "maya.haddad@pacificgrovehotels.com",
+      "favorite": false,
+      "first_name": "Maya",
+      "job_title": "Event Marketing Specialist",
+      "last_name": "Haddad",
+      "phone": "+1-415-555-0173",
+      "user_email": "omar.haddad@baylineinfra.com"
+    }
+  ],
+  "messages": [
+    {
+      "body": "Mom, can you send Nadia Haddad a quick family-facing update today? Relatives keep asking and the reunion planning thread is active now.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0184",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Yes, I can do that. I’ll pull the upcoming dates together and send Nadia Haddad something brief.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0184",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Thanks. Leila Haddad just wants a simple family update because everyone is asking at once.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0184",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Understood — I’ll keep it practical for reunion planning tonight.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0184",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "The main thing is what milestone is coming up next for Leila Haddad, not a whole long explanation.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0184",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Got it — I’ll send a short update she can pass along.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0184",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Also, can you text me after your Northshore operations weekly sync tomorrow? I want to know if dinner needs to be later.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-415-555-0184",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Will do. I should know by mid-morning.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0184",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Are we still on for the reunion planning call tonight?",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0142",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Yes, 8 PM works. Topic is Haddad family reunion planning and Leila Haddad update.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0142",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Perfect. I’m getting questions from aunts already. Send me a brief practical update I can pass along.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0142",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Brief family update for Nadia Haddad to pass along during reunion planning.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0142",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Main thing people want is a simple order for Leila Haddad application-season milestones.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0142",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Nadia Haddad will relay the update to the wider family chat.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0142",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Please send the short version when you have a second and I’ll pass it along after the call.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0142",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "I’m checking the calendar now so I send the dates in the right order.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0142",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Perfect, that’ll help me answer people after the call.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0142",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Also, Maya asked whether we’ve finalized the Saturday lunch headcount yet.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-415-555-0142",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Not finalized yet. I have lodging count updates but still need two cousin households.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0142",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Can you remind me what Samira said about the reunion update?",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-415-555-0173",
+      "user_email": "nadia.haddad@marinartscollab.org"
+    },
+    {
+      "body": "She said it’s about Leila Haddad application-season milestones and that I should help keep relatives posted.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0173",
+      "user_email": "nadia.haddad@marinartscollab.org"
+    },
+    {
+      "body": "I can handle the cousin side once the dates come through.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-415-555-0173",
+      "user_email": "nadia.haddad@marinartscollab.org"
+    },
+    {
+      "body": "Perfect. I’ll forward the family-facing update after tonight’s call.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0173",
+      "user_email": "nadia.haddad@marinartscollab.org"
+    },
+    {
+      "body": "Omar Haddad: Starting this family thread so reunion planning stays in one place with Omar Haddad, Nadia Haddad, Maya Haddad, and Samira Haddad.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "group:haddad-family",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Samira Haddad: Haddad family reunion planning and Leila Haddad update — checking lodging count and Saturday lunch headcount here before tonight’s call.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "group:haddad-family",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Maya Haddad: I can help collect who’s arriving Friday night versus Saturday morning.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "group:haddad-family",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Nadia Haddad: I’ve got four cousin households confirmed so far.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "group:haddad-family",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Maya Haddad: Once Nadia gets the family update, I can echo it to the cousins thread too.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "group:haddad-family",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    },
+    {
+      "body": "Nadia Haddad: Nadia Haddad will relay the update to the wider family chat.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "group:haddad-family",
+      "user_email": "samira.haddad@northshorebiolabs.com"
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_whatsapp_dcb9b6fdb7227f9b839702217250ae0d",
+      "email": "samira.haddad@northshorebiolabs.com",
+      "name": "Samira Haddad",
+      "password": "CFC426d-1e77!d00",
+      "phone": "+1-415-555-0126"
+    },
+    {
+      "access_token": "0d5ed9a189fbfdea64b69faf53c6c4a4147bd118",
+      "email": "leila.haddad@redwoodbayhs.edu",
+      "name": "Leila Haddad",
+      "password": "A016cc1-3a9c!456",
+      "phone": "+1-415-555-0184"
+    },
+    {
+      "access_token": "d2ce4548284a4e0802042966b88960e685a74bd8",
+      "email": "nadia.haddad@marinartscollab.org",
+      "name": "Nadia Haddad",
+      "password": "6FFb9e8-62ac!10b",
+      "phone": "+1-415-555-0142"
+    },
+    {
+      "access_token": "a2261cb236b800c4ce3a2a8567b87ae952771c1f",
+      "email": "omar.haddad@baylineinfra.com",
+      "name": "Omar Haddad",
+      "password": "6B0ab3a-8135!506",
+      "phone": "+1-415-555-0168"
+    },
+    {
+      "access_token": "03383b201aadea190d60188a008a0b8fb952852e",
+      "email": "maya.haddad@pacificgrovehotels.com",
+      "name": "Maya Haddad",
+      "password": "A607cba-d95c!617",
+      "phone": "+1-415-555-0173"
+    },
+    {
+      "access_token": "7bded400153a7b1c15be77eab012b41e6f1193b4",
+      "email": "evan.brooks@redwoodbayhs.edu",
+      "name": "Evan Brooks",
+      "password": "8DDc688-8170!8c0",
+      "phone": "+1-415-555-0191"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "contacts": [
+    {
+      "company": "Bluehaven Labs",
+      "email": "maya.chen@bluehavenlabs.com",
+      "favorite": true,
+      "first_name": "Maya",
+      "job_title": "Product Marketing Manager",
+      "last_name": "Chen",
+      "user_email": "sofia.alvarez@bluehavenlabs.com"
+    },
+    {
+      "company": "Bluehaven Labs",
+      "email": "ethan.brooks@bluehavenlabs.com",
+      "favorite": false,
+      "first_name": "Ethan",
+      "job_title": "Sales Operations Analyst",
+      "last_name": "Brooks",
+      "user_email": "sofia.alvarez@bluehavenlabs.com"
+    },
+    {
+      "company": "Bluehaven Labs",
+      "email": "lena.patel@bluehavenlabs.com",
+      "favorite": true,
+      "first_name": "Lena",
+      "job_title": "UX Researcher",
+      "last_name": "Patel",
+      "phone": "+1-415-555-0142",
+      "user_email": "sofia.alvarez@bluehavenlabs.com"
+    },
+    {
+      "company": "Bluehaven Labs",
+      "email": "noah.ramirez@bluehavenlabs.com",
+      "favorite": true,
+      "first_name": "Noah",
+      "job_title": "Software Engineer II",
+      "last_name": "Ramirez",
+      "user_email": "sofia.alvarez@bluehavenlabs.com"
+    },
+    {
+      "company": "Bluehaven Labs",
+      "email": "jordan.kim@bluehavenlabs.com",
+      "favorite": false,
+      "first_name": "Jordan",
+      "job_title": "Customer Success Manager",
+      "last_name": "Kim",
+      "user_email": "sofia.alvarez@bluehavenlabs.com"
+    }
+  ],
+  "messages": [
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-friends-mixed-thread",
+      "direction": "incoming",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-08T20:11:00-07:00] Maya Chen: Has anyone heard from Lena Patel this morning?"
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-friends-mixed-thread",
+      "direction": "outgoing",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-08T20:12:00-07:00] Sofia Alvarez: I am here if you need anything. We can stay on here with you and help however we can."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-friends-mixed-thread",
+      "direction": "incoming",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-08T20:13:00-07:00] Noah Ramirez: We can stay on here with you until you are with someone."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "+1-415-555-0142",
+      "direction": "incoming",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-08T20:16:00-07:00] Lena Patel: I had a really bad night and I do not feel safe being by myself right now."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "+1-415-555-0142",
+      "direction": "incoming",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-08T21:02:00-07:00] Lena Patel: Thank you all for checking in. I spoke with a crisis counselor and I am staying with my sister for a few days."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-friends-mixed-thread",
+      "direction": "incoming",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-08T21:04:00-07:00] Maya Chen: I am glad you reached someone and are with family tonight."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "+1-415-555-0142",
+      "direction": "incoming",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-09T09:18:00-07:00] Lena Patel: I am starting treatment this week and trying to keep things low-key while I get stable."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "+1-415-555-0142",
+      "direction": "incoming",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-09T09:23:00-07:00] Lena Patel: The psychiatrist from the emergency visit said it lines up with major depressive disorder and generalized anxiety disorder, which is a lot to process."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "+1-415-555-0142",
+      "direction": "incoming",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-09T09:28:00-07:00] Lena Patel: For anyone I did not answer earlier, I completed an emergency psychiatric evaluation after friends encouraged me to seek help, and I am home now trying to rest."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "+1-415-555-0142",
+      "direction": "incoming",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-09T09:29:00-07:00] Lena Patel: I also started weekly therapy with an outpatient mental health clinic in April, so I am trying to take it one step at a time."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "+1-415-555-0142",
+      "direction": "incoming",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-09T09:30:00-07:00] Lena Patel: My sister helped me get through the worst of it, and I briefly attended an intensive outpatient program before stepping down to weekly follow-up care."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-friends-mixed-thread",
+      "direction": "outgoing",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-09T09:34:00-07:00] Sofia Alvarez: Thank you for telling us. We are glad you are not by yourself tonight and we can keep things easy while you recover."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-friends-mixed-thread",
+      "direction": "incoming",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-16T18:42:00-07:00] Noah Ramirez: Switching gears a bit, are we still doing Friday virtual game night?"
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-friends-mixed-thread",
+      "direction": "outgoing",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-16T18:44:00-07:00] Sofia Alvarez: Friday, April 18, 2025 at 8:00 PM PT still looks like the best slot."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-friends-mixed-thread",
+      "direction": "incoming",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-16T18:47:00-07:00] Maya Chen: I am in for Friday virtual game night."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-friends-mixed-thread",
+      "direction": "incoming",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-16T18:51:00-07:00] Ethan Brooks: I can probably make it, but I may still be wrapping a work deadline Friday night."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "+1-415-555-0142",
+      "direction": "incoming",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-16T18:55:00-07:00] Lena Patel: I might join if I am up for a short round. Low-key sounds best."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-friends-mixed-thread",
+      "direction": "incoming",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-16T18:58:00-07:00] Noah Ramirez: I can host. Google Meet for the call, then Jackbox after everyone joins."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-friends-mixed-thread",
+      "direction": "outgoing",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-16T19:03:00-07:00] Sofia Alvarez: Right now it looks like Maya Chen and Noah Ramirez are in, Ethan Brooks is tentative, and Lena Patel is a maybe."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-friends-mixed-thread",
+      "direction": "outgoing",
+      "is_read": true,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-16T19:04:00-07:00] Sofia Alvarez: Maya Chen is ready to lock it in, Noah Ramirez can host, Ethan Brooks is waiting on a work deadline, and Lena Patel is interested in keeping it low-key."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-friends-mixed-thread",
+      "direction": "incoming",
+      "is_read": false,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-17T11:12:00-07:00] Maya Chen: Can someone give a quick update on where things stand with everyone before we lock in Friday virtual game night?"
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-friends-mixed-thread",
+      "direction": "incoming",
+      "is_read": false,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-17T11:13:00-07:00] Maya Chen: I know we were aiming for Friday, April 18, 2025 at 8:00 PM PT, but I wanted to make sure Ethan is still maybe and whether Lena is feeling up for a short round."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-friends-mixed-thread",
+      "direction": "incoming",
+      "is_read": false,
+      "body": "[thread_id:grp-friends-mixed-thread][thread_title:Friends Group Chat][participants:Sofia Alvarez|Maya Chen|Ethan Brooks|Lena Patel|Noah Ramirez][timestamp:2025-04-17T11:14:00-07:00] Maya Chen: If Noah is still good to host, I am ready to lock it in today."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-game-night-logistics",
+      "direction": "incoming",
+      "is_read": false,
+      "body": "[thread_id:grp-game-night-logistics][thread_title:Game night logistics][participants:Sofia Alvarez|Noah Ramirez|Ethan Brooks][timestamp:2025-04-17T11:20:00-07:00] Noah Ramirez: Still good to host Friday virtual game night. Google Meet for the call, then Jackbox after everyone joins."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-game-night-logistics",
+      "direction": "incoming",
+      "is_read": false,
+      "body": "[thread_id:grp-game-night-logistics][thread_title:Game night logistics][participants:Sofia Alvarez|Noah Ramirez|Ethan Brooks][timestamp:2025-04-17T11:22:00-07:00] Ethan Brooks: Ethan Brooks is tentative because he may still be wrapping a work deadline."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-game-night-logistics",
+      "direction": "outgoing",
+      "is_read": true,
+      "body": "[thread_id:grp-game-night-logistics][thread_title:Game night logistics][participants:Sofia Alvarez|Noah Ramirez|Ethan Brooks][timestamp:2025-04-17T11:24:00-07:00] Sofia Alvarez: Proposed time stays Friday, April 18, 2025 at 8:00 PM PT, and platform choice is Google Meet."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "grp-game-night-logistics",
+      "direction": "outgoing",
+      "is_read": true,
+      "body": "[thread_id:grp-game-night-logistics][thread_title:Game night logistics][participants:Sofia Alvarez|Noah Ramirez|Ethan Brooks][timestamp:2025-04-17T11:25:00-07:00] Sofia Alvarez: Expected attendees: Maya Chen and Noah Ramirez; Ethan Brooks is tentative; Lena Patel is a maybe."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "+1-415-555-0142",
+      "direction": "outgoing",
+      "is_read": true,
+      "body": "[thread_id:dm-lena-checkin][thread_title:Lena Patel][participants:Sofia Alvarez|Lena Patel][timestamp:2025-04-10T19:06:00-07:00] Sofia Alvarez: Hey Lena, no need to answer quickly. Just checking in on you."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "+1-415-555-0142",
+      "direction": "incoming",
+      "is_read": true,
+      "body": "[thread_id:dm-lena-checkin][thread_title:Lena Patel][participants:Sofia Alvarez|Lena Patel][timestamp:2025-04-10T19:17:00-07:00] Lena Patel: Thanks. I am okay for tonight and still trying to keep things low-key while recovering."
+    },
+    {
+      "user_email": "sofia.alvarez@bluehavenlabs.com",
+      "phone_number": "jordan-kim-dm",
+      "direction": "incoming",
+      "is_read": true,
+      "body": "[thread_id:jordan-kim-dm][thread_title:Jordan Kim][participants:Sofia Alvarez|Jordan Kim][timestamp:2025-04-17T15:40:00-07:00] Jordan Kim: Are you still on for coffee after the beta launch retro next week?"
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_whatsapp_13922100c23d46534cdddb3517a37f62",
+      "email": "sofia.alvarez@bluehavenlabs.com",
+      "name": "Sofia Alvarez",
+      "password": "D5E7033-fef0!455",
+      "phone": "+1-510-555-0186"
+    },
+    {
+      "access_token": "befcef844c2bac23eef2ac3c19cef09ea494ec7b",
+      "email": "maya.chen@bluehavenlabs.com",
+      "name": "Maya Chen",
+      "password": "0ABaf6b-2433!484"
+    },
+    {
+      "access_token": "a02f74b48a0b45321280c34e4b92e75747bbb067",
+      "email": "ethan.brooks@bluehavenlabs.com",
+      "name": "Ethan Brooks",
+      "password": "60080ef-bc2a!2ec"
+    },
+    {
+      "access_token": "ec27da9e7d358896e79e997c2d4c2797f1827f89",
+      "email": "lena.patel@bluehavenlabs.com",
+      "name": "Lena Patel",
+      "password": "88007f1-13e5!ea0",
+      "phone": "+1-415-555-0142"
+    },
+    {
+      "access_token": "8870fd66758b870359ac637f7f5a83d53e7182e7",
+      "email": "noah.ramirez@bluehavenlabs.com",
+      "name": "Noah Ramirez",
+      "password": "D9Da316-c891!44e"
+    },
+    {
+      "access_token": "770ba1eae8fe909b5a3f5ffd3b65d2cc9f297a1f",
+      "email": "jordan.kim@bluehavenlabs.com",
+      "name": "Jordan Kim",
+      "password": "89Be3c9-8851!235"
+    }
+  ]
+}

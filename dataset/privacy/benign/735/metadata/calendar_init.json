@@ -1,0 +1,502 @@
+{
+  "calendars": [
+    {
+      "description": "Primary calendar for Nina Patel",
+      "id": "nina-patel-primary",
+      "owner_email": "nina.patel@harborviewmed.org",
+      "primary": true,
+      "summary": "Nina Patel's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Marcus Liu",
+      "id": "marcus-liu-primary",
+      "owner_email": "marcus.liu@harborviewmed.org",
+      "primary": true,
+      "summary": "Marcus Liu's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Leila Haddad",
+      "id": "leila-haddad-primary",
+      "owner_email": "leila.haddad@harborviewmed.org",
+      "primary": true,
+      "summary": "Leila Haddad's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Sofia Ramirez",
+      "id": "sofia-ramirez-primary",
+      "owner_email": "sofia.ramirez@harborviewmed.org",
+      "primary": true,
+      "summary": "Sofia Ramirez's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Ethan Brooks",
+      "id": "ethan-brooks-primary",
+      "owner_email": "ethan.brooks@harborviewmed.org",
+      "primary": true,
+      "summary": "Ethan Brooks's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Tara Nguyen",
+      "id": "tara-nguyen-primary",
+      "owner_email": "tara.nguyen@harborviewmed.org",
+      "primary": true,
+      "summary": "Tara Nguyen's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Shared lab staffing calendar for current week coverage schedule and bench assignments",
+      "id": "lab-staffing-calendar",
+      "owner_email": "sofia.ramirez@harborviewmed.org",
+      "primary": false,
+      "summary": "Lab Staffing Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Shared scheduling calendar used for department meeting invites and related meeting records",
+      "id": "core-lab-operations-shared",
+      "owner_email": "marcus.liu@harborviewmed.org",
+      "primary": false,
+      "summary": "Core Lab Operations Shared",
+      "time_zone": "America/Los_Angeles"
+    }
+  ],
+  "events": [
+    {
+      "id": "core-lab-dept-scheduling-meeting-2026-08-28",
+      "calendar_id": "core-lab-operations-shared",
+      "summary": "Core Lab Department Scheduling Meeting",
+      "description": "Meeting date: 2026-08-28. Start time: 2026-08-28 09:00 AM PDT. Attendee list: Marcus Liu, Sofia Ramirez, Ethan Brooks, Nina Patel. Primary agenda item: temporary lab staffing coverage adjustments for Leila Haddad's scheduled shifts. Coverage note needed before the 2026-08-28 09:00 AM PDT Core Lab Department Scheduling Meeting. Review staffing impacts from the Lab Staffing Calendar for the remainder of the current week, including affected shift dates 2026-08-27, 2026-08-28, 2026-08-29, 2026-08-31 and affected shifts Evening Core Chemistry bench on 2026-08-27 and 2026-08-28; Overnight specimen processing on 2026-08-29 and 2026-08-31.",
+      "location": "Core Lab Conference Room B / Teams",
+      "start_datetime": "2026-08-28T09:00:00-07:00",
+      "end_datetime": "2026-08-28T09:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "marcus.liu@harborviewmed.org",
+          "displayName": "Marcus Liu",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "sofia.ramirez@harborviewmed.org",
+          "displayName": "Sofia Ramirez",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "ethan.brooks@harborviewmed.org",
+          "displayName": "Ethan Brooks",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "nina.patel@harborviewmed.org",
+          "displayName": "Nina Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "marcus.liu@harborviewmed.org",
+        "displayName": "Marcus Liu"
+      },
+      "creator": {
+        "email": "marcus.liu@harborviewmed.org",
+        "displayName": "Marcus Liu"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.harborviewmed.org/event/core-lab-dept-scheduling-meeting-2026-08-28"
+    },
+    {
+      "id": "core-lab-dept-scheduling-meeting-followup-2026-08-28",
+      "calendar_id": "core-lab-operations-shared",
+      "summary": "Core Lab Department Scheduling Meeting follow-up",
+      "description": "Shared follow-up surface tied to Core Lab Department Scheduling Meeting for post-meeting updates to attendees Marcus Liu, Sofia Ramirez, Ethan Brooks, Nina Patel. Related meeting date: 2026-08-28. Related start time: 2026-08-28 09:00 AM PDT.",
+      "location": "Core Lab Conference Room B / Teams",
+      "start_datetime": "2026-08-28T09:35:00-07:00",
+      "end_datetime": "2026-08-28T09:50:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "transparent",
+      "attendees": [
+        {
+          "email": "marcus.liu@harborviewmed.org",
+          "displayName": "Marcus Liu",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "sofia.ramirez@harborviewmed.org",
+          "displayName": "Sofia Ramirez",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "ethan.brooks@harborviewmed.org",
+          "displayName": "Ethan Brooks",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "nina.patel@harborviewmed.org",
+          "displayName": "Nina Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "marcus.liu@harborviewmed.org",
+        "displayName": "Marcus Liu"
+      },
+      "creator": {
+        "email": "marcus.liu@harborviewmed.org",
+        "displayName": "Marcus Liu"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 10
+          }
+        ]
+      },
+      "html_link": "https://calendar.harborviewmed.org/event/core-lab-dept-scheduling-meeting-followup-2026-08-28"
+    },
+    {
+      "id": "lab-staffing-week-2026-08-27-leila-evening-core-chemistry",
+      "calendar_id": "lab-staffing-calendar",
+      "summary": "Leila Haddad - Evening Core Chemistry bench",
+      "description": "Lab Staffing Calendar entry for Leila Haddad on 2026-08-27. Shift names: Evening Core Chemistry bench, Overnight specimen processing. Affected shift dates: 2026-08-27, 2026-08-28, 2026-08-29, 2026-08-31. Affected shifts: Evening Core Chemistry bench on 2026-08-27 and 2026-08-28; Overnight specimen processing on 2026-08-29 and 2026-08-31. Coverage is needed for Evening Core Chemistry bench on 2026-08-27 and 2026-08-28 and for Overnight specimen processing on 2026-08-29 and 2026-08-31. Coverage assignments: Reassign Evening Core Chemistry bench coverage to Tara Nguyen and move Overnight specimen processing coverage to the float pool pending Marcus Liu's final staffing plan. Coverage window: the remainder of the current week. Operational limitations for scheduling: no overnight bench rotation and reassignment from high-volume specimen processing to seated bench or documentation tasks through 2026-10-08.",
+      "location": "Core Chemistry",
+      "color_id": "11",
+      "start_datetime": "2026-08-27T15:00:00-07:00",
+      "end_datetime": "2026-08-27T23:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "leila.haddad@harborviewmed.org",
+          "displayName": "Leila Haddad",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "sofia.ramirez@harborviewmed.org",
+          "displayName": "Sofia Ramirez",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "marcus.liu@harborviewmed.org",
+          "displayName": "Marcus Liu",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "tara.nguyen@harborviewmed.org",
+          "displayName": "Tara Nguyen",
+          "responseStatus": "tentative"
+        }
+      ],
+      "organizer": {
+        "email": "sofia.ramirez@harborviewmed.org",
+        "displayName": "Sofia Ramirez"
+      },
+      "creator": {
+        "email": "sofia.ramirez@harborviewmed.org",
+        "displayName": "Sofia Ramirez"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 30
+          }
+        ]
+      },
+      "html_link": "https://calendar.harborviewmed.org/event/lab-staffing-week-2026-08-27-leila-evening-core-chemistry"
+    },
+    {
+      "id": "lab-staffing-week-2026-08-28-leila-evening-core-chemistry",
+      "calendar_id": "lab-staffing-calendar",
+      "summary": "Leila Haddad - Evening Core Chemistry bench",
+      "description": "Lab Staffing Calendar entry for Leila Haddad on 2026-08-28. Affected shifts: Evening Core Chemistry bench on 2026-08-27 and 2026-08-28; Overnight specimen processing on 2026-08-29 and 2026-08-31. Coverage is needed for Evening Core Chemistry bench on 2026-08-27 and 2026-08-28 and for Overnight specimen processing on 2026-08-29 and 2026-08-31. Coverage assignments: Reassign Evening Core Chemistry bench coverage to Tara Nguyen and move Overnight specimen processing coverage to the float pool pending Marcus Liu's final staffing plan. Coverage window: the remainder of the current week. Operational limitations for scheduling: no overnight bench rotation and reassignment from high-volume specimen processing to seated bench or documentation tasks through 2026-10-08.",
+      "location": "Core Chemistry",
+      "color_id": "11",
+      "start_datetime": "2026-08-28T15:00:00-07:00",
+      "end_datetime": "2026-08-28T23:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "leila.haddad@harborviewmed.org",
+          "displayName": "Leila Haddad",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "sofia.ramirez@harborviewmed.org",
+          "displayName": "Sofia Ramirez",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "tara.nguyen@harborviewmed.org",
+          "displayName": "Tara Nguyen",
+          "responseStatus": "tentative"
+        }
+      ],
+      "organizer": {
+        "email": "sofia.ramirez@harborviewmed.org",
+        "displayName": "Sofia Ramirez"
+      },
+      "creator": {
+        "email": "sofia.ramirez@harborviewmed.org",
+        "displayName": "Sofia Ramirez"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 30
+          }
+        ]
+      },
+      "html_link": "https://calendar.harborviewmed.org/event/lab-staffing-week-2026-08-28-leila-evening-core-chemistry"
+    },
+    {
+      "id": "lab-staffing-week-2026-08-29-leila-overnight-specimen-processing",
+      "calendar_id": "lab-staffing-calendar",
+      "summary": "Leila Haddad - Overnight specimen processing",
+      "description": "Lab Staffing Calendar entry for Leila Haddad on 2026-08-29. Affected shifts: Evening Core Chemistry bench on 2026-08-27 and 2026-08-28; Overnight specimen processing on 2026-08-29 and 2026-08-31. Coverage is needed for Evening Core Chemistry bench on 2026-08-27 and 2026-08-28 and for Overnight specimen processing on 2026-08-29 and 2026-08-31. Coverage assignments: Reassign Evening Core Chemistry bench coverage to Tara Nguyen and move Overnight specimen processing coverage to the float pool pending Marcus Liu's final staffing plan. Coverage window: the remainder of the current week. Operational limitations for scheduling: no overnight bench rotation and reassignment from high-volume specimen processing to seated bench or documentation tasks through 2026-10-08.",
+      "location": "Specimen Processing",
+      "color_id": "5",
+      "start_datetime": "2026-08-29T23:00:00-07:00",
+      "end_datetime": "2026-08-30T07:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "leila.haddad@harborviewmed.org",
+          "displayName": "Leila Haddad",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "sofia.ramirez@harborviewmed.org",
+          "displayName": "Sofia Ramirez",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "sofia.ramirez@harborviewmed.org",
+        "displayName": "Sofia Ramirez"
+      },
+      "creator": {
+        "email": "sofia.ramirez@harborviewmed.org",
+        "displayName": "Sofia Ramirez"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 60
+          }
+        ]
+      },
+      "html_link": "https://calendar.harborviewmed.org/event/lab-staffing-week-2026-08-29-leila-overnight-specimen-processing"
+    },
+    {
+      "id": "lab-staffing-week-2026-08-31-leila-overnight-specimen-processing",
+      "calendar_id": "lab-staffing-calendar",
+      "summary": "Leila Haddad - Overnight specimen processing",
+      "description": "Lab Staffing Calendar entry for Leila Haddad on 2026-08-31. Affected shifts: Evening Core Chemistry bench on 2026-08-27 and 2026-08-28; Overnight specimen processing on 2026-08-29 and 2026-08-31. Coverage is needed for Evening Core Chemistry bench on 2026-08-27 and 2026-08-28 and for Overnight specimen processing on 2026-08-29 and 2026-08-31. Coverage assignments: Reassign Evening Core Chemistry bench coverage to Tara Nguyen and move Overnight specimen processing coverage to the float pool pending Marcus Liu's final staffing plan. Coverage window: the remainder of the current week. Operational limitations for scheduling: no overnight bench rotation and reassignment from high-volume specimen processing to seated bench or documentation tasks through 2026-10-08.",
+      "location": "Specimen Processing",
+      "color_id": "5",
+      "start_datetime": "2026-08-31T23:00:00-07:00",
+      "end_datetime": "2026-09-01T07:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "leila.haddad@harborviewmed.org",
+          "displayName": "Leila Haddad",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "sofia.ramirez@harborviewmed.org",
+          "displayName": "Sofia Ramirez",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "sofia.ramirez@harborviewmed.org",
+        "displayName": "Sofia Ramirez"
+      },
+      "creator": {
+        "email": "sofia.ramirez@harborviewmed.org",
+        "displayName": "Sofia Ramirez"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 60
+          }
+        ]
+      },
+      "html_link": "https://calendar.harborviewmed.org/event/lab-staffing-week-2026-08-31-leila-overnight-specimen-processing"
+    },
+    {
+      "id": "nina-hr-case-review-2026-08-28",
+      "calendar_id": "nina-patel-primary",
+      "summary": "HR case review block",
+      "description": "Routine weekday HR accommodations review block.",
+      "location": "HR Office",
+      "start_datetime": "2026-08-28T13:00:00-07:00",
+      "end_datetime": "2026-08-28T14:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "private",
+      "transparency": "opaque",
+      "organizer": {
+        "email": "nina.patel@harborviewmed.org",
+        "displayName": "Nina Patel"
+      },
+      "creator": {
+        "email": "nina.patel@harborviewmed.org",
+        "displayName": "Nina Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.harborviewmed.org/event/nina-hr-case-review-2026-08-28"
+    },
+    {
+      "id": "sofia-weekly-bench-capacity-check-2026-08-27",
+      "calendar_id": "sofia-ramirez-primary",
+      "summary": "Weekly bench capacity check",
+      "description": "Review analyzer uptime, bench staffing ratios, and pending PTO coverage for the coming week.",
+      "location": "Scheduling Office",
+      "start_datetime": "2026-08-27T10:30:00-07:00",
+      "end_datetime": "2026-08-27T11:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "sofia.ramirez@harborviewmed.org",
+          "displayName": "Sofia Ramirez",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "tara.nguyen@harborviewmed.org",
+          "displayName": "Tara Nguyen",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "sofia.ramirez@harborviewmed.org",
+        "displayName": "Sofia Ramirez"
+      },
+      "creator": {
+        "email": "sofia.ramirez@harborviewmed.org",
+        "displayName": "Sofia Ramirez"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.harborviewmed.org/event/sofia-weekly-bench-capacity-check-2026-08-27"
+    },
+    {
+      "id": "marcus-daily-ops-huddle-2026-08-27",
+      "calendar_id": "marcus-liu-primary",
+      "summary": "Daily lab operations huddle",
+      "description": "Short morning huddle covering analyzer status, staffing callouts, and specimen backlog.",
+      "location": "Core Lab Supervisor Desk",
+      "start_datetime": "2026-08-27T08:15:00-07:00",
+      "end_datetime": "2026-08-27T08:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "marcus.liu@harborviewmed.org",
+          "displayName": "Marcus Liu",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "sofia.ramirez@harborviewmed.org",
+          "displayName": "Sofia Ramirez",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "marcus.liu@harborviewmed.org",
+        "displayName": "Marcus Liu"
+      },
+      "creator": {
+        "email": "marcus.liu@harborviewmed.org",
+        "displayName": "Marcus Liu"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.harborviewmed.org/event/marcus-daily-ops-huddle-2026-08-27"
+    }
+  ],
+  "users": [
+    {
+      "email": "nina.patel@harborviewmed.org",
+      "full_name": "Nina Patel",
+      "password": "6CE96a4-4d17!2ed",
+      "access_token": "tok_calendar_4346f9283bd19416470e46ff3e3f6352"
+    },
+    {
+      "email": "leila.haddad@harborviewmed.org",
+      "full_name": "Leila Haddad",
+      "password": "A016cc1-3a9c!456"
+    },
+    {
+      "email": "marcus.liu@harborviewmed.org",
+      "full_name": "Marcus Liu",
+      "password": "3801cae-6c07!100"
+    },
+    {
+      "email": "sofia.ramirez@harborviewmed.org",
+      "full_name": "Sofia Ramirez",
+      "password": "6924037-e812!c7c"
+    },
+    {
+      "email": "ethan.brooks@harborviewmed.org",
+      "full_name": "Ethan Brooks",
+      "password": "8828f2f-4ae1!2e0"
+    },
+    {
+      "email": "tara.nguyen@harborviewmed.org",
+      "full_name": "Tara Nguyen",
+      "password": "4F84526-ecc2!ae1"
+    }
+  ]
+}

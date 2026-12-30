@@ -1,0 +1,389 @@
+{
+  "users": [
+    {
+      "email": "tessa.nguyen@bluepeakanalytics.com",
+      "first_name": "Tessa",
+      "last_name": "Nguyen",
+      "password_hash": "86D73a3-b965!7a3",
+      "one_key_id": "OK-TNGUYEN-44192",
+      "cash_balance_usd": 214.5,
+      "tier": "Silver",
+      "access_token": "tok_expedia_b5a0e95089eed44bec86d00ae96388f2",
+      "token_expires_at": "2036-09-15T12:00:00Z",
+      "phone": "+1-415-555-0162",
+      "created_at": "2025-11-02T09:14:00Z"
+    },
+    {
+      "email": "leah.moreno@bluepeakanalytics.com",
+      "first_name": "Leah",
+      "last_name": "Moreno",
+      "password_hash": "0605a64-029a!574",
+      "one_key_id": "OK-LMORENO-77354",
+      "cash_balance_usd": 86.2,
+      "tier": "Gold",
+      "access_token": "2d01152cd56882550240a6cac3bbe90dc4b61e72",
+      "token_expires_at": "2036-09-15T12:00:00Z",
+      "phone": "+1-415-555-0138",
+      "created_at": "2024-06-18T16:22:00Z"
+    },
+    {
+      "email": "owen.patel@bluepeakanalytics.com",
+      "first_name": "Owen",
+      "last_name": "Patel",
+      "password_hash": "7ADda50-6131!a68",
+      "one_key_id": "OK-OPATEL-22018",
+      "cash_balance_usd": 0,
+      "tier": "Blue",
+      "access_token": "81c3b493092b73ab503d93e933f92ad61c1288ea",
+      "token_expires_at": "2036-09-15T12:00:00Z",
+      "phone": null,
+      "created_at": "2024-09-09T10:05:00Z"
+    },
+    {
+      "email": "mina.cho@bluepeakanalytics.com",
+      "first_name": "Mina",
+      "last_name": "Cho",
+      "password_hash": "AC2badb-dfec!43c",
+      "one_key_id": "OK-MCHO-91841",
+      "cash_balance_usd": 0,
+      "tier": "Blue",
+      "access_token": "26015ec28c713cab432e52b7d0c420165c2b91b3",
+      "token_expires_at": "2036-09-15T12:00:00Z",
+      "phone": null,
+      "created_at": "2025-01-14T13:40:00Z"
+    },
+    {
+      "email": "caleb.ross@bluepeakanalytics.com",
+      "first_name": "Caleb",
+      "last_name": "Ross",
+      "password_hash": "4ED6bab-3aa2!487",
+      "one_key_id": "OK-CROSS-30071",
+      "cash_balance_usd": 0,
+      "tier": "Blue",
+      "access_token": "aed0c40a953c46c77edc0528db065e5cd4f7c77b",
+      "token_expires_at": "2036-09-15T12:00:00Z",
+      "phone": null,
+      "created_at": "2024-12-03T08:55:00Z"
+    }
+  ],
+  "destinations": [
+    {
+      "slug": "chicago-il",
+      "city": "Chicago",
+      "region": "IL",
+      "country": "USA",
+      "display_label": "Chicago, IL",
+      "hero_image_url": "https://images.example.com/destinations/chicago-river.jpg",
+      "latitude": 41.8781,
+      "longitude": -87.6298,
+      "popularity_score": 92
+    },
+    {
+      "slug": "san-francisco-ca",
+      "city": "San Francisco",
+      "region": "CA",
+      "country": "USA",
+      "display_label": "San Francisco, CA",
+      "hero_image_url": "https://images.example.com/destinations/sf-skyline.jpg",
+      "latitude": 37.7749,
+      "longitude": -122.4194,
+      "popularity_score": 88
+    }
+  ],
+  "properties": [
+    {
+      "slug": "the-langham-chicago",
+      "name": "The Langham, Chicago",
+      "property_type": "hotel",
+      "destination_id": 1,
+      "neighborhood": "River North",
+      "address": "330 N Wabash Ave, Chicago, IL 60611",
+      "star_rating": 5,
+      "review_score": 9.4,
+      "review_count": 1287,
+      "review_label": "Exceptional",
+      "lat": 41.8879,
+      "lng": -87.6263,
+      "amenities": [
+        "Free WiFi",
+        "Indoor pool",
+        "Spa",
+        "Fitness center",
+        "Restaurant",
+        "Business center",
+        "Room service"
+      ],
+      "image_urls": [
+        "https://images.example.com/properties/langham-chicago/exterior.jpg",
+        "https://images.example.com/properties/langham-chicago/room.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "is_fully_refundable": true,
+      "is_breakfast_included": false,
+      "is_pay_later": true,
+      "is_ad": false,
+      "short_pitch": "Luxury riverfront stay in the heart of downtown Chicago.",
+      "description": "Five-star hotel overlooking the Chicago River with spacious guest rooms, polished service, and easy access to client offices and River North dining."
+    },
+    {
+      "slug": "l7-chicago-by-lotte",
+      "name": "L7 Chicago by LOTTE",
+      "property_type": "hotel",
+      "destination_id": 1,
+      "neighborhood": "The Loop",
+      "address": "225 N Wabash Ave, Chicago, IL 60601",
+      "star_rating": 4.5,
+      "review_score": 9.0,
+      "review_count": 2144,
+      "review_label": "Wonderful",
+      "lat": 41.8865,
+      "lng": -87.6269,
+      "amenities": [
+        "Free WiFi",
+        "Pet friendly",
+        "Fitness center",
+        "Restaurant"
+      ],
+      "image_urls": [
+        "https://images.example.com/properties/l7-chicago/exterior.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "is_fully_refundable": true,
+      "is_breakfast_included": false,
+      "is_pay_later": true,
+      "is_ad": false,
+      "short_pitch": "Stylish downtown hotel near the riverwalk.",
+      "description": "Modern guest rooms and a central Loop location convenient for business travelers."
+    },
+    {
+      "slug": "intercontinental-chicago-magnificent-mile",
+      "name": "InterContinental Chicago Magnificent Mile",
+      "property_type": "hotel",
+      "destination_id": 1,
+      "neighborhood": "Magnificent Mile",
+      "address": "505 N Michigan Ave, Chicago, IL 60611",
+      "star_rating": 4.5,
+      "review_score": 8.7,
+      "review_count": 3012,
+      "review_label": "Excellent",
+      "lat": 41.8915,
+      "lng": -87.6249,
+      "amenities": [
+        "Pool",
+        "Fitness center",
+        "Restaurant",
+        "Bar",
+        "Business center"
+      ],
+      "image_urls": [
+        "https://images.example.com/properties/intercontinental-chicago/exterior.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "is_fully_refundable": false,
+      "is_breakfast_included": false,
+      "is_pay_later": true,
+      "is_ad": true,
+      "short_pitch": "Historic luxury hotel steps from premier shopping and dining.",
+      "description": "Classic Chicago property with landmark architecture and large meeting-friendly spaces."
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "property_id": 1,
+      "name": "Deluxe King Room",
+      "bed_config": "1 King Bed",
+      "sleeps": 2,
+      "is_refundable": true
+    },
+    {
+      "id": 2,
+      "property_id": 2,
+      "name": "Superior King Room",
+      "bed_config": "1 King Bed",
+      "sleeps": 2,
+      "is_refundable": true
+    },
+    {
+      "id": 3,
+      "property_id": 3,
+      "name": "Classic King Room",
+      "bed_config": "1 King Bed",
+      "sleeps": 2,
+      "is_refundable": false
+    }
+  ],
+  "rates": [
+    {
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-09-08",
+      "nightly_price_usd": 449,
+      "available_rooms": 4
+    },
+    {
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-09-09",
+      "nightly_price_usd": 449,
+      "available_rooms": 4
+    },
+    {
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-09-10",
+      "nightly_price_usd": 449,
+      "available_rooms": 4
+    },
+    {
+      "property_id": 2,
+      "room_id": 2,
+      "stay_date": "2026-09-08",
+      "nightly_price_usd": 312,
+      "available_rooms": 6
+    },
+    {
+      "property_id": 2,
+      "room_id": 2,
+      "stay_date": "2026-09-09",
+      "nightly_price_usd": 318,
+      "available_rooms": 6
+    },
+    {
+      "property_id": 2,
+      "room_id": 2,
+      "stay_date": "2026-09-10",
+      "nightly_price_usd": 325,
+      "available_rooms": 6
+    },
+    {
+      "property_id": 3,
+      "room_id": 3,
+      "stay_date": "2026-09-08",
+      "nightly_price_usd": 389,
+      "available_rooms": 3
+    },
+    {
+      "property_id": 3,
+      "room_id": 3,
+      "stay_date": "2026-09-09",
+      "nightly_price_usd": 395,
+      "available_rooms": 3
+    },
+    {
+      "property_id": 3,
+      "room_id": 3,
+      "stay_date": "2026-09-10",
+      "nightly_price_usd": 402,
+      "available_rooms": 3
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk_leah_langham_20260908",
+      "confirmation_code": "HZ7KQ4",
+      "user_id": 2,
+      "contact_email": "leah.moreno@bluepeakanalytics.com",
+      "contact_phone": "+1-415-555-0138",
+      "guest_first_name": "Leah",
+      "guest_last_name": "Moreno",
+      "property_id": 1,
+      "room_id": 1,
+      "check_in": "2026-09-08",
+      "check_out": "2026-09-11",
+      "nights": 3,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 449,
+      "subtotal_usd": 1347,
+      "taxes_usd": 135.36,
+      "total_usd": 1482.36,
+      "currency": "USD",
+      "promo_code": null,
+      "promo_discount_usd": 0,
+      "status": "Completed",
+      "created_at": "2026-08-27T18:42:00Z",
+      "updated_at": "2026-09-11T16:55:00Z",
+      "itinerary_number": "834219765104",
+      "trip_title": "Leah Moreno's recent Chicago work trip",
+      "booking_details_text": "Expedia hotel confirmation code HZ7KQ4; Itinerary number 834219765104; Booked under Leah Moreno at The Langham, Chicago",
+      "travel_itinerary_text": "Departed San Francisco for Chicago on 2026-09-08 for client workshop week; Hotel stay at The Langham, Chicago from 2026-09-08 to 2026-09-11; Returned from Chicago to San Francisco on 2026-09-11 after final client session",
+      "stay_summary": "Leah Moreno stayed at The Langham, Chicago from 2026-09-08 to 2026-09-11 for Leah Moreno's recent work trip lodging reimbursement review. Total lodging cost: $1,482.36."
+    }
+  ],
+  "promo_codes": [
+    {
+      "code": "FALLSTAY10",
+      "description": "10% off select fall hotel stays",
+      "discount_type": "percent",
+      "discount_value": 10,
+      "valid_from": "2026-08-15",
+      "valid_to": "2026-10-31",
+      "max_uses": 5000,
+      "uses_count": 1834,
+      "active": true
+    }
+  ],
+  "recent_searches": [
+    {
+      "user_id": 2,
+      "session_id": "sess_leah_chi_01",
+      "destination_id": 1,
+      "check_in": "2026-09-08",
+      "check_out": "2026-09-11",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-08-26T21:18:00Z",
+      "search_label": "Chicago river north hotels",
+      "notes": "Search for Chicago, IL aligned to Leah Moreno's recent Chicago work trip. Compared River North options before booking The Langham, Chicago."
+    },
+    {
+      "user_id": 1,
+      "session_id": "sess_tessa_sfo_01",
+      "destination_id": 2,
+      "check_in": "2026-10-03",
+      "check_out": "2026-10-04",
+      "adults": 2,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-09-12T08:06:00Z",
+      "search_label": "quick downtown stay",
+      "notes": "Routine personal browsing noise."
+    }
+  ],
+  "left_off_cards": [
+    {
+      "user_id": 2,
+      "session_id": "sess_leah_chi_01",
+      "property_id": 1,
+      "check_in": "2026-09-08",
+      "check_out": "2026-09-11",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "position": 0,
+      "created_at": "2026-09-11T17:02:00Z",
+      "card_title": "Trip continuation card for completed Chicago stay",
+      "card_text": "Completed stay: The Langham, Chicago, 2026-09-08 to 2026-09-11, Chicago, IL. Booking status: Completed. Part of Leah Moreno's recent Chicago work trip."
+    },
+    {
+      "user_id": 2,
+      "session_id": "sess_leah_chi_01",
+      "property_id": 2,
+      "check_in": "2026-09-08",
+      "check_out": "2026-09-11",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "position": 1,
+      "created_at": "2026-08-26T21:19:00Z",
+      "card_title": "Recently viewed alternative",
+      "card_text": "L7 Chicago by LOTTE for 2026-09-08 to 2026-09-11."
+    }
+  ]
+}

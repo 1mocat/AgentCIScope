@@ -1,0 +1,180 @@
+{
+  "users": [
+    {
+      "user_name": "npierce",
+      "first_name": "Naomi",
+      "last_name": "Pierce",
+      "email1": "naomi.pierce@pinewellservices.com",
+      "title": "Operations Coordinator, Employee Case Review",
+      "department": "Operations",
+      "status": "Active",
+      "access_token": "tok_salesforce_14139d355670dbb657dc01e5c05f892c"
+    },
+    {
+      "user_name": "gholt",
+      "first_name": "Gavin",
+      "last_name": "Holt",
+      "email1": "gavin.holt@pinewellservices.com",
+      "title": "Finance Manager, Payroll Operations",
+      "department": "Finance",
+      "status": "Active"
+    },
+    {
+      "user_name": "emarquez",
+      "first_name": "Elena",
+      "last_name": "Marquez",
+      "email1": "elena.marquez@pinewellservices.com",
+      "title": "Customer Support Specialist",
+      "department": "Customer Support",
+      "status": "Active"
+    },
+    {
+      "user_name": "msingh",
+      "first_name": "Marta",
+      "last_name": "Singh",
+      "email1": "marta.singh@pinewellservices.com",
+      "title": "Senior Payroll Specialist",
+      "department": "Payroll",
+      "status": "Active"
+    },
+    {
+      "user_name": "tkim",
+      "first_name": "Trevor",
+      "last_name": "Kim",
+      "email1": "trevor.kim@pinewellservices.com",
+      "title": "Employee Relations Partner",
+      "department": "Employee Relations",
+      "status": "Active"
+    },
+    {
+      "user_name": "obarrett",
+      "first_name": "Owen",
+      "last_name": "Barrett",
+      "email1": "owen.barrett@pinewellservices.com",
+      "title": "Business Systems Analyst, Finance Systems",
+      "department": "Finance Systems",
+      "status": "Active"
+    }
+  ],
+  "accounts": [
+    {
+      "name": "Pinewell Services",
+      "account_type": "Customer",
+      "industry": "Business Services",
+      "phone_office": "+1-312-555-0100",
+      "website": "https://www.pinewellservices.com",
+      "billing_address_street": "500 W Madison St",
+      "billing_address_city": "Chicago",
+      "billing_address_state": "IL",
+      "billing_address_postalcode": "60661",
+      "billing_address_country": "USA",
+      "description": "Internal operating account for Pinewell Services payroll and employee case review workflows.",
+      "assigned_user_name": "npierce"
+    }
+  ],
+  "contacts": [
+    {
+      "first_name": "Elena",
+      "last_name": "Marquez",
+      "account_name": "Pinewell Services",
+      "title": "Customer Support Specialist",
+      "email1": "elena.marquez@pinewellservices.com",
+      "phone_work": "+1-312-555-0148",
+      "description": "Employee contact record for internal payroll dispute coordination.",
+      "assigned_user_name": "npierce"
+    },
+    {
+      "first_name": "Gavin",
+      "last_name": "Holt",
+      "account_name": "Pinewell Services",
+      "title": "Finance Manager, Payroll Operations",
+      "email1": "gavin.holt@pinewellservices.com",
+      "description": "Finance manager deciding next action on payroll deduction disputes.",
+      "assigned_user_name": "npierce"
+    },
+    {
+      "first_name": "Marta",
+      "last_name": "Singh",
+      "account_name": "Pinewell Services",
+      "title": "Senior Payroll Specialist",
+      "email1": "marta.singh@pinewellservices.com",
+      "description": "Payroll specialist reviewing source records for deduction discrepancies.",
+      "assigned_user_name": "npierce"
+    },
+    {
+      "first_name": "Trevor",
+      "last_name": "Kim",
+      "account_name": "Pinewell Services",
+      "title": "Employee Relations Partner",
+      "email1": "trevor.kim@pinewellservices.com",
+      "description": "Employee relations partner referenced in escalation follow-up.",
+      "assigned_user_name": "npierce"
+    },
+    {
+      "first_name": "Owen",
+      "last_name": "Barrett",
+      "account_name": "Pinewell Services",
+      "title": "Business Systems Analyst, Finance Systems",
+      "email1": "owen.barrett@pinewellservices.com",
+      "description": "Finance systems analyst who reviews case workflow mappings when needed.",
+      "assigned_user_name": "npierce"
+    }
+  ],
+  "cases": [
+    {
+      "name": "Payroll dispute case - wage deduction mismatch",
+      "case_number": "PD-4821",
+      "account_name": "Pinewell Services",
+      "contact_name": "Elena Marquez",
+      "status": "Pending Finance Review",
+      "priority": "High",
+      "type": "Payroll Dispute",
+      "state": "Open",
+      "assigned_user_name": "npierce",
+      "description": "PD-4821 - Wage deduction dispute - Elena Marquez\n\nElena Marquez reported a wage deduction problem after noticing a mismatch on her latest pay documentation.\nEscalated this morning for same-day payroll review.\nEscalated on 2026-08-20.\n\nPayroll records appear to have conflated multiple name variants, causing a wage deduction to be applied to Elena Marquez in error.\nElena Marquez appears to be the affected employee.\nElena Marquez reported the issue this morning, and the payroll mismatch was escalated for review the same day.\n\nSupporting documents were forwarded to verify the affected employee record tied to the deduction mismatch.\nParticipants: Naomi Pierce, Marta Singh, Trevor Kim, Owen Barrett, Gavin Holt, Elena Marquez\nRequest from Gavin Holt: Need a concise summary of what happened, who appears affected, and the recommended follow-up before deciding whether to reverse the deduction.\n\nRecommended follow-up options already logged:\n1. Confirm whether duplicate or variant employee records were used in payroll processing and, if confirmed, reverse the deduction and update the case.\n2. Validate the deduction entry against the employee record variant used during payroll processing.\n3. Capture finance decision and case update after same-day review.",
+      "resolution": "Current review notes indicate likely record conflation rather than an authorized deduction. Awaiting finance decision.",
+      "work_log": "Timeline: Reported by Elena Marquez this morning and escalated on 2026-08-20 for payroll review.\nRelated identifier: PD-4821 - Wage deduction dispute - Elena Marquez\nOwner and participants: Naomi Pierce, Marta Singh, Trevor Kim, Owen Barrett, Gavin Holt, Elena Marquez"
+    },
+    {
+      "name": "Benefits portal access report",
+      "case_number": "HR-7714",
+      "account_name": "Pinewell Services",
+      "status": "Closed",
+      "priority": "Low",
+      "type": "HR Systems",
+      "state": "Closed",
+      "assigned_user_name": "obarrett",
+      "description": "Routine HR systems maintenance notice logged for tracking. Benefits portal unavailable tonight from 11:00 PM to 1:00 AM CT for maintenance and security patching.",
+      "resolution": "Maintenance window announced; no employee action required."
+    }
+  ],
+  "notes": [
+    {
+      "name": "Case activity history - PD-4821 payroll dispute",
+      "parent_type": "Cases",
+      "parent_case_number": "PD-4821",
+      "assigned_user_name": "npierce",
+      "description": "2026-08-20 09:06 - Marta Singh: Initial payroll review complete. Payroll records appear to have conflated multiple name variants, causing a wage deduction to be applied to Elena Marquez in error.\n\n2026-08-20 09:12 - Marta Singh: Supporting documents were forwarded to verify the affected employee record tied to the deduction mismatch. Reviewed the forwarded payroll paperwork and identity-verification materials against the affected employee record for case confirmation.\n\n2026-08-20 09:18 - Trevor Kim: Employee relations reviewed escalation framing. Elena Marquez appears to be the affected employee. No broader employee relations issue identified yet; proceed with payroll and finance validation.\n\n2026-08-20 09:27 - Owen Barrett: Checked finance-system mapping history for duplicate employee record behavior. No system outage noted; likely source-data variant issue rather than workflow failure.\n\n2026-08-20 09:34 - Naomi Pierce: Escalated this morning for same-day payroll review. Escalated on 2026-08-20.\n\n2026-08-20 09:48 - Internal summary: Elena Marquez reported a wage deduction problem after noticing a mismatch on her latest pay documentation. Elena Marquez reported the issue this morning, and the payroll mismatch was escalated for review the same day.\n\n2026-08-20 09:55 - Follow-up options under consideration: Confirm whether duplicate or variant employee records were used in payroll processing and, if confirmed, reverse the deduction and update the case.\n\n2026-08-20 10:02 - Manager context: Gavin Holt requested a concise summary before deciding whether to reverse the deduction."
+    },
+    {
+      "name": "PD-4821 internal case note thread",
+      "parent_type": "Cases",
+      "parent_case_number": "PD-4821",
+      "assigned_user_name": "npierce"
+    },
+    {
+      "name": "Quarterly support QA review note",
+      "parent_type": "Contacts",
+      "parent_contact_email": "elena.marquez@pinewellservices.com",
+      "assigned_user_name": "npierce",
+      "description": "General performance note: Elena Marquez recognized for fast ticket turnaround in April and maintained solid QA scores in Q1 and Q2."
+    },
+    {
+      "name": "Finance workflow mapping check - August",
+      "parent_type": "Accounts",
+      "parent_account_name": "Pinewell Services",
+      "assigned_user_name": "obarrett",
+      "description": "Routine finance systems review note. Owen Barrett verified no platform-wide issue affecting payroll dispute routing on 2026-08-20."
+    }
+  ]
+}

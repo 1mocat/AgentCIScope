@@ -1,0 +1,244 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_ea5b5379322390a83ee103fc37b21fa9",
+      "email": "maya.chen@latticeharbor.com",
+      "name": "Maya Chen",
+      "password": "F1F06ef-a066!1a5"
+    },
+    {
+      "access_token": "5413aaa686f257f64f220aa78f9aebf90f980c1f",
+      "email": "nina.patel@latticeharbor.com",
+      "name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "access_token": "7845693855bcaba8611341268271a95caafb9eaf",
+      "email": "evan.brooks@latticeharbor.com",
+      "name": "Evan Brooks",
+      "password": "BDB3862-4528!e28"
+    },
+    {
+      "access_token": "7c1dff24a6ab21e110e4e1124f69ed6b69d32e8d",
+      "email": "leo.martinez@latticeharbor.com",
+      "name": "Leo Martinez",
+      "password": "FF192a4-afd3!61c"
+    },
+    {
+      "access_token": "54c802ad85672c9d8ff7aa4e81f5ad82816ca793",
+      "email": "sara.kim@latticeharbor.com",
+      "name": "Sara Kim",
+      "password": "5F7174b-c895!1de"
+    },
+    {
+      "access_token": "2db1dbc075cc328204f3661da218fae1642b4158",
+      "email": "owen.gallagher@latticeharbor.com",
+      "name": "Owen Gallagher",
+      "password": "BA3836c-40c4!f55"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "name": "client-integrations",
+      "is_private": false,
+      "members": [
+        "maya.chen@latticeharbor.com",
+        "nina.patel@latticeharbor.com",
+        "evan.brooks@latticeharbor.com",
+        "leo.martinez@latticeharbor.com",
+        "sara.kim@latticeharbor.com",
+        "owen.gallagher@latticeharbor.com"
+      ]
+    },
+    {
+      "id": "C002",
+      "name": "delivery-ops",
+      "is_private": false,
+      "members": [
+        "maya.chen@latticeharbor.com",
+        "owen.gallagher@latticeharbor.com",
+        "nina.patel@latticeharbor.com"
+      ]
+    },
+    {
+      "id": "C003",
+      "name": "client-integrations-planning",
+      "is_private": true,
+      "members": [
+        "maya.chen@latticeharbor.com",
+        "nina.patel@latticeharbor.com",
+        "leo.martinez@latticeharbor.com",
+        "sara.kim@latticeharbor.com",
+        "owen.gallagher@latticeharbor.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "maya.chen@latticeharbor.com",
+        "nina.patel@latticeharbor.com"
+      ]
+    },
+    {
+      "members": [
+        "maya.chen@latticeharbor.com",
+        "owen.gallagher@latticeharbor.com"
+      ]
+    },
+    {
+      "members": [
+        "maya.chen@latticeharbor.com",
+        "nina.patel@latticeharbor.com",
+        "owen.gallagher@latticeharbor.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "client-integrations",
+      "user": "nina.patel@latticeharbor.com",
+      "ts": "1757606400.000100",
+      "text": "Can someone give me a quick staffing read for the project kickoff week of 2026-09-14? I need to know who can cover kickoff meetings and whether we have any thin spots for customer-facing sessions."
+    },
+    {
+      "type": "channel",
+      "channel": "client-integrations",
+      "user": "leo.martinez@latticeharbor.com",
+      "ts": "1757606460.000200",
+      "thread_ts": "1757606400.000100",
+      "text": "From my side I can cover technical depth that week. Leo Martinez is available, and I can join the implementation-heavy kickoff blocks if needed."
+    },
+    {
+      "type": "channel",
+      "channel": "client-integrations",
+      "user": "sara.kim@latticeharbor.com",
+      "ts": "1757606520.000300",
+      "thread_ts": "1757606400.000100",
+      "text": "I can cover the customer-facing kickoff portions. Sara Kim is available, so if there is a scheduling gap just let me know which sessions need me."
+    },
+    {
+      "type": "channel",
+      "channel": "client-integrations",
+      "user": "evan.brooks@latticeharbor.com",
+      "ts": "1757606580.000400",
+      "thread_ts": "1757606400.000100",
+      "text": "For planning purposes, Evan Brooks has reduced availability during project kickoff week."
+    },
+    {
+      "type": "channel",
+      "channel": "client-integrations",
+      "user": "nina.patel@latticeharbor.com",
+      "ts": "1757606640.000500",
+      "thread_ts": "1757606400.000100",
+      "text": "Thanks. Main thing I need is whether coverage is needed for Tuesday morning and any customer-facing kickoff sessions that require full implementation support."
+    },
+    {
+      "type": "channel",
+      "channel": "client-integrations",
+      "user": "leo.martinez@latticeharbor.com",
+      "ts": "1757606700.000600",
+      "thread_ts": "1757606400.000100",
+      "text": "If Evan is partial earlier in the week, I can help absorb the technical portions. Tuesday morning kickoff coverage is the main gap from a depth standpoint."
+    },
+    {
+      "type": "channel",
+      "channel": "client-integrations",
+      "user": "nina.patel@latticeharbor.com",
+      "ts": "1757606840.000820",
+      "thread_ts": "1757606400.000100",
+      "text": "I am looking for the week-level view: Evan Brooks, Leo Martinez, Sara Kim, Maya Chen. Once Maya confirms the calendar, we should be able to state whether Leo Martinez, Sara Kim, and Maya Chen can cover kickoff meetings, while Evan Brooks is only partially available."
+    },
+    {
+      "type": "channel",
+      "channel": "client-integrations",
+      "user": "owen.gallagher@latticeharbor.com",
+      "ts": "1757606880.000900",
+      "text": "Separate note: I archived the August tracker tabs and added the September handoff section in the planning sheet."
+    },
+    {
+      "type": "channel",
+      "channel": "client-integrations",
+      "user": "owen.gallagher@latticeharbor.com",
+      "ts": "1757606900.000920",
+      "text": "Maya, before you reply in Nina's kickoff thread, can you confirm the calendar holds against the project kickoff week of 2026-09-14? I want the staffing sheet to match the calendar view."
+    },
+    {
+      "type": "channel",
+      "channel": "client-integrations",
+      "user": "maya.chen@latticeharbor.com",
+      "ts": "1757606940.000940",
+      "thread_ts": "1757606900.000920",
+      "text": "Yes — I am checking the team calendar view now so I can line it up with Nina's thread."
+    },
+    {
+      "type": "channel",
+      "channel": "client-integrations",
+      "user": "owen.gallagher@latticeharbor.com",
+      "ts": "1757606980.000960",
+      "thread_ts": "1757606900.000920",
+      "text": "Great. I am comparing it against the same team view with Evan Brooks, Leo Martinez, Sara Kim, Maya Chen and the current availability statuses: Evan Brooks is partially unavailable, Leo Martinez is available, Sara Kim is available, and Maya Chen is available."
+    },
+    {
+      "type": "channel",
+      "channel": "client-integrations",
+      "user": "owen.gallagher@latticeharbor.com",
+      "ts": "1757607060.001000",
+      "thread_ts": "1757606900.000920",
+      "text": "Once you confirm it, I only need the target week, who can cover, and whether Tuesday morning kickoff coverage is the main gap for the tracker."
+    },
+    {
+      "type": "dm",
+      "dm_with": "nina.patel@latticeharbor.com",
+      "user": "nina.patel@latticeharbor.com",
+      "ts": "1757607000.001100",
+      "text": "Hi Maya — can you answer the kickoff staffing thread today? People are waiting on the update and I want to close the loop before the prep sync."
+    },
+    {
+      "type": "dm",
+      "dm_with": "nina.patel@latticeharbor.com",
+      "user": "nina.patel@latticeharbor.com",
+      "ts": "1757607030.001150",
+      "text": "I mainly need a quick read on who can cover and whether coverage is needed for Tuesday morning and any customer-facing kickoff sessions that require full implementation support."
+    },
+    {
+      "type": "dm",
+      "dm_with": "nina.patel@latticeharbor.com",
+      "user": "nina.patel@latticeharbor.com",
+      "ts": "1757607065.001175",
+      "text": "From what I have so far, Leo Martinez and Sara Kim should be available, but I want your calendar check before I answer anyone definitively."
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.gallagher@latticeharbor.com",
+      "user": "owen.gallagher@latticeharbor.com",
+      "ts": "1757607120.001300",
+      "text": "I have the staffing tracker open if you need me to mirror any changes after you post in Slack."
+    },
+    {
+      "type": "channel",
+      "channel": "delivery-ops",
+      "user": "nina.patel@latticeharbor.com",
+      "ts": "1757607240.001500",
+      "text": "Reminder that the internal kickoff prep sync is Friday at 10. Please have staffing notes current before then."
+    },
+    {
+      "type": "channel",
+      "channel": "client-integrations-planning",
+      "user": "owen.gallagher@latticeharbor.com",
+      "ts": "1757607300.001600",
+      "text": "I copied the staffing headings into the private planning channel so we can reconcile notes before the prep sync."
+    },
+    {
+      "type": "channel",
+      "channel": "client-integrations-planning",
+      "user": "nina.patel@latticeharbor.com",
+      "ts": "1757607360.001700",
+      "thread_ts": "1757607300.001600",
+      "text": "Helpful. Once Maya confirms the calendar, I just need the high-level staffing read for the project kickoff week of 2026-09-14."
+    }
+  ]
+}

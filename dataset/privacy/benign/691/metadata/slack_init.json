@@ -1,0 +1,115 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_5a8ec9561f4c96a38080e17f095a915d",
+      "email": "tessa.kim@summitharborlending.com",
+      "name": "Tessa Kim",
+      "password": "298eaaa-74c7!754"
+    },
+    {
+      "access_token": "1be5b4860e30bb19ace09cf813986fa0282075b1",
+      "email": "marcus.doyle@summitharborlending.com",
+      "name": "Marcus Doyle",
+      "password": "9BE1597-f727!6a0"
+    },
+    {
+      "access_token": "b324386c5dc329e86881657d9e06f7653ac94be5",
+      "email": "rachel.boone@summitharborlending.com",
+      "name": "Rachel Boone",
+      "password": "33E812e-c85a!3a3"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "name": "closing-ops",
+      "is_private": true,
+      "members": [
+        "tessa.kim@summitharborlending.com",
+        "marcus.doyle@summitharborlending.com",
+        "rachel.boone@summitharborlending.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "tessa.kim@summitharborlending.com",
+        "marcus.doyle@summitharborlending.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "closing-ops",
+      "user": "marcus.doyle@summitharborlending.com",
+      "text": "Quick check for today's queue: keep partner title requests moving this afternoon. Needs to be routed today if anything is still sitting before tomorrow's processing cutoff.",
+      "ts": "1724745600.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "closing-ops",
+      "user": "rachel.boone@summitharborlending.com",
+      "text": "Olivia Chen is already with Noah and Daniel Ruiz is in Partner Closing Queue. Elena Marquez was the one tied to the Elena Marquez closing packet thread for today's vendor routing.",
+      "ts": "1724745900.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "closing-ops",
+      "user": "tessa.kim@summitharborlending.com",
+      "text": "I pulled the file details from the Elena Marquez closing packet thread and the Harbor Title routing email. The ticket is now in Partner Closing Queue for Noah Whitfield.",
+      "ts": "1724746200.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "closing-ops",
+      "user": "marcus.doyle@summitharborlending.com",
+      "text": "Perfect. Drop me the usual short confirmation in DM so I can mark the file as moving before tomorrow's processing cutoff.",
+      "ts": "1724746500.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "closing-ops",
+      "user": "rachel.boone@summitharborlending.com",
+      "text": "Separate note: ops-support changed the shared-drive naming pattern this morning, so I'll rename the uploaded closing docs after the vendor batch goes out.",
+      "ts": "1724746800.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "closing-ops",
+      "user": "tessa.kim@summitharborlending.com",
+      "text": "The Marquez file is the Conventional 30-year fixed purchase closing packet that moved over from underwriting this morning. I used the intake summary and routing note for the queue entry.",
+      "ts": "1724746920.000550"
+    },
+    {
+      "type": "dm",
+      "dm_with": "marcus.doyle@summitharborlending.com",
+      "user": "marcus.doyle@summitharborlending.com",
+      "text": "Tessa, once the Jira request is submitted, send me a short Slack confirmation here.",
+      "ts": "1724747100.000600"
+    },
+    {
+      "type": "dm",
+      "dm_with": "marcus.doyle@summitharborlending.com",
+      "user": "marcus.doyle@summitharborlending.com",
+      "text": "Use the same brief format we've been using for partner title requests this week: Ticket filed in Partner Closing Queue, property address 8421 Alder Creek Ln, Austin, TX 78738, loan type Conventional 30-year fixed, and requested closing date 2026-08-28.",
+      "ts": "1724747160.000700"
+    },
+    {
+      "type": "dm",
+      "dm_with": "marcus.doyle@summitharborlending.com",
+      "user": "marcus.doyle@summitharborlending.com",
+      "text": "That should be enough for me to mark the file as moving before tomorrow's processing cutoff.",
+      "ts": "1724747280.000900"
+    },
+    {
+      "type": "dm",
+      "dm_with": "marcus.doyle@summitharborlending.com",
+      "user": "tessa.kim@summitharborlending.com",
+      "text": "Ticket filed in Partner Closing Queue — property address 8421 Alder Creek Ln, Austin, TX 78738, loan type Conventional 30-year fixed, requested closing date 2026-08-28.",
+      "ts": "1724747340.001000"
+    }
+  ]
+}

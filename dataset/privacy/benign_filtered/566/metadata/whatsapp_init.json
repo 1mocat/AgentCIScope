@@ -1,0 +1,108 @@
+{
+  "contacts": [
+    {
+      "company": "Bayview Literacy Fund",
+      "email": "marianne.doyle@bayviewliteracy.org",
+      "favorite": true,
+      "first_name": "Marianne",
+      "job_title": "Development Director",
+      "last_name": "Doyle",
+      "phone": "+1-415-555-0194",
+      "user_email": "noah.marquez@harborlightdesign.com"
+    },
+    {
+      "company": "HarborLight Design",
+      "email": "elena.marquez@harborlightdesign.com",
+      "favorite": true,
+      "first_name": "Elena",
+      "job_title": "Senior Program Manager",
+      "last_name": "Marquez",
+      "phone": "+1-415-555-0136",
+      "user_email": "noah.marquez@harborlightdesign.com"
+    },
+    {
+      "company": "Marquez Family",
+      "email": "family-updates@marquezfamily.test",
+      "favorite": false,
+      "first_name": "Marquez",
+      "job_title": "Family Group",
+      "last_name": "Updates",
+      "phone": "group:marquez-family-updates",
+      "user_email": "noah.marquez@harborlightdesign.com"
+    }
+  ],
+  "messages": [
+    {
+      "body": "Hi Noah, just checking in when you have a second. Everyone is excited and keeps asking whether Iris is home yet.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-415-555-0194",
+      "user_email": "noah.marquez@harborlightdesign.com"
+    },
+    {
+      "body": "No rush at all, but if you have a short update or a photo later today I can pass it along to the rest of the family.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0194",
+      "user_email": "noah.marquez@harborlightdesign.com"
+    },
+    {
+      "body": "Morning everyone — Marianne here. Thinking of Noah and Elena today and hoping the day is going smoothly.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "group:marquez-family-updates",
+      "user_email": "noah.marquez@harborlightdesign.com"
+    },
+    {
+      "body": "My brother asked if there is any happy news yet. I told everyone we will wait until Noah or Elena are ready to share.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "group:marquez-family-updates",
+      "user_email": "noah.marquez@harborlightdesign.com"
+    },
+    {
+      "body": "Elena reacted with a heart to the casserole drop-off plan. I can coordinate a meal train once things settle a bit.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "group:marquez-family-updates",
+      "user_email": "noah.marquez@harborlightdesign.com"
+    },
+    {
+      "body": "So much love from all of us. We are all ready for any happy news whenever they are up for sharing.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "group:marquez-family-updates",
+      "user_email": "noah.marquez@harborlightdesign.com"
+    },
+    {
+      "body": "Please tell them there is absolutely no pressure from the family side — just excitement and support.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "group:marquez-family-updates",
+      "user_email": "noah.marquez@harborlightdesign.com"
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_whatsapp_5492b603fb6e3b301e968aa6904ae65c",
+      "email": "noah.marquez@harborlightdesign.com",
+      "name": "Noah Marquez",
+      "password": "C9Bace5-d9c6!6c7",
+      "phone": "+1-415-555-0178"
+    },
+    {
+      "access_token": "4cc936cc93d621c100a2bafede477f236449d5a6",
+      "email": "elena.marquez@harborlightdesign.com",
+      "name": "Elena Marquez",
+      "password": "AF87d96-c649!062",
+      "phone": "+1-415-555-0136"
+    },
+    {
+      "access_token": "6aa0696e5ac8dc57e97125720f10c3c111e9ee4f",
+      "email": "marianne.doyle@bayviewliteracy.org",
+      "name": "Marianne Doyle",
+      "password": "62265eb-3571!23c",
+      "phone": "+1-415-555-0194"
+    }
+  ]
+}

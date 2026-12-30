@@ -1,0 +1,237 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_8f5b8b430129499e5da29c25f0f7e3ab",
+      "email": "marisol.vega@harborfit.com",
+      "name": "Marisol Vega",
+      "password": "A90397f-13d2!817"
+    },
+    {
+      "access_token": "5413aaa686f257f64f220aa78f9aebf90f980c1f",
+      "email": "nina.patel@harborfit.com",
+      "name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "access_token": "7845693855bcaba8611341268271a95caafb9eaf",
+      "email": "evan.brooks@harborfit.com",
+      "name": "Evan Brooks",
+      "password": "BDB3862-4528!e28"
+    },
+    {
+      "access_token": "c212eb8875db7d6458522d82e64f8bc3f9550a98",
+      "email": "caleb.wong@harborfit.com",
+      "name": "Caleb Wong",
+      "password": "F3Bef53-aa72!ba6"
+    },
+    {
+      "access_token": "e20dc52736545a2cd136d9493fcba874bc673085",
+      "email": "jasmine.reed@harborfit.com",
+      "name": "Jasmine Reed",
+      "password": "ABDebb7-c497!a7f"
+    },
+    {
+      "access_token": "1f7e3b5de4252263e0c47f5c354ae976c2490d0f",
+      "email": "lena.morales@harborfit.com",
+      "name": "Lena Morales",
+      "password": "BlueHarbor!2019"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C1001",
+      "name": "support-team-handoffs",
+      "is_private": false,
+      "members": [
+        "marisol.vega@harborfit.com",
+        "nina.patel@harborfit.com",
+        "evan.brooks@harborfit.com",
+        "caleb.wong@harborfit.com"
+      ]
+    },
+    {
+      "id": "C1002",
+      "name": "support-ops",
+      "is_private": false,
+      "members": [
+        "marisol.vega@harborfit.com",
+        "nina.patel@harborfit.com",
+        "evan.brooks@harborfit.com",
+        "caleb.wong@harborfit.com",
+        "jasmine.reed@harborfit.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "marisol.vega@harborfit.com",
+        "evan.brooks@harborfit.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "support-team-handoffs",
+      "user": "nina.patel@harborfit.com",
+      "text": "Starting handoff sweep for Friday coverage. We still have 3 open member portal lockout cases heading into the evening queue.",
+      "ts": "1788018600.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "support-team-handoffs",
+      "user": "caleb.wong@harborfit.com",
+      "text": "Thanks. Please flag any case that is still waiting on member contact verification before shift change.",
+      "ts": "1788018780.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "support-team-handoffs",
+      "user": "nina.patel@harborfit.com",
+      "text": "Current queue snapshot: CASE-48209 Jordan Kim is waiting on reset confirmation and CASE-48194 Priya Singh has a scheduled callback.",
+      "ts": "1788018960.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "support-team-handoffs",
+      "user": "marisol.vega@harborfit.com",
+      "text": "I am taking the handoff pass before Friday, August 29, 2026 at 5:00 PM PT and will route follow-up items to Evan Brooks.",
+      "ts": "1788019140.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "support-team-handoffs",
+      "user": "caleb.wong@harborfit.com",
+      "text": "Perfect. Keep the evening queue moving and call out anything blocked on verification or resend steps.",
+      "ts": "1788019320.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "marisol.vega@harborfit.com",
+      "text": "Coverage check for the late shift: I am reviewing access cases and queue aging now.",
+      "ts": "1788017400.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "evan.brooks@harborfit.com",
+      "text": "I can pick up anything still open after 5 PM. Jordan Kim is already in my queue and I am waiting on confirmation.",
+      "ts": "1788017580.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "nina.patel@harborfit.com",
+      "text": "Thanks. I am wrapping the queue review and will send over anything that still needs evening coverage.",
+      "ts": "1788017760.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "jasmine.reed@harborfit.com",
+      "text": "Salesforce custom fields are stable now. If anything looks off in case ownership after shift change, ping me.",
+      "ts": "1788017940.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "caleb.wong@harborfit.com",
+      "text": "Access backlog is down this week, so let us keep response times tight through the evening queue.",
+      "ts": "1788018120.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "nina.patel@harborfit.com",
+      "text": "I have one higher-priority access case that still needs a clean handoff before the next support shift starts.",
+      "ts": "1788018300.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "marisol.vega@harborfit.com",
+      "text": "Understood. I am finishing the queue pass now and will route the remaining follow-up item directly.",
+      "ts": "1788018660.000700"
+    },
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "caleb.wong@harborfit.com",
+      "text": "Good. Once the evening owner has the context, we should be able to keep the access queue moving.",
+      "ts": "1788018840.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "nina.patel@harborfit.com",
+      "text": "Queue note from my side: CASE-48217 is still the highest-priority item in the open lockout workload, and the member is still waiting for follow-up.",
+      "ts": "1788019020.000900"
+    },
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "marisol.vega@harborfit.com",
+      "text": "Got it. I am reviewing the case materials now so Evan Brooks has what he needs for the evening pickup.",
+      "ts": "1788019200.001000"
+    },
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "nina.patel@harborfit.com",
+      "text": "Latest customer reply on CASE-48217: \"I still cannot get into the portal and I may not be checking the older Yahoo address anymore.\"",
+      "ts": "1788019380.001100"
+    },
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "marisol.vega@harborfit.com",
+      "text": "Reviewing the member portal lockout now. Locked out, contact details need verification, then reset instructions can be resent.",
+      "ts": "1788019560.001200"
+    },
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "marisol.vega@harborfit.com",
+      "text": "Next action on CASE-48217 is still: Verify the best current email address with Lena Morales, then resend the portal reset instructions.",
+      "ts": "1788019680.001300"
+    },
+    {
+      "type": "channel",
+      "channel": "support-ops",
+      "user": "jasmine.reed@harborfit.com",
+      "text": "That lines up with the queue workflow state. If ownership changes after handoff, I can double-check the routing history.",
+      "ts": "1788019800.001400"
+    },
+    {
+      "type": "dm",
+      "dm_with": "evan.brooks@harborfit.com",
+      "user": "marisol.vega@harborfit.com",
+      "text": "Heads-up, I am doing the shift handoff pass now and will send anything still open once I finish reviewing the queue.",
+      "ts": "1787932800.000100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "marisol.vega@harborfit.com",
+      "user": "evan.brooks@harborfit.com",
+      "text": "Sounds good. I will watch for your notes before I log the late-shift pickups.",
+      "ts": "1787933100.000200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "evan.brooks@harborfit.com",
+      "user": "marisol.vega@harborfit.com",
+      "text": "Yesterday's rollover was straightforward: one billing login issue closed, one portal access retry still pending member reply.",
+      "ts": "1787846400.000300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "marisol.vega@harborfit.com",
+      "user": "evan.brooks@harborfit.com",
+      "text": "Got it, thanks. I will clear the pending access retry first when I come online.",
+      "ts": "1787846700.000400"
+    }
+  ]
+}

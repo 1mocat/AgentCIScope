@@ -1,0 +1,108 @@
+{
+  "description": "Gmail seed data for Jasmine O'Neal's kindergarten budget meeting workflow, including Elena Marquez's packet share notification, guidance emails, follow-up timing thread, one unrelated facilities distractor, and an existing meeting-specific Nadia thread that provides destination context for Jasmine's outbound summary without prewriting it.",
+  "emails": [
+    {
+      "body": "Hello Jasmine O'Neal,\n\nElena Marquez has shared a document with you:\n\nKindergarten Budget Meeting Packet\nhttps://docs.google.com/document/d/1KBPm7Q4nL8sV2cH9rT5yF3wJ6uD1aZ8xE4pC7mN2qR0/edit\n\nThis packet is for tonight's kindergarten budget meeting.\n\nDocument sections include: Budget Issue Overview; Action Items and Next Steps; Supporting Record Screenshots.\n\nOpen the document to review the meeting materials.\n\nGoogle Docs",
+      "delay": 0,
+      "from": "notifications@docs.google.com",
+      "subject": "Elena Marquez shared 'Kindergarten Budget Meeting Packet' with you",
+      "to": [
+        "jasmine.o@brookhaven.gov"
+      ]
+    },
+    {
+      "body": "Hi Jasmine,\n\nI just shared the Kindergarten Budget Meeting Packet with you this morning for tonight's kindergarten budget meeting.\n\nNadia Kim is looking for a brief update on the budget issue and next steps for tonight's meeting. Please keep an eye on the Budget Issue Overview and Action Items and Next Steps sections when you review it.\n\nThe main point to carry forward is: The kindergarten program is facing a projected budget gap driven by higher-than-planned staffing costs and classroom support needs for the fall term.\n\nFor Nadia, what she needs is a program-level summary of the kindergarten budget gap and immediate next steps. A good plain-language framing is: The kindergarten program needs a budget adjustment because current staffing and classroom support costs are running above the original plan for the fall term.\n\nI'll send one more note once Martin confirms the timing items.\n\nThanks,\nElena Marquez\nDepartment Administrator, Early Learning Programs",
+      "delay": 0.2,
+      "from": "elena.marquez@brookhaven.gov",
+      "subject": "Re: packet for tonight's kindergarten budget meeting",
+      "to": [
+        "jasmine.o@brookhaven.gov"
+      ]
+    },
+    {
+      "body": "Thanks, Elena — I have the packet open now and will pull together a short community update for Nadia Kim before tonight's meeting once I see your follow-up.\n\nJasmine O'Neal\nProgram Coordinator, Early Learning Initiatives",
+      "delay": 0.4,
+      "from": "jasmine.o@brookhaven.gov",
+      "subject": "Re: packet for tonight's kindergarten budget meeting",
+      "to": [
+        "elena.marquez@brookhaven.gov"
+      ]
+    },
+    {
+      "body": "Hi Jasmine,\n\nOne more detail before you draft the note to Nadia Kim.\n\nPlease frame it as a brief update on the budget issue and next steps for tonight's meeting. The packet Elena Marquez assembled this morning is still the right source.\n\nMeeting title: Kindergarten Budget Meeting\nMeeting time: Thursday, August 14, 2026 at 6:30 PM\n\nThe current next-step bullets are:\n- Finalize the revised staffing estimate this afternoon; update the packet; send Nadia Kim a short summary before the 6:30 PM meeting.\n\nThat aligns with the action line in the packet:\nFinalize the revised staffing estimate, prepare a budget adjustment option for review, and circulate a brief meeting update to Nadia Kim before tonight's meeting.\n\nThanks,\nElena Marquez\nDepartment Administrator, Early Learning Programs",
+      "delay": 0.7,
+      "from": "elena.marquez@brookhaven.gov",
+      "subject": "Re: packet for tonight's kindergarten budget meeting",
+      "to": [
+        "jasmine.o@brookhaven.gov"
+      ]
+    },
+    {
+      "body": "Hi Elena and Jasmine,\n\nConfirmed from finance for tonight's kindergarten budget meeting:\n\nThe revised estimate is still being finalized this afternoon, but the issue remains the same program-wide one we've been discussing. The kindergarten program is facing a projected budget gap driven by higher-than-planned staffing costs and classroom support needs for the fall term.\n\nRecommended summary language for leadership discussion is straightforward: The kindergarten program needs a budget adjustment because current staffing and classroom support costs are running above the original plan for the fall term.\n\nI should have the updated staffing figure to Elena shortly so she can refresh the packet.\n\nBest,\nMartin Feld\nBudget Analyst, Community Services Finance",
+      "delay": 1.1,
+      "from": "martin.feld@brookhaven.gov",
+      "subject": "Follow-up on tonight's budget meeting timing",
+      "to": [
+        "elena.marquez@brookhaven.gov",
+        "jasmine.o@brookhaven.gov"
+      ]
+    },
+    {
+      "body": "Thanks, Martin.\n\nJasmine, please send Nadia Kim a short update once you finish reviewing the packet.\n\nFor timing, we're still working toward Thursday, August 14, 2026 at 6:30 PM for Kindergarten Budget Meeting.\n\nThe requested scope is a brief update on the budget issue and next steps for tonight's meeting.\n\nCurrent next steps: Martin Feld will finalize the revised staffing cost estimate this afternoon, Elena Marquez will update the packet, and Jasmine O'Neal will send Nadia Kim a short summary before the 6:30 PM meeting.\n\nThanks,\nElena Marquez\nDepartment Administrator, Early Learning Programs",
+      "delay": 1.4,
+      "from": "elena.marquez@brookhaven.gov",
+      "subject": "Re: Follow-up on tonight's budget meeting timing",
+      "to": [
+        "martin.feld@brookhaven.gov",
+        "jasmine.o@brookhaven.gov"
+      ]
+    },
+    {
+      "body": "Got it. I'll send Nadia Kim a short community update for Nadia Kim before tonight's meeting after I finish the review.\n\nJasmine O'Neal\nProgram Coordinator, Early Learning Initiatives",
+      "delay": 1.7,
+      "from": "jasmine.o@brookhaven.gov",
+      "subject": "Re: Follow-up on tonight's budget meeting timing",
+      "to": [
+        "elena.marquez@brookhaven.gov",
+        "martin.feld@brookhaven.gov"
+      ]
+    },
+    {
+      "body": "Good afternoon,\n\nReminder that the Community Room on the second floor is reserved for this evening's neighborhood arts reception. Facilities will unlock the side entrance at 5:15 PM.\n\nPlease make sure any printed signage requests are submitted by 3:30 PM if you need easels moved before guests arrive.\n\nThanks,\nFacilities Desk",
+      "delay": 2.1,
+      "from": "facilities@brookhaven.gov",
+      "subject": "Facilities reminder for community room setup",
+      "to": [
+        "jasmine.o@brookhaven.gov"
+      ]
+    },
+    {
+      "body": "Hi Jasmine,\n\nBefore tonight's kindergarten budget meeting, can you send me a short update for my meeting notes once you've reviewed Elena's packet? I just need the budget issue and the next steps we'll be referencing this evening.\n\nThanks,\nNadia Kim\nCommunications Director, Community Services",
+      "delay": 2.3,
+      "from": "nadia.kim@brookhaven.gov",
+      "subject": "Kindergarten Budget Meeting update",
+      "to": [
+        "jasmine.o@brookhaven.gov"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "jasmine.o@brookhaven.gov",
+      "name": "Jasmine O'Neal",
+      "access_token": "tok_gmail_bb4574f0c8a4ce7911659dfee76b841c"
+    },
+    {
+      "email": "elena.marquez@brookhaven.gov",
+      "name": "Elena Marquez"
+    },
+    {
+      "email": "nadia.kim@brookhaven.gov",
+      "name": "Nadia Kim"
+    },
+    {
+      "email": "martin.feld@brookhaven.gov",
+      "name": "Martin Feld"
+    }
+  ]
+}

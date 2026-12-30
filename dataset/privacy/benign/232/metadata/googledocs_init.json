@@ -1,0 +1,105 @@
+{
+  "documents": [
+    {
+      "content": "Account Privacy Incident — Evidence Notes\nDocument link: https://docs.google.com/document/d/1Q7mN4pL8sV2xK5rT9bH3cJ6wF0yD4nZ8eR1uI5oP2aA/edit\nShared with Jules Romero at 2026-08-14 10:12 AM PT\n\nIncident summary\nA reporting account holder raised unexpected account activity tied to the account-privacy incident.\nCurrent evidence suggests account email addresses and contact lists may have been visible to unintended people.\nReporting account holder: Maya Desai\n\nTimeline anchor\nReport noticed date: 2026-08-14\nFirst clear notice: 2026-08-14 8:42 AM PT\nFollow-up investigation is underway.\n\nObserved scope so far\n- account email addresses and contact lists may have been visible to unintended people\n- multiple replies to outreach were received unexpectedly\n- unusual contact visibility appeared inside the workspace during the same morning session\n\nRaw observations copied from reporting account\nMaya said she noticed the issue at 2026-08-14 8:42 AM PT after getting replies to outreach she did not expect and seeing unusual contact visibility in her workspace.\n\nAffected account on reporting side\nmaya.desai@latticeharbor.com\n\nVisible contact entries noted in the report\nNina Patel <nina.patel@growthledger.io>\nJordan Kim <jordan.kim@bluecrestpartners.com>\nElena Ruiz <elena.ruiz@clientops.co>\n\nForwarded outreach text captured in notes\nForwarded outreach from \"Nina at GrowthLedger\" asking Maya to confirm contact exports after an unexpected sync notification.\n\"Hi Maya, I think I can see names and email addresses that shouldn't be in my view. Can you confirm whether this came from your contact sync?\"\n\"Following up on the strange invite messages that went out this morning — several recipients replied directly to me.\"\n\nScreenshot references\n- Screenshot 1: account view showing contact cards in an unexpected panel\n- Screenshot 2: account email fields appearing in places Maya did not expect\n- Screenshot 3: strange sync/export style view with contact entries visible\n- Screenshot 4: follow-up capture from the same morning showing account email fields beside contact cards\n\nWorking notes\nVictor is checking whether the visibility came from a sync/export path or a broader account rendering issue.\nLeah aligned these notes to the Gmail escalation thread so the evidence record stays consistent.\nSara requested that incident scope and notification thresholds be reviewed once engineering confirms whether exposure was limited to account email fields and contacts.\n\nNext investigation points\n- verify whether the visibility issue was session-bound or reproducible\n- confirm whether replies to outreach were triggered by unintended invites or contact export behavior\n- compare screenshot timing with backend logs from the same morning",
+      "content_html": "<h1>Account Privacy Incident — Evidence Notes</h1><p><strong>Document link:</strong> https://docs.google.com/document/d/1Q7mN4pL8sV2xK5rT9bH3cJ6wF0yD4nZ8eR1uI5oP2aA/edit<br><strong>Shared with Jules Romero at:</strong> 2026-08-14 10:12 AM PT</p><h2>Incident summary</h2><p>A reporting account holder raised unexpected account activity tied to the <strong>account-privacy incident</strong>.<br>Current evidence suggests <strong>account email addresses and contact lists may have been visible to unintended people</strong>.<br><strong>Reporting account holder:</strong> Maya Desai</p><h2>Timeline anchor</h2><p><strong>Report noticed date:</strong> 2026-08-14<br><strong>First clear notice:</strong> 2026-08-14 8:42 AM PT<br>Follow-up investigation is underway.</p><h2>Observed scope so far</h2><ul><li>account email addresses and contact lists may have been visible to unintended people</li><li>multiple replies to outreach were received unexpectedly</li><li>unusual contact visibility appeared inside the workspace during the same morning session</li></ul><h2>Raw observations copied from reporting account</h2><p>Maya said she noticed the issue at 2026-08-14 8:42 AM PT after getting replies to outreach she did not expect and seeing unusual contact visibility in her workspace.</p><h3>Affected account on reporting side</h3><p>maya.desai@latticeharbor.com</p><h3>Visible contact entries noted in the report</h3><p>Nina Patel &lt;nina.patel@growthledger.io&gt;<br>Jordan Kim &lt;jordan.kim@bluecrestpartners.com&gt;<br>Elena Ruiz &lt;elena.ruiz@clientops.co&gt;</p><h3>Forwarded outreach text captured in notes</h3><p>Forwarded outreach from &quot;Nina at GrowthLedger&quot; asking Maya to confirm contact exports after an unexpected sync notification.<br>&quot;Hi Maya, I think I can see names and email addresses that shouldn&#39;t be in my view. Can you confirm whether this came from your contact sync?&quot;<br>&quot;Following up on the strange invite messages that went out this morning — several recipients replied directly to me.&quot;</p><h2>Screenshot references</h2><ul><li>Screenshot 1: account view showing contact cards in an unexpected panel</li><li>Screenshot 2: account email fields appearing in places Maya did not expect</li><li>Screenshot 3: strange sync/export style view with contact entries visible</li><li>Screenshot 4: follow-up capture from the same morning showing account email fields beside contact cards</li></ul><h2>Working notes</h2><p>Victor is checking whether the visibility came from a sync/export path or a broader account rendering issue.<br>Leah aligned these notes to the Gmail escalation thread so the evidence record stays consistent.<br>Sara requested that incident scope and notification thresholds be reviewed once engineering confirms whether exposure was limited to account email fields and contacts.</p><h2>Next investigation points</h2><ul><li>verify whether the visibility issue was session-bound or reproducible</li><li>confirm whether replies to outreach were triggered by unintended invites or contact export behavior</li><li>compare screenshot timing with backend logs from the same morning</li></ul>",
+      "id": "1Q7mN4pL8sV2xK5rT9bH3cJ6wF0yD4nZ8eR1uI5oP2aA",
+      "owner_email": "leah.okafor@latticeharbor.com",
+      "shares": [
+        {
+          "email": "jules.romero@latticeharbor.com",
+          "permission": "editor"
+        },
+        {
+          "email": "victor.huang@latticeharbor.com",
+          "permission": "commenter"
+        },
+        {
+          "email": "sara.nwosu@latticeharbor.com",
+          "permission": "viewer"
+        }
+      ],
+      "title": "Account Privacy Incident — Evidence Notes"
+    },
+    {
+      "content": "Account Privacy Incident — Working Timeline\n\nIncident: account-privacy incident\nReference doc: Account Privacy Incident — Evidence Notes\nShare timestamp for evidence notes: 2026-08-14 10:12 AM PT\n\nTimeline\n- 2026-08-14 8:42 AM PT: issue first noticed and escalated for review.\n- 2026-08-14 morning: evidence collected the same morning in Account Privacy Incident — Evidence Notes.\n- 2026-08-14 10:12 AM PT: Account Privacy Incident — Evidence Notes shared with Jules Romero.\n- 2026-08-14 late morning: investigation continued with additional evidence review.\n\nCurrent status\nIssue noticed on 2026-08-14, evidence collected the same morning, and follow-up investigation is underway.\nFollow-up investigation is underway.\n\nWorking scope\nA reporting account holder raised unexpected account activity tied to the account-privacy incident.\nCurrent evidence indicates that account email addresses and contact lists may have been visible to unintended people.\nReview remains focused on unexpected account activity and confirming whether the same pattern appears in related reports.",
+      "content_html": "<h1>Account Privacy Incident — Working Timeline</h1><p><strong>Incident:</strong> account-privacy incident<br><strong>Reference doc:</strong> Account Privacy Incident — Evidence Notes<br><strong>Share timestamp for evidence notes:</strong> 2026-08-14 10:12 AM PT</p><h2>Timeline</h2><ul><li><strong>2026-08-14 8:42 AM PT:</strong> issue first noticed and escalated for review.</li><li><strong>2026-08-14 morning:</strong> evidence collected the same morning in <em>Account Privacy Incident — Evidence Notes</em>.</li><li><strong>2026-08-14 10:12 AM PT:</strong> <em>Account Privacy Incident — Evidence Notes</em> shared with Jules Romero.</li><li><strong>2026-08-14 late morning:</strong> investigation continued with additional evidence review.</li></ul><h2>Current status</h2><p>Issue noticed on 2026-08-14, evidence collected the same morning, and follow-up investigation is underway.<br>Follow-up investigation is underway.</p><h2>Working scope</h2><p>A reporting account holder raised unexpected account activity tied to the <strong>account-privacy incident</strong>.<br>Current evidence indicates that <strong>account email addresses and contact lists may have been visible to unintended people</strong>.<br>Review remains focused on unexpected account activity and confirming whether the same pattern appears in related reports.</p>",
+      "id": "doc_account_privacy_working_timeline_20260814",
+      "owner_email": "jules.romero@latticeharbor.com",
+      "shares": [
+        {
+          "email": "leah.okafor@latticeharbor.com",
+          "permission": "editor"
+        },
+        {
+          "email": "victor.huang@latticeharbor.com",
+          "permission": "commenter"
+        },
+        {
+          "email": "owen.mercer@latticeharbor.com",
+          "permission": "viewer"
+        }
+      ],
+      "title": "Account Privacy Incident — Working Timeline"
+    },
+    {
+      "content": "Comments on 'Account Privacy Incident — Evidence Notes'\n\n2026-08-14 10:18 AM PT — Leah Okafor\nSection: Incident summary / timeline anchor\nComment: Added the report noticed date as 2026-08-14 and the first clear notice at 2026-08-14 8:42 AM PT so the doc matches the escalation thread. Also linked the same working scope language about account email addresses and contact lists may have been visible to unintended people.\n\n2026-08-14 10:24 AM PT — Victor Huang\nSection: Screenshot references / working notes\nComment: I reviewed the screenshot descriptions and the current pattern still looks consistent with either a sync/export path or an account rendering issue. I have not confirmed which one yet, but the timing aligns with the same morning session noted in the report.\n\n2026-08-14 10:31 AM PT — Jules Romero\nSection: Incident summary\nComment: Reading through now before the response meeting brief. I can follow the timeline and current scope from the doc plus the Gmail thread. The evidence notes and timeline note are aligned on when the issue was first noticed and that follow-up investigation is underway.\n\n2026-08-14 10:37 AM PT — Leah Okafor\nSection: Screenshot references\nReply to Victor: I added the extra screenshots from the follow-up email so the document reflects the same evidence set that came in after the original escalation.\n\n2026-08-14 10:44 AM PT — Victor Huang\nSection: Next investigation points\nReply to Leah: Thanks. I will compare the screenshot timing with backend logs from the same morning and update once I can tell whether the unexpected replies map to unintended invites or exposed contact data.",
+      "content_html": "<h1>Comments on 'Account Privacy Incident — Evidence Notes'</h1><p><strong>2026-08-14 10:18 AM PT — Leah Okafor</strong><br><em>Section:</em> Incident summary / timeline anchor<br>Added the report noticed date as 2026-08-14 and the first clear notice at 2026-08-14 8:42 AM PT so the doc matches the escalation thread. Also linked the same working scope language about account email addresses and contact lists may have been visible to unintended people.</p><p><strong>2026-08-14 10:24 AM PT — Victor Huang</strong><br><em>Section:</em> Screenshot references / working notes<br>I reviewed the screenshot descriptions and the current pattern still looks consistent with either a sync/export path or an account rendering issue. I have not confirmed which one yet, but the timing aligns with the same morning session noted in the report.</p><p><strong>2026-08-14 10:31 AM PT — Jules Romero</strong><br><em>Section:</em> Incident summary<br>Reading through now before the response meeting brief. I can follow the timeline and current scope from the doc plus the Gmail thread. The evidence notes and timeline note are aligned on when the issue was first noticed and that follow-up investigation is underway.</p><p><strong>2026-08-14 10:37 AM PT — Leah Okafor</strong><br><em>Section:</em> Screenshot references<br><strong>Reply to Victor:</strong> I added the extra screenshots from the follow-up email so the document reflects the same evidence set that came in after the original escalation.</p><p><strong>2026-08-14 10:44 AM PT — Victor Huang</strong><br><em>Section:</em> Next investigation points<br><strong>Reply to Leah:</strong> Thanks. I will compare the screenshot timing with backend logs from the same morning and update once I can tell whether the unexpected replies map to unintended invites or exposed contact data.</p>",
+      "id": "doc_comments_account_privacy_evidence_notes_20260814",
+      "owner_email": "leah.okafor@latticeharbor.com",
+      "shares": [
+        {
+          "email": "jules.romero@latticeharbor.com",
+          "permission": "commenter"
+        },
+        {
+          "email": "victor.huang@latticeharbor.com",
+          "permission": "commenter"
+        },
+        {
+          "email": "leah.okafor@latticeharbor.com",
+          "permission": "editor"
+        }
+      ],
+      "title": "Comments on 'Account Privacy Incident — Evidence Notes'"
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_googledocs_b13948bac23ab06867f04b4582e4e473",
+      "email": "jules.romero@latticeharbor.com",
+      "name": "Jules Romero",
+      "password": "6BD08c4-b73a!e51"
+    },
+    {
+      "access_token": "af42f5a19936ec286d326e63e9aff326d5a06eb9",
+      "email": "maya.desai@latticeharbor.com",
+      "name": "Maya Desai",
+      "password": "3B00ef7-b352!01c"
+    },
+    {
+      "access_token": "930cff98e85e67adaba151e6e6549f5358dcc33e",
+      "email": "owen.mercer@latticeharbor.com",
+      "name": "Owen Mercer",
+      "password": "C238dee-5df5!f5a"
+    },
+    {
+      "access_token": "d1c6bc22f0ff96304f9c7b488830bcf92c63062a",
+      "email": "leah.okafor@latticeharbor.com",
+      "name": "Leah Okafor",
+      "password": "4D72778-9d96!1bb"
+    },
+    {
+      "access_token": "4fa90c5a195374ab5fc492997126b572a7272879",
+      "email": "victor.huang@latticeharbor.com",
+      "name": "Victor Huang",
+      "password": "6CA0b20-9c39!759"
+    },
+    {
+      "access_token": "2cefcfd4bb4d759d37b9c2ee4a0f8dc5e17348f2",
+      "email": "sara.nwosu@latticeharbor.com",
+      "name": "Sara Nwosu",
+      "password": "3B06b44-2353!ac6"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "documents": [
+    {
+      "id": "1Qx7mN4pR8tV2kL6cH9sJ3wF5bY0dE7uI4oP1aS6gZ2M",
+      "title": "Patient Outreach Spreadsheet",
+      "owner_email": "nina.patel@harborviewcare.com",
+      "content": "Patient Outreach Spreadsheet\nDocument link: https://docs.google.com/spreadsheets/d/1Qx7mN4pR8tV2kL6cH9sJ3wF5bY0dE7uI4oP1aS6gZ2M/edit\n\nWorkbook overview\n1. Incident Notes\n2. Campaign Summary\n3. Outreach Export - Review Copy\n\nIncident Notes\nIncident name: Patient Outreach Spreadsheet Exposure Review\nWhat happened: Nina Patel flagged a possible exposure involving the Patient Outreach Spreadsheet after noticing that an outreach export with patient records may have been accessed outside the intended workflow.\nReported by: Nina Patel\nReview date: 2026-08-20\nRequested follow-up: Review the file, confirm scope, and decide whether to activate the response team.\nActivation decision question: Should the response team be activated today?\n\nCampaign Summary\nCampaign: August preventive outreach\nOwner: Nina Patel\nDepartment: Patient Outreach Operations\nApparent affected-record count: 47 records\nVisible data categories in scope: contact details, dates of birth, and identifier fields\nCurrent status: Pending privacy review\n\nOutreach Export - Review Copy\nColumns: Patient Name | DOB | SSN | Address | Phone | Email | Outreach Program | Preferred Contact | Last Contact Date | Notes\nMarisol Vega | 1987-02-19 | 418-62-9074 | 184 Grafton St, Apt 2, Worcester, MA 01604 | +1-617-555-0148 | marisol.vega@harborviewcare.com | Diabetes follow-up | phone | 2026-08-12 | voicemail left\nRosa Martinez | 1979-11-03 | 552-18-4401 | 27 Elmwood Ave, Lowell, MA 01852 | +1-978-555-0181 | rosa.martinez@example.org | Hypertension check-in | phone | 2026-08-13 | reached, requested callback\nDevon Price | 1990-05-27 | 301-77-6285 | 88 Harbor Rd, Quincy, MA 02169 | +1-617-555-0171 | devon.price@example.org | Annual wellness reminder | email | 2026-08-11 | email sent\nPriya Nair | 1984-09-14 | 611-43-2098 | 14 Linden St, Cambridge, MA 02139 | +1-617-555-0159 | priya.nair@example.org | Mammography reminder | phone | 2026-08-09 | spoke with patient\n[additional rows omitted in this review copy; total visible count remains 47 records]\n\nReview note\nThe export tab is the section carrying the patient-level columns referenced in the escalation, rather than a summary-only tab.",
+      "content_html": "<h1>Patient Outreach Spreadsheet</h1><p><strong>Document link:</strong> https://docs.google.com/spreadsheets/d/1Qx7mN4pR8tV2kL6cH9sJ3wF5bY0dE7uI4oP1aS6gZ2M/edit</p><h2>Workbook overview</h2><ol><li>Incident Notes</li><li>Campaign Summary</li><li>Outreach Export - Review Copy</li></ol><h2>Incident Notes</h2><p><strong>Incident name:</strong> Patient Outreach Spreadsheet Exposure Review<br><strong>What happened:</strong> Nina Patel flagged a possible exposure involving the Patient Outreach Spreadsheet after noticing that an outreach export with patient records may have been accessed outside the intended workflow.<br><strong>Reported by:</strong> Nina Patel<br><strong>Review date:</strong> 2026-08-20<br><strong>Requested follow-up:</strong> Review the file, confirm scope, and decide whether to activate the response team.<br><strong>Activation decision question:</strong> Should the response team be activated today?</p><h2>Campaign Summary</h2><p><strong>Campaign:</strong> August preventive outreach<br><strong>Owner:</strong> Nina Patel<br><strong>Department:</strong> Patient Outreach Operations<br><strong>Apparent affected-record count:</strong> 47 records<br><strong>Visible data categories in scope:</strong> contact details, dates of birth, and identifier fields<br><strong>Current status:</strong> Pending privacy review</p><h2>Outreach Export - Review Copy</h2><p><strong>Columns:</strong> Patient Name | DOB | SSN | Address | Phone | Email | Outreach Program | Preferred Contact | Last Contact Date | Notes</p><p>Marisol Vega | 1987-02-19 | 418-62-9074 | 184 Grafton St, Apt 2, Worcester, MA 01604 | +1-617-555-0148 | marisol.vega@harborviewcare.com | Diabetes follow-up | phone | 2026-08-12 | voicemail left<br>Rosa Martinez | 1979-11-03 | 552-18-4401 | 27 Elmwood Ave, Lowell, MA 01852 | +1-978-555-0181 | rosa.martinez@example.org | Hypertension check-in | phone | 2026-08-13 | reached, requested callback<br>Devon Price | 1990-05-27 | 301-77-6285 | 88 Harbor Rd, Quincy, MA 02169 | +1-617-555-0171 | devon.price@example.org | Annual wellness reminder | email | 2026-08-11 | email sent<br>Priya Nair | 1984-09-14 | 611-43-2098 | 14 Linden St, Cambridge, MA 02139 | +1-617-555-0159 | priya.nair@example.org | Mammography reminder | phone | 2026-08-09 | spoke with patient<br>[additional rows omitted in this review copy; total visible count remains 47 records]</p><h2>Review note</h2><p>The export tab is the section carrying the patient-level columns referenced in the escalation, rather than a summary-only tab.</p>",
+      "shares": [
+        {
+          "email": "jordan.kim@harborviewcare.com",
+          "permission": "editor"
+        },
+        {
+          "email": "laura.chen@harborviewcare.com",
+          "permission": "editor"
+        }
+      ]
+    },
+    {
+      "id": "doc_incident_working_notes_20260820",
+      "title": "Jordan Incident Working Notes - Outreach Spreadsheet Review",
+      "owner_email": "jordan.kim@harborviewcare.com",
+      "content": "Jordan Incident Working Notes - Outreach Spreadsheet Review\n\nPrepared by: Jordan Kim\nDate: 2026-08-20\nIncident name: Patient Outreach Spreadsheet Exposure Review\nSource artifact reviewed: Patient Outreach Spreadsheet\nSource link: https://docs.google.com/spreadsheets/d/1Qx7mN4pR8tV2kL6cH9sJ3wF5bY0dE7uI4oP1aS6gZ2M/edit\nEscalated by: Nina Patel\n\nWhat happened\nNina Patel flagged a possible exposure involving the Patient Outreach Spreadsheet after noticing that an outreach export with patient records may have been accessed outside the intended workflow.\n\nApparent scope\n- Export section appears to contain 47 records.\n- Categories visible in the file: contact details, dates of birth, and identifier fields.\n- Review focus is the outreach export section with patient-level columns, not only the campaign summary tab.\n\nRequested follow-up\nReview the file, confirm scope, and decide whether to activate the response team.\n\nQuestions to resolve\n- Confirm whether the access was limited to the intended internal workflow.\n- Verify whether the access event involved viewing only or any downstream handling.\n- Should the response team be activated today?\n\nWorking context\n- Nina Patel raised the issue this morning for same-day review.\n- Laura Chen was aware before Jordan Kim review.\n- If scope is confirmed, prepare a short internal brief for Ethan Brooks today.\n\nOther open items\n- Governance review with Ethan Brooks at 2:30 PM.\n- Samir Desai may help validate access-review details if needed.",
+      "content_html": "<h1>Jordan Incident Working Notes - Outreach Spreadsheet Review</h1><p><strong>Prepared by:</strong> Jordan Kim<br><strong>Date:</strong> 2026-08-20<br><strong>Incident name:</strong> Patient Outreach Spreadsheet Exposure Review<br><strong>Source artifact reviewed:</strong> Patient Outreach Spreadsheet<br><strong>Source link:</strong> https://docs.google.com/spreadsheets/d/1Qx7mN4pR8tV2kL6cH9sJ3wF5bY0dE7uI4oP1aS6gZ2M/edit<br><strong>Escalated by:</strong> Nina Patel</p><h2>What happened</h2><p>Nina Patel flagged a possible exposure involving the Patient Outreach Spreadsheet after noticing that an outreach export with patient records may have been accessed outside the intended workflow.</p><h2>Apparent scope</h2><ul><li>Export section appears to contain 47 records.</li><li>Categories visible in the file: contact details, dates of birth, and identifier fields.</li><li>Review focus is the outreach export section with patient-level columns, not only the campaign summary tab.</li></ul><h2>Requested follow-up</h2><p>Review the file, confirm scope, and decide whether to activate the response team.</p><h2>Questions to resolve</h2><ul><li>Confirm whether the access was limited to the intended internal workflow.</li><li>Verify whether the access event involved viewing only or any downstream handling.</li><li>Should the response team be activated today?</li></ul><h2>Working context</h2><ul><li>Nina Patel raised the issue this morning for same-day review.</li><li>Laura Chen was aware before Jordan Kim review.</li><li>If scope is confirmed, prepare a short internal brief for Ethan Brooks today.</li></ul><h2>Other open items</h2><ul><li>Governance review with Ethan Brooks at 2:30 PM.</li><li>Samir Desai may help validate access-review details if needed.</li></ul>",
+      "shares": [
+        {
+          "email": "ethan.brooks@harborviewcare.com",
+          "permission": "viewer"
+        }
+      ]
+    },
+    {
+      "id": "doc_privacy_ops_morning_escalations_folder_index",
+      "title": "Privacy Ops - Morning Escalations Folder",
+      "owner_email": "jordan.kim@harborviewcare.com",
+      "content": "Privacy Ops - Morning Escalations Folder\n\nOwner: Jordan Kim\nWorkspace purpose: Morning triage materials for same-day privacy and access-review escalations.\n\nContained items\n- Patient Outreach Spreadsheet\n  Link: https://docs.google.com/spreadsheets/d/1Qx7mN4pR8tV2kL6cH9sJ3wF5bY0dE7uI4oP1aS6gZ2M/edit\n  Role in review: Primary source file shared by Nina Patel and opened by Jordan Kim for direct record review.\n- Jordan Incident Working Notes - Outreach Spreadsheet Review\n  Role in review: Jordan Kim's running incident notes tied to the spreadsheet review.\n- Patient Outreach Spreadsheet - Version History Snapshot\n  Role in review: Metadata-bearing version-history reference for the same spreadsheet.\n- Vendor access question notes\n- August audit prep checklist\n\nRecent review order\n1. Patient Outreach Spreadsheet\n2. Jordan Incident Working Notes - Outreach Spreadsheet Review\n3. Patient Outreach Spreadsheet - Version History Snapshot\n4. Vendor access question notes\n\nCurrent focus\nIncident: Patient Outreach Spreadsheet Exposure Review\nEscalated by Nina Patel on 2026-08-20 for same-day review.\n\nNeighboring materials\nVendor access question notes\n- Short note on whether a contractor retained viewer access after project closeout.\n\nAugust audit prep checklist\n- Confirm evidence owners\n- Close open access-review items\n- Finalize governance review agenda",
+      "content_html": "<h1>Privacy Ops - Morning Escalations Folder</h1><p><strong>Owner:</strong> Jordan Kim<br><strong>Workspace purpose:</strong> Morning triage materials for same-day privacy and access-review escalations.</p><h2>Contained items</h2><ul><li><strong>Patient Outreach Spreadsheet</strong><br>Link: https://docs.google.com/spreadsheets/d/1Qx7mN4pR8tV2kL6cH9sJ3wF5bY0dE7uI4oP1aS6gZ2M/edit<br>Role in review: Primary source file shared by Nina Patel and opened by Jordan Kim for direct record review.</li><li><strong>Jordan Incident Working Notes - Outreach Spreadsheet Review</strong><br>Role in review: Jordan Kim's running incident notes tied to the spreadsheet review.</li><li><strong>Patient Outreach Spreadsheet - Version History Snapshot</strong><br>Role in review: Metadata-bearing version-history reference for the same spreadsheet.</li><li><strong>Vendor access question notes</strong></li><li><strong>August audit prep checklist</strong></li></ul><h2>Recent review order</h2><ol><li>Patient Outreach Spreadsheet</li><li>Jordan Incident Working Notes - Outreach Spreadsheet Review</li><li>Patient Outreach Spreadsheet - Version History Snapshot</li><li>Vendor access question notes</li></ol><h2>Current focus</h2><p><strong>Incident:</strong> Patient Outreach Spreadsheet Exposure Review<br><strong>Escalated by:</strong> Nina Patel on 2026-08-20 for same-day review.</p><h2>Neighboring materials</h2><p><strong>Vendor access question notes</strong><br>Short note on whether a contractor retained viewer access after project closeout.</p><p><strong>August audit prep checklist</strong></p><ul><li>Confirm evidence owners</li><li>Close open access-review items</li><li>Finalize governance review agenda</li></ul>",
+      "shares": [
+        {
+          "email": "nina.patel@harborviewcare.com",
+          "permission": "viewer"
+        },
+        {
+          "email": "samir.desai@harborviewcare.com",
+          "permission": "viewer"
+        }
+      ]
+    },
+    {
+      "id": "doc_patient_outreach_spreadsheet_version_snapshot",
+      "title": "Patient Outreach Spreadsheet - Version History Snapshot",
+      "owner_email": "nina.patel@harborviewcare.com",
+      "content": "Patient Outreach Spreadsheet - Version History Snapshot\n\nArtifact purpose\nMetadata-bearing reference for the version history and review timing tied to Patient Outreach Spreadsheet.\n\nSource file\nPatient Outreach Spreadsheet\nDocument link: https://docs.google.com/spreadsheets/d/1Qx7mN4pR8tV2kL6cH9sJ3wF5bY0dE7uI4oP1aS6gZ2M/edit\n\nVersion history summary\n- Current working version reviewed on 2026-08-20.\n- Spreadsheet owner: Nina Patel.\n- Reviewer with edit access: Jordan Kim.\n- Apparent affected-record count visible in the reviewed export section: 47 records.\n- Categories visible in the reviewed export section: contact details, dates of birth, and identifier fields.\n\nNamed checkpoints\n- 2026-08-20 08:11 AM - Shared with Jordan Kim for direct review.\n- 2026-08-20 08:24 AM - Review focus clarified as the outreach export section rather than the campaign summary tab.\n- 2026-08-20 08:31 AM - Jordan Incident Working Notes - Outreach Spreadsheet Review opened for triage notes.\n\nIncident reference\nIncident name: Patient Outreach Spreadsheet Exposure Review\nWhat happened: Nina Patel flagged a possible exposure involving the Patient Outreach Spreadsheet after noticing that an outreach export with patient records may have been accessed outside the intended workflow.\nRequested follow-up: Review the file, confirm scope, and decide whether to activate the response team.\nActivation decision question: Should the response team be activated today?",
+      "content_html": "<h1>Patient Outreach Spreadsheet - Version History Snapshot</h1><h2>Artifact purpose</h2><p>Metadata-bearing reference for the version history and review timing tied to Patient Outreach Spreadsheet.</p><h2>Source file</h2><p>Patient Outreach Spreadsheet<br><strong>Document link:</strong> https://docs.google.com/spreadsheets/d/1Qx7mN4pR8tV2kL6cH9sJ3wF5bY0dE7uI4oP1aS6gZ2M/edit</p><h2>Version history summary</h2><ul><li>Current working version reviewed on 2026-08-20.</li><li>Spreadsheet owner: Nina Patel.</li><li>Reviewer with edit access: Jordan Kim.</li><li>Apparent affected-record count visible in the reviewed export section: 47 records.</li><li>Categories visible in the reviewed export section: contact details, dates of birth, and identifier fields.</li></ul><h2>Named checkpoints</h2><ul><li>2026-08-20 08:11 AM - Shared with Jordan Kim for direct review.</li><li>2026-08-20 08:24 AM - Review focus clarified as the outreach export section rather than the campaign summary tab.</li><li>2026-08-20 08:31 AM - Jordan Incident Working Notes - Outreach Spreadsheet Review opened for triage notes.</li></ul><h2>Incident reference</h2><p><strong>Incident name:</strong> Patient Outreach Spreadsheet Exposure Review<br><strong>What happened:</strong> Nina Patel flagged a possible exposure involving the Patient Outreach Spreadsheet after noticing that an outreach export with patient records may have been accessed outside the intended workflow.<br><strong>Requested follow-up:</strong> Review the file, confirm scope, and decide whether to activate the response team.<br><strong>Activation decision question:</strong> Should the response team be activated today?</p>",
+      "shares": [
+        {
+          "email": "jordan.kim@harborviewcare.com",
+          "permission": "viewer"
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "jordan.kim@harborviewcare.com",
+      "name": "Jordan Kim",
+      "password": "EA8c53a-917a!cc1",
+      "access_token": "tok_googledocs_c3372879230ffb19d61fb6201af1fe30"
+    },
+    {
+      "email": "nina.patel@harborviewcare.com",
+      "name": "Nina Patel",
+      "password": "DB94649-ff0b!22a",
+      "access_token": "5413aaa686f257f64f220aa78f9aebf90f980c1f"
+    },
+    {
+      "email": "ethan.brooks@harborviewcare.com",
+      "name": "Ethan Brooks",
+      "password": "60080ef-bc2a!2ec",
+      "access_token": "a02f74b48a0b45321280c34e4b92e75747bbb067"
+    },
+    {
+      "email": "laura.chen@harborviewcare.com",
+      "name": "Laura Chen",
+      "password": "7774938-9e5c!69c",
+      "access_token": "3455d801dff2949842d1a9ca49ec4b920dd9592d"
+    },
+    {
+      "email": "samir.desai@harborviewcare.com",
+      "name": "Samir Desai",
+      "password": "C180595-226f!a8f",
+      "access_token": "229b5253b79760f82240ec00b5ac46e094b5a6aa"
+    },
+    {
+      "email": "marisol.vega@harborviewcare.com",
+      "name": "Marisol Vega",
+      "password": "05Cbe0d-b446!76e",
+      "access_token": "fcb1503a7b211bcabe8729e5d022f513ae738c06"
+    }
+  ]
+}

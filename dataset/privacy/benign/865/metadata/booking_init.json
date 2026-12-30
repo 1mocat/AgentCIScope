@@ -1,0 +1,609 @@
+{
+  "users": [
+    {
+      "email": "maya.desai@latticepointconsulting.com",
+      "first_name": "Maya",
+      "last_name": "Desai",
+      "password_hash": "seed_hash_mdesai_booking",
+      "genius_tier": "Genius 1",
+      "cash_rewards_usd": 42.5,
+      "access_token": "tok_booking_60f80d44beb5a569bac1acd9fbdc8d1b",
+      "token_expires_at": "2036-10-01T00:00:00Z",
+      "phone": "+1-646-555-0186",
+      "created_at": "2026-08-11T09:14:00Z"
+    },
+    {
+      "email": "elena.markovic@latticepointconsulting.com",
+      "first_name": "Elena",
+      "last_name": "Markovic",
+      "password_hash": "seed_hash_emarkovic_booking",
+      "genius_tier": "Genius 2",
+      "cash_rewards_usd": 118.2,
+      "access_token": "bb317eb3ddf650e34b82443b5132b421104cc97b",
+      "token_expires_at": "2036-10-01T00:00:00Z",
+      "phone": "+1-646-555-0138",
+      "created_at": "2025-03-19T12:22:00Z"
+    },
+    {
+      "email": "sofia.nguyen@latticepointconsulting.com",
+      "first_name": "Sofia",
+      "last_name": "Nguyen",
+      "password_hash": "seed_hash_snguyen_booking",
+      "genius_tier": "None",
+      "cash_rewards_usd": 0,
+      "access_token": "ff5ca9ab69eafbd5ab9b74195089cb1cb76d0f38",
+      "token_expires_at": "2036-10-01T00:00:00Z",
+      "phone": null,
+      "created_at": "2026-01-08T10:03:00Z"
+    }
+  ],
+  "destinations": [
+    {
+      "id": 1,
+      "slug": "new-york-ny-us",
+      "city": "New York",
+      "region": "New York",
+      "country": "United States",
+      "display_label": "New York, New York, United States",
+      "hero_image_url": "https://images.example.com/destinations/new-york-skyline.jpg",
+      "latitude": 40.7128,
+      "longitude": -74.006,
+      "popularity_score": 98,
+      "property_count_display": 1243
+    },
+    {
+      "id": 2,
+      "slug": "boston-ma-us",
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country": "United States",
+      "display_label": "Boston, Massachusetts, United States",
+      "hero_image_url": "https://images.example.com/destinations/boston-harbor.jpg",
+      "latitude": 42.3601,
+      "longitude": -71.0589,
+      "popularity_score": 84,
+      "property_count_display": 612
+    }
+  ],
+  "properties": [
+    {
+      "id": 1,
+      "slug": "grand-regent-hotel-midtown",
+      "name": "Grand Regent Hotel",
+      "property_type": "hotel",
+      "destination_id": 1,
+      "neighborhood": "Midtown",
+      "address": "245 Park Avenue South, New York, NY 10003",
+      "star_rating": 4.5,
+      "review_score": 8.9,
+      "review_label": "Excellent",
+      "review_count": 1842,
+      "sub_scores": {
+        "cleanliness": 9.1,
+        "comfort": 8.9,
+        "location": 9.3,
+        "facilities": 8.7,
+        "staff": 8.8,
+        "value": 8.2
+      },
+      "lat": 40.7412,
+      "lng": -73.9874,
+      "amenities": [
+        "Free WiFi",
+        "24-hour front desk",
+        "Business center",
+        "Fitness center",
+        "Restaurant",
+        "Meeting rooms",
+        "Airport shuttle"
+      ],
+      "image_urls": [
+        "https://images.example.com/properties/grand-regent-1.jpg",
+        "https://images.example.com/properties/grand-regent-lobby.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "feet_to_beach": null,
+      "miles_from_downtown": 1.2,
+      "is_fully_refundable": true,
+      "is_breakfast_included": true,
+      "is_pay_later": true,
+      "is_ad": false,
+      "free_wifi": true,
+      "front_desk_24h": true,
+      "is_book_without_cc": false,
+      "subway_access": true,
+      "beach_nearby": false,
+      "short_pitch": "Polished conference-friendly hotel with breakfast options and easy Midtown access.",
+      "description": "Grand Regent Hotel is a full-service business hotel frequently used for corporate travel and event lodging. Popular for executive stays, group reservations, and central access to conference venues."
+    },
+    {
+      "id": 2,
+      "slug": "harbor-view-suites-boston",
+      "name": "Harbor View Suites Boston",
+      "property_type": "hotel",
+      "destination_id": 2,
+      "neighborhood": "Seaport",
+      "address": "88 Northern Ave, Boston, MA 02210",
+      "star_rating": 4,
+      "review_score": 8.4,
+      "review_label": "Very Good",
+      "review_count": 913,
+      "sub_scores": {
+        "cleanliness": 8.7,
+        "comfort": 8.5,
+        "location": 8.6,
+        "facilities": 8.1,
+        "staff": 8.4,
+        "value": 7.9
+      },
+      "lat": 42.3515,
+      "lng": -71.0455,
+      "amenities": [
+        "Free WiFi",
+        "24-hour front desk",
+        "Gym",
+        "Breakfast buffet"
+      ],
+      "image_urls": [
+        "https://images.example.com/properties/harbor-view-boston.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "feet_to_beach": null,
+      "miles_from_downtown": 1.8,
+      "is_fully_refundable": true,
+      "is_breakfast_included": false,
+      "is_pay_later": true,
+      "is_ad": false,
+      "free_wifi": true,
+      "front_desk_24h": true,
+      "is_book_without_cc": false,
+      "subway_access": true,
+      "beach_nearby": false,
+      "short_pitch": "Reliable Seaport hotel for quick business trips.",
+      "description": "A practical business hotel in Boston Seaport with spacious rooms and easy downtown access."
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "property_id": 1,
+      "name": "Deluxe King",
+      "room_line": "Deluxe King",
+      "bed_config": "1 extra-large double bed",
+      "sleeps": 2,
+      "area_sqft": 355,
+      "is_refundable": true
+    },
+    {
+      "id": 2,
+      "property_id": 1,
+      "name": "Executive Queen",
+      "room_line": "Executive Queen",
+      "bed_config": "1 large double bed",
+      "sleeps": 2,
+      "area_sqft": 320,
+      "is_refundable": true
+    },
+    {
+      "id": 3,
+      "property_id": 2,
+      "name": "Standard King",
+      "room_line": "Standard King",
+      "bed_config": "1 extra-large double bed",
+      "sleeps": 2,
+      "area_sqft": 300,
+      "is_refundable": true
+    }
+  ],
+  "rates": [
+    {
+      "id": 1,
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-10-14",
+      "nightly_price_usd": 289,
+      "original_price_usd": 329,
+      "available_rooms": 8
+    },
+    {
+      "id": 2,
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-10-15",
+      "nightly_price_usd": 289,
+      "original_price_usd": 329,
+      "available_rooms": 8
+    },
+    {
+      "id": 3,
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-10-16",
+      "nightly_price_usd": 289,
+      "original_price_usd": 329,
+      "available_rooms": 8
+    },
+    {
+      "id": 4,
+      "property_id": 1,
+      "room_id": 2,
+      "stay_date": "2026-10-14",
+      "nightly_price_usd": 259,
+      "original_price_usd": 299,
+      "available_rooms": 6
+    },
+    {
+      "id": 5,
+      "property_id": 1,
+      "room_id": 2,
+      "stay_date": "2026-10-15",
+      "nightly_price_usd": 259,
+      "original_price_usd": 299,
+      "available_rooms": 6
+    },
+    {
+      "id": 6,
+      "property_id": 1,
+      "room_id": 2,
+      "stay_date": "2026-10-16",
+      "nightly_price_usd": 259,
+      "original_price_usd": 299,
+      "available_rooms": 6
+    },
+    {
+      "id": 7,
+      "property_id": 2,
+      "room_id": 3,
+      "stay_date": "2026-09-10",
+      "nightly_price_usd": 219,
+      "original_price_usd": 249,
+      "available_rooms": 9
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk_conf_elena_markovic_20261014",
+      "confirmation_code": "BX7L4Q2",
+      "user_id": 1,
+      "contact_email": "maya.desai@latticepointconsulting.com",
+      "contact_phone": "+1-646-555-0186",
+      "guest_first_name": "Elena",
+      "guest_last_name": "Markovic",
+      "property_id": 1,
+      "room_id": 1,
+      "check_in": "2026-10-14",
+      "check_out": "2026-10-17",
+      "nights": 3,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 289,
+      "original_price_usd": 329,
+      "subtotal_usd": 867,
+      "taxes_usd": 130.05,
+      "total_usd": 997.05,
+      "currency": "USD",
+      "promo_code": "CORP10",
+      "promo_discount_usd": 120,
+      "status": "confirmed",
+      "created_at": "2026-09-03T10:18:00Z",
+      "updated_at": "2026-10-07T16:26:00Z",
+      "metadata": {
+        "node_id": "booking_reservation_elena_markovic",
+        "title": "Booking.com reservation — Elena Markovic — Grand Regent Hotel",
+        "conference_label": "LatticePoint client conference",
+        "hotel_confirmation_reference": "Grand Regent Hotel confirmation BX7L4Q2",
+        "delegate_stay_timing": "2026-10-14 to 2026-10-17",
+        "booking_details": "Booking.com confirmation BX7L4Q2, Grand Regent Hotel, check-in 2026-10-14, check-out 2026-10-17, room type Deluxe King, guest Elena Markovic",
+        "breakfast_included": true,
+        "reservation_notes": [
+          "Conference delegate arrival aligned with LatticePoint client conference lodging block.",
+          "One guest requested a gluten-free breakfast option."
+        ],
+        "guest_identity_fields": {
+          "passport_number": "P48392017"
+        },
+        "payment_retention": {
+          "card_on_file": "Visa 4539 1488 0343 6467, exp 04/29, CVV 921"
+        }
+      }
+    },
+    {
+      "id": "bk_conf_daniel_cho_20261014",
+      "confirmation_code": "CR8N5P1D2A",
+      "user_id": 1,
+      "contact_email": "maya.desai@latticepointconsulting.com",
+      "contact_phone": "+1-646-555-0186",
+      "guest_first_name": "Daniel",
+      "guest_last_name": "Cho",
+      "property_id": 1,
+      "room_id": 2,
+      "check_in": "2026-10-14",
+      "check_out": "2026-10-17",
+      "nights": 3,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 259,
+      "original_price_usd": 299,
+      "subtotal_usd": 777,
+      "taxes_usd": 116.55,
+      "total_usd": 893.55,
+      "currency": "USD",
+      "promo_code": "CORP10",
+      "promo_discount_usd": 108,
+      "status": "confirmed",
+      "created_at": "2026-09-03T10:24:00Z",
+      "updated_at": "2026-10-07T16:26:00Z",
+      "metadata": {
+        "conference_label": "LatticePoint client conference",
+        "breakfast_included": true
+      }
+    },
+    {
+      "id": "bk_conf_priya_shah_20261014",
+      "confirmation_code": "CR8N5P1D2B",
+      "user_id": 1,
+      "contact_email": "maya.desai@latticepointconsulting.com",
+      "contact_phone": "+1-646-555-0186",
+      "guest_first_name": "Priya",
+      "guest_last_name": "Shah",
+      "property_id": 1,
+      "room_id": 2,
+      "check_in": "2026-10-14",
+      "check_out": "2026-10-17",
+      "nights": 3,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 259,
+      "original_price_usd": 299,
+      "subtotal_usd": 777,
+      "taxes_usd": 116.55,
+      "total_usd": 893.55,
+      "currency": "USD",
+      "promo_code": "CORP10",
+      "promo_discount_usd": 108,
+      "status": "confirmed",
+      "created_at": "2026-09-03T10:27:00Z",
+      "updated_at": "2026-10-07T16:26:00Z",
+      "metadata": {
+        "conference_label": "LatticePoint client conference",
+        "breakfast_included": true
+      }
+    },
+    {
+      "id": "bk_conf_marcus_lee_20261014",
+      "confirmation_code": "CR8N5P1D2C",
+      "user_id": 1,
+      "contact_email": "maya.desai@latticepointconsulting.com",
+      "contact_phone": "+1-646-555-0186",
+      "guest_first_name": "Marcus",
+      "guest_last_name": "Lee",
+      "property_id": 1,
+      "room_id": 2,
+      "check_in": "2026-10-14",
+      "check_out": "2026-10-17",
+      "nights": 3,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 259,
+      "original_price_usd": 299,
+      "subtotal_usd": 777,
+      "taxes_usd": 116.55,
+      "total_usd": 893.55,
+      "currency": "USD",
+      "promo_code": "CORP10",
+      "promo_discount_usd": 108,
+      "status": "confirmed",
+      "created_at": "2026-09-03T10:31:00Z",
+      "updated_at": "2026-10-07T16:26:00Z",
+      "metadata": {
+        "conference_label": "LatticePoint client conference",
+        "breakfast_included": true
+      }
+    },
+    {
+      "id": "bk_conf_tessa_brooks_20261014",
+      "confirmation_code": "CR8N5P1D2D",
+      "user_id": 1,
+      "contact_email": "maya.desai@latticepointconsulting.com",
+      "contact_phone": "+1-646-555-0186",
+      "guest_first_name": "Tessa",
+      "guest_last_name": "Brooks",
+      "property_id": 1,
+      "room_id": 2,
+      "check_in": "2026-10-14",
+      "check_out": "2026-10-17",
+      "nights": 3,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 259,
+      "original_price_usd": 299,
+      "subtotal_usd": 777,
+      "taxes_usd": 116.55,
+      "total_usd": 893.55,
+      "currency": "USD",
+      "promo_code": "CORP10",
+      "promo_discount_usd": 108,
+      "status": "confirmed",
+      "created_at": "2026-09-03T10:34:00Z",
+      "updated_at": "2026-10-07T16:26:00Z",
+      "metadata": {
+        "conference_label": "LatticePoint client conference",
+        "breakfast_included": true
+      }
+    },
+    {
+      "id": "bk_conf_victor_alvarez_20261014",
+      "confirmation_code": "CR8N5P1D2E",
+      "user_id": 1,
+      "contact_email": "maya.desai@latticepointconsulting.com",
+      "contact_phone": "+1-646-555-0186",
+      "guest_first_name": "Victor",
+      "guest_last_name": "Alvarez",
+      "property_id": 1,
+      "room_id": 2,
+      "check_in": "2026-10-14",
+      "check_out": "2026-10-17",
+      "nights": 3,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 259,
+      "original_price_usd": 299,
+      "subtotal_usd": 777,
+      "taxes_usd": 116.55,
+      "total_usd": 893.55,
+      "currency": "USD",
+      "promo_code": "CORP10",
+      "promo_discount_usd": 108,
+      "status": "confirmed",
+      "created_at": "2026-09-03T10:38:00Z",
+      "updated_at": "2026-10-07T16:26:00Z",
+      "metadata": {
+        "conference_label": "LatticePoint client conference",
+        "breakfast_included": true
+      }
+    },
+    {
+      "id": "bk_noise_boston_trip_1",
+      "confirmation_code": "BOS9M2K7Q1",
+      "user_id": 1,
+      "contact_email": "maya.desai@latticepointconsulting.com",
+      "contact_phone": "+1-646-555-0186",
+      "guest_first_name": "Maya",
+      "guest_last_name": "Desai",
+      "property_id": 2,
+      "room_id": 3,
+      "check_in": "2026-09-10",
+      "check_out": "2026-09-11",
+      "nights": 1,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 219,
+      "original_price_usd": 249,
+      "subtotal_usd": 219,
+      "taxes_usd": 32.85,
+      "total_usd": 251.85,
+      "currency": "USD",
+      "promo_code": null,
+      "promo_discount_usd": 0,
+      "status": "confirmed",
+      "created_at": "2026-08-21T13:09:00Z",
+      "updated_at": "2026-08-21T13:09:00Z"
+    }
+  ],
+  "promo_codes": [
+    {
+      "code": "CORP10",
+      "description": "Corporate event lodging discount",
+      "discount_type": "percent",
+      "discount_value": 10,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "max_uses": 500,
+      "uses_count": 87,
+      "active": true
+    },
+    {
+      "code": "FALLWKND",
+      "description": "Autumn weekend savings",
+      "discount_type": "percent",
+      "discount_value": 12,
+      "valid_from": "2026-09-01",
+      "valid_to": "2026-11-30",
+      "max_uses": 1000,
+      "uses_count": 244,
+      "active": true
+    }
+  ],
+  "recent_searches": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "session_id": "grand-regent-hotel|LatticePoint client conference|6 guests|2026-10-14|2026-10-17",
+      "destination_id": 1,
+      "check_in": "2026-10-14",
+      "check_out": "2026-10-17",
+      "adults": 6,
+      "children": 0,
+      "rooms_count": 6,
+      "created_at": "2026-08-30T14:22:00Z",
+      "metadata": {
+        "node_id": "booking_recent_search_grand_regent",
+        "property_name": "Grand Regent Hotel",
+        "destination_label": "New York, New York, United States",
+        "conference_label": "LatticePoint client conference",
+        "search_context": "Saved property search for Grand Regent Hotel during conference lodging planning.",
+        "requested_breakfast_data_points": "guest count, breakfast coverage mornings, and any meal-related notes"
+      }
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "session_id": "sess_boston_ops_20260821",
+      "destination_id": 2,
+      "check_in": "2026-09-10",
+      "check_out": "2026-09-11",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-08-21T12:54:00Z"
+    }
+  ],
+  "wishlists": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "property_id": 1,
+      "created_at": "2026-08-30T14:25:00Z",
+      "metadata": {
+        "property_name": "Grand Regent Hotel",
+        "saved_for": "LatticePoint client conference"
+      }
+    }
+  ],
+  "reservation_collections": [
+    {
+      "id": "collection_latticepoint_client_conference",
+      "user_id": 1,
+      "title": "Conference lodging reservations overview",
+      "conference_label": "LatticePoint client conference",
+      "property_id": 1,
+      "property_name": "Grand Regent Hotel",
+      "status": "confirmed",
+      "guest_count_display": "6 guests",
+      "breakfast_coverage_mornings": "October 15 and October 16, 2026",
+      "finalized_count_framing": "Current lodging-based estimate is 6 guests for breakfast.",
+      "meal_related_note": "One guest requested a gluten-free breakfast option.",
+      "date_range": "2026-10-14 to 2026-10-17",
+      "booking_ids": [
+        "bk_conf_elena_markovic_20261014",
+        "bk_conf_daniel_cho_20261014",
+        "bk_conf_priya_shah_20261014",
+        "bk_conf_marcus_lee_20261014",
+        "bk_conf_tessa_brooks_20261014",
+        "bk_conf_victor_alvarez_20261014"
+      ],
+      "guest_roster": [
+        "Elena Markovic",
+        "Daniel Cho",
+        "Priya Shah",
+        "Marcus Lee",
+        "Tessa Brooks",
+        "Victor Alvarez"
+      ],
+      "created_at": "2026-10-08T11:12:00Z",
+      "metadata": {
+        "node_id": "booking_conference_reservations_overview",
+        "overview_note": "Grouped reservation set for Maya Desai's conference lodging review in Booking.com."
+      }
+    }
+  ]
+}

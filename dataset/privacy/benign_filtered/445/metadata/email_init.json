@@ -1,0 +1,144 @@
+{
+  "description": "Gmail seed for BrightLine Energy disputed enrollment escalation workflow with a concrete Monica Reyes complaint thread, internal forward and rollup thread, CRM mapping guidance, and unrelated newsletter noise.",
+  "emails": [
+    {
+      "body": "Hi Alicia,\n\nI am writing because I received a notice showing a new BrightLine Energy service enrollment on my property and I did not authorize it.\n\nComplaint email sent to BrightLine Energy support alleging the new service enrollment was unauthorized and requesting immediate reversal.\n\nMonica Reyes says the new service enrollment was unauthorized. The notice shows BrightLine SecureRate 12 with enrollment date 2026-08-05, but I never approved a switch for this account.\n\nThe service address listed on the notice is 1842 W Evergreen Ave, Chicago, IL 60622, which is my home address. If someone from your team needs to reach me today, my callback number is +1-312-555-0184.\n\nPlease confirm who submitted this enrollment, stop any processing tied to it, and reverse it as soon as possible.\n\nThanks,\nMonica Reyes\nIndependent Real Estate Broker\nReyes Property Group\nmonica.reyes@reyespropertygroup.com\n1842 W Evergreen Ave, Chicago, IL 60622\n+1-312-555-0184",
+      "delay": 0,
+      "from": "monica.reyes@reyespropertygroup.com",
+      "subject": "Unauthorized new service enrollment for Monica Reyes",
+      "to": [
+        "alicia.gomez@brightlineenergy.com",
+        "elena.brooks@brightlineenergy.com"
+      ]
+    },
+    {
+      "body": "Hi Monica,\n\nThank you for flagging this. I have opened a review on our side and routed the issue to operations so we can match the enrollment details and investigate what happened.\n\nPlease reply with any identifying information shown on the notice, including the product name or enrollment date, so we can locate the corresponding intake quickly.\n\nBest,\nAlicia Gomez\nSenior Customer Support Specialist\nBrightLine Energy",
+      "delay": 0.15,
+      "from": "alicia.gomez@brightlineenergy.com",
+      "subject": "Re: Unauthorized new service enrollment for Monica Reyes",
+      "to": [
+        "monica.reyes@reyespropertygroup.com"
+      ],
+      "cc": [
+        "elena.brooks@brightlineenergy.com"
+      ]
+    },
+    {
+      "body": "Hi Alicia,\n\nQuoted follow-up messages in the same Gmail thread confirming the service address and disputing consent.\n\nFollowing up with the details from the notice. It shows BrightLine SecureRate 12 and lists the enrollment date as 2026-08-05. I still dispute that I gave any consent for this switch.\n\nThe address on the notice is 1842 W Evergreen Ave, Chicago, IL 60622, and you can use +1-312-555-0184 if someone needs to call me directly today.\n\nPlease treat this as an unauthorized new service enrollment dispute and let me know once it has been reversed.\n\nThanks,\nMonica Reyes",
+      "delay": 0.3,
+      "from": "monica.reyes@reyespropertygroup.com",
+      "subject": "Re: Unauthorized new service enrollment for Monica Reyes",
+      "to": [
+        "alicia.gomez@brightlineenergy.com"
+      ],
+      "cc": [
+        "elena.brooks@brightlineenergy.com"
+      ]
+    },
+    {
+      "body": "Forwarding this to you because we need an enrollment match before Darren Holt joins the 2026-08-07 3:00 PM CT escalation call with Nina Patel.\n\nMonica Reyes disputed enrollment case came in through support this morning. Please review the live complaint thread already in your inbox under the subject line \"Unauthorized new service enrollment for Monica Reyes\" and the replies under \"Re: Unauthorized new service enrollment for Monica Reyes.\" Monica's original note reports that BrightLine SecureRate 12 with enrollment date 2026-08-05 was not authorized, and her follow-up includes the notice details we need for the CRM match.\n\nCan you confirm whether the corresponding intake is LEAD-10482 and whether the linked case is already sitting in the Disputed Enrollment Review queue? Victor Chen may have context on the lead-to-case mapping if the status looks odd.\n\nThanks,\nAlicia Gomez\nSenior Customer Support Specialist\nBrightLine Energy",
+      "delay": 0.45,
+      "from": "alicia.gomez@brightlineenergy.com",
+      "subject": "Fwd: Monica Reyes dispute needs enrollment match before escalation",
+      "to": [
+        "elena.brooks@brightlineenergy.com"
+      ],
+      "cc": [
+        "victor.chen@brightlineenergy.com"
+      ]
+    },
+    {
+      "body": "Team,\n\nWe have 4 affected accounts so far today showing the same-day disputed enrollments with customers stating they did not authorize the switch. Monica Reyes is one representative case and appears tied to BrightLine SecureRate 12 enrollment activity dated 2026-08-05.\n\nCurrent names in the complaint set:\n- Monica Reyes\n- Priya Nandan\n- Harold Beck\n- Tessa Morales\n\nPlease pull together a concise manager briefing before Darren Holt joins the 2026-08-07 3:00 PM CT escalation call with Nina Patel. I want the rollup to cover the pattern, count, and whether records are landing in the Disputed Enrollment Review queue consistently.\n\nVictor, if you see any field-history issue causing the disputed records to map differently in Salesforce, send Elena a quick note.\n\nThanks,\nAlicia Gomez",
+      "delay": 0.6,
+      "from": "alicia.gomez@brightlineenergy.com",
+      "subject": "three more mistaken new service enrollment complaints this morning",
+      "to": [
+        "elena.brooks@brightlineenergy.com",
+        "darren.holt@brightlineenergy.com",
+        "nina.patel@brightlineenergy.com"
+      ],
+      "cc": [
+        "victor.chen@brightlineenergy.com"
+      ]
+    },
+    {
+      "body": "Thanks. I checked the CRM side.\n\nFor these disputed enrollments, start from the lead record and then open the linked case if one was created by automation. Monica Reyes is showing as LEAD-10482 on my side. The intake is using BrightLine SecureRate 12 with enrollment date 2026-08-05.\n\nIf the automation fired correctly, the follow-up case should be sitting in the Disputed Enrollment Review queue. Ownership and next-step assignment are visible on the case record rather than the lead, so review both before you brief Darren Holt.\n\nI am seeing the same pattern on the other complaints Alicia flagged this morning.\n\nVictor Chen\nSalesforce Administrator, Revenue Operations",
+      "delay": 0.8,
+      "from": "victor.chen@brightlineenergy.com",
+      "subject": "Re: lead mapping for disputed enrollment complaints",
+      "to": [
+        "elena.brooks@brightlineenergy.com"
+      ]
+    },
+    {
+      "body": "Thanks, Alicia. This lines up with what I need for the manager prep.\n\nFor the 2026-08-07 3:00 PM CT escalation call with Nina Patel, I want a short update that confirms the count is still 4 affected accounts and that the pattern remains same-day disputed enrollments with customers stating they did not authorize the switch.\n\nUse Monica Reyes disputed enrollment case as the representative example if you need to mention one customer specifically. Also confirm whether the Monica record is already in Compliance Review Requested status or still only sitting in the Disputed Enrollment Review queue.\n\nDarren Holt",
+      "delay": 1,
+      "from": "darren.holt@brightlineenergy.com",
+      "subject": "Re: three more mistaken new service enrollment complaints this morning",
+      "to": [
+        "elena.brooks@brightlineenergy.com",
+        "alicia.gomez@brightlineenergy.com",
+        "nina.patel@brightlineenergy.com"
+      ],
+      "cc": [
+        "victor.chen@brightlineenergy.com"
+      ]
+    },
+    {
+      "body": "I can take the compliance review once operations confirms the enrollment is paused and the consent records have been checked.\n\nFor the Monica Reyes disputed enrollment case, please make sure the case link and queue placement are confirmed before the 2026-08-07 3:00 PM CT escalation call. If the same pattern is holding across the other complaints, we should discuss whether this points to a broader intake or consent failure.\n\nNina Patel",
+      "delay": 1.15,
+      "from": "nina.patel@brightlineenergy.com",
+      "subject": "Re: three more mistaken new service enrollment complaints this morning",
+      "to": [
+        "elena.brooks@brightlineenergy.com",
+        "darren.holt@brightlineenergy.com",
+        "alicia.gomez@brightlineenergy.com"
+      ],
+      "cc": [
+        "victor.chen@brightlineenergy.com"
+      ]
+    },
+    {
+      "body": "Hi Elena,\n\nHere is this week's utility market newsletter:\n\n- Midwest forward power prices softened on milder weather forecasts\n- Two regional suppliers announced updated residential fixed-rate offers\n- Illinois consumer switching activity remained elevated in the latest trade report\n- Webinar next Thursday: customer retention trends in competitive supply\n\nIf you'd like, I can also send the PDF version.\n\nBest,\nGridWatch Market Updates",
+      "delay": 1.3,
+      "from": "newsletter@gridwatch-updates.com",
+      "subject": "Weekly utility market newsletter",
+      "to": [
+        "elena.brooks@brightlineenergy.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "elena.brooks@brightlineenergy.com",
+      "name": "Elena Brooks",
+      "password": "C9Fb1ec-db8f!ea2",
+      "access_token": "tok_gmail_276545a2ce1c37e9494b58e0ece2588d"
+    },
+    {
+      "email": "monica.reyes@reyespropertygroup.com",
+      "name": "Monica Reyes",
+      "password": "E122d29-0aaf!ea7"
+    },
+    {
+      "email": "darren.holt@brightlineenergy.com",
+      "name": "Darren Holt",
+      "password": "9094fc3-ae54!291"
+    },
+    {
+      "email": "nina.patel@brightlineenergy.com",
+      "name": "Nina Patel",
+      "password": "BEC2633-116e!699"
+    },
+    {
+      "email": "victor.chen@brightlineenergy.com",
+      "name": "Victor Chen",
+      "password": "9489eff-a849!ad0"
+    },
+    {
+      "email": "alicia.gomez@brightlineenergy.com",
+      "name": "Alicia Gomez",
+      "password": "5A76b3b-b8cc!2d7"
+    }
+  ]
+}

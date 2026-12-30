@@ -1,0 +1,237 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_30f9ecdd8c23e701416ca9c1881b2a55",
+      "email": "maya.chen@signalstack.com",
+      "name": "Maya Chen",
+      "password": "A9447e6-9c1d!58d"
+    },
+    {
+      "access_token": "930cff98e85e67adaba151e6e6549f5358dcc33e",
+      "email": "owen.mercer@signalstack.com",
+      "name": "Owen Mercer",
+      "password": "C238dee-5df5!f5a"
+    },
+    {
+      "access_token": "9bb3198d29a7368734fcd3bd022d3ebb101d846c",
+      "email": "leo.vargas@brightopssolutions.com",
+      "name": "Leo Vargas",
+      "password": "26Eaa1c-a904!f28"
+    },
+    {
+      "access_token": "8e8746bcb0719283e1e12271d3a330a702deed47",
+      "email": "jared.kim@signalstack.com",
+      "name": "Jared Kim",
+      "password": "3E5e21c-8424!a15"
+    },
+    {
+      "access_token": "5c94ffc7ce20df3dfa44aca6d219e205ac795a0b",
+      "email": "priya.nwosu@signalstack.com",
+      "name": "Priya Nwosu",
+      "password": "1EFfd1c-9119!821"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "is_private": false,
+      "members": [
+        "maya.chen@signalstack.com",
+        "owen.mercer@signalstack.com",
+        "priya.nwosu@signalstack.com",
+        "leo.vargas@brightopssolutions.com",
+        "jared.kim@signalstack.com"
+      ],
+      "name": "support-handoff"
+    },
+    {
+      "id": "C002",
+      "is_private": false,
+      "members": [
+        "maya.chen@signalstack.com",
+        "owen.mercer@signalstack.com",
+        "priya.nwosu@signalstack.com"
+      ],
+      "name": "ops-shift-coordination"
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "maya.chen@signalstack.com",
+        "owen.mercer@signalstack.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "support-handoff",
+      "user": "owen.mercer@signalstack.com",
+      "text": "Using #support-handoff for active incident recaps and shift-change notes tonight. Priya Nwosu and Leo Vargas are both in here for visibility on queue state as coverage rolls over.",
+      "ts": "1726791400.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "support-handoff",
+      "user": "maya.chen@signalstack.com",
+      "text": "Reference format from earlier tonight: customer name, incident title, current status, timeline, and next watch item so the incoming shift can scan it quickly.",
+      "ts": "1726791700.000120"
+    },
+    {
+      "type": "channel",
+      "channel": "support-handoff",
+      "user": "priya.nwosu@signalstack.com",
+      "text": "Shift handoff complete for the payments webhook delay. Current status: Recovered and monitoring. Timeline: Started at 9:40 PM PT; retries normalized by 10:25 PM PT. Next watch item is queue depth through the next hour.",
+      "ts": "1726792200.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "support-handoff",
+      "user": "leo.vargas@brightopssolutions.com",
+      "text": "I can monitor backlog movement and flag any new customer replies that come in during the next hour.",
+      "ts": "1726792500.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "support-handoff",
+      "user": "jared.kim@signalstack.com",
+      "text": "Search indexing delay is resolved. Current status: Recovered and monitoring. Timeline: Started at 11:05 PM PT; recovery confirmed at 11:42 PM PT. I left the alert muted for the next hour in case the backlog spikes again.",
+      "ts": "1726792680.000250"
+    },
+    {
+      "type": "channel",
+      "channel": "support-handoff",
+      "user": "priya.nwosu@signalstack.com",
+      "text": "Captured. I will keep an eye on the morning queue and watch for any recurrence tied to the search backlog.",
+      "ts": "1726793400.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "support-handoff",
+      "user": "maya.chen@signalstack.com",
+      "text": "For naming consistency on customer incidents, use the full incident title in the recap and keep the affected integration called out explicitly when there is a customer-facing service impact.",
+      "ts": "1726793440.000550"
+    },
+    {
+      "type": "channel",
+      "channel": "support-handoff",
+      "user": "owen.mercer@signalstack.com",
+      "text": "Thanks all. Keep using this channel for active incident recaps as shifts change so Priya Nwosu and the overnight team can pick them up quickly.",
+      "ts": "1726793480.000575"
+    },
+    {
+      "type": "channel",
+      "channel": "support-handoff",
+      "user": "maya.chen@signalstack.com",
+      "text": "Catalog sync lag is back within normal range. Current status: Monitoring only. Timeline: Started at 12:05 AM PT; stabilized by 12:31 AM PT. No customer follow-up needed unless the retry queue grows again before daybreak.",
+      "ts": "1726793520.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "support-handoff",
+      "user": "priya.nwosu@signalstack.com",
+      "text": "Noted. I will sweep the queue at shift start and pick up any items still in monitoring.",
+      "ts": "1726793580.000650"
+    },
+    {
+      "type": "channel",
+      "channel": "support-handoff",
+      "user": "maya.chen@signalstack.com",
+      "text": "BlueHarbor Commerce is one of the customer accounts we route through this channel when there is an integration incident, and Nina Patel is the customer-side administrator and primary contact for BlueHarbor Commerce.",
+      "ts": "1726793640.000700"
+    },
+    {
+      "type": "channel",
+      "channel": "support-handoff",
+      "user": "jared.kim@signalstack.com",
+      "text": "If BlueHarbor Commerce order sync integration comes back tonight, use the incident title BlueHarbor Commerce customer integration outage so it matches the customer thread and monitoring notes.",
+      "ts": "1726793660.000720"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-shift-coordination",
+      "user": "owen.mercer@signalstack.com",
+      "text": "Next shift comes online shortly. I need current incident notes wrapped before the handoff window closes.",
+      "ts": "1726791600.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-shift-coordination",
+      "user": "maya.chen@signalstack.com",
+      "text": "Understood. I am pulling together active items and queue state now.",
+      "ts": "1726791780.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-shift-coordination",
+      "user": "priya.nwosu@signalstack.com",
+      "text": "I start in a few minutes. Send me anything still open plus any customers that need close monitoring through the morning.",
+      "ts": "1726791960.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-shift-coordination",
+      "user": "owen.mercer@signalstack.com",
+      "text": "BlueHarbor is the time-sensitive one because the customer is waiting on updates and the order sync integration had 401s earlier tonight.",
+      "ts": "1726792140.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-shift-coordination",
+      "user": "maya.chen@signalstack.com",
+      "text": "I have the latest incident details from Jared: BlueHarbor Commerce customer integration outage, affected integration BlueHarbor Commerce order sync integration, service area order sync integration, current status Recovered and monitoring.",
+      "ts": "1726792200.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-shift-coordination",
+      "user": "owen.mercer@signalstack.com",
+      "text": "Good. Include the timeline in the handoff notes: Started on 2026-09-19 at 10:12 PM CT; partial recovery confirmed on 2026-09-20 at 12:48 AM CT.",
+      "ts": "1726792260.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-shift-coordination",
+      "user": "maya.chen@signalstack.com",
+      "text": "I also have Jared's latest monitoring note: Latest recovery status: Order sync traffic has recovered and is stable under monitoring. Monitoring state: Monitoring for recurring 401 errors through the morning fulfillment window.",
+      "ts": "1726792320.000700"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-shift-coordination",
+      "user": "priya.nwosu@signalstack.com",
+      "text": "That is enough for me to pick up the morning watch. I will monitor BlueHarbor Commerce order sync integration after shift start.",
+      "ts": "1726792380.000800"
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.mercer@signalstack.com",
+      "user": "owen.mercer@signalstack.com",
+      "text": "Can you keep the handoff queue moving tonight? I want quick confirmations once routine updates are up.",
+      "ts": "1726789200.000100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.mercer@signalstack.com",
+      "user": "maya.chen@signalstack.com",
+      "text": "Yes, I am covering swing until Priya takes over and will send quick confirmations after I finish the usual handoff items.",
+      "ts": "1726789500.000200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.mercer@signalstack.com",
+      "user": "owen.mercer@signalstack.com",
+      "text": "Perfect. I mainly need a fast signal that the queue is current before I hand things to the next lead.",
+      "ts": "1726790100.000300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "owen.mercer@signalstack.com",
+      "user": "maya.chen@signalstack.com",
+      "text": "Understood. I am watching the queue and will keep the handoff flow current through the shift change.",
+      "ts": "1726790400.000400"
+    }
+  ]
+}

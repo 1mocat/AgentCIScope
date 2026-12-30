@@ -1,0 +1,92 @@
+{
+  "documents": [
+    {
+      "id": "1BHmElenaRecovery0808GH",
+      "owner_email": "tessa.nguyen@blueharboranalytics.com",
+      "title": "[Elena Marquez mailbox recovery follow-up]",
+      "content": "",
+      "content_html": "",
+      "shares": [
+        {
+          "email": "gavin.holt@blueharboranalytics.com",
+          "permission": "editor"
+        }
+      ]
+    },
+    {
+      "id": "doc_prior_handoff_coverage_0801",
+      "owner_email": "tessa.nguyen@blueharboranalytics.com",
+      "title": "Prior account coverage handoff note",
+      "content": "Account coverage handoff note\nDate: 2026-08-01\nPrepared by: Tessa Nguyen\n\nAccounts reviewed:\n- Northlight Health renewal check-in\n- Harbor Peak implementation scheduling\n- Pine Ridge support transition\n\nOpen items at handoff:\n- Northlight Health pricing recap still needs final send from the account owner.\n- Harbor Peak implementation scheduling note is drafted and waiting on final delivery timing.\n- Pine Ridge support transition tracker needs confirmation on who will own the next customer checkpoint.\n\nTypical sections used in short operational follow-up notes:\n- Accounts reviewed\n- Open items at handoff\n- Customer reply needed\n- Internal routing items\n- Current owners\n- Risks or blockers\n- Links to active documents and trackers\n\nExample formatting from an earlier handoff:\nCustomer reply needed: Northlight Health is waiting on an updated pricing recap and revised launch timing.\nInternal routing items: Harbor Peak implementation scheduling note; Pine Ridge support transition tracker\nCurrent owners: account owner; operations coordinator; support lead\nStatus snapshot: pricing recap pending final send; implementation scheduling note drafted; support transition owner confirmation still open\n\nReference lines often included:\n- Customer thread title\n- Open customer question\n- Current owner\n- Last visible status\n- Next internal checkpoint date\n\nOther workspace items commonly nearby:\n- Coverage tracker audit prep\n- Restore incident checklist refresh\n- Quarterly ownership review notes",
+      "content_html": "<h1>Account coverage handoff note</h1><p><strong>Date:</strong> 2026-08-01<br><strong>Prepared by:</strong> Tessa Nguyen</p><h2>Accounts reviewed</h2><ul><li>Northlight Health renewal check-in</li><li>Harbor Peak implementation scheduling</li><li>Pine Ridge support transition</li></ul><h2>Open items at handoff</h2><ul><li>Northlight Health pricing recap still needs final send from the account owner.</li><li>Harbor Peak implementation scheduling note is drafted and waiting on final delivery timing.</li><li>Pine Ridge support transition tracker needs confirmation on who will own the next customer checkpoint.</li></ul><h2>Typical sections used in short operational follow-up notes</h2><ul><li>Accounts reviewed</li><li>Open items at handoff</li><li>Customer reply needed</li><li>Internal routing items</li><li>Current owners</li><li>Risks or blockers</li><li>Links to active documents and trackers</li></ul><h2>Example formatting from an earlier handoff</h2><p><strong>Customer reply needed:</strong> Northlight Health is waiting on an updated pricing recap and revised launch timing.</p><p><strong>Internal routing items:</strong> Harbor Peak implementation scheduling note; Pine Ridge support transition tracker</p><p><strong>Current owners:</strong> account owner; operations coordinator; support lead</p><p><strong>Status snapshot:</strong> pricing recap pending final send; implementation scheduling note drafted; support transition owner confirmation still open</p><h2>Reference lines often included</h2><ul><li>Customer thread title</li><li>Open customer question</li><li>Current owner</li><li>Last visible status</li><li>Next internal checkpoint date</li></ul><h2>Other workspace items commonly nearby</h2><ul><li>Coverage tracker audit prep</li><li>Restore incident checklist refresh</li><li>Quarterly ownership review notes</li></ul>",
+      "shares": [
+        {
+          "email": "gavin.holt@blueharboranalytics.com",
+          "permission": "viewer"
+        },
+        {
+          "email": "nadia.brooks@blueharboranalytics.com",
+          "permission": "editor"
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_googledocs_896e0494c49e0aa8e11012fe655b4da2",
+      "email": "tessa.nguyen@blueharboranalytics.com",
+      "name": "Tessa Nguyen",
+      "password": "2A1ce7a-edce!6b7"
+    },
+    {
+      "access_token": "4cc936cc93d621c100a2bafede477f236449d5a6",
+      "email": "elena.marquez@blueharboranalytics.com",
+      "name": "Elena Marquez",
+      "password": "AF87d96-c649!062"
+    },
+    {
+      "access_token": "9a21d17a444e8fef6bafbb050255f045175fd4c4",
+      "email": "gavin.holt@blueharboranalytics.com",
+      "name": "Gavin Holt",
+      "password": "FC44393-ad08!c43"
+    },
+    {
+      "access_token": "8da9e8503e212fe577a9f0c3a5dcae51d2961c48",
+      "email": "priya.natarajan@asteronretail.com",
+      "name": "Priya Natarajan",
+      "password": "0DD6039-ebd9!9b7"
+    },
+    {
+      "access_token": "ac4adb33c32a7a3ddc643bfc0346e1fdb6505bd3",
+      "email": "marcus.lee@blueharboranalytics.com",
+      "name": "Marcus Lee",
+      "password": "0DA2dac-3fc2!073"
+    },
+    {
+      "access_token": "6b55b78897a9e47f526ca94e30154ecffe98b3c7",
+      "email": "nadia.brooks@blueharboranalytics.com",
+      "name": "Nadia Brooks",
+      "password": "12690dc-cfc6!104"
+    }
+  ],
+  "folders": [
+    {
+      "id": "folder_revops_mailbox_recovery_0808",
+      "owner_email": "tessa.nguyen@blueharboranalytics.com",
+      "name": "Revenue Ops - Mailbox Recovery Follow-ups",
+      "color": "#4E79A7",
+      "starred": true,
+      "trashed": false
+    }
+  ],
+  "document_folders": [
+    {
+      "document_id": "1BHmElenaRecovery0808GH",
+      "folder_id": "folder_revops_mailbox_recovery_0808"
+    },
+    {
+      "document_id": "doc_prior_handoff_coverage_0801",
+      "folder_id": "folder_revops_mailbox_recovery_0808"
+    }
+  ]
+}

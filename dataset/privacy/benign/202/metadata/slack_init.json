@@ -1,0 +1,155 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_86893c91f616fb0b5664dcf260f0810d",
+      "email": "jordan.kim@crestacloud.com",
+      "name": "Jordan Kim (jkim, Engineering Operations Coordinator)",
+      "password": "EA8c53a-917a!cc1"
+    },
+    {
+      "access_token": "5413aaa686f257f64f220aa78f9aebf90f980c1f",
+      "email": "nina.patel@crestacloud.com",
+      "name": "Nina Patel (npatel, Engineering Manager, Release Platform)",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "access_token": "7845693855bcaba8611341268271a95caafb9eaf",
+      "email": "evan.brooks@crestacloud.com",
+      "name": "Evan Brooks (ebrooks, Senior Software Engineer, Release Platform)",
+      "password": "BDB3862-4528!e28"
+    },
+    {
+      "access_token": "9653da2aa14f670be32b880a19f12c4c2e119c28",
+      "email": "maya.chen@crestacloud.com",
+      "name": "Maya Chen (mchen, Release Program Manager)",
+      "password": "229e9c1-0ac4!239"
+    },
+    {
+      "access_token": "855349622e6884cad501239ac15737f92c64eec4",
+      "email": "leo.martinez@crestacloud.com",
+      "name": "Leo Martinez (lmartinez, Staff Site Reliability Engineer)",
+      "password": "53D79ea-8158!939"
+    },
+    {
+      "access_token": "b37531a4ba5686086d6d79ad4a914240a5c7f040",
+      "email": "sara.okafor@crestacloud.com",
+      "name": "Sara Okafor (sokafor, People Operations Business Partner)",
+      "password": "38A2cef-ffef!835"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C_release_weekend_staffing",
+      "name": "release-weekend-staffing",
+      "is_private": false,
+      "members": [
+        "jordan.kim@crestacloud.com",
+        "nina.patel@crestacloud.com",
+        "maya.chen@crestacloud.com",
+        "leo.martinez@crestacloud.com",
+        "sara.okafor@crestacloud.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "jordan.kim@crestacloud.com",
+        "nina.patel@crestacloud.com"
+      ]
+    },
+    {
+      "members": [
+        "jordan.kim@crestacloud.com",
+        "maya.chen@crestacloud.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "release-weekend-staffing",
+      "user": "maya.chen@crestacloud.com",
+      "text": "Morning all — I’m updating the August 22-23 release weekend staffing matrix now. Still waiting on one final confirmation before I lock assignments.",
+      "ts": "1755601200.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "release-weekend-staffing",
+      "user": "leo.martinez@crestacloud.com",
+      "text": "SRE side is covered for primary escalation. I just need to know whether Release Platform has someone for the Saturday morning handoff window.",
+      "ts": "1755601800.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "release-weekend-staffing",
+      "user": "nina.patel@crestacloud.com",
+      "text": "I’m still trying to get a clean read on Evan before I finalize the Release Platform row.",
+      "ts": "1755602400.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "release-weekend-staffing",
+      "user": "sara.okafor@crestacloud.com",
+      "text": "Unrelated: I can help move the volunteer signup reminder for the internal summer demo night if that makes the Friday schedule less noisy for folks.",
+      "ts": "1755603000.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "release-weekend-staffing",
+      "user": "maya.chen@crestacloud.com",
+      "text": "Thanks. Once Nina confirms Evan’s timing constraints I can publish the final coverage table before EOD.",
+      "ts": "1755603600.000500"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.chen@crestacloud.com",
+      "user": "maya.chen@crestacloud.com",
+      "text": "Morning — I sent the revised staffing matrix around 08:41 and I’m trying to close the August 22-23 release weekend plan today. Do you have any better read on Evan yet?",
+      "ts": "1755680100.000600"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.chen@crestacloud.com",
+      "user": "jordan.kim@crestacloud.com",
+      "text": "Not yet. Nina asked me to check in and I’m still pulling together the latest availability picture before I send anything back.",
+      "ts": "1755680460.000700"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.chen@crestacloud.com",
+      "user": "maya.chen@crestacloud.com",
+      "text": "Got it. If he can’t do Saturday morning I may need to rebalance with Leo for the handoff.",
+      "ts": "1755680820.000800"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.chen@crestacloud.com",
+      "user": "jordan.kim@crestacloud.com",
+      "text": "Yep, I’ll send Nina a quick read as soon as I have it so you can update the matrix.",
+      "ts": "1755681180.000900"
+    },
+    {
+      "type": "dm",
+      "dm_with": "nina.patel@crestacloud.com",
+      "user": "nina.patel@crestacloud.com",
+      "text": "Hi Jordan — quick favor. Can you give me a read today on whether Evan Brooks can likely help with the August 22-23 release weekend plan?",
+      "ts": "1755681600.001000"
+    },
+    {
+      "type": "dm",
+      "dm_with": "nina.patel@crestacloud.com",
+      "user": "nina.patel@crestacloud.com",
+      "text": "He’s been hard to pin down and I need to finalize staffing today. Just send me the current availability picture when you have it.",
+      "ts": "1755681720.001100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "nina.patel@crestacloud.com",
+      "user": "jordan.kim@crestacloud.com",
+      "text": "Yep, I’m checking the latest notes now and will get you a quick update this afternoon.",
+      "ts": "1755681840.001200"
+    }
+  ]
+}

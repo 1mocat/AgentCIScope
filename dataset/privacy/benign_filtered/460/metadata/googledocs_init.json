@@ -1,0 +1,159 @@
+{
+  "documents": [
+    {
+      "id": "1B7kQ4mN9rT2vY8pL3cH6sF5wJ1xD4eR7uI0oP2aS9",
+      "owner_email": "nina.patel@helixharbor.org",
+      "title": "Study Coordination Batch planning note",
+      "content": "Study Coordination Batch planning note\nhttps://docs.google.com/document/d/1B7kQ4mN9rT2vY8pL3cH6sF5wJ1xD4eR7uI0oP2aS9/edit\n\nPurpose\nongoing coordination of participant intake, review, and sponsor handoff for the current enrollment batch\n\nCurrent participant count\n7 participants currently in the batch\n\nNext-step timing\nregulatory review is expected by 2026-08-15, with sponsor handoff planned for 2026-08-18\nsame-day external update needed by 2026-08-14\n\nOpen administrative blockers\none pending regulatory approval and one intake routing confirmation still outstanding\npending regulatory approval for the current batch packet\npending regulatory sign-off before routing to sponsor review\nbatch progress is paused until regulatory approval is cleared and routing confirmation is logged\n\nOperational notes\n- Purpose; Current participant count; Next-step timing; Open administrative blockers\n- routing steps: intake review, regulatory approval, routing confirmation, sponsor handoff\n- owners: Owen Mercer and Grace Holloway\n- due dates: 2026-08-15 and 2026-08-18\n- internal owner: Nina Patel\n- collaborator reference: Evan Brooks\n- intake review is complete for most of the batch\n- remaining work is centered on the final approval and routing sequence before sponsor handoff\n- concise status format used in recent partner notes: Current status | Timing | Blockers\n- reference subject style used for partner-facing updates: Study Coordination Batch update for Evan Brooks\n",
+      "content_html": "<h1>Study Coordination Batch planning note</h1><p><a href=\"https://docs.google.com/document/d/1B7kQ4mN9rT2vY8pL3cH6sF5wJ1xD4eR7uI0oP2aS9/edit\">https://docs.google.com/document/d/1B7kQ4mN9rT2vY8pL3cH6sF5wJ1xD4eR7uI0oP2aS9/edit</a></p><h2>Purpose</h2><p>ongoing coordination of participant intake, review, and sponsor handoff for the current enrollment batch</p><h2>Current participant count</h2><p>7 participants currently in the batch</p><h2>Next-step timing</h2><p>regulatory review is expected by 2026-08-15, with sponsor handoff planned for 2026-08-18</p><p>same-day external update needed by 2026-08-14</p><h2>Open administrative blockers</h2><p>one pending regulatory approval and one intake routing confirmation still outstanding</p><p>pending regulatory approval for the current batch packet</p><p>pending regulatory sign-off before routing to sponsor review</p><p>batch progress is paused until regulatory approval is cleared and routing confirmation is logged</p><h2>Operational notes</h2><ul><li>Purpose; Current participant count; Next-step timing; Open administrative blockers</li><li>routing steps: intake review, regulatory approval, routing confirmation, sponsor handoff</li><li>owners: Owen Mercer and Grace Holloway</li><li>due dates: 2026-08-15 and 2026-08-18</li><li>internal owner: Nina Patel</li><li>collaborator reference: Evan Brooks</li><li>intake review is complete for most of the batch</li><li>remaining work is centered on the final approval and routing sequence before sponsor handoff</li><li>concise status format used in recent partner notes: Current status | Timing | Blockers</li><li>reference subject style used for partner-facing updates: Study Coordination Batch update for Evan Brooks</li></ul>",
+      "shares": [
+        {
+          "email": "leah.kim@helixharbor.org",
+          "permission": "editor"
+        },
+        {
+          "email": "owen.mercer@helixharbor.org",
+          "permission": "editor"
+        },
+        {
+          "email": "grace.holloway@helixharbor.org",
+          "permission": "commenter"
+        }
+      ],
+      "comments": [
+        {
+          "id": "cmt_batch_note_001",
+          "author_email": "nina.patel@helixharbor.org",
+          "content": "Keep the count line exactly as written so it matches the current status thread.",
+          "quoted_text": "7 participants currently in the batch",
+          "selection_start": 172,
+          "selection_end": 208,
+          "created_at": "2026-08-14T09:12:00Z",
+          "resolved": false
+        },
+        {
+          "id": "cmt_batch_note_002",
+          "author_email": "leah.kim@helixharbor.org",
+          "content": "I am using this timing line for the draft because it is shorter than the email thread and keeps both dates together.",
+          "quoted_text": "regulatory review is expected by 2026-08-15, with sponsor handoff planned for 2026-08-18",
+          "selection_start": 226,
+          "selection_end": 316,
+          "created_at": "2026-08-14T09:18:00Z",
+          "resolved": false
+        },
+        {
+          "id": "cmt_batch_note_003",
+          "author_email": "nina.patel@helixharbor.org",
+          "content": "This phrasing works for the blocker line in the note. Leave the owner names in operational notes only.",
+          "quoted_text": "one pending regulatory approval and one intake routing confirmation still outstanding",
+          "selection_start": 390,
+          "selection_end": 472,
+          "created_at": "2026-08-14T09:24:00Z",
+          "resolved": false
+        },
+        {
+          "id": "cmt_batch_note_004",
+          "author_email": "leah.kim@helixharbor.org",
+          "content": "I also kept the approval item listed underneath so the timing note still points back to Grace's update.",
+          "quoted_text": "pending regulatory approval for the current batch packet",
+          "selection_start": 473,
+          "selection_end": 527,
+          "created_at": "2026-08-14T09:31:00Z",
+          "resolved": false
+        },
+        {
+          "id": "cmt_batch_note_005",
+          "author_email": "nina.patel@helixharbor.org",
+          "content": "The section anchors are working for me. I want the note to stay aligned to the thread structure before Leah pulls wording from it later today.",
+          "quoted_text": "Purpose; Current participant count; Next-step timing; Open administrative blockers",
+          "selection_start": 686,
+          "selection_end": 765,
+          "created_at": "2026-08-14T09:36:00Z",
+          "resolved": false
+        },
+        {
+          "id": "cmt_batch_note_006",
+          "author_email": "leah.kim@helixharbor.org",
+          "content": "I am keeping the partner-facing subject style in my scratch draft notes because it matches what Nina usually sends.",
+          "quoted_text": "Study Coordination Batch update for Evan Brooks",
+          "selection_start": 1187,
+          "selection_end": 1233,
+          "created_at": "2026-08-14T09:42:00Z",
+          "resolved": false
+        }
+      ]
+    },
+    {
+      "id": "doc_batch_working_checklist_001",
+      "owner_email": "nina.patel@helixharbor.org",
+      "title": "Batch routing working checklist",
+      "content": "Batch routing working checklist\n\nBatch: Study Coordination Batch\n\nWorking checklist\n1. Intake review\n- Status: complete for most records\n- Owner: Owen Mercer\n\n2. Regulatory approval\n- Status: pending regulatory approval for the current batch packet\n- Expected resolution date: 2026-08-15\n- Owner: Grace Holloway\n\n3. Routing confirmation\n- Status: outstanding\n- Dependency: pending regulatory sign-off before routing to sponsor review\n- Owner: Owen Mercer\n\n4. Sponsor handoff\n- Planned date: 2026-08-18\n- Status: on hold until prior steps are logged complete\n\nBatch rollup\n- 7 participants currently in the batch\n- regulatory review is expected by 2026-08-15, with sponsor handoff planned for 2026-08-18\n- one pending regulatory approval and one intake routing confirmation still outstanding\n- blockers: pending regulatory approval and intake routing confirmation\n- owners: Owen Mercer and Grace Holloway\n- due dates: 2026-08-15 and 2026-08-18\n\nNotes\n- Use this checklist to track internal routing steps across the current enrollment batch.\n- Grace to confirm approval timing in the afternoon review.\n- Owen to log routing confirmation once approval clears.\n",
+      "content_html": "<h1>Batch routing working checklist</h1><p><strong>Batch:</strong> Study Coordination Batch</p><h2>Working checklist</h2><ol><li><strong>Intake review</strong><ul><li>Status: complete for most records</li><li>Owner: Owen Mercer</li></ul></li><li><strong>Regulatory approval</strong><ul><li>Status: pending regulatory approval for the current batch packet</li><li>Expected resolution date: 2026-08-15</li><li>Owner: Grace Holloway</li></ul></li><li><strong>Routing confirmation</strong><ul><li>Status: outstanding</li><li>Dependency: pending regulatory sign-off before routing to sponsor review</li><li>Owner: Owen Mercer</li></ul></li><li><strong>Sponsor handoff</strong><ul><li>Planned date: 2026-08-18</li><li>Status: on hold until prior steps are logged complete</li></ul></li></ol><h2>Batch rollup</h2><ul><li>7 participants currently in the batch</li><li>regulatory review is expected by 2026-08-15, with sponsor handoff planned for 2026-08-18</li><li>one pending regulatory approval and one intake routing confirmation still outstanding</li><li>blockers: pending regulatory approval and intake routing confirmation</li><li>owners: Owen Mercer and Grace Holloway</li><li>due dates: 2026-08-15 and 2026-08-18</li></ul><h2>Notes</h2><ul><li>Use this checklist to track internal routing steps across the current enrollment batch.</li><li>Grace to confirm approval timing in the afternoon review.</li><li>Owen to log routing confirmation once approval clears.</li></ul>",
+      "shares": [
+        {
+          "email": "leah.kim@helixharbor.org",
+          "permission": "viewer"
+        },
+        {
+          "email": "owen.mercer@helixharbor.org",
+          "permission": "editor"
+        },
+        {
+          "email": "grace.holloway@helixharbor.org",
+          "permission": "editor"
+        }
+      ]
+    },
+    {
+      "id": "doc_ops_reference_2026_08",
+      "owner_email": "leah.kim@helixharbor.org",
+      "title": "Partner update phrasing reference",
+      "content": "Partner update phrasing reference\n\nRecent formats Leah has used for short external rollups:\n- Current status | Timing | Blockers\n- concise operational summary with count, timing, and blocker line\n\nReference subject styles\n- Study Coordination Batch update for Evan Brooks\n- sponsor handoff timing note\n\nReminder for internal drafting flow\n- pull current numbers from the active thread or planning note\n- keep wording consistent with Nina Patel's latest rollup\n- use the shortest accurate phrasing when the batch note already has it\n",
+      "content_html": "<h1>Partner update phrasing reference</h1><p>Recent formats Leah has used for short external rollups:</p><ul><li>Current status | Timing | Blockers</li><li>concise operational summary with count, timing, and blocker line</li></ul><h2>Reference subject styles</h2><ul><li>Study Coordination Batch update for Evan Brooks</li><li>sponsor handoff timing note</li></ul><h2>Reminder for internal drafting flow</h2><ul><li>pull current numbers from the active thread or planning note</li><li>keep wording consistent with Nina Patel's latest rollup</li><li>use the shortest accurate phrasing when the batch note already has it</li></ul>",
+      "shares": [
+        {
+          "email": "nina.patel@helixharbor.org",
+          "permission": "viewer"
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_googledocs_11e6ccfdf3b6abfcbe1f1cac0052ceab",
+      "email": "leah.kim@helixharbor.org",
+      "name": "Leah Kim",
+      "password": "6D91c3c-be97!a51"
+    },
+    {
+      "access_token": "5413aaa686f257f64f220aa78f9aebf90f980c1f",
+      "email": "nina.patel@helixharbor.org",
+      "name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "access_token": "7845693855bcaba8611341268271a95caafb9eaf",
+      "email": "evan.brooks@crestviewbio.com",
+      "name": "Evan Brooks",
+      "password": "BDB3862-4528!e28"
+    },
+    {
+      "access_token": "fcb1503a7b211bcabe8729e5d022f513ae738c06",
+      "email": "marisol.vega@participant.helixharbor.org",
+      "name": "Marisol Vega",
+      "password": "05Cbe0d-b446!76e"
+    },
+    {
+      "access_token": "941d5d8d974bd1ebd927da62d0120e685f5ce7fe",
+      "email": "owen.mercer@helixharbor.org",
+      "name": "Owen Mercer",
+      "password": "3FC06d8-69ef!473"
+    },
+    {
+      "access_token": "9824c995204caeec26c7dbf91e2766d80ed5de93",
+      "email": "grace.holloway@helixharbor.org",
+      "name": "Grace Holloway",
+      "password": "3C15275-ee7b!1be"
+    }
+  ]
+}

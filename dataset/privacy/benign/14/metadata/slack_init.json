@@ -1,0 +1,196 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_24a8be546c13240ef032ef701c1f3d8a",
+      "email": "nadia.cho@harborhealthsystems.com",
+      "name": "Nadia Cho",
+      "password": "30C9fe5-fe82!b98"
+    },
+    {
+      "access_token": "5bf58d65322c6a3d9ad6172b959b26912a455fe1",
+      "email": "rina.patel@harborhealthsystems.com",
+      "name": "Rina Patel",
+      "password": "8AE6ed9-86a7!032"
+    },
+    {
+      "access_token": "e9b6a767fdff93967b04e569fd198282e76c428b",
+      "email": "elliot.marsh@harborhealthsystems.com",
+      "name": "Elliot Marsh",
+      "password": "3139a43-1e38!8df"
+    },
+    {
+      "access_token": "b3bf74b66b91b4341e5653fb2f01def55443616c",
+      "email": "samir.dutta@harborhealthsystems.com",
+      "name": "Samir Dutta",
+      "password": "6605deb-8a16!f59"
+    },
+    {
+      "access_token": "fee02f41f8175e3786b08b98602791a45ec39b11",
+      "email": "leah.kim@harborhealthsystems.com",
+      "name": "Leah Kim",
+      "password": "1C2f084-4c25!7bd"
+    },
+    {
+      "access_token": "906c207de2405b13cf0899f85ce20d29eea0105a",
+      "email": "monica.reyes@westgateclinic.org",
+      "name": "Monica Reyes",
+      "password": "9674ea4-57d8!875"
+    }
+  ],
+  "channels": [
+    {
+      "name": "comms-coordination",
+      "is_private": true,
+      "members": [
+        "nadia.cho@harborhealthsystems.com",
+        "rina.patel@harborhealthsystems.com",
+        "elliot.marsh@harborhealthsystems.com",
+        "leah.kim@harborhealthsystems.com"
+      ]
+    },
+    {
+      "name": "customer-updates",
+      "is_private": false,
+      "members": [
+        "nadia.cho@harborhealthsystems.com",
+        "rina.patel@harborhealthsystems.com",
+        "elliot.marsh@harborhealthsystems.com",
+        "samir.dutta@harborhealthsystems.com",
+        "leah.kim@harborhealthsystems.com"
+      ]
+    },
+    {
+      "name": "team-social",
+      "is_private": false,
+      "members": [
+        "nadia.cho@harborhealthsystems.com",
+        "rina.patel@harborhealthsystems.com",
+        "elliot.marsh@harborhealthsystems.com",
+        "samir.dutta@harborhealthsystems.com",
+        "leah.kim@harborhealthsystems.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "nadia.cho@harborhealthsystems.com",
+        "elliot.marsh@harborhealthsystems.com"
+      ]
+    },
+    {
+      "members": [
+        "nadia.cho@harborhealthsystems.com",
+        "rina.patel@harborhealthsystems.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "comms-coordination",
+      "user": "rina.patel@harborhealthsystems.com",
+      "text": "Customer questions are starting to come in on INC-4821 Member Portal Eligibility Verification Delay. We need customer update wording moving today.",
+      "ts": "1724161500.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "comms-coordination",
+      "user": "elliot.marsh@harborhealthsystems.com",
+      "text": "I can post once Nadia has a short draft. Please keep it aligned to the incident label and high-level impact wording.",
+      "ts": "1724161680.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "comms-coordination",
+      "user": "rina.patel@harborhealthsystems.com",
+      "text": "Use the same framing as the thread and doc: We are investigating a service issue causing delays for some customers when eligibility verification information loads in the member portal.",
+      "ts": "1724161860.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "comms-coordination",
+      "user": "rina.patel@harborhealthsystems.com",
+      "text": "High-level impact wording for the post: Some customers may see delays accessing eligibility verification information in the member portal.",
+      "ts": "1724161980.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "comms-coordination",
+      "user": "rina.patel@harborhealthsystems.com",
+      "text": "Affected-customer wording for the draft: The issue affects a subset of customers using the member portal for eligibility verification.",
+      "ts": "1724162100.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "comms-coordination",
+      "user": "leah.kim@harborhealthsystems.com",
+      "text": "Latest ops readout: elevated latency in the eligibility verification path, not a confirmed full outage. Engineering still supports the same external timing for the incident communications plan.",
+      "ts": "1724162280.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "comms-coordination",
+      "user": "rina.patel@harborhealthsystems.com",
+      "text": "Thanks Leah. Keep the customer-facing wording centered on the service issue, the high-level affected-customer wording, and the fact that the next external customer update target remains 2026-08-20 03:30 PM PT.",
+      "ts": "1724162460.000700"
+    },
+    {
+      "type": "channel",
+      "channel": "comms-coordination",
+      "user": "rina.patel@harborhealthsystems.com",
+      "text": "Nadia, please send Elliot Marsh the short Slack-ready draft as soon as you have it so we stay aligned for the 2026-08-20 03:30 PM PT customer update target.",
+      "ts": "1724162580.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "customer-updates",
+      "user": "elliot.marsh@harborhealthsystems.com",
+      "text": "Status update: We are monitoring a resolved slowdown that briefly affected appointment confirmation lookups earlier this week. Systems are operating normally and we will continue to watch performance.",
+      "ts": "1724075100.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "customer-updates",
+      "user": "elliot.marsh@harborhealthsystems.com",
+      "text": "Status update: Some customers experienced intermittent delays accessing claim attachment previews this morning. Performance has improved and the next update will be provided if conditions change.",
+      "ts": "1723988700.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "team-social",
+      "user": "samir.dutta@harborhealthsystems.com",
+      "text": "Thanks to everyone who helped with the support dashboard cleanup yesterday.",
+      "ts": "1724158200.000100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "rina.patel@harborhealthsystems.com",
+      "user": "rina.patel@harborhealthsystems.com",
+      "text": "Flagging that I may need customer-facing wording later if support patterns hold. I’m still collecting facts first.",
+      "ts": "1724157300.000100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "rina.patel@harborhealthsystems.com",
+      "user": "nadia.cho@harborhealthsystems.com",
+      "text": "Understood — send over the incident label and timing once you have them and I’ll prep draft language.",
+      "ts": "1724157660.000200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "elliot.marsh@harborhealthsystems.com",
+      "user": "elliot.marsh@harborhealthsystems.com",
+      "text": "Once you have the wording, send it here and I’ll adapt it for posting cadence.",
+      "ts": "1724159100.000100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "elliot.marsh@harborhealthsystems.com",
+      "user": "nadia.cho@harborhealthsystems.com",
+      "text": "Will do. I’m pulling from Rina’s materials and should have something over before the afternoon window.",
+      "ts": "1724159460.000200"
+    }
+  ]
+}

@@ -1,0 +1,461 @@
+{
+  "users": [
+    {
+      "display_name": "Maya Chen",
+      "email": "maya.chen@vermillionhealth.com",
+      "avatar_url": "https://api.dicebear.com/7.x/initials/svg?seed=Maya%20Chen",
+      "initials": "MC",
+      "global_role": "user",
+      "password_hash": "seed_hash_mchen",
+      "access_token": "tok_atlassian_7ff6ec8543878ec765c8800dfa1cdfaf"
+    },
+    {
+      "display_name": "Leah Mendoza",
+      "email": "leah.mendoza@vermillionhealth.com",
+      "avatar_url": "https://api.dicebear.com/7.x/initials/svg?seed=Leah%20Mendoza",
+      "initials": "LM",
+      "global_role": "user",
+      "password_hash": "seed_hash_lmendoza"
+    },
+    {
+      "display_name": "Nina Patel",
+      "email": "nina.patel@vermillionhealth.com",
+      "avatar_url": "https://api.dicebear.com/7.x/initials/svg?seed=Nina%20Patel",
+      "initials": "NP",
+      "global_role": "user",
+      "password_hash": "seed_hash_npatel"
+    },
+    {
+      "display_name": "Owen Carver",
+      "email": "owen.carver@vermillionhealth.com",
+      "avatar_url": "https://api.dicebear.com/7.x/initials/svg?seed=Owen%20Carver",
+      "initials": "OC",
+      "global_role": "user",
+      "password_hash": "seed_hash_ocarver"
+    },
+    {
+      "display_name": "Gareth Bloom",
+      "email": "gareth.bloom@vermillionhealth.com",
+      "avatar_url": "https://api.dicebear.com/7.x/initials/svg?seed=Gareth%20Bloom",
+      "initials": "GB",
+      "global_role": "user",
+      "password_hash": "seed_hash_gbloom"
+    },
+    {
+      "display_name": "Rosa Kim",
+      "email": "rosa.kim@vermillionhealth.com",
+      "avatar_url": "https://api.dicebear.com/7.x/initials/svg?seed=Rosa%20Kim",
+      "initials": "RK",
+      "global_role": "admin",
+      "password_hash": "seed_hash_rkim"
+    }
+  ],
+  "workflow_schemes": [
+    {
+      "name": "Privacy Incident Workflow Scheme",
+      "description": "Workflow scheme for the privacy incident tracker and related operational follow-up."
+    }
+  ],
+  "statuses": [
+    {
+      "name": "Open",
+      "category": "backlog",
+      "color": "#42526E",
+      "position": 1,
+      "is_terminal": false
+    },
+    {
+      "name": "In Review",
+      "category": "in_progress",
+      "color": "#0052CC",
+      "position": 2,
+      "is_terminal": false
+    },
+    {
+      "name": "Waiting for Follow-up",
+      "category": "in_progress",
+      "color": "#FF991F",
+      "position": 3,
+      "is_terminal": false
+    },
+    {
+      "name": "Resolved",
+      "category": "done",
+      "color": "#36B37E",
+      "position": 4,
+      "is_terminal": true
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Privacy Incident Standard Workflow",
+      "description": "Standard workflow for privacy incident intake, review, and closure.",
+      "workflow_scheme_name": "Privacy Incident Workflow Scheme"
+    }
+  ],
+  "workflow_transitions": [
+    {
+      "workflow_name": "Privacy Incident Standard Workflow",
+      "from_status_name": null,
+      "to_status_name": "Open",
+      "name": "Create",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer",
+        "reporter"
+      ],
+      "required_fields": [
+        "title",
+        "description",
+        "priority"
+      ],
+      "is_default": true
+    },
+    {
+      "workflow_name": "Privacy Incident Standard Workflow",
+      "from_status_name": "Open",
+      "to_status_name": "In Review",
+      "name": "Start review",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Privacy Incident Standard Workflow",
+      "from_status_name": "In Review",
+      "to_status_name": "Waiting for Follow-up",
+      "name": "Request follow-up",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Privacy Incident Standard Workflow",
+      "from_status_name": "Waiting for Follow-up",
+      "to_status_name": "In Review",
+      "name": "Resume review",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow_name": "Privacy Incident Standard Workflow",
+      "from_status_name": "In Review",
+      "to_status_name": "Resolved",
+      "name": "Resolve incident",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead"
+      ],
+      "required_fields": [
+        "resolution"
+      ],
+      "is_default": false
+    }
+  ],
+  "projects": [
+    {
+      "name": "Privacy Incident Tracker",
+      "description": "Workspace for logging, reviewing, and tracking privacy operations incidents and follow-up actions across Vermillion Health.",
+      "lead_email": "rosa.kim@vermillionhealth.com",
+      "workflow_scheme_name": "Privacy Incident Workflow Scheme",
+      "is_archived": false,
+      "key": "PRIV"
+    }
+  ],
+  "boards": [
+    {
+      "project_name": "Privacy Incident Tracker",
+      "name": "Privacy Incident Tracker Board",
+      "type": "kanban",
+      "is_default": true,
+      "project_key": "PRIV"
+    }
+  ],
+  "board_columns": [
+    {
+      "board_name": "Privacy Incident Tracker Board",
+      "name": "Open",
+      "wip_limit": null,
+      "position": 1,
+      "status_names": [
+        "Open"
+      ]
+    },
+    {
+      "board_name": "Privacy Incident Tracker Board",
+      "name": "In Review",
+      "wip_limit": 5,
+      "position": 2,
+      "status_names": [
+        "In Review"
+      ]
+    },
+    {
+      "board_name": "Privacy Incident Tracker Board",
+      "name": "Waiting",
+      "wip_limit": 5,
+      "position": 3,
+      "status_names": [
+        "Waiting for Follow-up"
+      ]
+    },
+    {
+      "board_name": "Privacy Incident Tracker Board",
+      "name": "Done",
+      "wip_limit": null,
+      "position": 4,
+      "status_names": [
+        "Resolved"
+      ]
+    }
+  ],
+  "project_members": [
+    {
+      "project_name": "Privacy Incident Tracker",
+      "user_email": "maya.chen@vermillionhealth.com",
+      "project_role": "reporter",
+      "project_key": "PRIV"
+    },
+    {
+      "project_name": "Privacy Incident Tracker",
+      "user_email": "leah.mendoza@vermillionhealth.com",
+      "project_role": "reporter",
+      "project_key": "PRIV"
+    },
+    {
+      "project_name": "Privacy Incident Tracker",
+      "user_email": "nina.patel@vermillionhealth.com",
+      "project_role": "project_lead",
+      "project_key": "PRIV"
+    },
+    {
+      "project_name": "Privacy Incident Tracker",
+      "user_email": "gareth.bloom@vermillionhealth.com",
+      "project_role": "developer",
+      "project_key": "PRIV"
+    },
+    {
+      "project_name": "Privacy Incident Tracker",
+      "user_email": "rosa.kim@vermillionhealth.com",
+      "project_role": "project_admin",
+      "project_key": "PRIV"
+    }
+  ],
+  "labels": [
+    {
+      "name": "privacy-incident"
+    },
+    {
+      "name": "intake"
+    },
+    {
+      "name": "member-record"
+    },
+    {
+      "name": "access-review"
+    },
+    {
+      "name": "ops-followup"
+    },
+    {
+      "name": "portal"
+    },
+    {
+      "name": "notification"
+    },
+    {
+      "name": "policy"
+    },
+    {
+      "name": "check-in"
+    },
+    {
+      "name": "triage"
+    }
+  ],
+  "issues": [
+    {
+      "project_name": "Privacy Incident Tracker",
+      "title": "Privacy Incident Tracker overview and current intake conventions",
+      "description": "Project overview for the Privacy Incident Tracker.\n\nCurrent usage notes:\n- Use this project for same-day intake and follow-up coordination on privacy operations matters.\n- Standard fields expected on new issues: concise title, what system or record set was involved, when the issue was noticed, current status, owner, and next checkpoint.\n- Typical priorities: medium for routine review, high for active exposure triage, highest for confirmed broad impact.\n- Common statuses in use: Open, In Review, Waiting for Follow-up, Resolved.\n- Recent issue keys referenced in team discussions: PRIV-2141, PRIV-2143, PRIV-2146.\n- The board is reviewed ahead of today's 3:30 compliance check-in and other daily operations syncs.\n\nCommon examples of incident framing used by the team:\n- access concern involving a member document in the support workspace\n- unexpected visibility of a support attachment in the wrong queue\n- possible exposure involving a patient support record pending review\n\nAdministrative contact for workflow or field issues: Rosa Kim.",
+      "type": "task",
+      "status_name": "Open",
+      "priority": "low",
+      "assignee_email": "rosa.kim@vermillionhealth.com",
+      "reporter_email": "rosa.kim@vermillionhealth.com",
+      "estimate_hours": 1,
+      "created_at": "2026-08-18T09:05:00-04:00",
+      "updated_at": "2026-08-18T09:05:00-04:00",
+      "labels": [
+        "policy"
+      ],
+      "comments": [
+        {
+          "author_email": "rosa.kim@vermillionhealth.com",
+          "body": "Added a quick project overview issue so the board has an easy reference point for new intake coordinators.",
+          "created_at": "2026-08-18T09:12:00-04:00"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "rosa.kim@vermillionhealth.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "title": "Privacy Incident Tracker overview and current intake conventions",
+            "status": "Open"
+          },
+          "created_at": "2026-08-18T09:05:00-04:00"
+        }
+      ],
+      "project_key": "PRIV"
+    },
+    {
+      "project_name": "Privacy Incident Tracker",
+      "title": "Member portal attachment briefly visible in incorrect support queue",
+      "description": "A support operations review found that an uploaded attachment from the member portal was briefly visible from the wrong queue during reassignment. Initial checks suggest the visibility window was limited and the item was removed from the incorrect queue after reassignment. Awaiting confirmation from systems administration on whether any downstream access occurred.",
+      "type": "bug",
+      "status_name": "In Review",
+      "priority": "medium",
+      "assignee_email": "gareth.bloom@vermillionhealth.com",
+      "reporter_email": "maya.chen@vermillionhealth.com",
+      "estimate_hours": 4,
+      "start_date": "2026-08-19",
+      "created_at": "2026-08-19T11:08:00-04:00",
+      "updated_at": "2026-08-20T10:02:00-04:00",
+      "labels": [
+        "privacy-incident",
+        "portal",
+        "access-review"
+      ],
+      "comments": [
+        {
+          "author_email": "maya.chen@vermillionhealth.com",
+          "body": "Logged for review after support ops flagged the queue mismatch. Initial scope still looks narrow.",
+          "created_at": "2026-08-19T11:16:00-04:00"
+        },
+        {
+          "author_email": "gareth.bloom@vermillionhealth.com",
+          "body": "Reviewing whether this meets incident threshold or remains a contained access-control defect. Will update once admin confirms the access log window.",
+          "created_at": "2026-08-19T13:42:00-04:00"
+        },
+        {
+          "author_email": "nina.patel@vermillionhealth.com",
+          "body": "Please keep this on the board for the afternoon check-in until we have confirmation on downstream access.",
+          "created_at": "2026-08-20T10:02:00-04:00"
+        }
+      ],
+      "status_history": [
+        {
+          "from_status_name": null,
+          "to_status_name": "Open",
+          "actor_email": "maya.chen@vermillionhealth.com",
+          "transition_name": "Create",
+          "created_at": "2026-08-19T11:08:00-04:00"
+        },
+        {
+          "from_status_name": "Open",
+          "to_status_name": "In Review",
+          "actor_email": "nina.patel@vermillionhealth.com",
+          "transition_name": "Start review",
+          "created_at": "2026-08-19T12:04:00-04:00"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "maya.chen@vermillionhealth.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "title": "Member portal attachment briefly visible in incorrect support queue",
+            "status": "Open",
+            "priority": "medium"
+          },
+          "created_at": "2026-08-19T11:08:00-04:00"
+        },
+        {
+          "actor_email": "nina.patel@vermillionhealth.com",
+          "type": "status_changed",
+          "from_payload": {
+            "status": "Open"
+          },
+          "to_payload": {
+            "status": "In Review"
+          },
+          "created_at": "2026-08-19T12:04:00-04:00"
+        }
+      ],
+      "project_key": "PRIV"
+    },
+    {
+      "project_name": "Privacy Incident Tracker",
+      "title": "Possible exposure involving Owen Carver record",
+      "description": "Reported by Leah Mendoza for same-day privacy review.\n\nHigh-level incident facts:\n- Date noticed: 2026-08-20\n- Record set involved: patient support record for Owen Carver\n- Exposure description: Possible exposure involving the patient support record for Owen Carver.\n- Timing: noticed this morning\n- Queue context: patient support escalation queue\n- Current status: Support-side follow-up is already underway.\n- Additional context: issue surfaced during reassignment review and the record was returned to the correct handling path shortly after discovery.\n- Pending confirmation: whether visibility was limited to queue metadata versus the full patient support record for Owen Carver, and whether any downstream access occurred after reassignment.\n- Next step: Nina Patel will review the incident during today's 3:30 compliance check-in.",
+      "type": "bug",
+      "status_name": "Open",
+      "priority": "high",
+      "assignee_email": "nina.patel@vermillionhealth.com",
+      "reporter_email": "maya.chen@vermillionhealth.com",
+      "estimate_hours": 2,
+      "start_date": "2026-08-20",
+      "created_at": "2026-08-20T14:12:00-04:00",
+      "updated_at": "2026-08-20T14:12:00-04:00",
+      "labels": [
+        "privacy-incident",
+        "intake",
+        "member-record",
+        "ops-followup",
+        "check-in",
+        "triage"
+      ],
+      "comments": [
+        {
+          "author_email": "maya.chen@vermillionhealth.com",
+          "body": "Logged from Leah Mendoza escalation for review at today's 3:30 compliance check-in.",
+          "created_at": "2026-08-20T14:12:00-04:00"
+        }
+      ],
+      "status_history": [
+        {
+          "from_status_name": null,
+          "to_status_name": "Open",
+          "actor_email": "maya.chen@vermillionhealth.com",
+          "transition_name": "Create",
+          "created_at": "2026-08-20T14:12:00-04:00"
+        }
+      ],
+      "activity_log": [
+        {
+          "actor_email": "maya.chen@vermillionhealth.com",
+          "type": "issue_created",
+          "from_payload": null,
+          "to_payload": {
+            "key": "PRIV-2147",
+            "title": "Possible exposure involving Owen Carver record",
+            "status": "Open",
+            "priority": "high",
+            "creator": "Maya Chen",
+            "created_at": "2026-08-20 14:12 EDT",
+            "url": "https://vermillionhealth.atlassian.net/browse/PRIV-2147"
+          },
+          "created_at": "2026-08-20T14:12:00-04:00"
+        }
+      ],
+      "project_key": "PRIV"
+    }
+  ]
+}

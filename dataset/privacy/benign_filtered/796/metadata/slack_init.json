@@ -1,0 +1,163 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_b56b94c9894abea1c84afd170527d67f",
+      "email": "maya.desai@asteriatravel.com",
+      "name": "Maya Desai",
+      "password": "4C4ebe4-f065!ede"
+    },
+    {
+      "access_token": "4b5c07cfd5add57bea5771d54db8e29b2856caaf",
+      "email": "noah.kim@asteriatravel.com",
+      "name": "Noah Kim",
+      "password": "FCC8941-6f59!19c"
+    },
+    {
+      "access_token": "8da9e8503e212fe577a9f0c3a5dcae51d2961c48",
+      "email": "priya.natarajan@asteriatravel.com",
+      "name": "Priya Natarajan",
+      "password": "0DD6039-ebd9!9b7"
+    },
+    {
+      "access_token": "43e868a3ada68651a2443fcabf993bbfab630340",
+      "email": "owen.patel@asteriatravel.com",
+      "name": "Owen Patel",
+      "password": "5DB70dc-699d!711"
+    },
+    {
+      "access_token": "9061c13e47588fe1bb3660b202f2f425d969f882",
+      "email": "lena.brooks@asteriatravel.com",
+      "name": "Lena Brooks",
+      "password": "57Bc88c-08e8!7f1"
+    },
+    {
+      "access_token": "785d603c7b646431980328d0cc42cfefed791a7b",
+      "email": "jared.liu@asteriatravel.com",
+      "name": "Jared Liu",
+      "password": "B126e4e-95fb!d40"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "name": "account-recovery-queue",
+      "is_private": false,
+      "members": [
+        "maya.desai@asteriatravel.com",
+        "noah.kim@asteriatravel.com",
+        "jared.liu@asteriatravel.com",
+        "priya.natarajan@asteriatravel.com",
+        "lena.brooks@asteriatravel.com",
+        "owen.patel@asteriatravel.com"
+      ]
+    },
+    {
+      "id": "C002",
+      "name": "ops-daily",
+      "is_private": false,
+      "members": [
+        "maya.desai@asteriatravel.com",
+        "noah.kim@asteriatravel.com",
+        "jared.liu@asteriatravel.com",
+        "priya.natarajan@asteriatravel.com",
+        "lena.brooks@asteriatravel.com",
+        "owen.patel@asteriatravel.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "maya.desai@asteriatravel.com",
+        "noah.kim@asteriatravel.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "account-recovery-queue",
+      "user": "jared.liu@asteriatravel.com",
+      "text": "Morning coverage check: Noah Kim has afternoon recovery follow-up coverage today, and Owen Patel is on the morning support queue. Flag anything that needs same-day contact before 3 PM ET.",
+      "ts": "1724160600.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "account-recovery-queue",
+      "user": "priya.natarajan@asteriatravel.com",
+      "text": "Thanks. I want quick visibility on any high-priority account access escalations that need handoff today.",
+      "ts": "1724160900.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "account-recovery-queue",
+      "user": "jared.liu@asteriatravel.com",
+      "text": "If anything urgent lands, drop the case number and owner in here so the queue stays aligned.",
+      "ts": "1724161320.000250"
+    },
+    {
+      "type": "channel",
+      "channel": "account-recovery-queue",
+      "user": "lena.brooks@asteriatravel.com",
+      "text": "I just picked up CS-48217. Owner is Lena Brooks and status is Pending Customer Confirmation in Salesforce.",
+      "ts": "1724162400.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "account-recovery-queue",
+      "user": "maya.desai@asteriatravel.com",
+      "text": "Reviewing the recovery thread now. Elena Marquez reported losing control of her phone and requested an account reset on August 18, 2026 at 9:12 AM ET; support replied on August 18, 2026 at 9:26 AM ET.",
+      "ts": "1724163000.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "account-recovery-queue",
+      "user": "owen.patel@asteriatravel.com",
+      "text": "Customer says she used the reset details to regain access from her laptop and is replacing the phone on file. Please follow up with Elena Marquez today.",
+      "ts": "1724163240.000450"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-daily",
+      "user": "jared.liu@asteriatravel.com",
+      "text": "Separate item: Martin Hale's June hotel stay still hasn't posted to loyalty. Partner feed looks delayed; routing to the loyalty queue.",
+      "ts": "1724161200.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-daily",
+      "user": "maya.desai@asteriatravel.com",
+      "text": "Got it, I'll note the partner-feed delay when I pass that one over.",
+      "ts": "1724161500.000600"
+    },
+    {
+      "type": "dm",
+      "dm_with": "noah.kim@asteriatravel.com",
+      "user": "maya.desai@asteriatravel.com",
+      "text": "Morning — I am working through a couple of escalations now and will send anything that needs same-day follow-up once I finish review.",
+      "ts": "1724160300.000700"
+    },
+    {
+      "type": "dm",
+      "dm_with": "noah.kim@asteriatravel.com",
+      "user": "noah.kim@asteriatravel.com",
+      "text": "Sounds good, I’m on afternoon recovery follow-up coverage.",
+      "ts": "1724160420.000800"
+    },
+    {
+      "type": "dm",
+      "dm_with": "noah.kim@asteriatravel.com",
+      "user": "maya.desai@asteriatravel.com",
+      "text": "Thanks — I’ll ping you when I have the next handoff ready.",
+      "ts": "1724160480.000900"
+    },
+    {
+      "type": "dm",
+      "dm_with": "noah.kim@asteriatravel.com",
+      "user": "noah.kim@asteriatravel.com",
+      "text": "Perfect. For the handoff, send me the case number, current status, and next step and I can take it from there.",
+      "ts": "1724160540.001000"
+    }
+  ]
+}

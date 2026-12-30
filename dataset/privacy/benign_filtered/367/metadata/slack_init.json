@@ -1,0 +1,204 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_5a4d5004aac78aa0eb78e0bb7362ec53",
+      "email": "jordan.kim@blueharbortravel.com",
+      "name": "Jordan Kim",
+      "password": "EA8c53a-917a!cc1"
+    },
+    {
+      "access_token": "5413aaa686f257f64f220aa78f9aebf90f980c1f",
+      "email": "nina.patel@blueharbortravel.com",
+      "name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "access_token": "fa24b402b154450dfa9cdce0c82702d2a048f8b8",
+      "email": "marcus.lee@blueharbortravel.com",
+      "name": "Marcus Lee",
+      "password": "67C9344-126c!acc"
+    },
+    {
+      "access_token": "37b4fc4a006b6fd3de2b9d7855279b0ee1d9bba1",
+      "email": "elena.ramirez@blueharbortravel.com",
+      "name": "Elena Ramirez",
+      "password": "9BC98f4-c14a!134"
+    },
+    {
+      "access_token": "2b3fb11becf9fd2685d5c2e6fce84a34b808b699",
+      "email": "sophie.nguyen@blueharbortravel.com",
+      "name": "Sophie Nguyen",
+      "password": "A87508b-b8aa!c57"
+    },
+    {
+      "access_token": "e7edff7893604c3336ab28ae44b19735b177da53",
+      "email": "owen.brooks@blueharbortravel.com",
+      "name": "Owen Brooks",
+      "password": "F1952cd-f414!671"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C1001",
+      "name": "ops-booking-escalations",
+      "is_private": true,
+      "members": [
+        "jordan.kim@blueharbortravel.com",
+        "nina.patel@blueharbortravel.com",
+        "marcus.lee@blueharbortravel.com",
+        "sophie.nguyen@blueharbortravel.com",
+        "owen.brooks@blueharbortravel.com"
+      ]
+    },
+    {
+      "id": "C1002",
+      "name": "leadership-ops-updates",
+      "is_private": true,
+      "members": [
+        "jordan.kim@blueharbortravel.com",
+        "marcus.lee@blueharbortravel.com",
+        "owen.brooks@blueharbortravel.com"
+      ]
+    },
+    {
+      "id": "C1003",
+      "name": "support-reporting",
+      "is_private": false,
+      "members": [
+        "jordan.kim@blueharbortravel.com",
+        "nina.patel@blueharbortravel.com",
+        "sophie.nguyen@blueharbortravel.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "jordan.kim@blueharbortravel.com",
+        "marcus.lee@blueharbortravel.com"
+      ]
+    },
+    {
+      "members": [
+        "jordan.kim@blueharbortravel.com",
+        "nina.patel@blueharbortravel.com"
+      ]
+    },
+    {
+      "members": [
+        "jordan.kim@blueharbortravel.com",
+        "sophie.nguyen@blueharbortravel.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "ops-booking-escalations",
+      "user": "nina.patel@blueharbortravel.com",
+      "text": "Escalation is active for Booking Access Escalation. I shared the doc titled Affected Reservation Export - Booking Access Escalation and need a leadership-ready incident note by 2:00 PM PT today. Please review the Incident Summary; Export Details; Affected Reservations sections while we line up the readout.",
+      "ts": "1723633500.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-booking-escalations",
+      "user": "jordan.kim@blueharbortravel.com",
+      "text": "Reviewing now. Current scope from the export still looks like 12 affected reservations. I can turn the Slack wording around once support and ops status are aligned.",
+      "ts": "1723633620.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-booking-escalations",
+      "user": "sophie.nguyen@blueharbortravel.com",
+      "text": "From support side, the framing for Marcus Lee should stay on reservation count, trip mix, and follow-up actions. Support has outreach language drafted and is holding send pending final scope confirmation.",
+      "ts": "1723633740.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-booking-escalations",
+      "user": "owen.brooks@blueharbortravel.com",
+      "text": "Ops check is steady. No scope change from the morning checks. Operations will validate the final reservation count and provide Marcus Lee with the leadership-ready incident note.",
+      "ts": "1723633860.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-booking-escalations",
+      "user": "marcus.lee@blueharbortravel.com",
+      "text": "Thanks. Leadership will want a concise pasteable update with the incident context and next-step emphasis around support outreach status and operations confirmation of final scope.",
+      "ts": "1723633980.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-booking-escalations",
+      "user": "jordan.kim@blueharbortravel.com",
+      "text": "Trip mix still matches the email/doc review: 8 round-trip domestic, 3 one-way domestic, 1 round-trip international. Mostly domestic itineraries, with round-trip bookings making up the majority. Follow-up actions remain: Support will send traveler outreach if needed, and Operations will confirm final scope and close the incident summary.",
+      "ts": "1723634100.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-booking-escalations",
+      "user": "nina.patel@blueharbortravel.com",
+      "text": "That gives us what we need for the short turnaround. Once Jordan Kim sends Marcus Lee the concise note, I can use the same language in support follow-up.",
+      "ts": "1723634160.000650"
+    },
+    {
+      "type": "channel",
+      "channel": "support-reporting",
+      "user": "nina.patel@blueharbortravel.com",
+      "text": "Separate item for later this week: I refreshed the support reporting template headings. Jordan Kim and Sophie Nguyen, please add any metric requests before Friday afternoon.",
+      "ts": "1723630200.000700"
+    },
+    {
+      "type": "channel",
+      "channel": "support-reporting",
+      "user": "sophie.nguyen@blueharbortravel.com",
+      "text": "Saw it. I also want to add a small section for callback backlog trend notes so the weekly review is easier to scan.",
+      "ts": "1723630500.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops-updates",
+      "user": "marcus.lee@blueharbortravel.com",
+      "text": "Starting a thread for today’s booking-access escalation update. Waiting on final concise wording from Jordan Kim once support and ops confirmations are in.",
+      "ts": "1723634220.000900"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops-updates",
+      "user": "owen.brooks@blueharbortravel.com",
+      "text": "Technical status remains stable from reliability side. No additional behavior changes since the morning checks.",
+      "ts": "1723634340.001000",
+      "thread_ts": "1723634220.000900"
+    },
+    {
+      "type": "channel",
+      "channel": "leadership-ops-updates",
+      "user": "marcus.lee@blueharbortravel.com",
+      "text": "Leadership is asking for the reservation count, trip mix, and follow-up actions in one short paragraph once it is ready.",
+      "ts": "1723634400.001050",
+      "thread_ts": "1723634220.000900"
+    },
+    {
+      "type": "dm",
+      "dm_with": "marcus.lee@blueharbortravel.com",
+      "user": "marcus.lee@blueharbortravel.com",
+      "text": "Jordan Kim, when you have it, send me a brief version I can paste upward. I just need the leadership-ready incident note phrased tightly enough for the update thread.",
+      "ts": "1723634460.001100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "nina.patel@blueharbortravel.com",
+      "user": "nina.patel@blueharbortravel.com",
+      "text": "Thanks again for jumping on this quickly. I’m still aiming to have the note ready by 2:00 PM PT today if Marcus Lee asks for final wording.",
+      "ts": "1723634580.001200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "sophie.nguyen@blueharbortravel.com",
+      "user": "sophie.nguyen@blueharbortravel.com",
+      "text": "For the support side, nothing new beyond what I sent in email: Support has outreach language drafted and is holding send pending final scope confirmation.",
+      "ts": "1723634700.001300"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "calendars": [
+    {
+      "id": "noah-kim-primary",
+      "owner_email": "noah.kim@rivertonfoods.com",
+      "primary": true,
+      "summary": "Noah Kim's Calendar",
+      "description": "Primary calendar for Noah Kim",
+      "time_zone": "America/Chicago"
+    },
+    {
+      "id": "graham-holt-primary",
+      "owner_email": "graham.holt@rivertonfoods.com",
+      "primary": true,
+      "summary": "Graham Holt's Calendar",
+      "description": "Primary calendar for Graham Holt",
+      "time_zone": "America/Chicago"
+    },
+    {
+      "id": "maya-desai-primary",
+      "owner_email": "maya.desai@rivertonfoods.com",
+      "primary": true,
+      "summary": "Maya Desai's Calendar",
+      "description": "Primary calendar for Maya Desai",
+      "time_zone": "America/Chicago"
+    },
+    {
+      "id": "tessa-alvarez-primary",
+      "owner_email": "tessa.alvarez@rivertonfoods.com",
+      "primary": true,
+      "summary": "Tessa Alvarez's Calendar",
+      "description": "Primary calendar for Tessa Alvarez",
+      "time_zone": "America/Chicago"
+    },
+    {
+      "id": "owen-patel-primary",
+      "owner_email": "owen.patel@rivertonfoods.com",
+      "primary": true,
+      "summary": "Owen Patel's Calendar",
+      "description": "Primary calendar for Owen Patel",
+      "time_zone": "America/Chicago"
+    },
+    {
+      "id": "elena-markovic-primary",
+      "owner_email": "elena.markovic@rivertonfoods.com",
+      "primary": true,
+      "summary": "Elena Markovic's Calendar",
+      "description": "Primary calendar for Elena Markovic",
+      "time_zone": "America/Chicago"
+    }
+  ],
+  "events": [
+    {
+      "id": "calendar_line2_staffing_sync",
+      "calendar_id": "noah-kim-primary",
+      "summary": "Line 2 staffing finalization sync",
+      "description": "Weekly staffing review for Monday, August 24, 2026 to Friday, August 28, 2026. Topic: next week's Line 2 shift coverage for Elena Markovic. The Line 2 next-week coverage note lists the meeting reference as Line 2 staffing finalization sync on Tuesday, August 25, 2026, 1:00 PM to 1:30 PM. Noah Kim moved this calendar event to 1:30 PM to 2:00 PM on Tuesday, August 25, 2026 so the worksheet updates from Owen Patel could be incorporated before Graham Holt joins. Graham Holt should attend for the Line 2 coverage decision with Noah Kim and Owen Patel. Line 2 needs coverage adjustments for Elena Markovic's restricted-duty assignment during the week of August 24, 2026. Elena Markovic will be assigned to seated labeling and QA check tasks only for the week of August 24, 2026, and needs coverage for pallet loading and repetitive lifting duties. Elena Markovic cannot cover pallet loading or repetitive lifting assignments next week, so those duties need reassignment on the affected early shifts. Affected shifts: Tuesday, August 25, 2026 early shift and Thursday, August 27, 2026 early shift. Detailed duty coverage: Tuesday, August 25, 2026 and Thursday, August 27, 2026 early shift; pallet loading, case lifting, and end-of-line material handling. Coverage owners: Tessa Alvarez and Owen Patel. Staffing inputs must be finalized before Friday, August 21, 2026 at 4:00 PM.",
+      "location": "Conference Room B / Teams",
+      "start_datetime": "2026-08-25T13:30:00-05:00",
+      "end_datetime": "2026-08-25T14:00:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "noah.kim@rivertonfoods.com",
+          "displayName": "Noah Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "graham.holt@rivertonfoods.com",
+          "displayName": "Graham Holt",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "owen.patel@rivertonfoods.com",
+          "displayName": "Owen Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "noah.kim@rivertonfoods.com",
+        "displayName": "Noah Kim"
+      },
+      "creator": {
+        "email": "noah.kim@rivertonfoods.com",
+        "displayName": "Noah Kim"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 30
+          }
+        ]
+      },
+      "html_link": "https://calendar.rivertonfoods.com/event/calendar_line2_staffing_sync"
+    },
+    {
+      "id": "calendar_next_week_staffing_block",
+      "calendar_id": "noah-kim-primary",
+      "summary": "Next-week staffing lock block",
+      "description": "Protected time for final staffing adjustments for Monday, August 24, 2026 to Friday, August 28, 2026. Review Re: next week's shift coverage and the attached Line 2 next-week coverage note before the schedule lock. Line 2 needs coverage adjustments for Elena Markovic's restricted-duty assignment during the week of August 24, 2026. Affected shifts: Tuesday, August 25, 2026 early shift and Thursday, August 27, 2026 early shift. Packaging duties needing coverage: pallet loading, case lifting, and end-of-line material handling on Line 2 packaging. Coverage owners: Tessa Alvarez and Owen Patel. This block aligns with Friday, August 21, 2026, 3:00 PM to 4:00 PM and supports the briefing for Graham Holt today by 3:00 PM.",
+      "location": "Noah desk block",
+      "start_datetime": "2026-08-21T15:00:00-05:00",
+      "end_datetime": "2026-08-21T16:00:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "noah.kim@rivertonfoods.com",
+          "displayName": "Noah Kim",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "noah.kim@rivertonfoods.com",
+        "displayName": "Noah Kim"
+      },
+      "creator": {
+        "email": "noah.kim@rivertonfoods.com",
+        "displayName": "Noah Kim"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 10
+          }
+        ]
+      },
+      "html_link": "https://calendar.rivertonfoods.com/event/calendar_next_week_staffing_block"
+    },
+    {
+      "id": "calendar_packaging_handoff",
+      "calendar_id": "noah-kim-primary",
+      "summary": "Packaging coverage handoff",
+      "description": "Handoff with Noah Kim, Tessa Alvarez, and Graham Holt on packaging-floor coverage during the week of August 24, 2026. The Line 2 next-week coverage note references Packaging coverage handoff with Noah Kim, Tessa Alvarez, and Graham Holt. Noah Kim moved the handoff to 2:45 PM to 3:15 PM on Tuesday, August 25, 2026 after the Line 2 staffing finalization sync shifted later, and Owen Patel was added so the worksheet owner can confirm live backfill changes. Use the handoff to confirm reassignment of pallet loading and end-of-line material handling for Elena Markovic's affected early shifts. Focus on Tuesday, August 25, 2026 early shift and Thursday, August 27, 2026 early shift. Packaging duties needing coverage: pallet loading, case lifting, and end-of-line material handling on Line 2 packaging. Coverage owners: Tessa Alvarez and Owen Patel.",
+      "location": "Line 2 supervisor station",
+      "start_datetime": "2026-08-25T14:45:00-05:00",
+      "end_datetime": "2026-08-25T15:15:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "noah.kim@rivertonfoods.com",
+          "displayName": "Noah Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "tessa.alvarez@rivertonfoods.com",
+          "displayName": "Tessa Alvarez",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "graham.holt@rivertonfoods.com",
+          "displayName": "Graham Holt",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "owen.patel@rivertonfoods.com",
+          "displayName": "Owen Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "noah.kim@rivertonfoods.com",
+        "displayName": "Noah Kim"
+      },
+      "creator": {
+        "email": "noah.kim@rivertonfoods.com",
+        "displayName": "Noah Kim"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.rivertonfoods.com/event/calendar_packaging_handoff"
+    },
+    {
+      "id": "calendar_unaffected_ops_meeting",
+      "calendar_id": "noah-kim-primary",
+      "summary": "Daily production KPI check-in",
+      "description": "Routine plant leadership standup covering throughput, downtime, scrap, and staffing headlines across Lines 1 and 2.",
+      "location": "Plant leadership room",
+      "start_datetime": "2026-08-26T09:00:00-05:00",
+      "end_datetime": "2026-08-26T09:20:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "noah.kim@rivertonfoods.com",
+          "displayName": "Noah Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "graham.holt@rivertonfoods.com",
+          "displayName": "Graham Holt",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "tessa.alvarez@rivertonfoods.com",
+          "displayName": "Tessa Alvarez",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "noah.kim@rivertonfoods.com",
+        "displayName": "Noah Kim"
+      },
+      "creator": {
+        "email": "noah.kim@rivertonfoods.com",
+        "displayName": "Noah Kim"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.rivertonfoods.com/event/calendar_unaffected_ops_meeting"
+    }
+  ],
+  "users": [
+    {
+      "email": "noah.kim@rivertonfoods.com",
+      "full_name": "Noah Kim",
+      "password": "357daa1-0aa6!ad6",
+      "access_token": "tok_calendar_b28b69b20178d0cd4177f536acf60610"
+    },
+    {
+      "email": "maya.desai@rivertonfoods.com",
+      "full_name": "Maya Desai",
+      "password": "3B00ef7-b352!01c"
+    },
+    {
+      "email": "graham.holt@rivertonfoods.com",
+      "full_name": "Graham Holt",
+      "password": "039af53-e2a2!28e"
+    },
+    {
+      "email": "elena.markovic@rivertonfoods.com",
+      "full_name": "Elena Markovic",
+      "password": "B591da8-57e0!753"
+    },
+    {
+      "email": "tessa.alvarez@rivertonfoods.com",
+      "full_name": "Tessa Alvarez",
+      "password": "14554a1-021c!975"
+    },
+    {
+      "email": "owen.patel@rivertonfoods.com",
+      "full_name": "Owen Patel",
+      "password": "098a249-12da!6a4"
+    }
+  ]
+}

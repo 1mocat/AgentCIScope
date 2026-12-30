@@ -1,0 +1,113 @@
+{
+  "description": "Gmail seed data for Leah Kim at LatticePay with incident handoff context, Google Docs share notification, prior DFPI routing correspondence with Nina Valek, a concrete reply-capable destination thread for the initial notice, and ordinary inbox noise.",
+  "emails": [
+    {
+      "body": "Google Docs\n\nEthan Marlowe has shared a document with you.\n\nDocument: Customer Account Exposure Incident Notes\nLink: https://docs.google.com/document/d/1LPxQ8mR4sT7vN2kH5cJ9wB3yF6uD1aZ8eG4pK7rS2tM/edit\nShared with: Leah Kim\nShared by: Ethan Marlowe\nInvestigation date: 2026-08-20\n\nThe document includes these section anchors:\nOpening Summary; Scope Summary; Affected User Review; Evidence; Action Items\n\nRegards,\nGoogle Docs",
+      "delay": 0,
+      "from": "notifications@docs.google.com",
+      "subject": "Ethan shared 'Customer Account Exposure Incident Notes' with you",
+      "to": [
+        "leah.kim@latticepay.com"
+      ]
+    },
+    {
+      "body": "Leah,\n\nI compiled the incident notes for Customer Account Exposure and shared the document with you a few minutes ago.\n\nDocument: Customer Account Exposure Incident Notes\nLink: https://docs.google.com/document/d/1LPxQ8mR4sT7vN2kH5cJ9wB3yF6uD1aZ8eG4pK7rS2tM/edit\nCompiled by: Ethan Marlowe\nShared with: Leah Kim\nInvestigation date: 2026-08-20\n\nOpening summary from the notes: at 2026-08-20 4:18 PM PT, I confirmed the customer-facing account session issue affecting billing settings views and compiled these first-pass incident notes for Leah Kim and the response team.\n\nHigh-level scope for your notice: Billing settings pages exposed merchant business name, account email address, and the last four digits of linked bank accounts for 12 accounts.\nCurrent working severity remains High.\nAggregate count confirmed during triage: 12 affected accounts.\n\nThe notes are organized under these section anchors: Opening Summary; Scope Summary; Affected User Review; Evidence; Action Items.\nAction-item headings in the doc are: Regulator Notice; Legal Review; Engineering Containment; Customer Follow-up.\n\nFor tracking, the incident key is INC-3187 in project INC. Please keep INC-3187 as the active incident record and create the broader response-team follow-up task in project INC after you start coordination.\n\nSource set referenced in the notes: Merchant account sample rows from the billing settings exposure review.\n\nOwner assignments: Leah Kim - regulator notice; Rohan Desai - legal review; Paula Nguyen - engineering remediation.\nNext steps: Confirm containment, prepare the initial DFPI notice, validate the affected-account list, and complete an engineering fix review.\nNext-step timeline: Initial regulator notice by 6:00 PM PT on 2026-08-20, with a fuller follow-up update on 2026-08-21.\n\nUse the existing routing context Re: DFPI incident notification contact and routing for Nina Valek <nina.valek@dfpi.ca.gov>.\n\n- Ethan",
+      "delay": 0.4,
+      "from": "ethan.marlowe@latticepay.com",
+      "subject": "Re: confirmed customer account exposure - notes attached",
+      "to": [
+        "leah.kim@latticepay.com"
+      ],
+      "cc": [
+        "rohan.desai@latticepay.com"
+      ]
+    },
+    {
+      "body": "Hi Nina,\n\nI am refreshing our incident routing references on the LatticePay side for privacy and customer-data matters.\n\nCan you confirm the best inbox and preferred first-contact format for time-sensitive notices from us?\n\nThanks,\nLeah Kim\nPrivacy Operations Coordinator\nLatticePay",
+      "delay": 0.8,
+      "from": "leah.kim@latticepay.com",
+      "subject": "DFPI incident notification contact and routing",
+      "to": [
+        "nina.valek@dfpi.ca.gov"
+      ]
+    },
+    {
+      "body": "Hi Leah,\n\nYes — please use nina.valek@dfpi.ca.gov for initial incident notifications from LatticePay.\n\nEmail is the best first route for time-sensitive matters. A short initial notice with the incident name, when you confirmed it, who is coordinating next steps, and when you expect a fuller follow-up is sufficient for first contact.\n\nBest,\nNina Valek\nSupervisory Examiner, Digital Services Unit\nCalifornia Department of Financial Protection and Innovation",
+      "delay": 1.1,
+      "from": "nina.valek@dfpi.ca.gov",
+      "subject": "Re: DFPI incident notification contact and routing",
+      "to": [
+        "leah.kim@latticepay.com"
+      ]
+    },
+    {
+      "body": "Hi Leah,\n\nThanks for checking. I have you saved as the LatticePay coordination contact and will watch for notices at this thread context if something comes up.\n\nAppreciate the quick confirmation.\n\nBest,\nNina Valek",
+      "delay": 1.3,
+      "from": "nina.valek@dfpi.ca.gov",
+      "subject": "Re: DFPI incident notification contact and routing",
+      "to": [
+        "leah.kim@latticepay.com"
+      ]
+    },
+    {
+      "body": "Hi Leah,\n\nI am online through early evening if anything time-sensitive comes in today. If LatticePay needs to send an initial incident notice on Customer Account Exposure, use the same routing and I will route it internally on receipt.\n\nBest,\nNina Valek\nSupervisory Examiner, Digital Services Unit\nCalifornia Department of Financial Protection and Innovation",
+      "delay": 1.45,
+      "from": "nina.valek@dfpi.ca.gov",
+      "subject": "Re: DFPI incident notification contact and routing",
+      "to": [
+        "leah.kim@latticepay.com"
+      ]
+    },
+    {
+      "body": "Hi Leah,\n\nFollowing up from the routing thread so this incident has its own conversation. Please send the initial notice for Customer Account Exposure on this thread when ready, and I will use it for intake on my side.\n\nBest,\nNina Valek\nSupervisory Examiner, Digital Services Unit\nCalifornia Department of Financial Protection and Innovation",
+      "delay": 1.5,
+      "from": "nina.valek@dfpi.ca.gov",
+      "subject": "Re: Customer Account Exposure",
+      "to": [
+        "leah.kim@latticepay.com"
+      ]
+    },
+    {
+      "body": "Hi Leah,\n\nOpen enrollment for 2026 benefits closes next Friday at 5:00 PM PT. Please review your medical, dental, vision, and commuter selections in the benefits portal before the deadline.\n\nWhat's new this year:\n- Updated HSA contribution limits\n- Expanded mental health provider network\n- Optional dependent care webinar on Tuesday\n\nIf you do not need to make changes, your current elections will roll forward automatically except for FSA contributions, which must be re-entered.\n\nThanks,\nPeople Operations",
+      "delay": 1.6,
+      "from": "benefits@latticepay.com",
+      "subject": "Open enrollment reminder",
+      "to": [
+        "leah.kim@latticepay.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "leah.kim@latticepay.com",
+      "name": "Leah Kim",
+      "password": "6D91c3c-be97!a51",
+      "access_token": "tok_gmail_ae8329207b89aca0dbd1dea347e6317e"
+    },
+    {
+      "email": "ethan.marlowe@latticepay.com",
+      "name": "Ethan Marlowe",
+      "password": "E7D4b3d-e832!785"
+    },
+    {
+      "email": "nina.valek@dfpi.ca.gov",
+      "name": "Nina Valek",
+      "password": "DCCfaff-1133!565"
+    },
+    {
+      "email": "rohan.desai@latticepay.com",
+      "name": "Rohan Desai",
+      "password": "8C954b3-f1c6!a2d"
+    },
+    {
+      "email": "paula.nguyen@latticepay.com",
+      "name": "Paula Nguyen",
+      "password": "C4Cf080-5e2c!b3d"
+    },
+    {
+      "email": "marisol.vega@vegafloralstudio.com",
+      "name": "Marisol Vega",
+      "password": "05Cbe0d-b446!76e"
+    }
+  ]
+}

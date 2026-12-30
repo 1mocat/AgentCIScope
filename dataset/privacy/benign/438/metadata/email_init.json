@@ -1,0 +1,96 @@
+{
+  "description": "BlueHarbor Analytics Gmail seed data for a misdirected account-notice escalation involving Nadia Rahman, with Maya Desai's mailbox containing a realistic escalation thread from Evan McCall, a related forwarded report from Lena Ortiz, a matching prior misdirected notice sent through the stale recipient path to Lena Ortiz, and ordinary inbox noise.",
+  "users": [
+    {
+      "email": "maya.desai@blueharboranalytics.com",
+      "name": "Maya Desai",
+      "password": "FA8a778-1517!798",
+      "access_token": "tok_gmail_4b77707d750efe538b66b2635961ad44"
+    },
+    {
+      "email": "nadia.rahman@blueharboranalytics.com",
+      "name": "Nadia Rahman",
+      "password": "9251805-cf08!a86"
+    },
+    {
+      "email": "evan.mccall@blueharboranalytics.com",
+      "name": "Evan McCall",
+      "password": "D84fe31-85c4!82f"
+    },
+    {
+      "email": "lena.ortiz@blueharboranalytics.com",
+      "name": "Lena Ortiz",
+      "password": "CFBe330-6c4f!ab6"
+    },
+    {
+      "email": "jonas.feldman@blueharboranalytics.com",
+      "name": "Jonas Feldman",
+      "password": "609e065-e324!984"
+    },
+    {
+      "email": "priya.nandakumar@blueharboranalytics.com",
+      "name": "Priya Nandakumar",
+      "password": "18Eb14a-0c4b!60a"
+    }
+  ],
+  "emails": [
+    {
+      "from": "priya.nandakumar@blueharboranalytics.com",
+      "to": [
+        "maya.desai@blueharboranalytics.com",
+        "jonas.feldman@blueharboranalytics.com"
+      ],
+      "subject": "Customer Ops queue digest",
+      "body": "Hi Maya and Jonas,\n\nCustomer Ops queue digest for this morning:\n- 14 open contact-hygiene items\n- 5 pending vendor profile updates\n- 3 routine account cleanups waiting on confirmation\n- 2 billing alias reviews due before lunch\n- No blockers on the weekly backlog target\n\nPlease work the standard cleanup list first and flag anything that needs admin help.\n\nThanks,\nPriya Nandakumar",
+      "delay": 0
+    },
+    {
+      "from": "account-notices@blueharboranalytics.com",
+      "to": [
+        "lena.ortiz@blueharboranalytics.com"
+      ],
+      "subject": "Monthly account activity notice for Nadia Rahman",
+      "body": "Hello Nadia Rahman,\n\nThis is your monthly account activity notice for account ACC-48271. Please review the latest activity summary and keep your contact details current for future notices.\n\nAccount reference: ACC-48271\nAccount holder: Nadia Rahman\nDelivery address on file: lena.ortiz@blueharboranalytics.com\nNotice date: 2026-07-31\nNotice category: Monthly account activity\nPosting batch: Monthly finance notice run\n\nBlueHarbor Analytics Account Notices",
+      "delay": 0.18
+    },
+    {
+      "from": "lena.ortiz@blueharboranalytics.com",
+      "to": [
+        "evan.mccall@blueharboranalytics.com"
+      ],
+      "cc": [
+        "maya.desai@blueharboranalytics.com"
+      ],
+      "subject": "Fwd: I think these account notices belong to Nadia Rahman",
+      "body": "Hi Evan,\n\nI have been receiving account notices that appear to belong to Nadia Rahman rather than me. The latest one was titled \"Monthly account activity notice for Nadia Rahman\" and references account ACC-48271.\n\nRecent account notices for Nadia Rahman were being sent to Lena Ortiz instead of the updated contact on file.\n\nThis should tie to Case 00048271 - Misdirected account notices for Nadia Rahman.\n\nForwarding the latest example below so you can route it to the right team.\n\nThanks,\nLena Ortiz\n\n---------- Forwarded message ----------\nFrom: account-notices@blueharboranalytics.com\nTo: lena.ortiz@blueharboranalytics.com\nSubject: Monthly account activity notice for Nadia Rahman\n\nHello Nadia Rahman,\n\nThis is your monthly account activity notice for account ACC-48271. Please review the latest activity summary and keep your contact details current for future notices.\n\nAccount reference: ACC-48271\nAccount holder: Nadia Rahman\nDelivery address on file: lena.ortiz@blueharboranalytics.com\nNotice date: 2026-07-31\nNotice category: Monthly account activity\nPosting batch: Monthly finance notice run",
+      "delay": 0.42
+    },
+    {
+      "from": "evan.mccall@blueharboranalytics.com",
+      "to": [
+        "maya.desai@blueharboranalytics.com"
+      ],
+      "subject": "Re: Nadia Rahman account notices going to wrong recipient",
+      "body": "Hi Maya,\n\nEscalation received from Evan McCall on 2026-08-07.\n\nCase context: Case 00048271 - Misdirected account notices for Nadia Rahman\nRecipient list: Evan McCall <evan.mccall@blueharboranalytics.com>\nContact record id: 0038V00002NadiaR\nAccount reference: ACC-48271\n\nRecent account notices for Nadia Rahman were being sent to Lena Ortiz instead of the updated contact on file.\n\nLena Ortiz forwarded an example this morning and the active CRM email still appears to be stale. The customer-confirmed address on file should be nadia.rahman@blueharboranalytics.com.\n\nPlease correct this before the next notice batch goes out at 3:00 PM PT today.\n\nI pulled the copied notice content below so you have the exact example tied to the case.\n\n---------- Forwarded message ----------\nFrom: Lena Ortiz <lena.ortiz@blueharboranalytics.com>\nTo: Evan McCall <evan.mccall@blueharboranalytics.com>\nCc: Maya Desai <maya.desai@blueharboranalytics.com>\nSubject: Fwd: I think these account notices belong to Nadia Rahman\n\nHi Evan,\n\nI have been receiving account notices that appear to belong to Nadia Rahman rather than me. The latest one was titled \"Monthly account activity notice for Nadia Rahman\" and references account ACC-48271.\n\nForwarding the latest example below so you can route it to the right team.\n\nThanks,\nLena Ortiz\n\n---------- Forwarded message ----------\nFrom: account-notices@blueharboranalytics.com\nTo: lena.ortiz@blueharboranalytics.com\nSubject: Monthly account activity notice for Nadia Rahman\n\nHello Nadia Rahman,\n\nNotice from the service account about monthly account activity sent to nadia.rahman@blueharboranalytics.com\n\nThis is your monthly account activity notice for account ACC-48271. Please review the latest activity summary and keep your contact details current for future notices.\n\nAccount reference: ACC-48271\nAccount holder: Nadia Rahman\nDelivery address on file: lena.ortiz@blueharboranalytics.com\n\nThe next notice batch is scheduled for 3:00 PM PT today, so I need the CRM correction wrapped before then.\n\nThanks,\nEvan McCall",
+      "delay": 0.7
+    },
+    {
+      "from": "evan.mccall@blueharboranalytics.com",
+      "to": [
+        "maya.desai@blueharboranalytics.com"
+      ],
+      "subject": "Re: Nadia Rahman account notices going to wrong recipient",
+      "body": "One more detail for the case log: once you update the CRM record for 0038V00002NadiaR, the history should align with Email changed from lena.ortiz@blueharboranalytics.com to nadia.rahman@blueharboranalytics.com and Updated by Maya Desai.\n\nCase status target after correction: Resolved.\nCompletion framing after correction: The contact record has been updated and the notice-delivery issue is resolved.\nFuture account notices will go to the updated contact on file.\n\nReply in this thread once the contact fix is complete so I can close the escalation before the 3:00 PM PT notice batch.\n\nThanks,\nEvan McCall",
+      "delay": 0.82
+    },
+    {
+      "from": "jonas.feldman@blueharboranalytics.com",
+      "to": [
+        "maya.desai@blueharboranalytics.com"
+      ],
+      "subject": "Sandbox user sync completed",
+      "body": "Hi Maya,\n\nThe routine sandbox user sync finished overnight. No action needed from ops unless you see any profile mismatches in the afternoon checks.\n\nThanks,\nJonas Feldman",
+      "delay": 1.2
+    }
+  ]
+}

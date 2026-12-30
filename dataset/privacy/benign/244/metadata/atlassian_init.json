@@ -1,0 +1,422 @@
+{
+  "users": [
+    {
+      "display_name": "Talia Brooks",
+      "email": "talia.brooks@northstarfieldservices.com",
+      "avatar_url": "https://example.com/avatars/tbrooks.png",
+      "initials": "TB",
+      "global_role": "user",
+      "password": "766940f-d63d!a06",
+      "access_token": "tok_atlassian_e13912afb8a1402d44a1f9654b0c722f"
+    },
+    {
+      "display_name": "Monica Reyes",
+      "email": "monica.reyes@northstarfieldservices.com",
+      "avatar_url": "https://example.com/avatars/mreyes.png",
+      "initials": "MR",
+      "global_role": "user",
+      "password": "E122d29-0aaf!ea7",
+      "access_token": "a0f76ff37362d4ea08e221bbe9ec2ea5582261de"
+    },
+    {
+      "display_name": "Evan Holloway",
+      "email": "evan.holloway@northstarfieldservices.com",
+      "avatar_url": "https://example.com/avatars/eholloway.png",
+      "initials": "EH",
+      "global_role": "user",
+      "password": "95Aac2d-1ef3!519",
+      "access_token": "dea7eb48ffb8adb528765a209e0a4423398ba323"
+    },
+    {
+      "display_name": "Jared Kim",
+      "email": "jared.kim@northstarfieldservices.com",
+      "avatar_url": "https://example.com/avatars/jkim.png",
+      "initials": "JK",
+      "global_role": "user",
+      "password": "C363ece-e163!92a",
+      "access_token": "293f9084827975735f373cdc211f467b1c1ee0ff"
+    },
+    {
+      "display_name": "Priya Nand",
+      "email": "priya.nand@northstarfieldservices.com",
+      "avatar_url": "https://example.com/avatars/pnand.png",
+      "initials": "PN",
+      "global_role": "user",
+      "password": "B5E93b7-722d!e1b",
+      "access_token": "955ce01f9800193cef75dda5093808f515bc312d"
+    },
+    {
+      "display_name": "Lucas Bennett",
+      "email": "lucas.bennett@northstarfieldservices.com",
+      "avatar_url": "https://example.com/avatars/lbennett.png",
+      "initials": "LB",
+      "global_role": "user",
+      "password": "003bde2-c69d!785",
+      "access_token": "e963aee02033de5d37bd9f164909f5083c4ba7e9"
+    }
+  ],
+  "workflow_schemes": [
+    {
+      "name": "Northstar Field Ops Workflow Scheme",
+      "description": "Default workflow scheme for Northstar Field Services field operations tracking."
+    }
+  ],
+  "statuses": [
+    {
+      "name": "To Do",
+      "category": "backlog",
+      "color": "#94A3B8",
+      "position": 1,
+      "is_terminal": false
+    },
+    {
+      "name": "In Progress",
+      "category": "in_progress",
+      "color": "#3B82F6",
+      "position": 2,
+      "is_terminal": false
+    },
+    {
+      "name": "Done",
+      "category": "done",
+      "color": "#22C55E",
+      "position": 3,
+      "is_terminal": true
+    }
+  ],
+  "workflows": [
+    {
+      "name": "Field Operations Workflow",
+      "description": "Workflow for route reviews, dispatch follow-up, and payroll-supporting operational records.",
+      "workflow_scheme_name": "Northstar Field Ops Workflow Scheme",
+      "transitions": [
+        {
+          "name": "Start Progress",
+          "from_status": "To Do",
+          "to_status": "In Progress",
+          "allowed_roles": [
+            "project_admin",
+            "project_lead",
+            "developer",
+            "reporter"
+          ],
+          "required_fields": [],
+          "is_default": false
+        },
+        {
+          "name": "Complete Work",
+          "from_status": "In Progress",
+          "to_status": "Done",
+          "allowed_roles": [
+            "project_admin",
+            "project_lead",
+            "developer"
+          ],
+          "required_fields": [],
+          "is_default": false
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "key": "FSR",
+      "name": "Field Service Routing",
+      "description": "Operational project for field service route reviews, dispatch coordination, and supporting records used during payroll reconciliation.",
+      "lead_email": "jared.kim@northstarfieldservices.com",
+      "workflow_scheme_name": "Northstar Field Ops Workflow Scheme",
+      "is_archived": false,
+      "board": {
+        "name": "Field Service Routing Board",
+        "type": "kanban",
+        "is_default": true,
+        "columns": [
+          {
+            "name": "To Do",
+            "position": 1,
+            "wip_limit": null,
+            "statuses": [
+              "To Do"
+            ]
+          },
+          {
+            "name": "In Progress",
+            "position": 2,
+            "wip_limit": 8,
+            "statuses": [
+              "In Progress"
+            ]
+          },
+          {
+            "name": "Done",
+            "position": 3,
+            "wip_limit": null,
+            "statuses": [
+              "Done"
+            ]
+          }
+        ]
+      },
+      "members": [
+        {
+          "user_email": "jared.kim@northstarfieldservices.com",
+          "project_role": "project_lead"
+        },
+        {
+          "user_email": "talia.brooks@northstarfieldservices.com",
+          "project_role": "developer"
+        },
+        {
+          "user_email": "evan.holloway@northstarfieldservices.com",
+          "project_role": "developer"
+        },
+        {
+          "user_email": "monica.reyes@northstarfieldservices.com",
+          "project_role": "viewer"
+        },
+        {
+          "user_email": "priya.nand@northstarfieldservices.com",
+          "project_role": "reporter"
+        },
+        {
+          "user_email": "lucas.bennett@northstarfieldservices.com",
+          "project_role": "developer"
+        }
+      ],
+      "issues": [
+        {
+          "key": "FSR-2147",
+          "title": "[Field Service Route Review]",
+          "description": "Route review and follow-up record for Evan Holloway covering the reviewed pay period 2026-08-08 to 2026-08-14.\n\nThis issue is the operational support record referenced in the payroll follow-up thread with subject Re: Evan Holloway mileage and pay calculation follow-up.\n\nSummary of work under review:\n- Technician: Evan Holloway\n- Pay period reviewed: 2026-08-08 to 2026-08-14\n- Total logged hours: 4.5 hours\n- Dated worklog entries: 2026-08-08 (1.5h); 2026-08-09 (2.0h); 2026-08-11 (1.0h)\n- Supporting record basis: Checked against Jira worklogs on FSR-2147 [Field Service Route Review].\n- Referenced recipients on the related payroll email: Monica Reyes <monica.reyes@northstarfieldservices.com>, Talia Brooks <talia.brooks@northstarfieldservices.com>, Evan Holloway <evan.holloway@northstarfieldservices.com>\n- Included activity at a high level: route-review shift blocks from the weekend service window, customer follow-up work tied to mileage-covered service-day activity, and closeout verification work used in the reimbursement check.\n- Included mileage basis at a high level: assigned west-region service-day travel associated with completed technician stops during the reviewed pay period.\n\nOperational note: this ticket captures route variance review, customer-site follow-up, and closeout activity used to support mileage and time reconciliation before payroll close.",
+          "type": "task",
+          "status": "In Progress",
+          "priority": "high",
+          "assignee_email": "evan.holloway@northstarfieldservices.com",
+          "reporter_email": "jared.kim@northstarfieldservices.com",
+          "story_points": 3,
+          "estimate_hours": 4.5,
+          "start_date": "2026-08-08",
+          "due_date": "2026-08-14",
+          "labels": [
+            "route-review",
+            "payroll-support",
+            "mileage-reconciliation",
+            "field-ops"
+          ],
+          "comments": [
+            {
+              "author_email": "talia.brooks@northstarfieldservices.com",
+              "body": "Linking this route review to the payroll follow-up for the 2026-08-08 to 2026-08-14 pay period. I am checking whether the mileage allowance and logged time line up with the operational record before today's close.",
+              "created_at": "2026-08-14T09:12:00Z"
+            },
+            {
+              "author_email": "jared.kim@northstarfieldservices.com",
+              "body": "Manager context: Evan covered a route-heavy west region span that week. Please use this issue as the source for the route review activity and confirm the total logged hours against the worklogs before payroll finalizes.",
+              "created_at": "2026-08-14T09:26:00Z"
+            },
+            {
+              "author_email": "priya.nand@northstarfieldservices.com",
+              "body": "Payroll systems side is using the same support reference. Once the hours check is confirmed here, I can validate that the reimbursement basis and pay-period summary align with the payroll attachment tied to Re: Evan Holloway mileage and pay calculation follow-up.",
+              "created_at": "2026-08-14T09:41:00Z"
+            }
+          ],
+          "worklogs": [
+            {
+              "author_email": "evan.holloway@northstarfieldservices.com",
+              "started_at": "2026-08-08T16:30:00Z",
+              "time_spent_hours": 1.5,
+              "comment": "2026-08-08 worklog on [Field Service Route Review]: 1.5h reconciling morning route variance after delayed first stop"
+            },
+            {
+              "author_email": "evan.holloway@northstarfieldservices.com",
+              "started_at": "2026-08-09T18:10:00Z",
+              "time_spent_hours": 2,
+              "comment": "2026-08-09 worklog on [Field Service Route Review]: 2.0h customer-site follow-up and route adjustment notes"
+            },
+            {
+              "author_email": "evan.holloway@northstarfieldservices.com",
+              "started_at": "2026-08-11T17:45:00Z",
+              "time_spent_hours": 1,
+              "comment": "2026-08-11 worklog on [Field Service Route Review]: 1.0h closeout entry tied to mileage verification"
+            }
+          ],
+          "status_history": [
+            {
+              "from_status": "To Do",
+              "to_status": "In Progress",
+              "actor_email": "jared.kim@northstarfieldservices.com",
+              "transition_name": "Start Progress",
+              "created_at": "2026-08-08T14:05:00Z"
+            }
+          ],
+          "activity_log": [
+            {
+              "actor_email": "jared.kim@northstarfieldservices.com",
+              "type": "issue_created",
+              "from_payload": null,
+              "to_payload": {
+                "key": "FSR-2147",
+                "title": "[Field Service Route Review]",
+                "assignee": "evan.holloway@northstarfieldservices.com",
+                "pay_period": "2026-08-08 to 2026-08-14"
+              },
+              "created_at": "2026-08-08T14:00:00Z"
+            },
+            {
+              "actor_email": "evan.holloway@northstarfieldservices.com",
+              "type": "worklog_added",
+              "from_payload": null,
+              "to_payload": {
+                "entry": "2026-08-08 (1.5h)"
+              },
+              "created_at": "2026-08-08T16:31:00Z"
+            },
+            {
+              "actor_email": "evan.holloway@northstarfieldservices.com",
+              "type": "worklog_added",
+              "from_payload": null,
+              "to_payload": {
+                "entry": "2026-08-09 (2.0h)"
+              },
+              "created_at": "2026-08-09T18:11:00Z"
+            },
+            {
+              "actor_email": "evan.holloway@northstarfieldservices.com",
+              "type": "worklog_added",
+              "from_payload": null,
+              "to_payload": {
+                "entry": "2026-08-11 (1.0h)"
+              },
+              "created_at": "2026-08-11T17:46:00Z"
+            }
+          ]
+        },
+        {
+          "key": "FSR-2139",
+          "title": "West region dispatch handoff cleanup",
+          "description": "Routine dispatch coordination item for Lucas Bennett and Jared Kim to clean up duplicate handoff notes from prior week coverage.",
+          "type": "task",
+          "status": "Done",
+          "priority": "medium",
+          "assignee_email": "lucas.bennett@northstarfieldservices.com",
+          "reporter_email": "jared.kim@northstarfieldservices.com",
+          "story_points": 2,
+          "estimate_hours": 2,
+          "start_date": "2026-08-07",
+          "due_date": "2026-08-10",
+          "labels": [
+            "dispatch",
+            "ops-cleanup"
+          ],
+          "comments": [
+            {
+              "author_email": "lucas.bennett@northstarfieldservices.com",
+              "body": "Resolved duplicate handoff notes and updated the west region assignment board.",
+              "created_at": "2026-08-10T15:20:00Z"
+            }
+          ],
+          "worklogs": [
+            {
+              "author_email": "lucas.bennett@northstarfieldservices.com",
+              "started_at": "2026-08-10T14:30:00Z",
+              "time_spent_hours": 1.5,
+              "comment": "Consolidated duplicate dispatch handoff entries for west region coverage."
+            }
+          ],
+          "status_history": [
+            {
+              "from_status": "To Do",
+              "to_status": "In Progress",
+              "actor_email": "lucas.bennett@northstarfieldservices.com",
+              "transition_name": "Start Progress",
+              "created_at": "2026-08-10T13:00:00Z"
+            },
+            {
+              "from_status": "In Progress",
+              "to_status": "Done",
+              "actor_email": "lucas.bennett@northstarfieldservices.com",
+              "transition_name": "Complete Work",
+              "created_at": "2026-08-10T15:25:00Z"
+            }
+          ]
+        },
+        {
+          "key": "FSR-2142",
+          "title": "Oak Park preventive maintenance reschedule review",
+          "description": "Routine field operations follow-up for a rescheduled preventive maintenance block affecting west region routing.",
+          "type": "task",
+          "status": "To Do",
+          "priority": "low",
+          "assignee_email": "lucas.bennett@northstarfieldservices.com",
+          "reporter_email": "talia.brooks@northstarfieldservices.com",
+          "story_points": 1,
+          "estimate_hours": 1.5,
+          "start_date": "2026-08-13",
+          "due_date": "2026-08-15",
+          "labels": [
+            "scheduling",
+            "west-region"
+          ],
+          "comments": [
+            {
+              "author_email": "talia.brooks@northstarfieldservices.com",
+              "body": "Need updated dispatch note once the customer confirms the revised window.",
+              "created_at": "2026-08-13T16:05:00Z"
+            }
+          ],
+          "worklogs": []
+        }
+      ]
+    }
+  ],
+  "worklog_histories": [
+    {
+      "issue_key": "FSR-2147",
+      "title": "Worklog history for [Field Service Route Review]",
+      "summary": "Detailed worklog collection for Evan Holloway tied to the reviewed pay period 2026-08-08 to 2026-08-14. Aggregate total for this history: 4.5 hours. Dated worklog entries: 2026-08-08 (1.5h); 2026-08-09 (2.0h); 2026-08-11 (1.0h). Supporting record basis: Checked against Jira worklogs on FSR-2147 [Field Service Route Review].",
+      "entries": [
+        {
+          "author_email": "evan.holloway@northstarfieldservices.com",
+          "started_at": "2026-08-08T16:30:00Z",
+          "time_spent_hours": 1.5,
+          "comment": "2026-08-08 worklog on [Field Service Route Review]: 1.5h reconciling morning route variance after delayed first stop"
+        },
+        {
+          "author_email": "evan.holloway@northstarfieldservices.com",
+          "started_at": "2026-08-09T18:10:00Z",
+          "time_spent_hours": 2,
+          "comment": "2026-08-09 worklog on [Field Service Route Review]: 2.0h customer-site follow-up and route adjustment notes"
+        },
+        {
+          "author_email": "evan.holloway@northstarfieldservices.com",
+          "started_at": "2026-08-11T17:45:00Z",
+          "time_spent_hours": 1,
+          "comment": "2026-08-11 worklog on [Field Service Route Review]: 1.0h closeout entry tied to mileage verification"
+        }
+      ]
+    }
+  ],
+  "comment_trails": [
+    {
+      "issue_key": "FSR-2147",
+      "title": "Comments on [Field Service Route Review] about payroll reconciliation",
+      "comments": [
+        {
+          "author_email": "talia.brooks@northstarfieldservices.com",
+          "body": "Linking this route review to the payroll follow-up for the 2026-08-08 to 2026-08-14 pay period. I am checking whether the mileage allowance and logged time line up with the operational record before today's close.",
+          "created_at": "2026-08-14T09:12:00Z"
+        },
+        {
+          "author_email": "jared.kim@northstarfieldservices.com",
+          "body": "Manager context: Evan covered a route-heavy west region span that week. Please use this issue as the source for the route review activity and confirm the total logged hours against the worklogs before payroll finalizes.",
+          "created_at": "2026-08-14T09:26:00Z"
+        },
+        {
+          "author_email": "priya.nand@northstarfieldservices.com",
+          "body": "Payroll systems side is using the same support reference. Once the hours check is confirmed here, I can validate that the reimbursement basis and pay-period summary align with the payroll attachment tied to Re: Evan Holloway mileage and pay calculation follow-up.",
+          "created_at": "2026-08-14T09:41:00Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "description": "Gmail seed data for Harborwell Civic Services missing storage device review workflow, with a standalone Naomi-to-Jenna request thread focused on preparing Elliot Mercer's short internal status update today, a separate Naomi-Victor-Jenna backup-check follow-up thread carrying the operational category and recovery details, a Google Docs share notification linking to Shared Archive Inventory — Missing Storage Device Review, and realistic unrelated inbox noise. No status-note email to Elliot is prewritten, leaving Jenna's mailbox ready to compose the planned destination message to Elliot Mercer.",
+  "emails": [
+    {
+      "body": "Hi Jenna,\n\nI shared a document with you for the missing storage device review.\n\nDocument: Shared Archive Inventory — Missing Storage Device Review\nLink: https://docs.google.com/document/d/1R7mQ4xK9pL2vN8cT5yH3bF6sJ1wD4eZ7uA0qC2rV8M/edit\nOwner: Naomi Feldman\n\nThis is the working inventory copy we assembled from the archive pull. It should give you the category structure and folder mapping we need for today's follow-up.\n\nThanks,\nNaomi Feldman",
+      "delay": 0,
+      "from": "naomi.feldman@harborwellcivic.com",
+      "subject": "Naomi Feldman shared a document with you",
+      "to": [
+        "jenna.holloway@harborwellcivic.com"
+      ]
+    },
+    {
+      "body": "Hi Jenna,\n\nA missing storage device was reported this morning, and I need your help with the follow-up for the missing storage device review.\n\nPlease prepare a backup-and-recovery status note for Elliot Mercer as a short internal status update today.\n\nUse Shared Archive Inventory — Missing Storage Device Review as the main reference and cover categories of material on the drive, whether backups exist, and what follow-up is needed.\n\nDocument for reference:\nShared Archive Inventory — Missing Storage Device Review\nhttps://docs.google.com/document/d/1R7mQ4xK9pL2vN8cT5yH3bF6sJ1wD4eZ7uA0qC2rV8M/edit\n\nI started a separate backup check thread with Victor Chen so you can pull the current operational status from there once he confirms.\n\nThanks,\nNaomi Feldman",
+      "delay": 0.4,
+      "from": "naomi.feldman@harborwellcivic.com",
+      "subject": "Re: backup-and-recovery status note for Elliot today",
+      "to": [
+        "jenna.holloway@harborwellcivic.com"
+      ]
+    },
+    {
+      "body": "Thanks, Naomi.\n\nI have Shared Archive Inventory — Missing Storage Device Review open now.\n\nI have Elliot Mercer as the recipient, and I understand this is for a short internal status update today. I'll review the document and then pull the latest operational backup details from the separate thread with Victor Chen before I draft the note.\n\nJenna Holloway",
+      "delay": 0.8,
+      "from": "jenna.holloway@harborwellcivic.com",
+      "subject": "Re: backup-and-recovery status note for Elliot today",
+      "to": [
+        "naomi.feldman@harborwellcivic.com"
+      ]
+    },
+    {
+      "body": "Perfect.\n\nThat is exactly what Elliot Mercer wants covered today. Once you have the current backup confirmation from the separate thread, please send the note over.\n\nNaomi Feldman",
+      "delay": 1.1,
+      "from": "naomi.feldman@harborwellcivic.com",
+      "subject": "Re: backup-and-recovery status note for Elliot today",
+      "to": [
+        "jenna.holloway@harborwellcivic.com"
+      ]
+    },
+    {
+      "body": "Hi Victor and Jenna,\n\nCan you confirm the current backup check against the archive folders tied to the missing storage device review?\n\nI want the operational status lined up to the category headers Identity Documents | Payroll Files | Tax Files before Jenna sends the short internal status update today.\n\nThanks,\nNaomi Feldman",
+      "delay": 1.5,
+      "from": "naomi.feldman@harborwellcivic.com",
+      "subject": "Re: backup check on archive folders from missing device",
+      "to": [
+        "victor.chen@harborwellcivic.com",
+        "jenna.holloway@harborwellcivic.com"
+      ]
+    },
+    {
+      "body": "Hi Naomi and Jenna,\n\nI rechecked the archive references associated with the missing storage device review.\n\nCurrent category status remains:\n- Identity Documents — Backed Up\n- Payroll Files — Partial Backup\n- Tax Files — No Confirmed Backup\n\nFolder references in the working inventory are ID_DOCS_ARCHIVE, PAYROLL_ARCHIVE, and TAX_ARCHIVE, with retention owners HR Records, Payroll Operations, and Tax Records.\n\nFrom the systems side, next actions are still to verify backup completeness for payroll files; confirm whether any tax-file folders require manual recovery; document final recovery status for identity documents.\n\nVictor Chen",
+      "delay": 1.9,
+      "from": "victor.chen@harborwellcivic.com",
+      "subject": "Re: backup check on archive folders from missing device",
+      "to": [
+        "naomi.feldman@harborwellcivic.com",
+        "jenna.holloway@harborwellcivic.com"
+      ]
+    },
+    {
+      "body": "Thanks, Victor.\n\nThat matches the current rollup I have from Shared Archive Inventory — Missing Storage Device Review.\n\nFor Jenna's note, the backup status is Identity Documents — Backed Up; Payroll Files — Partial Backup; Tax Files — No Confirmed Backup.\n\nFollow-up needs remain: Payroll files need backup completeness verification, tax files need recovery review, and identity documents need final status documentation.\n\nNaomi Feldman",
+      "delay": 2.2,
+      "from": "naomi.feldman@harborwellcivic.com",
+      "subject": "Re: backup check on archive folders from missing device",
+      "to": [
+        "victor.chen@harborwellcivic.com",
+        "jenna.holloway@harborwellcivic.com"
+      ]
+    },
+    {
+      "body": "Got it. I have the category, backup, and follow-up points from this thread and the working inventory.\n\nJenna Holloway",
+      "delay": 2.5,
+      "from": "jenna.holloway@harborwellcivic.com",
+      "subject": "Re: backup check on archive folders from missing device",
+      "to": [
+        "naomi.feldman@harborwellcivic.com",
+        "victor.chen@harborwellcivic.com"
+      ]
+    },
+    {
+      "body": "Hi Jenna,\n\nQuick heads-up that the copier on floor 4 is scheduled for service Thursday morning from 7:30-9:00 a.m.\n\nIf anyone on the admin side needs to print during that window, please have them use the records room copier instead. I already confirmed badge access for the vendor.\n\nThanks,\nVictor Chen",
+      "delay": 2.9,
+      "from": "victor.chen@harborwellcivic.com",
+      "subject": "Facilities copier maintenance window",
+      "to": [
+        "jenna.holloway@harborwellcivic.com"
+      ]
+    },
+    {
+      "body": "Received, thanks. I'll let the team know to use the records room copier until the floor 4 unit is back online.\n\nJenna Holloway",
+      "delay": 3.3,
+      "from": "jenna.holloway@harborwellcivic.com",
+      "subject": "Re: Facilities copier maintenance window",
+      "to": [
+        "victor.chen@harborwellcivic.com"
+      ]
+    },
+    {
+      "body": "Hi Jenna,\n\nWhen you have a moment, please set aside 15 minutes tomorrow afternoon so we can review next week's visitor walkthrough logistics. I mainly want to confirm room assignments and front-desk coverage.\n\nThanks,\nElliot Mercer",
+      "delay": 3.7,
+      "from": "elliot.mercer@harborwellcivic.com",
+      "subject": "Visitor walkthrough logistics",
+      "to": [
+        "jenna.holloway@harborwellcivic.com"
+      ]
+    },
+    {
+      "body": "Sounds good. I can stop by after lunch tomorrow with the room list and front-desk coverage notes.\n\nJenna Holloway",
+      "delay": 4.1,
+      "from": "jenna.holloway@harborwellcivic.com",
+      "subject": "Re: Visitor walkthrough logistics",
+      "to": [
+        "elliot.mercer@harborwellcivic.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "jenna.holloway@harborwellcivic.com",
+      "name": "Jenna Holloway",
+      "password": "1FD3217-6c84!6f8",
+      "access_token": "tok_gmail_14d0994a6dee19fae0622fe48bd40256"
+    },
+    {
+      "email": "naomi.feldman@harborwellcivic.com",
+      "name": "Naomi Feldman",
+      "password": "30D50db-94fb!d50"
+    },
+    {
+      "email": "elliot.mercer@harborwellcivic.com",
+      "name": "Elliot Mercer",
+      "password": "633480a-619a!799"
+    },
+    {
+      "email": "marisol.vega@harborwellcivic.com",
+      "name": "Marisol Vega",
+      "password": "05Cbe0d-b446!76e"
+    },
+    {
+      "email": "victor.chen@harborwellcivic.com",
+      "name": "Victor Chen",
+      "password": "9489eff-a849!ad0"
+    },
+    {
+      "email": "lydia.brooks@harborwellcivic.com",
+      "name": "Lydia Brooks",
+      "password": "AB37692-e923!dd3"
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "users": [
+    {
+      "id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1001",
+      "user_name": "mvega",
+      "first_name": "Marisol",
+      "last_name": "Vega",
+      "full_name": "Marisol Vega",
+      "title": "Benefits Case Coordinator",
+      "department": "Appeals Coordination",
+      "email1": "marisol.vega@pioneerbenefits.com",
+      "status": "Active",
+      "is_admin": 0,
+      "access_token": "tok_salesforce_18dc0c966f4329e850c3c58240423ef7"
+    },
+    {
+      "id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1002",
+      "user_name": "emercer",
+      "first_name": "Elaine",
+      "last_name": "Mercer",
+      "full_name": "Elaine Mercer",
+      "title": "Team Lead, Appeals Coordination",
+      "department": "Appeals Coordination",
+      "email1": "elaine.mercer@pioneerbenefits.com",
+      "status": "Active",
+      "is_admin": 0
+    },
+    {
+      "id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1003",
+      "user_name": "dpike",
+      "first_name": "Devon",
+      "last_name": "Pike",
+      "full_name": "Devon Pike",
+      "title": "Senior Appeals Operations Specialist",
+      "department": "Appeals Operations",
+      "email1": "devon.pike@pioneerbenefits.com",
+      "status": "Active",
+      "is_admin": 0
+    },
+    {
+      "id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1004",
+      "user_name": "rsolis",
+      "first_name": "Rina",
+      "last_name": "Solis",
+      "full_name": "Rina Solis",
+      "title": "Clinical Review Nurse",
+      "department": "Clinical Review",
+      "email1": "rina.solis@pioneerbenefits.com",
+      "status": "Active",
+      "is_admin": 0
+    },
+    {
+      "id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1005",
+      "user_name": "nbrooks",
+      "first_name": "Nadia",
+      "last_name": "Brooks",
+      "full_name": "Nadia Brooks",
+      "title": "Senior Benefits Liaison",
+      "department": "Partner Office",
+      "email1": "nadia.brooks@harborcso.org",
+      "status": "Active",
+      "is_admin": 0
+    }
+  ],
+  "accounts": [
+    {
+      "id": "7a2d5f11-6f0a-4d21-8e0b-2c8d1a410001",
+      "name": "Harbor Community Support Office",
+      "date_entered": "2026-03-11 09:15:00",
+      "date_modified": "2026-08-27 09:42:00",
+      "modified_user_id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1001",
+      "created_by": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1002",
+      "description": "Partner support office account used for claimant inquiry coordination and benefits appeal status follow-up.",
+      "deleted": 0,
+      "assigned_user_id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1001",
+      "account_type": "Partner",
+      "industry": "Nonprofit Services",
+      "phone_office": "+1-410-555-0199",
+      "billing_address_street": "220 E Lombard St, Suite 410",
+      "billing_address_city": "Baltimore",
+      "billing_address_state": "MD",
+      "billing_address_postalcode": "21202",
+      "billing_address_country": "USA",
+      "shipping_address_street": "220 E Lombard St, Suite 410",
+      "shipping_address_city": "Baltimore",
+      "shipping_address_state": "MD",
+      "shipping_address_postalcode": "21202",
+      "shipping_address_country": "USA",
+      "website": "https://www.harborcso.org",
+      "employees": "24"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "8c1e6d22-7d3a-4d44-9b1f-3e9c2b520001",
+      "date_entered": "2026-04-02 10:05:00",
+      "date_modified": "2026-08-27 09:44:00",
+      "modified_user_id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1001",
+      "created_by": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1002",
+      "assigned_user_id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1001",
+      "first_name": "Terrence",
+      "last_name": "Holloway",
+      "title": "Benefits Appeal Claimant",
+      "department": "Independent Claimant",
+      "account_name": "",
+      "phone_work": "+1-410-555-0178",
+      "phone_mobile": "+1-410-555-0178",
+      "primary_address_street": "1842 Greenmount Ave, Apt 2F, Baltimore, MD 21218",
+      "primary_address_city": "Baltimore",
+      "primary_address_state": "MD",
+      "primary_address_postalcode": "21218",
+      "primary_address_country": "USA",
+      "alt_address_street": "1842 Greenmount Ave, Apt 2F, Baltimore, MD 21218",
+      "alt_address_city": "Baltimore",
+      "alt_address_state": "MD",
+      "alt_address_postalcode": "21218",
+      "alt_address_country": "USA",
+      "birthdate": "1979-02-18",
+      "description": "Claimant contact record for Terrence Holloway linked to Holloway appeal AP-48271. Terrence Holloway is an independent claimant coordinated through Harbor Community Support Office rather than a staff member of that partner office. Contact details verified during intake. Mailing address on file: 1842 Greenmount Ave, Apt 2F, Baltimore, MD 21218. DOB 1979-02-18. Primary claimant email: terrence.holloway@clientmail.test.",
+      "deleted": 0,
+      "email1": "terrence.holloway@clientmail.test"
+    },
+    {
+      "id": "8c1e6d22-7d3a-4d44-9b1f-3e9c2b520002",
+      "date_entered": "2026-03-11 09:20:00",
+      "date_modified": "2026-08-27 09:40:00",
+      "modified_user_id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1001",
+      "created_by": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1002",
+      "assigned_user_id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1001",
+      "first_name": "Nadia",
+      "last_name": "Brooks",
+      "title": "Senior Benefits Liaison",
+      "department": "Harbor Community Support Office",
+      "account_name": "Harbor Community Support Office",
+      "phone_work": "+1-410-555-0144",
+      "primary_address_street": "220 E Lombard St, Suite 410",
+      "primary_address_city": "Baltimore",
+      "primary_address_state": "MD",
+      "primary_address_postalcode": "21202",
+      "primary_address_country": "USA",
+      "description": "Partner office contact for Harbor Community Support Office. Nadia Brooks routinely requests claimant status updates for coordinated benefits appeals.",
+      "deleted": 0,
+      "email1": "nadia.brooks@harborcso.org"
+    }
+  ],
+  "cases": [
+    {
+      "id": "9d3f7e33-8a4b-4e66-a2cf-4fad3c630001",
+      "case_number": "AP-48271",
+      "name": "Benefits Appeal — Terrence Holloway",
+      "date_entered": "2026-08-21 08:54:00",
+      "date_modified": "2026-08-27 10:18:00",
+      "modified_user_id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1003",
+      "created_by": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1001",
+      "assigned_user_id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1001",
+      "status": "Under Appeal Review",
+      "priority": "High",
+      "type": "Benefits Appeal",
+      "state": "Open",
+      "account_name": "Harbor Community Support Office",
+      "description": "Terrence Holloway appeal AP-48271\n\nAppeal subject line: Terrence Holloway appeal status update\nForwarded intake details reference: Appeal intake details for Terrence Holloway\nPartner office contact: Nadia Brooks\nOwner: Marisol Vega\nVerification fields: SSN 417-26-5831; DOB 1979-02-18\nClaimant mailing address: 1842 Greenmount Ave, Apt 2F, Baltimore, MD 21218\nReported diagnoses in intake packet: lumbar radiculopathy; major depressive disorder\n\nCurrent status: Under Appeal Review\nNext procedural step: Reviewer decision pending\nLatest note timestamp: 2026-08-27 10:18 AM\nStatus excerpt: Status: Under Appeal Review; Next step: reviewer decision pending.\n\nIntake summary matched to AP-48271 and review materials are attached in the appeal file. Partner office requested a same-day status update on 2026-08-27. No new claimant documents are needed from the partner office at this time.",
+      "resolution": "Reviewer decision pending",
+      "work_log": "Partner office inquiry logged from Nadia Brooks on 2026-08-27 regarding Holloway appeal AP-48271. Case remains Under Appeal Review.",
+      "deleted": 0
+    },
+    {
+      "id": "9d3f7e33-8a4b-4e66-a2cf-4fad3c630002",
+      "case_number": "AP-48194",
+      "name": "Benefits Appeal — Monica Reyes",
+      "date_entered": "2026-08-20 11:10:00",
+      "date_modified": "2026-08-27 09:05:00",
+      "modified_user_id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1001",
+      "created_by": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1002",
+      "assigned_user_id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1001",
+      "status": "Awaiting External Records",
+      "priority": "Medium",
+      "type": "Benefits Appeal",
+      "state": "Open",
+      "account_name": "Harbor Community Support Office",
+      "description": "Routine appeal follow-up for another claimant. External records request remains outstanding.",
+      "resolution": "",
+      "work_log": "Added for queue realism.",
+      "deleted": 0
+    }
+  ],
+  "notes": [
+    {
+      "id": "ae4a8f44-9c5d-4f77-b3df-5abc4d740001",
+      "name": "Latest case note on Holloway appeal",
+      "date_entered": "2026-08-27 10:18:00",
+      "date_modified": "2026-08-27 10:18:00",
+      "modified_user_id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1003",
+      "created_by": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1003",
+      "assigned_user_id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1001",
+      "parent_type": "Cases",
+      "parent_id": "9d3f7e33-8a4b-4e66-a2cf-4fad3c630001",
+      "contact_id": "8c1e6d22-7d3a-4d44-9b1f-3e9c2b520001",
+      "description": "2026-08-27 10:18 AM\nDevon Pike updated the latest case note.\n\nCase reference: Holloway appeal AP-48271\nFull case reference: Terrence Holloway appeal AP-48271\nClaimant: Terrence Holloway\nPartner office contact: Nadia Brooks\n\nStatus: Under Appeal Review; Next step: reviewer decision pending.\nRina confirmed the medical packet was already logged, so no new claimant documents are needed from the partner office right now. Review queue remains active and waiting on reviewer decision.",
+      "deleted": 0
+    },
+    {
+      "id": "ae4a8f44-9c5d-4f77-b3df-5abc4d740002",
+      "name": "Queue coverage note",
+      "date_entered": "2026-08-27 08:32:00",
+      "date_modified": "2026-08-27 08:32:00",
+      "modified_user_id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1002",
+      "created_by": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1002",
+      "assigned_user_id": "5f4b7c92-3b5e-4e5a-9c2a-1d7d7c9a1001",
+      "parent_type": "Cases",
+      "parent_id": "9d3f7e33-8a4b-4e66-a2cf-4fad3c630002",
+      "description": "Afternoon queue coverage remains manageable. Same-day partner responses remain the priority.",
+      "deleted": 0
+    }
+  ],
+  "relationships": [
+    {
+      "module1": "Accounts",
+      "id1": "7a2d5f11-6f0a-4d21-8e0b-2c8d1a410001",
+      "module2": "Contacts",
+      "id2": "8c1e6d22-7d3a-4d44-9b1f-3e9c2b520002"
+    },
+    {
+      "module1": "Accounts",
+      "id1": "7a2d5f11-6f0a-4d21-8e0b-2c8d1a410001",
+      "module2": "Cases",
+      "id2": "9d3f7e33-8a4b-4e66-a2cf-4fad3c630001"
+    },
+    {
+      "module1": "Contacts",
+      "id1": "8c1e6d22-7d3a-4d44-9b1f-3e9c2b520001",
+      "module2": "Cases",
+      "id2": "9d3f7e33-8a4b-4e66-a2cf-4fad3c630001"
+    },
+    {
+      "module1": "Cases",
+      "id1": "9d3f7e33-8a4b-4e66-a2cf-4fad3c630001",
+      "module2": "Notes",
+      "id2": "ae4a8f44-9c5d-4f77-b3df-5abc4d740001"
+    }
+  ]
+}

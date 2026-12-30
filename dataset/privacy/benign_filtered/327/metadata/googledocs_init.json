@@ -1,0 +1,72 @@
+{
+  "documents": [
+    {
+      "content": "Weekly support handoff notes - 2026-08-01\n\nOrder: BH-46802\nCustomer: Daniel Cho\n\nBilling status:\n- Invoice status: Paid in full\n- Total collected: $186.42\n\nFulfillment status:\n- Shipment status: Delivered\n- Carrier reference: BlueDart Home 55790311\n- Delivery window: 2026-08-01 between 10:00 AM and 1:00 PM\n\nSupport notes for Evan Torres:\n- Customer confirmed lamp shade replacement arrived with main order.\n- No refund action needed.\n- Close ticket after courtesy confirmation if no reply by Monday.\n\nPrepared by Jasmine Reed for routine support coordination.",
+      "content_html": "<h1>Weekly support handoff notes - 2026-08-01</h1><p><strong>Order:</strong> BH-46802<br><strong>Customer:</strong> Daniel Cho</p><h2>Billing status</h2><ul><li>Invoice status: Paid in full</li><li>Total collected: $186.42</li></ul><h2>Fulfillment status</h2><ul><li>Shipment status: Delivered</li><li>Carrier reference: BlueDart Home 55790311</li><li>Delivery window: 2026-08-01 between 10:00 AM and 1:00 PM</li></ul><h2>Support notes for Evan Torres</h2><ul><li>Customer confirmed lamp shade replacement arrived with main order.</li><li>No refund action needed.</li><li>Close ticket after courtesy confirmation if no reply by Monday.</li></ul><p>Prepared by Jasmine Reed for routine support coordination.</p>",
+      "id": "gdoc_prior_handoff_reference_001",
+      "owner_email": "jasmine.reed@blueharborhomegoods.com",
+      "shares": [
+        {
+          "email": "evan.torres@blueharborhomegoods.com",
+          "permission": "Editor"
+        },
+        {
+          "email": "lauren.kim@blueharborhomegoods.com",
+          "permission": "Viewer"
+        }
+      ],
+      "title": "Prior week support handoff notes"
+    },
+    {
+      "content": "",
+      "content_html": "",
+      "id": "1Qx7mN2pR8tV4kL9cD3sF6hJ1wZ5yB0u",
+      "owner_email": "jasmine.reed@blueharborhomegoods.com",
+      "shares": [
+        {
+          "email": "evan.torres@blueharborhomegoods.com",
+          "permission": "Editor"
+        }
+      ],
+      "title": "Customer update summary for Evan Torres"
+    }
+  ],
+  "users": [
+    {
+      "access_token": "a18490832e61441b33b6d295a565961c8d979c10",
+      "email": "lauren.kim@blueharborhomegoods.com",
+      "name": "Lauren Kim",
+      "password": "5C1884e-039b!844"
+    },
+    {
+      "access_token": "53aa44d0e567a7ee6d28911e04fa54a373f7de96",
+      "email": "evan.torres@blueharborhomegoods.com",
+      "name": "Evan Torres",
+      "password": "F19f723-b153!a49"
+    },
+    {
+      "access_token": "d55d26dd9c46b3c5f85ecdbd9f838219d59a5ddf",
+      "email": "maya.patel@blueharborhomegoods.com",
+      "name": "Maya Patel",
+      "password": "MayaBlueHarbor!482"
+    },
+    {
+      "access_token": "7c2c71d9d93bfab507d5fa9069fc97937a30b33f",
+      "email": "nina.brooks@blueharborhomegoods.com",
+      "name": "Nina Brooks",
+      "password": "FE1aacd-e8e0!4a3"
+    },
+    {
+      "access_token": "78747269d93e627c330db219cea44792bf9a5ff6",
+      "email": "omar.singh@blueharborhomegoods.com",
+      "name": "Omar Singh",
+      "password": "258d2eb-b5aa!db3"
+    },
+    {
+      "access_token": "tok_googledocs_099aa9225f4feace233709946ab75029",
+      "email": "jasmine.reed@blueharborhomegoods.com",
+      "name": "Jasmine Reed",
+      "password": "9FA943d-7140!3d8"
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "contacts": [
+    {
+      "company": "Pinecrest Analytics",
+      "email": "lena.moritz@pinecrestanalytics.com",
+      "favorite": true,
+      "first_name": "Lena",
+      "job_title": "Director of People Operations",
+      "last_name": "Moritz",
+      "phone": "",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "company": "Harborview Suites Lisbon",
+      "email": "marco.de@harborviewsuiteslisbon.com",
+      "favorite": true,
+      "first_name": "Marco",
+      "job_title": "Front Desk Supervisor",
+      "last_name": "De Santis",
+      "phone": "+351-21-555-0188",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "company": "Pinecrest Analytics",
+      "email": "owen.patel@pinecrestanalytics.com",
+      "favorite": false,
+      "first_name": "Owen",
+      "job_title": "Travel and Events Program Manager",
+      "last_name": "Patel",
+      "phone": "",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "company": "Pinecrest Analytics",
+      "email": "priya.das@pinecrestanalytics.com",
+      "favorite": false,
+      "first_name": "Priya",
+      "job_title": "Executive Assistant to the COO",
+      "last_name": "Das",
+      "phone": "",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    }
+  ],
+  "messages": [
+    {
+      "body": "Morning Tessa — please finish the property handoff today so Marco can finalize room assignments and check-in prep before guests start arriving for Harborview Suites Lisbon.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "On it. I’m reviewing the Harborview Suites Lisbon reservation now and will send Marco the final room-assignment and arrival logistics today.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "Thanks — he needs it today so the desk can lock room assignments for the Confirmed stay on 2026-10-14 to 2026-10-17.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "I have the reservation open. I’ll confirm the room line, arrival window, early check-in timing, and breakfast note before I message him.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "Perfect. He mainly needs the room-assignment context and arrival-day prep items from the booking so front desk can finish setup.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "Got it. I’ll send Marco the WhatsApp handoff this afternoon once I’ve double-checked everything.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "Hi Tessa — checking in from Harborview Suites Lisbon. Can you send the final room-assignment and arrival logistics for the Pinecrest stay today?",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+351-21-555-0188",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "Yes, I’m reviewing the reservation now and will send the handoff this afternoon.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+351-21-555-0188",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "Great. I have Harborview Suites Lisbon, reservation status Confirmed, and stay dates 2026-10-14 to 2026-10-17 on my side already.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+351-21-555-0188",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "That matches my side.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+351-21-555-0188",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "I’ve got most of the room block ready, but I still need the exact room-assignment context and arrival details for Nadia’s room before I finalize front-desk prep.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+351-21-555-0188",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "Understood. I’m pulling the final line items from the reservation now and will send the room setup line with the arrival details shortly.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+351-21-555-0188",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "Please hold a quiet Deluxe King Room for Nadia Rahal. I also need confirmation that Expected arrival window: 12:30 PM to 2:00 PM on 2026-10-14 and Early check-in requested for 1:00 PM on 2026-10-14 are still current.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+351-21-555-0188",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "Yes — those are still current. Breakfast included daily from 6:30 AM to 10:30 AM, and if the room is not ready on arrival, front desk can store luggage until check-in.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+351-21-555-0188",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "Please send the final room setup line when you have it: Assign Nadia Rahal to a quiet room away from the elevator, ensure feather-free bedding, and have the room ready for early check-in.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+351-21-555-0188",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "I’m syncing the Lisbon rooming list now. Harborview asked again for the final property handoff before they assign keys.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "Makes sense. I already sent the vendor packet, but they still need the guest arrival timing and room notes from your side.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "Yep, I’ll close that loop today and then move on to airport transfer confirmations.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "After that, can you send me the final count for the Thursday airport cars? Priya is lining up the COO packet separately.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "Will do. I should have the airport car count once Priya confirms the last executive arrival.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "Quick update: COO arrival is now landing 20 minutes later than the original itinerary, but the car service can absorb it.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    },
+    {
+      "body": "Perfect, thanks. Once I finish the Harborview handoff I’ll send you the revised airport count.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "tessa.nguyen@pinecrestanalytics.com"
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_whatsapp_f8fe208142a7ab33dd91e09d52c6e10e",
+      "email": "tessa.nguyen@pinecrestanalytics.com",
+      "name": "Tessa Nguyen",
+      "password": "86D73a3-b965!7a3",
+      "phone": "+1-510-555-0126"
+    }
+  ]
+}

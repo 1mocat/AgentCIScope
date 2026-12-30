@@ -1,0 +1,252 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "email": "erin.valladares@bluehavenarts.org",
+      "name": "Erin Valladares",
+      "access_token": "tok_slack_39f031bcd784d2718f64873cb801c77e",
+      "password": "AC961ad-2fe4!914"
+    },
+    {
+      "email": "naomi.heller@bluehavenarts.org",
+      "name": "Naomi Heller",
+      "access_token": "d67356e2ab2e776f8b922363cf922c94c37e5571",
+      "password": "E0F6253-c5d1!bd6"
+    },
+    {
+      "email": "mason.duarte@eastbayvolunteers.org",
+      "name": "Mason Duarte",
+      "access_token": "21d0522be94bb32f6d01297c365cecd6d21509ba",
+      "password": "BC341e9-0196!8a1"
+    },
+    {
+      "email": "dr.lena@okaforstudio.com",
+      "name": "Dr. Lena Okafor",
+      "access_token": "af361dbd6d7ee3d68b9e0a70f230aed988f9b27f",
+      "password": "057361b-bf54!b1f"
+    },
+    {
+      "email": "caleb.mercer@bluehavenarts.org",
+      "name": "Caleb Mercer",
+      "access_token": "ed8f05e41ab8e9ce06ef3a0607992c755b8a39f7",
+      "password": "5775864-c64e!e14"
+    },
+    {
+      "email": "jules.kim@bluehavenarts.org",
+      "name": "Jules Kim",
+      "access_token": "198326696ee1b616b8ae0cf6d97cdc0a13acbed4",
+      "password": "8914aaf-0b38!25d"
+    },
+    {
+      "email": "talia.brooks@bluehavenarts.org",
+      "name": "Talia Brooks",
+      "access_token": "aa2d5ecf7e80210a17872005b87dcf5718099d05",
+      "password": "B5Fb290-30cc!9c0"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C01",
+      "name": "trip-logistics",
+      "is_private": false,
+      "members": [
+        "erin.valladares@bluehavenarts.org",
+        "naomi.heller@bluehavenarts.org",
+        "mason.duarte@eastbayvolunteers.org",
+        "dr.lena@okaforstudio.com",
+        "jules.kim@bluehavenarts.org",
+        "talia.brooks@bluehavenarts.org"
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "general",
+      "is_private": false,
+      "members": [
+        "erin.valladares@bluehavenarts.org",
+        "naomi.heller@bluehavenarts.org",
+        "mason.duarte@eastbayvolunteers.org",
+        "dr.lena@okaforstudio.com",
+        "caleb.mercer@bluehavenarts.org",
+        "jules.kim@bluehavenarts.org",
+        "talia.brooks@bluehavenarts.org"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "erin.valladares@bluehavenarts.org",
+        "naomi.heller@bluehavenarts.org"
+      ]
+    },
+    {
+      "members": [
+        "erin.valladares@bluehavenarts.org",
+        "mason.duarte@eastbayvolunteers.org"
+      ]
+    },
+    {
+      "members": [
+        "erin.valladares@bluehavenarts.org",
+        "dr.lena@okaforstudio.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "dm",
+      "user": "dr.lena@okaforstudio.com",
+      "dm_with": "erin.valladares@bluehavenarts.org",
+      "text": "Thanks again for looping me into the rehearsal trip logistics. I should be able to head over right after my final lesson that afternoon.",
+      "ts": "1746778200.000100"
+    },
+    {
+      "type": "dm",
+      "user": "erin.valladares@bluehavenarts.org",
+      "dm_with": "dr.lena@okaforstudio.com",
+      "text": "Perfect, thank you. I’ll send hotel timing once I finish checking the latest booking details.",
+      "ts": "1746778560.000200"
+    },
+    {
+      "type": "dm",
+      "user": "dr.lena@okaforstudio.com",
+      "dm_with": "erin.valladares@bluehavenarts.org",
+      "text": "Sounds good. Mainly I just need to know where we’re staying and whether arrivals are still staggered.",
+      "ts": "1746778920.000300"
+    },
+    {
+      "type": "dm",
+      "user": "mason.duarte@eastbayvolunteers.org",
+      "dm_with": "erin.valladares@bluehavenarts.org",
+      "text": "For volunteer handoff on the rehearsal trip, do you want me near the hotel entrance or by the parking pull-in?",
+      "ts": "1746780600.000400"
+    },
+    {
+      "type": "dm",
+      "user": "erin.valladares@bluehavenarts.org",
+      "dm_with": "mason.duarte@eastbayvolunteers.org",
+      "text": "Hotel entrance is probably best. I’m still waiting on the final lodging update before I lock arrival flow.",
+      "ts": "1746781080.000500"
+    },
+    {
+      "type": "dm",
+      "user": "mason.duarte@eastbayvolunteers.org",
+      "dm_with": "erin.valladares@bluehavenarts.org",
+      "text": "Works for me. Once the hotel and dates are confirmed in the channel, I can map the best unloading spot and parking backup.",
+      "ts": "1746781440.000600"
+    },
+    {
+      "type": "dm",
+      "user": "naomi.heller@bluehavenarts.org",
+      "dm_with": "erin.valladares@bluehavenarts.org",
+      "text": "Morning — can you review Booking.com and send the latest lodging update for the rehearsal trip in #trip-logistics today?",
+      "ts": "1746867000.000700"
+    },
+    {
+      "type": "dm",
+      "user": "naomi.heller@bluehavenarts.org",
+      "dm_with": "erin.valladares@bluehavenarts.org",
+      "text": "Mason Duarte and Dr. Lena Okafor just need the hotel, the stay window 2026-05-14 to 2026-05-17, and whether rooming is still being adjusted.",
+      "ts": "1746867180.000800"
+    },
+    {
+      "type": "dm",
+      "user": "naomi.heller@bluehavenarts.org",
+      "dm_with": "erin.valladares@bluehavenarts.org",
+      "text": "If anything looks unclear, check the recent #trip-logistics thread first so your post matches what people have already seen this morning.",
+      "ts": "1746867300.000850"
+    },
+    {
+      "type": "dm",
+      "user": "erin.valladares@bluehavenarts.org",
+      "dm_with": "naomi.heller@bluehavenarts.org",
+      "text": "Got it — I’ll check the current booking status first and make sure the update matches the trip thread.",
+      "ts": "1746867420.000900"
+    },
+    {
+      "type": "channel",
+      "user": "talia.brooks@bluehavenarts.org",
+      "channel": "trip-logistics",
+      "text": "I updated the arrival checklist for the rehearsal trip and kept Harbor View Hotel as the lodging site for 2026-05-14 to 2026-05-17. I left the rooming line provisional until Erin confirms whether it’s still being adjusted.",
+      "ts": "1746861000.001000"
+    },
+    {
+      "type": "channel",
+      "user": "mason.duarte@eastbayvolunteers.org",
+      "channel": "trip-logistics",
+      "text": "Thanks — for volunteer wayfinding I’m set on Harbor View Hotel. I mostly need to know whether arrivals are still shifting because the rooming plan is still being adjusted.",
+      "ts": "1746861600.001100"
+    },
+    {
+      "type": "channel",
+      "user": "dr.lena@okaforstudio.com",
+      "channel": "trip-logistics",
+      "text": "Same here. I have Harbor View Hotel on my calendar for 2026-05-14 to 2026-05-17, so I’m just watching for whether rooming is still being adjusted or finally settled.",
+      "ts": "1746862200.001200"
+    },
+    {
+      "type": "channel",
+      "user": "jules.kim@bluehavenarts.org",
+      "channel": "trip-logistics",
+      "text": "From ops, Harbor View Hotel remains the active booking and the booking status is Confirmed. Erin is doing a fresh Booking.com check this morning in case anything changed overnight with rooming.",
+      "ts": "1746862800.001300"
+    },
+    {
+      "type": "channel",
+      "user": "erin.valladares@bluehavenarts.org",
+      "channel": "trip-logistics",
+      "text": "Yes — I’m doing a quick Booking.com pass now. Last confirmed snapshot was Harbor View Hotel for 2026-05-14 to 2026-05-17, with rooming still being adjusted.",
+      "ts": "1746863400.001400"
+    },
+    {
+      "type": "channel",
+      "user": "naomi.heller@bluehavenarts.org",
+      "channel": "trip-logistics",
+      "text": "I asked Erin to share the lodging update here today so everyone has the same rehearsal trip info in one place.",
+      "ts": "1746864000.001500"
+    },
+    {
+      "type": "channel",
+      "user": "talia.brooks@bluehavenarts.org",
+      "channel": "trip-logistics",
+      "text": "Perfect — I’ll keep the checklist aligned to Harbor View Hotel and mark the rooming section as still being adjusted until Erin posts the update.",
+      "ts": "1746864600.001600"
+    },
+    {
+      "type": "channel",
+      "user": "erin.valladares@bluehavenarts.org",
+      "channel": "trip-logistics",
+      "text": "I should have the update shortly after I review Booking.com. I’m expecting the hotel and stay window to stay the same; the main question is whether rooming is still being adjusted or if anything changed overnight.",
+      "ts": "1746865200.001700"
+    },
+    {
+      "type": "channel",
+      "user": "mason.duarte@eastbayvolunteers.org",
+      "channel": "trip-logistics",
+      "text": "Great — once we have Harbor View Hotel, the stay window, and whether rooming is set, I’m good on my side.",
+      "ts": "1746865800.001800"
+    },
+    {
+      "type": "channel",
+      "user": "jules.kim@bluehavenarts.org",
+      "channel": "general",
+      "text": "Reminder that Friday’s staff standup is moving to 9:30 a.m. because of site visits.",
+      "ts": "1746859200.001900"
+    },
+    {
+      "type": "channel",
+      "user": "caleb.mercer@bluehavenarts.org",
+      "channel": "general",
+      "text": "Thanks for the heads up.",
+      "ts": "1746859500.002000"
+    },
+    {
+      "type": "channel",
+      "user": "talia.brooks@bluehavenarts.org",
+      "channel": "general",
+      "text": "I’ll bring printed residency packets to the office by noon.",
+      "ts": "1746860100.002100"
+    }
+  ]
+}

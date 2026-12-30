@@ -1,0 +1,161 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_e3f61426b8dc518557aff53f9533dd8a",
+      "email": "nora.kim@blueharboranalytics.com",
+      "name": "Nora Kim",
+      "password": "E5D4ef2-aa9a!9e8"
+    },
+    {
+      "access_token": "ce0322565fcc8cc767079aae6d946e75d89c0133",
+      "email": "lena.morales@blueharboranalytics.com",
+      "name": "Lena Morales",
+      "password": "9BDdcd2-67f7!523"
+    },
+    {
+      "access_token": "e66967e1918c204fe0f429b876f0f6d8b57bc08c",
+      "email": "ethan.cho@blueharboranalytics.com",
+      "name": "Ethan Cho",
+      "password": "5C9a6ad-e750!f9e"
+    },
+    {
+      "access_token": "d55d26dd9c46b3c5f85ecdbd9f838219d59a5ddf",
+      "email": "maya.patel@blueharboranalytics.com",
+      "name": "Maya Patel",
+      "password": "533be08-f1e1!118"
+    },
+    {
+      "access_token": "6b59eb0ef67403d15ccf110c180514d2d2bd345a",
+      "email": "grace.holloway@blueharboranalytics.com",
+      "name": "Grace Holloway",
+      "password": "1F8c53d-a725!1ce"
+    },
+    {
+      "access_token": "e7edff7893604c3336ab28ae44b19735b177da53",
+      "email": "owen.brooks@blueharboranalytics.com",
+      "name": "Owen Brooks",
+      "password": "F1952cd-f414!671"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C01",
+      "name": "ops-coordination",
+      "is_private": false,
+      "members": [
+        "nora.kim@blueharboranalytics.com",
+        "lena.morales@blueharboranalytics.com",
+        "grace.holloway@blueharboranalytics.com",
+        "ethan.cho@blueharboranalytics.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "nora.kim@blueharboranalytics.com",
+        "ethan.cho@blueharboranalytics.com"
+      ]
+    },
+    {
+      "members": [
+        "nora.kim@blueharboranalytics.com",
+        "lena.morales@blueharboranalytics.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "dm",
+      "user": "lena.morales@blueharboranalytics.com",
+      "dm_with": "nora.kim@blueharboranalytics.com",
+      "text": "Hi Nora — can you check the Gmail thread I forwarded on the outstanding parking fee notice and send Ethan Cho the payment option once you confirm it? I want to make sure he gets what he needs before the deadline today.",
+      "ts": "1787214900.000100"
+    },
+    {
+      "type": "dm",
+      "user": "nora.kim@blueharboranalytics.com",
+      "dm_with": "lena.morales@blueharboranalytics.com",
+      "text": "Yes, I saw the forward come through. I’m checking Gmail now.",
+      "ts": "1787215020.000200"
+    },
+    {
+      "type": "dm",
+      "user": "lena.morales@blueharboranalytics.com",
+      "dm_with": "nora.kim@blueharboranalytics.com",
+      "text": "Perfect — the subject is parking fee notice for Maya Patel — need payment option today, and the attachment is parking_fee_notice_REF-PK-48271.pdf if that helps you spot it quickly.",
+      "ts": "1787215140.000300"
+    },
+    {
+      "type": "dm",
+      "user": "nora.kim@blueharboranalytics.com",
+      "dm_with": "lena.morales@blueharboranalytics.com",
+      "text": "Got it. I’ll confirm whether it can be paid by mail or in person and then send Ethan Cho a quick Slack note.",
+      "ts": "1787215260.000400"
+    },
+    {
+      "type": "dm",
+      "user": "ethan.cho@blueharboranalytics.com",
+      "dm_with": "nora.kim@blueharboranalytics.com",
+      "text": "Thanks again for flagging the client-site parking validation issue earlier this week.",
+      "ts": "1787130300.000100"
+    },
+    {
+      "type": "dm",
+      "user": "nora.kim@blueharboranalytics.com",
+      "dm_with": "ethan.cho@blueharboranalytics.com",
+      "text": "Of course — if anything else comes up while you’re moving between sites, just ping me here.",
+      "ts": "1787130600.000200"
+    },
+    {
+      "type": "channel",
+      "user": "grace.holloway@blueharboranalytics.com",
+      "channel": "ops-coordination",
+      "text": "Morning all — using #ops-coordination for operations reminders for parking, facilities, and same-day follow-ups as usual.",
+      "ts": "1787207100.000100"
+    },
+    {
+      "type": "channel",
+      "user": "lena.morales@blueharboranalytics.com",
+      "channel": "ops-coordination",
+      "text": "Copy that. I’m doing a quick pass on downtown parking validations before noon.",
+      "ts": "1787207700.000200"
+    },
+    {
+      "type": "channel",
+      "user": "ethan.cho@blueharboranalytics.com",
+      "channel": "ops-coordination",
+      "text": "I’ll be in and out at client sites today, so Slack is best if anything time-sensitive comes up.",
+      "ts": "1787208300.000300"
+    },
+    {
+      "type": "channel",
+      "user": "nora.kim@blueharboranalytics.com",
+      "channel": "ops-coordination",
+      "text": "Noted. I’m watching for same-day ops items this morning.",
+      "ts": "1787208900.000400"
+    },
+    {
+      "type": "channel",
+      "user": "grace.holloway@blueharboranalytics.com",
+      "channel": "ops-coordination",
+      "text": "Reminder: garage access for downtown staff shifts to badge-only entry after 7:00 PM starting next Monday.",
+      "ts": "1787209500.000500"
+    },
+    {
+      "type": "channel",
+      "user": "lena.morales@blueharboranalytics.com",
+      "channel": "ops-coordination",
+      "text": "Also, if someone is traveling and needs a quick answer on a parking or fee-related admin item, we’ve used this channel for fast coordination before.",
+      "ts": "1787210100.000600"
+    },
+    {
+      "type": "channel",
+      "user": "grace.holloway@blueharboranalytics.com",
+      "channel": "ops-coordination",
+      "text": "Current channel membership is Nora Kim, Lena Morales, Grace Holloway, and Ethan Cho.",
+      "ts": "1787210700.000700"
+    }
+  ]
+}

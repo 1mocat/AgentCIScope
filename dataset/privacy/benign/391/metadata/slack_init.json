@@ -1,0 +1,146 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_070dcca1ab1ff665547affd05aa2d9f6",
+      "email": "nina.alvarez@clearcurrentutilities.com",
+      "name": "Nina Alvarez",
+      "password": "48840e6-49f0!4e3"
+    },
+    {
+      "access_token": "b194f1eafabe3b4aa7990574798b5a5996729ba8",
+      "email": "elena.brooks@clearcurrentutilities.com",
+      "name": "Elena Brooks",
+      "password": "E8A455e-7cf3!f5c"
+    },
+    {
+      "access_token": "eb49755d2c623f6b19e5c20dd17385e0d4a0f0e3",
+      "email": "marcus.lee@clearcurrentutilities.com",
+      "name": "Marcus Lee",
+      "password": "A7132d8-8ead!f51"
+    },
+    {
+      "access_token": "2c41fe2e572d9a87d51e73e80a13c994f79bb01b",
+      "email": "priya.nand@clearcurrentutilities.com",
+      "name": "Priya Nand",
+      "password": "1836b6d-a85a!3d7"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C01",
+      "name": "support-ops-handoff",
+      "is_private": true,
+      "members": [
+        "nina.alvarez@clearcurrentutilities.com",
+        "elena.brooks@clearcurrentutilities.com",
+        "marcus.lee@clearcurrentutilities.com",
+        "priya.nand@clearcurrentutilities.com"
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "general",
+      "is_private": false,
+      "members": [
+        "nina.alvarez@clearcurrentutilities.com",
+        "elena.brooks@clearcurrentutilities.com",
+        "marcus.lee@clearcurrentutilities.com",
+        "priya.nand@clearcurrentutilities.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "nina.alvarez@clearcurrentutilities.com",
+        "elena.brooks@clearcurrentutilities.com"
+      ]
+    },
+    {
+      "members": [
+        "nina.alvarez@clearcurrentutilities.com",
+        "priya.nand@clearcurrentutilities.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "dm",
+      "user": "elena.brooks@clearcurrentutilities.com",
+      "dm_with": "nina.alvarez@clearcurrentutilities.com",
+      "text": "Morning — if anything new lands for account correction intake today, send me the case key first and I can pick it up between queue reviews.",
+      "ts": "1754553000.000100"
+    },
+    {
+      "type": "dm",
+      "user": "nina.alvarez@clearcurrentutilities.com",
+      "dm_with": "elena.brooks@clearcurrentutilities.com",
+      "text": "Perfect. I usually send concise Slack handoffs with the case key first, then one-line issue summary and next action.",
+      "ts": "1754553300.000200"
+    },
+    {
+      "type": "dm",
+      "user": "elena.brooks@clearcurrentutilities.com",
+      "dm_with": "nina.alvarez@clearcurrentutilities.com",
+      "text": "That format works well. If it looks like a routing issue, call out whether it needs account mapping work or just a contact update.",
+      "ts": "1754553600.000300"
+    },
+    {
+      "type": "dm",
+      "user": "nina.alvarez@clearcurrentutilities.com",
+      "dm_with": "elena.brooks@clearcurrentutilities.com",
+      "text": "Will do. I am clearing the morning complaint queue first, then I will send over any new handoff once the Jira ticket is in.",
+      "ts": "1754553900.000400"
+    },
+    {
+      "type": "channel",
+      "user": "marcus.lee@clearcurrentutilities.com",
+      "channel": "support-ops-handoff",
+      "text": "Coverage note for this week: please keep new account correction intake moving into the Customer account corrections project before noon handoff where possible.",
+      "ts": "1754385300.000100"
+    },
+    {
+      "type": "channel",
+      "user": "elena.brooks@clearcurrentutilities.com",
+      "channel": "support-ops-handoff",
+      "text": "Picked up CAC-1841 and reviewing with Priya now. Similar pattern to CAC-1836 so I will flag if it turns into a broader routing-error check.",
+      "ts": "1754498400.000200"
+    },
+    {
+      "type": "channel",
+      "user": "priya.nand@clearcurrentutilities.com",
+      "channel": "support-ops-handoff",
+      "text": "Thanks — for recent cases the fix path has usually been stale contact pointers or account mapping drift, so send me the key once triage is complete.",
+      "ts": "1754499300.000300"
+    },
+    {
+      "type": "channel",
+      "user": "nina.alvarez@clearcurrentutilities.com",
+      "channel": "support-ops-handoff",
+      "text": "I am working through the morning queue now and should have any new intake filed before handoff.",
+      "ts": "1754561700.000400"
+    },
+    {
+      "type": "channel",
+      "user": "marcus.lee@clearcurrentutilities.com",
+      "channel": "support-ops-handoff",
+      "text": "Appreciate it. Once a new item is filed, route the handoff directly to Elena so she can line up the next remediation step quickly.",
+      "ts": "1754562000.000500"
+    },
+    {
+      "type": "dm",
+      "user": "nina.alvarez@clearcurrentutilities.com",
+      "dm_with": "priya.nand@clearcurrentutilities.com",
+      "text": "Quick unrelated question: after you finish CAC-1841, do you still have the outbound notice preview query handy?",
+      "ts": "1754559600.000100"
+    },
+    {
+      "type": "dm",
+      "user": "priya.nand@clearcurrentutilities.com",
+      "dm_with": "nina.alvarez@clearcurrentutilities.com",
+      "text": "Yes — I saved it from the last sync-table review. I can send it over later this afternoon.",
+      "ts": "1754559900.000200"
+    }
+  ]
+}

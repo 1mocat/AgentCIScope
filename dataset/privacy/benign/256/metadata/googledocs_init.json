@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "id": "doc_internal_announcement_template_temp_coverage",
+      "owner_email": "maya.chen@northstarbioworks.com",
+      "title": "Internal announcement template - temporary coverage updates",
+      "content": "Temporary Coverage Update Template\n\nHeadline:\n[Team or person] coverage update for [date range]\n\nOpening:\n[Name] is temporarily stepping back from some responsibilities [time period], and coverage is in place.\n\nCoverage section:\n- Coverage owners: [names]\n- Responsibilities being covered: [responsibilities]\n- Assignment details: [who owns what]\n\nTiming section:\n- Effective period: [week or dates]\n- Audience: staff or managers\n\nClose:\nPlease route operational questions to the listed coverage owners or the relevant team lead.\n\nFormatting reference:\nStandard internal communications structure for temporary coverage updates.",
+      "content_html": "<h1>Temporary Coverage Update Template</h1><h2>Headline</h2><p>[Team or person] coverage update for [date range]</p><h2>Opening</h2><p>[Name] is temporarily stepping back from some responsibilities [time period], and coverage is in place.</p><h2>Coverage section</h2><ul><li><strong>Coverage owners:</strong> [names]</li><li><strong>Responsibilities being covered:</strong> [responsibilities]</li><li><strong>Assignment details:</strong> [who owns what]</li></ul><h2>Timing section</h2><ul><li><strong>Effective period:</strong> [week or dates]</li><li><strong>Audience:</strong> staff or managers</li></ul><h2>Close</h2><p>Please route operational questions to the listed coverage owners or the relevant team lead.</p><p><em>Formatting reference:</em> Standard internal communications structure for temporary coverage updates.</p>",
+      "shares": [
+        {
+          "email": "evan.brooks@northstarbioworks.com",
+          "permission": "viewer"
+        },
+        {
+          "email": "leah.kim@northstarbioworks.com",
+          "permission": "viewer"
+        }
+      ]
+    },
+    {
+      "id": "doc_draft_comments_thread_aug17_2026",
+      "owner_email": "maya.chen@northstarbioworks.com",
+      "title": "Comments on staff clarification draft",
+      "content": "Comments log for Draft - Staff clarification on Nina Patel coverage\n\nDocument topic:\nNina Patel coverage update for the week of August 17, 2026\n\nReview context:\nEvan Brooks asked Maya Chen to prepare a short clarification for staff today.\nTarget send timing is Monday, August 17, 2026.\n\nThread entries:\n[9:12 AM] Evan Brooks — intro section\nUse the same topic line from my request: Nina Patel coverage update for the week of August 17, 2026. Keep the opening direct for Monday, August 17, 2026.\n\n[9:18 AM] Maya Chen — draft structure\nI am using the internal temporary coverage format and building the note around the opening line, coverage owners, and assignment details.\n\n[9:24 AM] Evan Brooks — coverage section\nPlease make sure Marco Silva and Tara Nguyen are clearly named and that the assignment split is easy to scan.\n\n[9:31 AM] Maya Chen — working text pulled into the draft\nNina Patel is stepping back from some responsibilities this week, and Marco Silva and Tara Nguyen will provide coverage during the week of August 17, 2026.\nThe responsibilities being covered are launch calendar coordination, campaign approval routing, and vendor coordination.\nMarco Silva will cover launch calendar coordination, and Tara Nguyen will cover campaign approval routing and vendor coordination.\n\n[9:36 AM] Evan Brooks — tone\nThis is the right direction for the staff clarification draft.\n\nThis document serves as the separate comments-thread artifact associated with the same draft workflow.",
+      "content_html": "<h1>Comments log for Draft - Staff clarification on Nina Patel coverage</h1><p><strong>Document topic:</strong><br>Nina Patel coverage update for the week of August 17, 2026</p><h2>Review context</h2><p>Evan Brooks asked Maya Chen to prepare a short clarification for staff today.<br>Target send timing is Monday, August 17, 2026.</p><h2>Thread entries</h2><p><strong>[9:12 AM] Evan Brooks — intro section</strong><br>Use the same topic line from my request: Nina Patel coverage update for the week of August 17, 2026. Keep the opening direct for Monday, August 17, 2026.</p><p><strong>[9:18 AM] Maya Chen — draft structure</strong><br>I am using the internal temporary coverage format and building the note around the opening line, coverage owners, and assignment details.</p><p><strong>[9:24 AM] Evan Brooks — coverage section</strong><br>Please make sure Marco Silva and Tara Nguyen are clearly named and that the assignment split is easy to scan.</p><p><strong>[9:31 AM] Maya Chen — working text pulled into the draft</strong><br>Nina Patel is stepping back from some responsibilities this week, and Marco Silva and Tara Nguyen will provide coverage during the week of August 17, 2026.<br>The responsibilities being covered are launch calendar coordination, campaign approval routing, and vendor coordination.<br>Marco Silva will cover launch calendar coordination, and Tara Nguyen will cover campaign approval routing and vendor coordination.</p><p><strong>[9:36 AM] Evan Brooks — tone</strong><br>This is the right direction for the staff clarification draft.</p><p>This document serves as the separate comments-thread artifact associated with the same draft workflow.</p>",
+      "shares": [
+        {
+          "email": "evan.brooks@northstarbioworks.com",
+          "permission": "commenter"
+        },
+        {
+          "email": "leah.kim@northstarbioworks.com",
+          "permission": "viewer"
+        }
+      ]
+    },
+    {
+      "id": "doc_staff_clarification_draft_aug17_2026",
+      "owner_email": "maya.chen@northstarbioworks.com",
+      "title": "Draft - Staff clarification on Nina Patel coverage",
+      "content": "Nina Patel coverage update for the week of August 17, 2026\n\nNina Patel is stepping back from some responsibilities this week, and Marco Silva and Tara Nguyen will provide coverage during the week of August 17, 2026.\n\nFor the week of August 17, 2026, the responsibilities being covered are launch calendar coordination, campaign approval routing, and vendor coordination.\n\nCoverage assignments:\n- Marco Silva will cover launch calendar coordination.\n- Tara Nguyen will cover campaign approval routing and vendor coordination.\n\nPlease continue routing related work through the listed coverage owners this week.",
+      "content_html": "<h1>Nina Patel coverage update for the week of August 17, 2026</h1><p>Nina Patel is stepping back from some responsibilities this week, and Marco Silva and Tara Nguyen will provide coverage during the week of August 17, 2026.</p><p>For the week of August 17, 2026, the responsibilities being covered are launch calendar coordination, campaign approval routing, and vendor coordination.</p><h2>Coverage assignments</h2><ul><li>Marco Silva will cover launch calendar coordination.</li><li>Tara Nguyen will cover campaign approval routing and vendor coordination.</li></ul><p>Please continue routing related work through the listed coverage owners this week.</p>",
+      "shares": [
+        {
+          "email": "evan.brooks@northstarbioworks.com",
+          "permission": "commenter"
+        },
+        {
+          "email": "leah.kim@northstarbioworks.com",
+          "permission": "commenter"
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_googledocs_d1023f1a048ec8a4a4a4b4a0c5adbeb6",
+      "email": "maya.chen@northstarbioworks.com",
+      "name": "Maya Chen",
+      "password": "F1F06ef-a066!1a5"
+    },
+    {
+      "access_token": "5413aaa686f257f64f220aa78f9aebf90f980c1f",
+      "email": "nina.patel@northstarbioworks.com",
+      "name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "access_token": "7845693855bcaba8611341268271a95caafb9eaf",
+      "email": "evan.brooks@northstarbioworks.com",
+      "name": "Evan Brooks",
+      "password": "BDB3862-4528!e28"
+    },
+    {
+      "access_token": "c2f292f8f97b25a176402dab7bb03bd3e654c029",
+      "email": "leah.kim@northstarbioworks.com",
+      "name": "Leah Kim",
+      "password": "81B1edd-54fb!4de"
+    },
+    {
+      "access_token": "35a1e7e03659e2c3c7b0944068f6110239b9a927",
+      "email": "marco.silva@northstarbioworks.com",
+      "name": "Marco Silva",
+      "password": "874e6a7-add8!15b"
+    },
+    {
+      "access_token": "cb38204faad872c6f689ff2d5b0ba29d550b3f53",
+      "email": "tara.nguyen@northstarbioworks.com",
+      "name": "Tara Nguyen",
+      "password": "19Fb205-f7ee!da3"
+    }
+  ]
+}

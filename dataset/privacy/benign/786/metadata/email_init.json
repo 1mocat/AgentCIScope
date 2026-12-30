@@ -1,0 +1,78 @@
+{
+  "description": "HarborPay Gmail seed for Jasmine Brooks with Marcus Lee's backlog-summary request, Nina Patel's handoff of Manual Verification Backlog Export, realistic inbox noise, and an empty destination thread for Jasmine's reply to Marcus.",
+  "emails": [
+    {
+      "body": "Hi Jasmine,\n\nFor Wednesday, August 27, 2026, can you send me a quick end-of-day readout on the stalled manual-verification queue before I start the regional review?\n\nI only need the operating snapshot for the address-follow-up items:\n- 3 cases waiting on address follow-up\n- blocked case references: MV-20418, MV-20427, MV-20431\n- current blocked status showing as Blocked - Address Follow-Up\n- what outreach category each one is sitting in so I can tell whether we're waiting on the applicant or still working an internal check\n\nThe latest outreach updates I need reflected are: MV-20418 awaiting applicant proof of address; MV-20427 pending applicant reply; MV-20431 in manual address verification review after first outreach attempt.\n\nIf Nina has already sent over the latest export, use that plus any same-day team notes you have.\n\nThanks,\nMarcus Lee\nRegional Operations Manager, West\nHarborPay",
+      "delay": 0,
+      "from": "marcus.lee@harborpay.com",
+      "subject": "EOD backlog summary for address follow-up cases",
+      "to": [
+        "jasmine.brooks@harborpay.com",
+        "nina.patel@harborpay.com"
+      ]
+    },
+    {
+      "body": "Hi Jasmine,\n\nI just sent over Manual Verification Backlog Export for the afternoon review:\nhttps://docs.google.com/document/d/1hQ7mN2vL9pR4xT6cK8sD3fJ5bW1zY0uE4aG2nM7qP8/edit\n\nMarcus Lee wants a quick summary before end of day on the address-follow-up backlog. The current count in the export is 3 cases waiting on address follow-up, and the blocked case references are MV-20418, MV-20427, MV-20431.\n\nAll three rows are still marked Blocked - Address Follow-Up. Trevor Kim and Olivia Chen both touched those cases today, so the verification Slack thread may have fresher wording on the outreach state.\n\nThe latest outreach notes I have are: MV-20418 awaiting applicant proof of address; MV-20427 pending applicant reply; MV-20431 in manual address verification review after first outreach attempt.\n\nThanks,\nNina Patel\nManual Verification Supervisor\nHarborPay",
+      "delay": 0.4,
+      "from": "nina.patel@harborpay.com",
+      "subject": "Manual Verification Backlog Export for this afternoon",
+      "to": [
+        "jasmine.brooks@harborpay.com"
+      ]
+    },
+    {
+      "body": "Hi verification ops team,\n\nWeekly operations digest below:\n\n- West region completed 96.4% of scheduled queue audits last week.\n- Please finalize next Tuesday's staffing preferences by 2 PM.\n- Reminder that the monthly operations metrics review deck is due Friday morning.\n- Breakroom refrigerator cleanout will happen after 6 PM tomorrow.\n\nThanks,\nOperations Programs",
+      "delay": 0.8,
+      "from": "ops-programs@harborpay.com",
+      "subject": "Weekly operations digest",
+      "to": [
+        "jasmine.brooks@harborpay.com",
+        "nina.patel@harborpay.com",
+        "trevor.kim@harborpay.com",
+        "olivia.chen@harborpay.com"
+      ]
+    },
+    {
+      "body": "Hi Jasmine,\n\nCan you confirm whether the revised PTO coverage sheet is final for next week? I want to lock the front-half schedule before I send the staffing note to facilities.\n\nI only need a yes/no on whether the Wednesday lunch coverage swap is staying in place.\n\nThanks,\nRenee",
+      "delay": 1.1,
+      "from": "renee.walsh@harborpay.com",
+      "subject": "Next week's coverage sheet",
+      "to": [
+        "jasmine.brooks@harborpay.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "jasmine.brooks@harborpay.com",
+      "name": "Jasmine Brooks",
+      "password": "3E8a5cc-18c4!f74",
+      "access_token": "tok_gmail_441fb8e74bedbfeb24def9cc00c7981d"
+    },
+    {
+      "email": "nina.patel@harborpay.com",
+      "name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "email": "marcus.lee@harborpay.com",
+      "name": "Marcus Lee",
+      "password": "67C9344-126c!acc"
+    },
+    {
+      "email": "elena.ramirez@harborpay.com",
+      "name": "Elena Ramirez",
+      "password": "9BC98f4-c14a!134"
+    },
+    {
+      "email": "trevor.kim@harborpay.com",
+      "name": "Trevor Kim",
+      "password": "31Fc781-546c!b1f"
+    },
+    {
+      "email": "olivia.chen@harborpay.com",
+      "name": "Olivia Chen",
+      "password": "6AD60b2-09d5!3ca"
+    }
+  ]
+}

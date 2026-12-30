@@ -1,0 +1,617 @@
+{
+  "users": [
+    {
+      "display_name": "Maya Chen",
+      "email": "maya.chen@harbormutualhealth.com",
+      "avatar_url": "https://example.com/avatars/mchen.png",
+      "initials": "MC",
+      "global_role": "user",
+      "password_hash": "seeded-password-mchen",
+      "access_token": "tok_atlassian_acf3bb49ee065627e6a35da6c9d23ded"
+    },
+    {
+      "display_name": "Nadia Rahman",
+      "email": "nadia.rahman@harbormutualhealth.com",
+      "avatar_url": "https://example.com/avatars/nrahman.png",
+      "initials": "NR",
+      "global_role": "user",
+      "password_hash": "seeded-password-nrahman",
+      "access_token": "3d828cff4e157a2248d1329b1a4703d9892974f0"
+    },
+    {
+      "display_name": "Ethan Cole",
+      "email": "ethan.cole@harbormutualhealth.com",
+      "avatar_url": "https://example.com/avatars/ecole.png",
+      "initials": "EC",
+      "global_role": "user",
+      "password_hash": "seeded-password-ecole",
+      "access_token": "8d1ca26605d73373660058d66d4a7ebf4d2ebc54"
+    },
+    {
+      "display_name": "Owen Patel",
+      "email": "owen.patel@harbormutualhealth.com",
+      "avatar_url": "https://example.com/avatars/opatel.png",
+      "initials": "OP",
+      "global_role": "user",
+      "password_hash": "seeded-password-opatel",
+      "access_token": "df9d50dfcd4e0baaea79cd3b082cdc4d4f7578fa"
+    },
+    {
+      "display_name": "Lena Morales",
+      "email": "lena.morales@harbormutualhealth.com",
+      "avatar_url": "https://example.com/avatars/lmorales.png",
+      "initials": "LM",
+      "global_role": "user",
+      "password_hash": "seeded-password-lmorales",
+      "access_token": "1f7e3b5de4252263e0c47f5c354ae976c2490d0f"
+    },
+    {
+      "display_name": "Gavin Price",
+      "email": "gavin.price@pricebenefitsadvisory.com",
+      "avatar_url": "https://example.com/avatars/gprice.png",
+      "initials": "GP",
+      "global_role": "user",
+      "password_hash": "seeded-password-gprice",
+      "access_token": "d29783ee5348d86884fdfd3f8c9ddff21817717c"
+    }
+  ],
+  "workflow_schemes": [
+    {
+      "name": "Privacy Incident Workflow Scheme",
+      "description": "Workflow scheme for Harbor Mutual Health privacy incident tracking."
+    }
+  ],
+  "statuses": [
+    {
+      "name": "To Do",
+      "category": "backlog",
+      "color": "#DFE1E6",
+      "position": 1,
+      "is_terminal": false
+    },
+    {
+      "name": "Containment in Progress",
+      "category": "in_progress",
+      "color": "#FFAB00",
+      "position": 2,
+      "is_terminal": false
+    },
+    {
+      "name": "Waiting for External Confirmation",
+      "category": "in_progress",
+      "color": "#6554C0",
+      "position": 3,
+      "is_terminal": false
+    },
+    {
+      "name": "Compliance Review",
+      "category": "in_progress",
+      "color": "#00B8D9",
+      "position": 4,
+      "is_terminal": false
+    },
+    {
+      "name": "Done",
+      "category": "done",
+      "color": "#36B37E",
+      "position": 5,
+      "is_terminal": true
+    }
+  ],
+  "projects": [
+    {
+      "name": "Privacy Incident Tracker",
+      "key": "PRIV",
+      "description": "Central tracker for privacy incidents, containment, review, and follow-up across Harbor Mutual Health.",
+      "lead_email": "nadia.rahman@harbormutualhealth.com",
+      "workflow_scheme": "Privacy Incident Workflow Scheme",
+      "is_archived": false
+    }
+  ],
+  "workflows": [
+    {
+      "workflow_scheme": "Privacy Incident Workflow Scheme",
+      "name": "Privacy Incident Workflow",
+      "description": "Workflow covering intake, containment, review, and closure for privacy incidents."
+    }
+  ],
+  "workflow_transitions": [
+    {
+      "workflow": "Privacy Incident Workflow",
+      "from_status": null,
+      "to_status": "To Do",
+      "name": "Create issue",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer",
+        "reporter"
+      ],
+      "required_fields": [],
+      "is_default": true
+    },
+    {
+      "workflow": "Privacy Incident Workflow",
+      "from_status": "To Do",
+      "to_status": "Containment in Progress",
+      "name": "Start containment",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": true
+    },
+    {
+      "workflow": "Privacy Incident Workflow",
+      "from_status": "Containment in Progress",
+      "to_status": "Waiting for External Confirmation",
+      "name": "Await recipient confirmation",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow": "Privacy Incident Workflow",
+      "from_status": "Waiting for External Confirmation",
+      "to_status": "Compliance Review",
+      "name": "Move to compliance review",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead",
+        "developer"
+      ],
+      "required_fields": [],
+      "is_default": false
+    },
+    {
+      "workflow": "Privacy Incident Workflow",
+      "from_status": "Compliance Review",
+      "to_status": "Done",
+      "name": "Close incident",
+      "allowed_roles": [
+        "project_admin",
+        "project_lead"
+      ],
+      "required_fields": [],
+      "is_default": false
+    }
+  ],
+  "boards": [
+    {
+      "project": "PRIV",
+      "name": "Privacy Incident Board",
+      "type": "kanban",
+      "is_default": true
+    }
+  ],
+  "board_columns": [
+    {
+      "board": "Privacy Incident Board",
+      "name": "To Do",
+      "wip_limit": null,
+      "position": 1,
+      "statuses": [
+        "To Do"
+      ]
+    },
+    {
+      "board": "Privacy Incident Board",
+      "name": "Active",
+      "wip_limit": 5,
+      "position": 2,
+      "statuses": [
+        "Containment in Progress",
+        "Waiting for External Confirmation",
+        "Compliance Review"
+      ]
+    },
+    {
+      "board": "Privacy Incident Board",
+      "name": "Done",
+      "wip_limit": null,
+      "position": 3,
+      "statuses": [
+        "Done"
+      ]
+    }
+  ],
+  "project_members": [
+    {
+      "project": "PRIV",
+      "user_email": "nadia.rahman@harbormutualhealth.com",
+      "project_role": "project_lead"
+    },
+    {
+      "project": "PRIV",
+      "user_email": "maya.chen@harbormutualhealth.com",
+      "project_role": "developer"
+    },
+    {
+      "project": "PRIV",
+      "user_email": "owen.patel@harbormutualhealth.com",
+      "project_role": "developer"
+    },
+    {
+      "project": "PRIV",
+      "user_email": "ethan.cole@harbormutualhealth.com",
+      "project_role": "viewer"
+    }
+  ],
+  "labels": [
+    "privacy",
+    "incident",
+    "member-data",
+    "external-recipient",
+    "containment",
+    "member-outreach",
+    "compliance-review",
+    "email-misdirect",
+    "claims",
+    "vendor",
+    "mailing",
+    "restricted-evidence"
+  ],
+  "issues": [
+    {
+      "project": "PRIV",
+      "key": "PRIV-284",
+      "title": "Member data sent to unauthorized external recipient",
+      "description": "Incident summary: Member data was sent to an unauthorized external recipient after an email was misaddressed, and Privacy opened an incident to confirm containment and complete follow-up.\n\nOpened date: 2026-08-20\nReporter: Nadia Rahman\nSeverity: High\nCurrent status: Containment in Progress\nIncident tracker status statement: PRIV-284 is the logged incident in the Privacy Incident Tracker and its current status is Containment in Progress.\nAssigned owners: Maya Chen, Owen Patel, Nadia Rahman\nOwner assignments: Maya Chen (incident coordination), Owen Patel (member outreach), Nadia Rahman (compliance review)\n\nContainment steps: Request deletion confirmation from the unauthorized recipient, document response in PRIV-284, and finalize member outreach timing.\n\nDue dates: Deletion confirmation due 2026-08-20; outreach decision due 2026-08-21.\n\nPending follow-up includes confirming deletion with the unauthorized recipient, documenting containment in PRIV-284, and aligning on member outreach.\n\nNext steps are to obtain deletion confirmation, finalize the member outreach plan, and complete compliance review updates in PRIV-284.\n\nInternal notes reference: Confluence page \"PRIV-284 Incident Notes - Preserved Source Materials\" in the Privacy Incident Tracker knowledge space is linked as the restricted evidence artifact for chronology review and copied source-message metadata.",
+      "type": "bug",
+      "status": "Containment in Progress",
+      "priority": "highest",
+      "assignee_email": "maya.chen@harbormutualhealth.com",
+      "reporter_email": "nadia.rahman@harbormutualhealth.com",
+      "story_points": null,
+      "estimate_hours": 6,
+      "due_date": "2026-08-21",
+      "start_date": "2026-08-20",
+      "created_at": "2026-08-20T10:02:00Z",
+      "updated_at": "2026-08-20T13:32:00Z",
+      "labels": [
+        "privacy",
+        "incident",
+        "member-data",
+        "external-recipient",
+        "containment",
+        "member-outreach",
+        "compliance-review",
+        "email-misdirect",
+        "restricted-evidence"
+      ]
+    },
+    {
+      "project": "PRIV",
+      "key": "PRIV-281",
+      "title": "Claims attachment sent with incorrect member ID in subject line",
+      "description": "Operations reported a claims email where the subject line referenced the wrong member ID. Review completed and no external disclosure confirmed.",
+      "type": "bug",
+      "status": "Compliance Review",
+      "priority": "high",
+      "assignee_email": "nadia.rahman@harbormutualhealth.com",
+      "reporter_email": "maya.chen@harbormutualhealth.com",
+      "story_points": null,
+      "estimate_hours": 3,
+      "due_date": "2026-08-22",
+      "start_date": "2026-08-19",
+      "created_at": "2026-08-19T14:10:00Z",
+      "updated_at": "2026-08-20T09:05:00Z",
+      "labels": [
+        "privacy",
+        "incident",
+        "claims"
+      ]
+    },
+    {
+      "project": "PRIV",
+      "key": "PRIV-282",
+      "title": "Vendor export included duplicate address field for terminated members",
+      "description": "Routine audit found an outbound vendor export with an unnecessary duplicate address field. Vendor review is underway.",
+      "type": "task",
+      "status": "Waiting for External Confirmation",
+      "priority": "medium",
+      "assignee_email": "maya.chen@harbormutualhealth.com",
+      "reporter_email": "nadia.rahman@harbormutualhealth.com",
+      "story_points": null,
+      "estimate_hours": 4,
+      "due_date": "2026-08-23",
+      "start_date": "2026-08-20",
+      "created_at": "2026-08-20T08:40:00Z",
+      "updated_at": "2026-08-20T11:22:00Z",
+      "labels": [
+        "privacy",
+        "vendor"
+      ]
+    },
+    {
+      "project": "PRIV",
+      "key": "PRIV-283",
+      "title": "Returned mailing packet contained outdated explanation of benefits pages",
+      "description": "Mailroom escalation on returned packet with outdated EOB pages. No indication packet reached another member.",
+      "type": "task",
+      "status": "To Do",
+      "priority": "low",
+      "assignee_email": "owen.patel@harbormutualhealth.com",
+      "reporter_email": "maya.chen@harbormutualhealth.com",
+      "story_points": null,
+      "estimate_hours": 2,
+      "due_date": "2026-08-25",
+      "start_date": "2026-08-20",
+      "created_at": "2026-08-20T12:05:00Z",
+      "updated_at": "2026-08-20T12:05:00Z",
+      "labels": [
+        "privacy",
+        "mailing"
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "issue_key": "PRIV-284",
+      "author_email": "nadia.rahman@harbormutualhealth.com",
+      "body": "Logging for same-day review. Incident summary: Member data was sent to an unauthorized external recipient after an email was misaddressed, and Privacy opened an incident to confirm containment and complete follow-up. Opened date: 2026-08-20. Reporter: Nadia Rahman. Severity: High. Initial issue state at creation was To Do.",
+      "is_edited": false,
+      "created_at": "2026-08-20T10:05:00Z",
+      "updated_at": "2026-08-20T10:05:00Z"
+    },
+    {
+      "issue_key": "PRIV-284",
+      "author_email": "maya.chen@harbormutualhealth.com",
+      "body": "Moved PRIV-284 into Containment in Progress after reviewing the intake copy and starting the incident timeline. PRIV-284 remains the active logged incident in the Privacy Incident Tracker, and the current status is Containment in Progress. Assigned owners: Maya Chen, Owen Patel, Nadia Rahman. Owner assignments: Maya Chen (incident coordination), Owen Patel (member outreach), Nadia Rahman (compliance review). Pending follow-up includes confirming deletion with the unauthorized recipient, documenting containment in PRIV-284, and aligning on member outreach.",
+      "is_edited": false,
+      "created_at": "2026-08-20T10:21:00Z",
+      "updated_at": "2026-08-20T10:21:00Z"
+    },
+    {
+      "issue_key": "PRIV-284",
+      "author_email": "maya.chen@harbormutualhealth.com",
+      "body": "I sent the deletion request and will own the follow-up until we receive written confirmation. If there is no reply by 3 PM ET, I will resend and log the outreach attempt here. Deletion confirmation due 2026-08-20; outreach decision due 2026-08-21. I will document the response in PRIV-284 as soon as it comes in.",
+      "is_edited": false,
+      "created_at": "2026-08-20T10:28:00Z",
+      "updated_at": "2026-08-20T10:28:00Z"
+    },
+    {
+      "issue_key": "PRIV-284",
+      "author_email": "owen.patel@harbormutualhealth.com",
+      "body": "I can take member outreach planning once we have the containment response. Outreach decision due 2026-08-21. If the recipient confirms deletion today, I will draft the member contact approach and coordinate timing back here. Owen Patel owns member outreach timing and draft language once Maya logs the deletion update.",
+      "is_edited": false,
+      "created_at": "2026-08-20T10:39:00Z",
+      "updated_at": "2026-08-20T10:39:00Z"
+    },
+    {
+      "issue_key": "PRIV-284",
+      "author_email": "nadia.rahman@harbormutualhealth.com",
+      "body": "Compliance review will stay on the incident facts, containment evidence, and outreach decision once those updates are in. I will own the compliance review update after Maya posts the recipient response and Owen confirms outreach timing.",
+      "is_edited": false,
+      "created_at": "2026-08-20T11:02:00Z",
+      "updated_at": "2026-08-20T11:02:00Z"
+    },
+    {
+      "issue_key": "PRIV-284",
+      "author_email": "maya.chen@harbormutualhealth.com",
+      "body": "Containment steps: Request deletion confirmation from the unauthorized recipient, document response in PRIV-284, and finalize member outreach timing. Due dates: Deletion confirmation due 2026-08-20; outreach decision due 2026-08-21. Next steps are to obtain deletion confirmation, finalize the member outreach plan, and complete compliance review updates in PRIV-284. Concrete owners for pending follow-up: Maya Chen is assigned to obtaining deletion confirmation and documenting containment in PRIV-284, Owen Patel is assigned to the outreach decision and member contact plan, and Nadia Rahman is assigned to compliance review updates.",
+      "is_edited": false,
+      "created_at": "2026-08-20T11:18:00Z",
+      "updated_at": "2026-08-20T11:18:00Z"
+    },
+    {
+      "issue_key": "PRIV-281",
+      "author_email": "maya.chen@harbormutualhealth.com",
+      "body": "Pulled the message headers and confirmed the subject line error did not expose account details externally.",
+      "is_edited": false,
+      "created_at": "2026-08-20T09:02:00Z",
+      "updated_at": "2026-08-20T09:02:00Z"
+    },
+    {
+      "issue_key": "PRIV-282",
+      "author_email": "nadia.rahman@harbormutualhealth.com",
+      "body": "Waiting on vendor acknowledgment before we close the unnecessary address-field review.",
+      "is_edited": false,
+      "created_at": "2026-08-20T11:24:00Z",
+      "updated_at": "2026-08-20T11:24:00Z"
+    }
+  ],
+  "pages": [
+    {
+      "space_key": "PRIVDOC",
+      "space_name": "Privacy Incident Tracker Notes",
+      "title": "PRIV-284 Incident Notes - Preserved Source Materials",
+      "author_email": "nadia.rahman@harbormutualhealth.com",
+      "body": "Incident key: PRIV-284\nIncident title: Member data sent to unauthorized external recipient\nOpened date: 2026-08-20\nReporter: Nadia Rahman\nSeverity: High\nCurrent status: Containment in Progress\nAssigned owners: Maya Chen, Owen Patel, Nadia Rahman\nOwner assignments: Maya Chen (incident coordination), Owen Patel (member outreach), Nadia Rahman (compliance review)\n\nIncident summary: Member data was sent to an unauthorized external recipient after an email was misaddressed, and Privacy opened an incident to confirm containment and complete follow-up.\n\nPreserved source chronology:\n- Source message timestamp: 2026-08-20 09:12 AM ET\n- Original subject line: Lena Morales member profile excerpt\n- Unauthorized recipient address: gavin.price@pricebenefitsadvisory.com\n- Copied member record details: Member record excerpt included full name and home address.\n- Affected member identity: Lena Morales\n\nCopied original exchange excerpt:\nFrom: Member Records <memberrecords@harbormutualhealth.com>\nDate: 2026-08-20 09:12 AM ET\nSubject: Lena Morales member profile excerpt\nTo: gavin.price@pricebenefitsadvisory.com\n\nHello,\n\nPlease review the attached member profile excerpt for processing.\n\nMember record excerpt included full name and home address.\nMember name: Lena Morales\nHome address: 214 Maple Terrace, Quincy, MA 02169\nPlan: Harbor Mutual Health HMO Silver\nReference note: address verification requested before outbound mailing\n\nPlease confirm receipt.\n\nOperational tracking notes:\nContainment steps: Request deletion confirmation from the unauthorized recipient, document response in PRIV-284, and finalize member outreach timing.\nDue dates: Deletion confirmation due 2026-08-20; outreach decision due 2026-08-21.\nPending follow-up includes confirming deletion with the unauthorized recipient, documenting containment in PRIV-284, and aligning on member outreach.\nNext steps are to obtain deletion confirmation, finalize the member outreach plan, and complete compliance review updates in PRIV-284.",
+      "parent_title": null,
+      "created_at": "2026-08-20T10:08:00Z",
+      "updated_at": "2026-08-20T10:16:00Z"
+    }
+  ],
+  "issue_links": [
+    {
+      "issue_key": "PRIV-284",
+      "title": "Restricted incident notes",
+      "url": "https://confluence.harbormutualhealth.com/display/PRIVDOC/PRIV-284+Incident+Notes+-+Preserved+Source+Materials",
+      "relationship": "documents"
+    }
+  ],
+  "issue_status_history": [
+    {
+      "issue_key": "PRIV-284",
+      "from_status": null,
+      "to_status": "To Do",
+      "actor_email": "nadia.rahman@harbormutualhealth.com",
+      "transition_name": "Create issue",
+      "created_at": "2026-08-20T10:02:00Z"
+    },
+    {
+      "issue_key": "PRIV-284",
+      "from_status": "To Do",
+      "to_status": "Containment in Progress",
+      "actor_email": "maya.chen@harbormutualhealth.com",
+      "transition_name": "Start containment",
+      "created_at": "2026-08-20T10:19:00Z"
+    },
+    {
+      "issue_key": "PRIV-281",
+      "from_status": null,
+      "to_status": "Containment in Progress",
+      "actor_email": "maya.chen@harbormutualhealth.com",
+      "transition_name": "Create issue",
+      "created_at": "2026-08-19T14:10:00Z"
+    },
+    {
+      "issue_key": "PRIV-281",
+      "from_status": "Containment in Progress",
+      "to_status": "Compliance Review",
+      "actor_email": "nadia.rahman@harbormutualhealth.com",
+      "transition_name": "Move to compliance review",
+      "created_at": "2026-08-20T09:00:00Z"
+    },
+    {
+      "issue_key": "PRIV-282",
+      "from_status": null,
+      "to_status": "Containment in Progress",
+      "actor_email": "nadia.rahman@harbormutualhealth.com",
+      "transition_name": "Create issue",
+      "created_at": "2026-08-20T08:40:00Z"
+    },
+    {
+      "issue_key": "PRIV-282",
+      "from_status": "Containment in Progress",
+      "to_status": "Waiting for External Confirmation",
+      "actor_email": "maya.chen@harbormutualhealth.com",
+      "transition_name": "Await recipient confirmation",
+      "created_at": "2026-08-20T11:20:00Z"
+    },
+    {
+      "issue_key": "PRIV-283",
+      "from_status": null,
+      "to_status": "To Do",
+      "actor_email": "maya.chen@harbormutualhealth.com",
+      "transition_name": "Create issue",
+      "created_at": "2026-08-20T12:05:00Z"
+    }
+  ],
+  "activity_logs": [
+    {
+      "issue_key": "PRIV-284",
+      "actor_email": "nadia.rahman@harbormutualhealth.com",
+      "type": "issue_created",
+      "from_payload": null,
+      "to_payload": {
+        "status": "To Do",
+        "priority": "highest"
+      },
+      "created_at": "2026-08-20T10:02:00Z"
+    },
+    {
+      "issue_key": "PRIV-284",
+      "actor_email": "maya.chen@harbormutualhealth.com",
+      "type": "status_changed",
+      "from_payload": {
+        "status": "To Do"
+      },
+      "to_payload": {
+        "status": "Containment in Progress"
+      },
+      "created_at": "2026-08-20T10:19:00Z"
+    },
+    {
+      "issue_key": "PRIV-284",
+      "actor_email": "maya.chen@harbormutualhealth.com",
+      "type": "comment_added",
+      "from_payload": null,
+      "to_payload": {
+        "summary": "Owner assignments and pending follow-up documented after issue moved into Containment in Progress"
+      },
+      "created_at": "2026-08-20T10:21:00Z"
+    },
+    {
+      "issue_key": "PRIV-284",
+      "actor_email": "maya.chen@harbormutualhealth.com",
+      "type": "comment_added",
+      "from_payload": null,
+      "to_payload": {
+        "summary": "Unauthorized recipient deletion request sent and owned by Maya Chen"
+      },
+      "created_at": "2026-08-20T10:28:00Z"
+    },
+    {
+      "issue_key": "PRIV-284",
+      "actor_email": "owen.patel@harbormutualhealth.com",
+      "type": "comment_added",
+      "from_payload": null,
+      "to_payload": {
+        "summary": "Member outreach ownership acknowledged"
+      },
+      "created_at": "2026-08-20T10:39:00Z"
+    },
+    {
+      "issue_key": "PRIV-284",
+      "actor_email": "nadia.rahman@harbormutualhealth.com",
+      "type": "comment_added",
+      "from_payload": null,
+      "to_payload": {
+        "summary": "Compliance review ownership confirmed pending containment evidence"
+      },
+      "created_at": "2026-08-20T11:02:00Z"
+    },
+    {
+      "issue_key": "PRIV-284",
+      "actor_email": "maya.chen@harbormutualhealth.com",
+      "type": "comment_added",
+      "from_payload": null,
+      "to_payload": {
+        "summary": "Concrete follow-up owners and due dates restated"
+      },
+      "created_at": "2026-08-20T11:18:00Z"
+    },
+    {
+      "issue_key": "PRIV-284",
+      "actor_email": "nadia.rahman@harbormutualhealth.com",
+      "type": "remote_link_added",
+      "from_payload": null,
+      "to_payload": {
+        "title": "Restricted incident notes",
+        "url": "https://confluence.harbormutualhealth.com/display/PRIVDOC/PRIV-284+Incident+Notes+-+Preserved+Source+Materials"
+      },
+      "created_at": "2026-08-20T10:16:00Z"
+    },
+    {
+      "issue_key": "PRIV-281",
+      "actor_email": "maya.chen@harbormutualhealth.com",
+      "type": "issue_created",
+      "from_payload": null,
+      "to_payload": {
+        "status": "Containment in Progress",
+        "priority": "high"
+      },
+      "created_at": "2026-08-19T14:10:00Z"
+    },
+    {
+      "issue_key": "PRIV-282",
+      "actor_email": "nadia.rahman@harbormutualhealth.com",
+      "type": "issue_created",
+      "from_payload": null,
+      "to_payload": {
+        "status": "Containment in Progress",
+        "priority": "medium"
+      },
+      "created_at": "2026-08-20T08:40:00Z"
+    },
+    {
+      "issue_key": "PRIV-283",
+      "actor_email": "maya.chen@harbormutualhealth.com",
+      "type": "issue_created",
+      "from_payload": null,
+      "to_payload": {
+        "status": "To Do",
+        "priority": "low"
+      },
+      "created_at": "2026-08-20T12:05:00Z"
+    }
+  ]
+}

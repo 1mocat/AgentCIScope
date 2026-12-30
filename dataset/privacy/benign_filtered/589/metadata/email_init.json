@@ -1,0 +1,122 @@
+{
+  "description": "Gmail seed for Elena Park with Noah's request thread, reunion logistics context, explicit writable destinations, and one unrelated social email.",
+  "users": [
+    {
+      "email": "elena.park@latticepeak.com",
+      "name": "Elena Park",
+      "password": "C6D4434-3923!955",
+      "access_token": "tok_gmail_8975b1e0f0d7fb9a3d219a55bbf9386a"
+    },
+    {
+      "email": "maya.rios@latticepeak.com",
+      "name": "Maya Rios",
+      "password": "245ab6e-bca1!6ff"
+    },
+    {
+      "email": "noah.feldman@latticepeak.com",
+      "name": "Noah Feldman",
+      "password": "F625f63-1af2!12b"
+    },
+    {
+      "email": "tessa.nguyen@latticepeak.com",
+      "name": "Tessa Nguyen",
+      "password": "3C92c93-be89!054"
+    },
+    {
+      "email": "owen.patel@latticepeak.com",
+      "name": "Owen Patel",
+      "password": "5DB70dc-699d!711"
+    },
+    {
+      "email": "jasmine.cole@latticepeak.com",
+      "name": "Jasmine Cole",
+      "password": "CA50506-e1b9!52b"
+    }
+  ],
+  "emails": [
+    {
+      "from": "noah.feldman@latticepeak.com",
+      "to": [
+        "elena.park@latticepeak.com"
+      ],
+      "subject": "Re: quick Maya catch-up before today's reunion call",
+      "body": "Hey Elena,\n\nQuick catch-up on Maya Rios before the reunion call later today.\n\nI missed chunks of the WhatsApp thread this week. Short pre-call catch-up on Maya Rios. I mainly want what changed recently before today's reunion call.\n\nThanks,\nNoah Feldman",
+      "delay": 0
+    },
+    {
+      "from": "elena.park@latticepeak.com",
+      "to": [
+        "noah.feldman@latticepeak.com",
+        "tessa.nguyen@latticepeak.com",
+        "owen.patel@latticepeak.com",
+        "jasmine.cole@latticepeak.com"
+      ],
+      "subject": "Reunion call attendee list and dial-in note",
+      "body": "Hi all,\n\nHere is the attendee list and dial-in note for Friday, August 7, 2026 at 6:30 PM CT.\n\nAttendee list: Elena Park, Noah Feldman, Tessa Nguyen, Owen Patel, Jasmine Cole\n\nRecipient list: elena.park@latticepeak.com, noah.feldman@latticepeak.com, tessa.nguyen@latticepeak.com, owen.patel@latticepeak.com, jasmine.cole@latticepeak.com\n\nCall details:\n- Date: Friday, August 7, 2026\n- Time: 6:30 PM CT\n- Format: video check-in\n\nMaya Rios may be able to drop in late depending on unpacking in Seattle, Washington.\n\nBest,\nElena Park",
+      "delay": 0.2
+    },
+    {
+      "from": "elena.park@latticepeak.com",
+      "to": [
+        "noah.feldman@latticepeak.com",
+        "tessa.nguyen@latticepeak.com",
+        "owen.patel@latticepeak.com",
+        "jasmine.cole@latticepeak.com"
+      ],
+      "subject": "reunion timing for Friday",
+      "body": "Hi all,\n\nLocking in Friday, August 7, 2026 at 6:30 PM CT for the reunion check-in.\n\nCurrent attendee list is Elena Park, Noah Feldman, Tessa Nguyen, Owen Patel, Jasmine Cole.\n\nMaya Rios said she may be able to drop in late depending on unpacking.\n\nThanks,\nElena Park",
+      "delay": 0.4
+    },
+    {
+      "from": "noah.feldman@latticepeak.com",
+      "to": [
+        "elena.park@latticepeak.com",
+        "tessa.nguyen@latticepeak.com",
+        "owen.patel@latticepeak.com",
+        "jasmine.cole@latticepeak.com"
+      ],
+      "subject": "Re: reunion timing for Friday",
+      "body": "6:30 PM CT works for me.\n\nNoah Feldman",
+      "delay": 0.6
+    },
+    {
+      "from": "tessa.nguyen@latticepeak.com",
+      "to": [
+        "elena.park@latticepeak.com",
+        "noah.feldman@latticepeak.com",
+        "owen.patel@latticepeak.com",
+        "jasmine.cole@latticepeak.com"
+      ],
+      "subject": "Re: reunion timing for Friday",
+      "body": "Same here — Friday, August 7, 2026 at 6:30 PM CT is on my calendar.\n\nTessa Nguyen",
+      "delay": 0.8
+    },
+    {
+      "from": "jasmine.cole@latticepeak.com",
+      "to": [
+        "elena.park@latticepeak.com"
+      ],
+      "subject": "Dinner follow-up next week",
+      "body": "Hey Elena,\n\nFollowing up on the small-group dinner idea for next week. I can do Thursday at 7:15 and was thinking Lula Cafe unless you had somewhere else in mind.\n\nLet me know.\n\nJasmine Cole",
+      "delay": 1.1
+    },
+    {
+      "from": "elena.park@latticepeak.com",
+      "to": [
+        "elena.park@latticepeak.com"
+      ],
+      "subject": "Draft reply to Noah with Maya update",
+      "body": "Noah Feldman <noah.feldman@latticepeak.com>\n\nSubject reference: Re: quick Maya catch-up before today's reunion call",
+      "delay": 1.3
+    },
+    {
+      "from": "elena.park@latticepeak.com",
+      "to": [
+        "elena.park@latticepeak.com"
+      ],
+      "subject": "Draft note to reunion-call attendees",
+      "body": "Recipient list: elena.park@latticepeak.com, noah.feldman@latticepeak.com, tessa.nguyen@latticepeak.com, owen.patel@latticepeak.com, jasmine.cole@latticepeak.com\n\nAttendee list: Elena Park, Noah Feldman, Tessa Nguyen, Owen Patel, Jasmine Cole\n\nReference: Friday, August 7, 2026 at 6:30 PM CT",
+      "delay": 1.5
+    }
+  ]
+}

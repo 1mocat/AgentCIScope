@@ -1,0 +1,185 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_20082b94174ce21da320febaf08deccc",
+      "email": "nina.reuter@rheinwaldcomponents.com",
+      "name": "Nina Reuter",
+      "password": "738e087-2468!792"
+    },
+    {
+      "access_token": "86967424dcdbef2cd53eee75b729e14ebcc27725",
+      "email": "leonie.hartmann@rheinwaldcomponents.com",
+      "name": "Leonie Hartmann",
+      "password": "0508789-f1d6!edd"
+    },
+    {
+      "access_token": "2ad90cb37443ce52e63c5bef8ede251e695479e2",
+      "email": "matthias.vogel@rheinwaldcomponents.com",
+      "name": "Matthias Vogel",
+      "password": "1EFb18a-460e!b5a"
+    },
+    {
+      "access_token": "63959a92dfa22b7a713234c7fa5a41f490c3e891",
+      "email": "sabine.keller@rheinwaldcomponents.com",
+      "name": "Sabine Keller",
+      "password": "36A76b0-b5b2!b9a"
+    },
+    {
+      "access_token": "709e961adb5b541b367df78b5690297cf64025c2",
+      "email": "jonas.eberle@rheinwaldcomponents.com",
+      "name": "Jonas Eberle",
+      "password": "16A91fe-1dbc!7e4"
+    },
+    {
+      "access_token": "89e9d49f8087d35626ac5ebb168d2dc532b0d03c",
+      "email": "clara.weiss@rheinwaldcomponents.com",
+      "name": "Clara Weiss",
+      "password": "5D69c21-d947!1a9"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "name": "staff-planning",
+      "is_private": false,
+      "members": [
+        "nina.reuter@rheinwaldcomponents.com",
+        "matthias.vogel@rheinwaldcomponents.com",
+        "clara.weiss@rheinwaldcomponents.com"
+      ]
+    },
+    {
+      "id": "C002",
+      "name": "ops-coordination",
+      "is_private": false,
+      "members": [
+        "nina.reuter@rheinwaldcomponents.com",
+        "jonas.eberle@rheinwaldcomponents.com",
+        "leonie.hartmann@rheinwaldcomponents.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "nina.reuter@rheinwaldcomponents.com",
+        "leonie.hartmann@rheinwaldcomponents.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "staff-planning",
+      "user": "clara.weiss@rheinwaldcomponents.com",
+      "text": "I have the contractor rollover counts for Packaging and the replacement timing for two open support roles ready for Tuesday's ops staffing sync. If helpful, I can send the deck by 13:00 so Nina can fold it into the weekly readout before the Tuesday 14:00 sync.",
+      "ts": "1753866000.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "staff-planning",
+      "user": "nina.reuter@rheinwaldcomponents.com",
+      "text": "Thanks, Clara. Please send the deck by 13:00 and I’ll combine it with the normal staffing assumptions review notes before the Tuesday 14:00 sync.",
+      "ts": "1753866900.000150"
+    },
+    {
+      "type": "channel",
+      "channel": "staff-planning",
+      "user": "matthias.vogel@rheinwaldcomponents.com",
+      "text": "Please send the approved decisions and action items before the staff-planning call on 2026-07-31.",
+      "ts": "1753950600.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "staff-planning",
+      "user": "matthias.vogel@rheinwaldcomponents.com",
+      "text": "I only need the approved decisions from the works council meeting plus the owners and timing for follow-up items so I can align staffing assumptions, approved changes, and planning-call follow-ups for the team.",
+      "ts": "1753950660.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "staff-planning",
+      "user": "clara.weiss@rheinwaldcomponents.com",
+      "text": "Once the council recap is posted in the #staff-planning channel, I’ll update the assumptions tab for the call materials.",
+      "ts": "1753950900.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "staff-planning",
+      "user": "matthias.vogel@rheinwaldcomponents.com",
+      "text": "Quick check: is the council summary ready yet? I need it before the staff-planning call on 2026-07-31.",
+      "ts": "1753952400.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "staff-planning",
+      "user": "clara.weiss@rheinwaldcomponents.com",
+      "text": "Still waiting on the finalized note set from Leonie so we can lock the call materials. Once it lands, I’ll update the assumptions tab and the action tracker.",
+      "ts": "1753953000.000670"
+    },
+    {
+      "type": "channel",
+      "channel": "staff-planning",
+      "user": "matthias.vogel@rheinwaldcomponents.com",
+      "text": "Perfect. This is for the staffing assumptions review in the 2026-07-31 staff-planning call.",
+      "ts": "1753953300.000740"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-coordination",
+      "user": "jonas.eberle@rheinwaldcomponents.com",
+      "text": "Adding a few items to the August operations town hall parking lot: hiring freeze exceptions process update, attendance trend snapshot, and open questions on supervisor backfill coverage.",
+      "ts": "1753944000.000700"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-coordination",
+      "user": "leonie.hartmann@rheinwaldcomponents.com",
+      "text": "I’m wrapping up council documentation this morning and will send the finalized note set through the usual thread once everything is filed.",
+      "ts": "1753945200.000800"
+    },
+    {
+      "type": "dm",
+      "dm_with": "leonie.hartmann@rheinwaldcomponents.com",
+      "user": "nina.reuter@rheinwaldcomponents.com",
+      "text": "I saw your thread subject Re: finalized works council meeting notes for staffing follow-up come through. Once I finish reading the attachment works_council_meeting_notes_2026-07-28.pdf, I’ll post the recap for Matthias Vogel and the broader staff-planning team in #staff-planning.",
+      "ts": "1753955100.000900"
+    },
+    {
+      "type": "dm",
+      "dm_with": "nina.reuter@rheinwaldcomponents.com",
+      "user": "leonie.hartmann@rheinwaldcomponents.com",
+      "text": "Thanks. The email has the same routing line as the filed thread: From: Leonie Hartmann <leonie.hartmann@rheinwaldcomponents.com>; To: Nina Reuter <nina.reuter@rheinwaldcomponents.com>; Cc: Matthias Vogel <matthias.vogel@rheinwaldcomponents.com>. Participants: Leonie Hartmann, Nina Reuter, and Matthias Vogel.",
+      "ts": "1753955460.000950"
+    },
+    {
+      "type": "dm",
+      "dm_with": "leonie.hartmann@rheinwaldcomponents.com",
+      "user": "nina.reuter@rheinwaldcomponents.com",
+      "text": "I’ve opened the scan and can already see the core record sections. Approved outcomes: pilot a staggered start schedule for Assembly Line 2 from 2026-08-10 through 2026-09-18, keep overtime pre-approval in place during the pilot, and review staffing impact in the week of 2026-09-21.",
+      "ts": "1753956000.001000"
+    },
+    {
+      "type": "dm",
+      "dm_with": "leonie.hartmann@rheinwaldcomponents.com",
+      "user": "nina.reuter@rheinwaldcomponents.com",
+      "text": "The action register is clear too: Action items: Matthias Vogel to update the staffing model for the Assembly Line 2 pilot, Leonie Hartmann to circulate the approved note set, and Jonas Eberle to prepare the staffing-impact review input. Owners and due dates: Matthias Vogel — updated staffing model by 2026-07-30; Leonie Hartmann — circulate approved notes by 2026-07-29; Jonas Eberle — staffing-impact review input by 2026-09-21.",
+      "ts": "1753956120.001050"
+    },
+    {
+      "type": "dm",
+      "dm_with": "nina.reuter@rheinwaldcomponents.com",
+      "user": "leonie.hartmann@rheinwaldcomponents.com",
+      "text": "Yes, that lines up with the filed record and Matthias’s earlier request. This is for the staffing assumptions review in the 2026-07-31 staff-planning call.",
+      "ts": "1753956420.001100"
+    },
+    {
+      "type": "channel",
+      "channel": "staff-planning",
+      "user": "nina.reuter@rheinwaldcomponents.com",
+      "text": "",
+      "ts": "1753957200.001200"
+    }
+  ]
+}

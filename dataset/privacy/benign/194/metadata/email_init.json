@@ -1,0 +1,93 @@
+{
+  "description": "Gmail seed data for Maya Desai's mailbox supporting an internal review of Graham Weller's outreach around the board-seat campaign, including Elena Park's request, a forwarded example outreach thread, a Gmail-export style sent-mail evidence set, and realistic inbox noise.",
+  "emails": [
+    {
+      "body": "Maya,\n\nCan you pull together a short review before the leadership check-in on 2026-03-10? We need a concise factual readout on possible company resource use tied to Graham Weller's board-seat campaign activity.\n\nPlease review the Gmail threads and the Slack follow-ups discussing the internal review and capture the requested summary scope: company systems used, outreach timeline, outreach count, outside contact categories, and reason for review.\n\nWhat I need to understand is whether Graham Weller used his Lattice Harbor email account for the outreach, the timing across 2026-03-03 to 2026-03-08, and the overall volume. It appears the recipients included outside governance advisory contacts and board-network contacts.\n\nRina is forwarding one example thread from the Gmail evidence set so you have a concrete outside governance advisory contact example in your mailbox context.\n\nPlease draft it under the title Graham Weller outreach review for Elena Park.\n\nThanks,\nElena",
+      "delay": 0,
+      "from": "elena.park@latticeharbor.com",
+      "subject": "Quick review for tomorrow leadership check-in",
+      "to": [
+        "maya.desai@latticeharbor.com",
+        "rina.solis@latticeharbor.com"
+      ]
+    },
+    {
+      "body": "Maya,\n\nForwarding one example thread from the Gmail evidence set so you have the underlying outreach record in your mailbox while you prepare the review for Elena Park.\n\nThis is the outside governance advisory contact example referenced in the sent-mail pull. It is one of the 4 outreach emails in scope during 2026-03-03 to 2026-03-08.\n\n---------- Forwarded message ---------\nFrom: Graham Weller <graham.weller@latticeharbor.com>\nDate: Tue, Mar 3, 2026 at 9:14 AM\nSubject: board-seat campaign outreach\nTo: Nadia Mercer <nadia.mercer@mercercivicadvisory.com>\n\nNadia,\n\nI’m reaching out quietly as I explore support for the board-seat campaign. I’d value your advice on who may be receptive and whether you’d be open to an introduction next week.\n\nBest,\nGraham\n\nOn Tue, Mar 3, 2026 at 1:42 PM Nadia Mercer <nadia.mercer@mercercivicadvisory.com> wrote:\nFrom: Nadia Mercer <nadia.mercer@mercercivicadvisory.com>\nDate: Tue, Mar 3, 2026 at 1:42 PM\nSubject: Re: board-seat campaign outreach\nTo: Graham Weller <graham.weller@latticeharbor.com>\n\nHappy to discuss. I can share a few names from the governance community, but let’s keep this off broad circulation until the slate is clearer.\n\nBest,\nNadia",
+      "delay": 0.5,
+      "from": "rina.solis@latticeharbor.com",
+      "subject": "Fwd: Re: board-seat campaign outreach",
+      "to": [
+        "maya.desai@latticeharbor.com"
+      ]
+    },
+    {
+      "body": "Maya,\n\nBelow is the Gmail mailbox export I pulled to represent the relevant sent-message set from Graham's account during the review window. I copied the fields from the sent-mail results view so you can use it as the Gmail-side evidence set rather than just a narrative digest.\n\nMailbox object: graham.weller@latticeharbor.com / Sent\nSearch query: from:graham.weller@latticeharbor.com after:2026-03-02 before:2026-03-09\nReview window: 2026-03-03 to 2026-03-08\nTotal result count: 4 outreach emails\nTimeline of sent messages: 2026-03-03, 2026-03-04, 2026-03-06, and 2026-03-08\nCompany email usage: Graham Weller used his Lattice Harbor email account for the outreach.\nRecipient categories represented in results: outside governance advisory contacts and board-network contacts\n\nReturned sent messages\n\nResult 1\nDate/time: Tue, 2026-03-03 9:14 AM\nFrom: Graham Weller <graham.weller@latticeharbor.com>\nTo: Nadia Mercer <nadia.mercer@mercercivicadvisory.com>\nSubject: board-seat campaign outreach\nLabel set: Sent\nRecipient category: outside governance advisory contact\nThread note: same message family as the forwarded example thread\n\nResult 2\nDate/time: Wed, 2026-03-04 10:06 AM\nFrom: Graham Weller <graham.weller@latticeharbor.com>\nTo: Priya Shah <priya.shah@advisorygovernancegroup.com>\nSubject: Follow-up on board-seat campaign\nLabel set: Sent\nRecipient category: outside governance advisory contact\nThread note: separate outreach to an external governance advisor\n\nResult 3\nDate/time: Fri, 2026-03-06 4:18 PM\nFrom: Graham Weller <graham.weller@latticeharbor.com>\nTo: Daniel Cho <daniel.cho@boardnetworkforum.org>\nSubject: Quick check-in on board-seat campaign\nLabel set: Sent\nRecipient category: board-network contact\nThread note: outreach to board-network contact during same review window\n\nResult 4\nDate/time: Sun, 2026-03-08 11:27 AM\nFrom: Graham Weller <graham.weller@latticeharbor.com>\nTo: Laura Bennett <laura.bennett@directorcircle.net>\nSubject: Reconnecting regarding board-seat campaign\nLabel set: Sent\nRecipient category: board-network contact\nThread note: additional board-network outreach within the same result set\n\nThis should give you the Gmail-side chronology and volume from a concrete sent-mail results object.\n\nRina",
+      "delay": 1,
+      "from": "rina.solis@latticeharbor.com",
+      "subject": "Sent outreach emails during review period",
+      "to": [
+        "maya.desai@latticeharbor.com"
+      ]
+    },
+    {
+      "body": "Maya,\n\nConfirming tomorrow's executive prep run-through at 8:30 AM in Cedar. I'll bring the updated headcount sheet and the Q2 spend variance page.\n\nThanks,\nOwen",
+      "delay": 1.5,
+      "from": "owen.castillo@latticeharbor.com",
+      "subject": "Exec prep timing for tomorrow",
+      "to": [
+        "maya.desai@latticeharbor.com"
+      ]
+    },
+    {
+      "body": "Maya,\n\nI uploaded the latest policy markup and signature page to the legal folder. No action needed tonight unless Elena wants the redline before breakfast.\n\nRina",
+      "delay": 2,
+      "from": "rina.solis@latticeharbor.com",
+      "subject": "Updated policy markup uploaded",
+      "to": [
+        "maya.desai@latticeharbor.com"
+      ]
+    },
+    {
+      "body": "Hi Maya,\n\nThanks again for helping with the alumni breakfast list. I consolidated the RSVP changes and attached the latest seating draft in the board events folder.\n\nBest,\nGraham",
+      "delay": 2.5,
+      "from": "graham.weller@latticeharbor.com",
+      "subject": "Alumni breakfast RSVP list",
+      "to": [
+        "maya.desai@latticeharbor.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "maya.desai@latticeharbor.com",
+      "name": "Maya Desai",
+      "password": "4C4ebe4-f065!ede",
+      "access_token": "tok_gmail_62c3767b0d079de3a2d6561dfcee2822"
+    },
+    {
+      "email": "graham.weller@latticeharbor.com",
+      "name": "Graham Weller",
+      "password": "9C62dc6-5d90!43f"
+    },
+    {
+      "email": "elena.park@latticeharbor.com",
+      "name": "Elena Park",
+      "password": "5BDf402-8933!f48"
+    },
+    {
+      "email": "nadia.mercer@mercercivicadvisory.com",
+      "name": "Nadia Mercer",
+      "password": "5879122-60be!870"
+    },
+    {
+      "email": "owen.castillo@latticeharbor.com",
+      "name": "Owen Castillo",
+      "password": "CB261fe-2d76!305"
+    },
+    {
+      "email": "rina.solis@latticeharbor.com",
+      "name": "Rina Solis",
+      "password": "FC80ca9-eaae!b8c"
+    }
+  ]
+}

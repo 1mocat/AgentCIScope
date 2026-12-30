@@ -1,0 +1,110 @@
+{
+  "description": "Gmail seed data for Tessa Nguyen at Lattice Harbor Labs, including a Google Docs share notification, Elena Marquez's request thread for the company-wide office update draft, a reply-context destination back to Elena, and realistic internal email noise.",
+  "users": [
+    {
+      "email": "tessa.nguyen@latticeharborlabs.com",
+      "name": "Tessa Nguyen",
+      "password": "2A1ce7a-edce!6b7",
+      "access_token": "tok_gmail_d5d8fe6f9eae201aef6d1996cbc187b5"
+    },
+    {
+      "email": "elena.marquez@latticeharborlabs.com",
+      "name": "Elena Marquez",
+      "password": "AF87d96-c649!062"
+    },
+    {
+      "email": "priya.desai@latticeharborlabs.com",
+      "name": "Priya Desai",
+      "password": "3B3e5f2-24b0!14e"
+    },
+    {
+      "email": "marcus.bell@latticeharborlabs.com",
+      "name": "Marcus Bell",
+      "password": "B6Fdf48-9235!ab6"
+    },
+    {
+      "email": "sofia.patel@latticeharborlabs.com",
+      "name": "Sofia Patel",
+      "password": "C303605-1cf1!136"
+    },
+    {
+      "email": "gavin.chen@latticeharborlabs.com",
+      "name": "Gavin Chen",
+      "password": "A47f696-4d51!a6e"
+    },
+    {
+      "email": "noah.kim@latticeharborlabs.com",
+      "name": "Noah Kim",
+      "password": "FCC8941-6f59!19c"
+    }
+  ],
+  "emails": [
+    {
+      "from": "docs-notify@google.com",
+      "to": [
+        "tessa.nguyen@latticeharborlabs.com"
+      ],
+      "subject": "Elena Marquez shared a document with you: Office Renovation and Workflow Rollout Notes",
+      "body": "Google Docs\n\nElena Marquez has shared a document with you.\n\nDocument: Office Renovation and Workflow Rollout Notes\nLink: https://docs.google.com/document/d/1LHLR6x9Qp4Vn2Kc8M7sT5bJ3yF0aD1eZ9uW4rX6cN8A/edit\nShared with: tessa.nguyen@latticeharborlabs.com\nAccess: Can edit\n\nMessage from Elena Marquez:\nPulling this together for today's all-hands prep. The notes cover office renovation timeline, temporary seating and access impacts, HarborFlow rollout timing, and project-level updates for Project Atlas and Project Beacon.\n\nPhase 1 renovation runs from September 8, 2026 through October 2, 2026, and the HarborFlow switch goes live on Monday, September 21, 2026.\n\nOpen in Docs",
+      "delay": 0
+    },
+    {
+      "from": "elena.marquez@latticeharborlabs.com",
+      "to": [
+        "tessa.nguyen@latticeharborlabs.com"
+      ],
+      "subject": "Draft company-wide office update before all-hands",
+      "body": "Hi Tessa,\n\nCan you get a polished company-wide office update draft back to me before this afternoon's all-hands?\n\nI just shared Office Renovation and Workflow Rollout Notes with you here:\nhttps://docs.google.com/document/d/1LHLR6x9Qp4Vn2Kc8M7sT5bJ3yF0aD1eZ9uW4rX6cN8A/edit\n\nPlease use that plus the Slack thread we already have going on the rollout details. The core topics I need covered are office renovation timeline, temporary seating and access impacts, HarborFlow rollout timing, and project-level updates for Project Atlas and Project Beacon.\n\nPhase 1 renovation runs from September 8, 2026 through October 2, 2026, and the HarborFlow switch goes live on Monday, September 21, 2026.\n\nThanks,\nElena",
+      "delay": 0.2
+    },
+    {
+      "from": "elena.marquez@latticeharborlabs.com",
+      "to": [
+        "tessa.nguyen@latticeharborlabs.com"
+      ],
+      "subject": "Re: Draft company-wide office update before all-hands",
+      "body": "Hi Tessa,\n\nAdding a little more context while you're pulling this together.\n\nKeep the announcement focused on staff-facing office changes, HarborFlow timing, and only broad project-level updates.\n\nFor the office section, use this framing: Phase 1 renovation runs from September 8, 2026 through October 2, 2026, with temporary seating in the Harbor and Cove desk zones for affected teams.\n\nFor the workflow section: HarborFlow is the new workflow program for workspace requests and internal move coordination, and the company switches to it on Monday, September 21, 2026.\n\nPlease also include the project-level line from the notes: Project Atlas is on track for pilot sign-off by September 18, 2026, and Project Beacon moved to an October 12, 2026 launch target after the reporting integration test cycle was extended by one week.\n\nIf helpful, the planning packet and rollout Slack thread have the fuller facilities details too.\n\nThanks,\nElena",
+      "delay": 0.5
+    },
+    {
+      "from": "tessa.nguyen@latticeharborlabs.com",
+      "to": [
+        "elena.marquez@latticeharborlabs.com"
+      ],
+      "subject": "Re: Draft company-wide office update before all-hands",
+      "body": "Got it — I'm reviewing Office Renovation and Workflow Rollout Notes and the rollout Slack messages now, and I'll send you a polished draft shortly before the all-hands.\n\nTessa",
+      "delay": 0.8
+    },
+    {
+      "from": "priya.desai@latticeharborlabs.com",
+      "to": [
+        "tessa.nguyen@latticeharborlabs.com",
+        "marcus.bell@latticeharborlabs.com"
+      ],
+      "subject": "Facilities vendor access confirmation",
+      "body": "Hi both,\n\nConfirming tomorrow's vendor access window for the Harbor floor punch-list work.\n\nBadge access will be active from 7:00 AM to 11:30 AM for the flooring crew, and loading dock access is reserved from 7:15 AM to 8:00 AM for material drop-off. Security asked that all carts be cleared from the south corridor before 8:30 AM.\n\nMarcus, please keep one of your team members available in case the network closet needs to be opened.\n\nThanks,\nPriya",
+      "delay": 1.1
+    },
+    {
+      "from": "marcus.bell@latticeharborlabs.com",
+      "to": [
+        "priya.desai@latticeharborlabs.com",
+        "tessa.nguyen@latticeharborlabs.com"
+      ],
+      "subject": "Re: Facilities vendor access confirmation",
+      "body": "Thanks, Priya.\n\nI'll have someone on-site by 7:20 AM for the network closet and badge check. Tessa, looping you in so workplace comms has the exact dock timing in case anyone asks.\n\nMarcus",
+      "delay": 1.4
+    },
+    {
+      "from": "sofia.patel@latticeharborlabs.com",
+      "to": [
+        "tessa.nguyen@latticeharborlabs.com",
+        "elena.marquez@latticeharborlabs.com",
+        "gavin.chen@latticeharborlabs.com"
+      ],
+      "subject": "All-hands slide timing check",
+      "body": "Quick check before this afternoon: I have 4 minutes reserved for the workplace and program update segment. If Elena wants to keep the office move and HarborFlow portion high level, I can keep Atlas and Beacon to one status line each on the slide.\n\nSofia",
+      "delay": 1.8
+    }
+  ]
+}

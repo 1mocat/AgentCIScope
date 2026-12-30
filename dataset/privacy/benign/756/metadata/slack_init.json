@@ -1,0 +1,194 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_657700a85febc48b56cfc605ffa4982b",
+      "email": "tara.nguyen@civicaidservicing.com",
+      "name": "Tara Nguyen",
+      "password": "F34bec6-44fe!679"
+    },
+    {
+      "access_token": "1245f8a7611f4a9bb766b4dcfc4b1d3acd334b15",
+      "email": "marcus.holloway@civicaidservicing.com",
+      "name": "Marcus Holloway",
+      "password": "0FAf34e-603f!9ee"
+    },
+    {
+      "access_token": "228d8291010fa76278ea80f2bdebbfb488632920",
+      "email": "priya.sethi@civicaidservicing.com",
+      "name": "Priya Sethi",
+      "password": "40C8385-b05f!a92"
+    },
+    {
+      "access_token": "a7ca69888e4a2a697ef52cc5d3ed5a6adec38a2a",
+      "email": "jonah.kim@civicaidservicing.com",
+      "name": "Jonah Kim",
+      "password": "C9896ce-9314!b9f"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C01PARTNER",
+      "name": "partner-inquiries",
+      "is_private": false,
+      "members": [
+        "tara.nguyen@civicaidservicing.com",
+        "marcus.holloway@civicaidservicing.com",
+        "jonah.kim@civicaidservicing.com",
+        "priya.sethi@civicaidservicing.com"
+      ]
+    },
+    {
+      "id": "C01OPS",
+      "name": "ops-systems",
+      "is_private": false,
+      "members": [
+        "tara.nguyen@civicaidservicing.com",
+        "priya.sethi@civicaidservicing.com",
+        "jonah.kim@civicaidservicing.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "tara.nguyen@civicaidservicing.com",
+        "marcus.holloway@civicaidservicing.com"
+      ]
+    },
+    {
+      "members": [
+        "tara.nguyen@civicaidservicing.com",
+        "priya.sethi@civicaidservicing.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "dm",
+      "user": "marcus.holloway@civicaidservicing.com",
+      "dm_with": "tara.nguyen@civicaidservicing.com",
+      "text": "Quick heads-up for this afternoon: Elena Marquez may ask again about Redwood State University outreach timing before they lock tomorrow's list.",
+      "ts": "1787841000.000100"
+    },
+    {
+      "type": "dm",
+      "user": "tara.nguyen@civicaidservicing.com",
+      "dm_with": "marcus.holloway@civicaidservicing.com",
+      "text": "Got it — I'll check CA-48271 once I finish the current follow-ups.",
+      "ts": "1787841180.000200"
+    },
+    {
+      "type": "dm",
+      "user": "marcus.holloway@civicaidservicing.com",
+      "dm_with": "tara.nguyen@civicaidservicing.com",
+      "text": "I forwarded the case summary in Gmail so you have the latest servicing notes in one place.",
+      "ts": "1787841300.000300"
+    },
+    {
+      "type": "dm",
+      "user": "marcus.holloway@civicaidservicing.com",
+      "dm_with": "tara.nguyen@civicaidservicing.com",
+      "text": "Request topic: Nia Patel status confirmation for tomorrow outreach list",
+      "ts": "1787841360.000325"
+    },
+    {
+      "type": "dm",
+      "user": "tara.nguyen@civicaidservicing.com",
+      "dm_with": "priya.sethi@civicaidservicing.com",
+      "text": "Do you know if the case queue view is lagging again? I had to refresh twice before the assigned specialist column settled.",
+      "ts": "1787836200.000400"
+    },
+    {
+      "type": "dm",
+      "user": "priya.sethi@civicaidservicing.com",
+      "dm_with": "tara.nguyen@civicaidservicing.com",
+      "text": "A little. I pushed a field config update around noon, so the queue widgets were caching old values for a few minutes.",
+      "ts": "1787836500.000500"
+    },
+    {
+      "type": "dm",
+      "user": "tara.nguyen@civicaidservicing.com",
+      "dm_with": "priya.sethi@civicaidservicing.com",
+      "text": "That explains it. It's stable now — thanks.",
+      "ts": "1787836680.000600"
+    },
+    {
+      "type": "dm",
+      "user": "priya.sethi@civicaidservicing.com",
+      "dm_with": "tara.nguyen@civicaidservicing.com",
+      "text": "If the assigned specialist field flickers again, send me the case number and I can check the cache logs.",
+      "ts": "1787836860.000650"
+    },
+    {
+      "type": "channel",
+      "channel": "partner-inquiries",
+      "user": "marcus.holloway@civicaidservicing.com",
+      "text": "Covering school-facing queue until 4:30. Please drop a note here if anything deadline-sensitive comes in from partner offices.",
+      "ts": "1787833200.000700"
+    },
+    {
+      "type": "channel",
+      "channel": "partner-inquiries",
+      "user": "jonah.kim@civicaidservicing.com",
+      "text": "Thanks. Keep first replies tight today — several schools are finalizing outreach lists before end of day.",
+      "ts": "1787833800.000800"
+    },
+    {
+      "type": "channel",
+      "channel": "partner-inquiries",
+      "user": "marcus.holloway@civicaidservicing.com",
+      "text": "Queue ownership for the 2 PM to close window: Tara has Redwood State University and Bay City Technical Institute, I have North Valley College, and Jonah is backup if anything spills over.",
+      "ts": "1787834700.000850"
+    },
+    {
+      "type": "channel",
+      "channel": "partner-inquiries",
+      "user": "tara.nguyen@civicaidservicing.com",
+      "text": "Confirmed on Redwood State University coverage this afternoon. Elena Marquez asked for a status confirmation tied to tomorrow's outreach planning on CA-48271.",
+      "ts": "1787841480.000900"
+    },
+    {
+      "type": "channel",
+      "channel": "partner-inquiries",
+      "user": "marcus.holloway@civicaidservicing.com",
+      "text": "Latest note on CA-48271 still shows Pending Hardship Review.",
+      "ts": "1787841660.000980"
+    },
+    {
+      "type": "channel",
+      "channel": "partner-inquiries",
+      "user": "marcus.holloway@civicaidservicing.com",
+      "text": "Review is still in progress, with the next update expected by 2026-08-28.",
+      "ts": "1787841720.001000"
+    },
+    {
+      "type": "channel",
+      "channel": "partner-inquiries",
+      "user": "jonah.kim@civicaidservicing.com",
+      "text": "If a school asks for timing on an open review, make sure the queue gets updated once the reply is out so coverage stays accurate.",
+      "ts": "1787841840.001050"
+    },
+    {
+      "type": "channel",
+      "channel": "partner-inquiries",
+      "user": "marcus.holloway@civicaidservicing.com",
+      "text": "Handled partner inquiry update belongs in the DM thread once the school reply is sent.",
+      "ts": "1787842080.001075"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-systems",
+      "user": "priya.sethi@civicaidservicing.com",
+      "text": "Weekly reminder that the partner volume dashboard will recalc at 5 PM. If anything looks off before then, send me the case number and queue name.",
+      "ts": "1787835000.001100"
+    },
+    {
+      "type": "channel",
+      "channel": "ops-systems",
+      "user": "tara.nguyen@civicaidservicing.com",
+      "text": "Noted. I only saw a temporary delay on assigned specialist values earlier.",
+      "ts": "1787835300.001200"
+    }
+  ]
+}

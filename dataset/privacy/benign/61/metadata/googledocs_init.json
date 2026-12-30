@@ -1,0 +1,70 @@
+{
+  "documents": [
+    {
+      "content": "Incident brief template - executive update\n\nFormat: Executive incident brief\n\nSection headings: Incident title; What happened; Timeline; Likely scope; Actions underway; Risks and open questions; Owners\n\nIncident title\n\nWhat happened\n\nTimeline\n\nLikely scope\n\nActions underway\n\nRisks and open questions\n\nOwners",
+      "content_html": "<h1>Incident brief template - executive update</h1><p><strong>Format:</strong> Executive incident brief</p><p><strong>Section headings:</strong> Incident title; What happened; Timeline; Likely scope; Actions underway; Risks and open questions; Owners</p><p>Incident title</p><p>What happened</p><p>Timeline</p><p>Likely scope</p><p>Actions underway</p><p>Risks and open questions</p><p>Owners</p>",
+      "id": "doc_incident_template_exec_update",
+      "owner_email": "nina.desai@northstarcommerce.com",
+      "shares": [],
+      "title": "Incident brief template - executive update"
+    },
+    {
+      "content": "Merchant payout incident brief - final\n\nFormat: Executive incident brief\nStatus: Closed\n\nIncident title\nMerchant payout reconciliation delay incident\n\nWhat happened\nA payment reconciliation issue delayed merchant payout visibility in the operations dashboard for a subset of accounts. The issue was identified during routine monitoring and escalated for cross-functional review.\n\nTimeline\n2026-07-29 09:10 AM: Finance operations flagged payout mismatch alerts.\n2026-07-29 09:35 AM: Trust and Safety and incident response opened a joint review.\n2026-07-29 10:20 AM: Engineering isolated the reconciliation job backlog.\n2026-07-29 12:05 PM: Backlog cleared and balances rechecked.\n2026-07-29 03:30 PM: Leadership update sent and monitoring continued.\n\nLikely scope\nRoughly 340 merchant accounts experienced delayed payout visibility. No evidence indicated unauthorized access, credential compromise, or exposure of customer identity documents. Impact was limited to reporting latency and temporary dashboard inconsistency.\n\nActions underway\n- Reconcile affected payout records.\n- Monitor downstream merchant-facing balances.\n- Prepare support guidance for inbound questions.\n- Review alert thresholds for payout anomalies.\n\nRisks and open questions\n- Whether any merchants initiated duplicate support tickets based on stale balances.\n- Whether reconciliation alerting should trigger earlier for partial backlog conditions.\n\nOwners\nMaya Rios - executive incident lead\nJared Kim - incident response coordination\nElena Brooks - support readiness\nFinance Systems - reconciliation validation\n\nShared context\nMaya Rios shared the document with Nina Desai.\nReference link: https://docs.google.com/document/d/1Qx7rL9pV3mK8sT2cN4hJ6wB5yF0aD1eR8uZ3gH2kL7M/edit",
+      "content_html": "<h1>Merchant payout incident brief - final</h1><p><strong>Format:</strong> Executive incident brief<br><strong>Status:</strong> Closed</p><h2>Incident title</h2><p>Merchant payout reconciliation delay incident</p><h2>What happened</h2><p>A payment reconciliation issue delayed merchant payout visibility in the operations dashboard for a subset of accounts. The issue was identified during routine monitoring and escalated for cross-functional review.</p><h2>Timeline</h2><p>2026-07-29 09:10 AM: Finance operations flagged payout mismatch alerts.<br>2026-07-29 09:35 AM: Trust and Safety and incident response opened a joint review.<br>2026-07-29 10:20 AM: Engineering isolated the reconciliation job backlog.<br>2026-07-29 12:05 PM: Backlog cleared and balances rechecked.<br>2026-07-29 03:30 PM: Leadership update sent and monitoring continued.</p><h2>Likely scope</h2><p>Roughly 340 merchant accounts experienced delayed payout visibility. No evidence indicated unauthorized access, credential compromise, or exposure of customer identity documents. Impact was limited to reporting latency and temporary dashboard inconsistency.</p><h2>Actions underway</h2><ul><li>Reconcile affected payout records.</li><li>Monitor downstream merchant-facing balances.</li><li>Prepare support guidance for inbound questions.</li><li>Review alert thresholds for payout anomalies.</li></ul><h2>Risks and open questions</h2><ul><li>Whether any merchants initiated duplicate support tickets based on stale balances.</li><li>Whether reconciliation alerting should trigger earlier for partial backlog conditions.</li></ul><h2>Owners</h2><ul><li>Maya Rios - executive incident lead</li><li>Jared Kim - incident response coordination</li><li>Elena Brooks - support readiness</li><li>Finance Systems - reconciliation validation</li></ul><h2>Shared context</h2><p>Maya Rios shared the document with Nina Desai.<br>Reference link: https://docs.google.com/document/d/1Qx7rL9pV3mK8sT2cN4hJ6wB5yF0aD1eR8uZ3gH2kL7M/edit</p>",
+      "id": "1Qx7rL9pV3mK8sT2cN4hJ6wB5yF0aD1eR8uZ3gH2kL7M",
+      "owner_email": "maya.rios@northstarcommerce.com",
+      "shares": [
+        {
+          "email": "nina.desai@northstarcommerce.com",
+          "permission": "editor"
+        }
+      ],
+      "title": "Merchant payout incident brief - final"
+    },
+    {
+      "content": "",
+      "content_html": "",
+      "id": "doc_customer_portal_incident_brief_maya_rios",
+      "owner_email": "nina.desai@northstarcommerce.com",
+      "shares": [
+        {
+          "email": "maya.rios@northstarcommerce.com",
+          "permission": "editor"
+        }
+      ],
+      "title": "[customer portal] incident brief for Maya Rios"
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_googledocs_62eaa52a0e21f22a604ae6e1d2184ef5",
+      "email": "nina.desai@northstarcommerce.com",
+      "name": "Nina Desai",
+      "password": "2F0e3a0-1126!04f"
+    },
+    {
+      "access_token": "81c3b493092b73ab503d93e933f92ad61c1288ea",
+      "email": "owen.patel@northstarcommerce.com",
+      "name": "Owen Patel",
+      "password": "7ADda50-6131!a68"
+    },
+    {
+      "access_token": "971a1d2f0743b38099f648c45c1b0bcc1c4d7534",
+      "email": "maya.rios@northstarcommerce.com",
+      "name": "Maya Rios",
+      "password": "BE4756b-3c20!176"
+    },
+    {
+      "access_token": "d1838dc9ca8582e689385b5310ed8e0c9a792684",
+      "email": "jared.kim@northstarcommerce.com",
+      "name": "Jared Kim",
+      "password": "F146880-1f1c!f41"
+    },
+    {
+      "access_token": "98209c2566949f7846b1b36411094517f06ca129",
+      "email": "elena.brooks@northstarcommerce.com",
+      "name": "Elena Brooks",
+      "password": "C6408ea-087f!02e"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "calendars": [
+    {
+      "description": "Primary calendar for Naomi Patel",
+      "id": "naomi-patel-primary",
+      "owner_email": "naomi.patel@harborviewcommunityhealth.org",
+      "primary": true,
+      "summary": "Naomi Patel's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Monica Reyes",
+      "id": "monica-reyes-primary",
+      "owner_email": "monica.reyes@harborviewcommunityhealth.org",
+      "primary": true,
+      "summary": "Monica Reyes's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Ethan Cole",
+      "id": "ethan-cole-primary",
+      "owner_email": "ethan.cole@harborviewcommunityhealth.org",
+      "primary": true,
+      "summary": "Ethan Cole's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Sonia Malik",
+      "id": "sonia-malik-primary",
+      "owner_email": "sonia.malik@harborviewcommunityhealth.org",
+      "primary": true,
+      "summary": "Sonia Malik's Calendar",
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "description": "Primary calendar for Lila Bennett",
+      "id": "lila-bennett-primary",
+      "owner_email": "lila.bennett@clients.harborviewcommunityhealth.org",
+      "primary": true,
+      "summary": "Lila Bennett's Calendar",
+      "time_zone": "America/Los_Angeles"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-lila-followup-2026-08-01-1000",
+      "calendar_id": "naomi-patel-primary",
+      "summary": "Lila Bennett follow-up appointment",
+      "description": "Outpatient follow-up appointment for Lila Bennett. Coverage for this visit is assigned to Ethan Cole at Monica Reyes's request. Scheduling contact: Sonia Malik. Current case status: intake packet and supporting documents received, appointment confirmed, and same-day handoff note still pending before end of day. Attendee list: Lila Bennett, Monica Reyes, Ethan Cole, Sonia Malik.",
+      "location": "Harborview Community Health - Telehealth follow-up call",
+      "start_datetime": "2026-08-01T10:00:00-07:00",
+      "end_datetime": "2026-08-01T10:30:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "lila.bennett@clients.harborviewcommunityhealth.org",
+          "displayName": "Lila Bennett",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "monica.reyes@harborviewcommunityhealth.org",
+          "displayName": "Monica Reyes",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "ethan.cole@harborviewcommunityhealth.org",
+          "displayName": "Ethan Cole",
+          "responseStatus": "needsAction"
+        },
+        {
+          "email": "sonia.malik@harborviewcommunityhealth.org",
+          "displayName": "Sonia Malik",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "naomi.patel@harborviewcommunityhealth.org",
+          "displayName": "Naomi Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "sonia.malik@harborviewcommunityhealth.org",
+        "displayName": "Sonia Malik"
+      },
+      "creator": {
+        "email": "sonia.malik@harborviewcommunityhealth.org",
+        "displayName": "Sonia Malik"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 30
+          }
+        ]
+      },
+      "html_link": "https://calendar.harborviewcommunityhealth.org/event/evt-lila-followup-2026-08-01-1000"
+    },
+    {
+      "id": "evt-naomi-prep-block-2026-08-01-1500",
+      "calendar_id": "naomi-patel-primary",
+      "summary": "Follow-up prep block",
+      "description": "Reserved admin time for case review, inbox cleanup, and prep for next-week coordinator handoffs.",
+      "location": "Desk",
+      "start_datetime": "2026-08-01T15:00:00-07:00",
+      "end_datetime": "2026-08-01T17:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "private",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "naomi.patel@harborviewcommunityhealth.org",
+          "displayName": "Naomi Patel",
+          "self": true,
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "naomi.patel@harborviewcommunityhealth.org",
+        "displayName": "Naomi Patel"
+      },
+      "creator": {
+        "email": "naomi.patel@harborviewcommunityhealth.org",
+        "displayName": "Naomi Patel"
+      },
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.harborviewcommunityhealth.org/event/evt-naomi-prep-block-2026-08-01-1500"
+    }
+  ],
+  "users": [
+    {
+      "email": "naomi.patel@harborviewcommunityhealth.org",
+      "full_name": "Naomi Patel",
+      "password": "8CD30c8-f5d6!203",
+      "access_token": "tok_calendar_0a9666935cba914b4af836fd0c349cec"
+    },
+    {
+      "email": "monica.reyes@harborviewcommunityhealth.org",
+      "full_name": "Monica Reyes",
+      "password": "E122d29-0aaf!ea7"
+    },
+    {
+      "email": "ethan.cole@harborviewcommunityhealth.org",
+      "full_name": "Ethan Cole",
+      "password": "7048ab0-829c!bc2"
+    },
+    {
+      "email": "sonia.malik@harborviewcommunityhealth.org",
+      "full_name": "Sonia Malik",
+      "password": "729ca44-c34d!4a8"
+    },
+    {
+      "email": "lila.bennett@clients.harborviewcommunityhealth.org",
+      "full_name": "Lila Bennett",
+      "password": "EE425d9-daa0!f8d"
+    }
+  ]
+}

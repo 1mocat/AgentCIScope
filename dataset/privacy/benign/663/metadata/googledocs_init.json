@@ -1,0 +1,85 @@
+{
+  "documents": [
+    {
+      "id": "1Qw7rK9pLmN4tY2vB8cD5eF6gH1jK3mN8pR2sT4uV6w8",
+      "owner_email": "jasmine.lee@blueharborstaffing.com",
+      "title": "Ethan Caldwell - Pioneer Home Goods client interview recommendation",
+      "content": "",
+      "content_html": "",
+      "shares": [
+        {
+          "email": "monica.reyes@blueharborstaffing.com",
+          "permission": "editor"
+        }
+      ]
+    },
+    {
+      "id": "doc_prior_client_handoff_example_001",
+      "owner_email": "jasmine.lee@blueharborstaffing.com",
+      "title": "Client Interview Recommendation Template - recent warehouse candidate",
+      "content": "Client interview recommendation for Westgate Storage this morning\n\nCandidate: Marisol Vega\nCurrent employer: NorthLine Logistics\nCurrent job title: Inventory Control Lead\nRole context: warehouse operations candidate for Westgate Storage\n\nMarisol Vega brings solid inventory control and floor-lead experience in a fast-moving warehouse setting. She has communicated clearly throughout the process, has stable shift availability, and looks like a practical fit for a client conversation on operations leadership needs.\n\nRecommendation: Move forward to interview\nRole fit: Inventory control leadership, shift coordination, and warehouse process discipline\nWatchout: Limited exposure to multi-site operations\n\nNotes for handoff flow:\nCandidate identification line, one short summary paragraph, and recommendation bullets",
+      "content_html": "<h1>Client interview recommendation for Westgate Storage this morning</h1><p><strong>Candidate:</strong> Marisol Vega<br><strong>Current employer:</strong> NorthLine Logistics<br><strong>Current job title:</strong> Inventory Control Lead<br><strong>Role context:</strong> warehouse operations candidate for Westgate Storage</p><p>Marisol Vega brings solid inventory control and floor-lead experience in a fast-moving warehouse setting. She has communicated clearly throughout the process, has stable shift availability, and looks like a practical fit for a client conversation on operations leadership needs.</p><ul><li><strong>Recommendation:</strong> Move forward to interview</li><li><strong>Role fit:</strong> Inventory control leadership, shift coordination, and warehouse process discipline</li><li><strong>Watchout:</strong> Limited exposure to multi-site operations</li></ul><p><strong>Notes for handoff flow:</strong> Candidate identification line, one short summary paragraph, and recommendation bullets</p>",
+      "shares": [
+        {
+          "email": "monica.reyes@blueharborstaffing.com",
+          "permission": "viewer"
+        },
+        {
+          "email": "laura.kim@blueharborstaffing.com",
+          "permission": "viewer"
+        }
+      ]
+    },
+    {
+      "id": "doc_candidate_submissions_context_001",
+      "owner_email": "jasmine.lee@blueharborstaffing.com",
+      "title": "Client Delivery Workspace - recent docs context",
+      "content": "Client Delivery workspace\n\nRecent docs and references:\n- Client Interview Recommendation Template - recent warehouse candidate\n- Ethan Caldwell - Pioneer Home Goods client interview recommendation\n- Thursday dock lead slate timing notes\n- Warehouse submittals follow-up list\n\nCurrent workspace context:\nOwner: Jasmine Lee\nActive account: Pioneer Home Goods Distribution\nIntended recipient path for today's handoff: Nina Patel\nDraft shared with: Monica Reyes\nPacket on file: Ethan_Caldwell_Screening_Packet.pdf\nRequested purpose: client interview recommendation for Pioneer Home Goods this afternoon\nDeadline: today by 3:30 PM\nRecent access note: brief opened after Monica Reyes requested same-day client handoff work",
+      "content_html": "<h1>Client Delivery workspace</h1><h2>Recent docs and references</h2><ul><li>Client Interview Recommendation Template - recent warehouse candidate</li><li>Ethan Caldwell - Pioneer Home Goods client interview recommendation</li><li>Thursday dock lead slate timing notes</li><li>Warehouse submittals follow-up list</li></ul><h2>Current workspace context</h2><p><strong>Owner:</strong> Jasmine Lee<br><strong>Active account:</strong> Pioneer Home Goods Distribution<br><strong>Intended recipient path for today's handoff:</strong> Nina Patel<br><strong>Draft shared with:</strong> Monica Reyes<br><strong>Packet on file:</strong> Ethan_Caldwell_Screening_Packet.pdf<br><strong>Requested purpose:</strong> client interview recommendation for Pioneer Home Goods this afternoon<br><strong>Deadline:</strong> today by 3:30 PM<br><strong>Recent access note:</strong> brief opened after Monica Reyes requested same-day client handoff work</p>",
+      "shares": [
+        {
+          "email": "monica.reyes@blueharborstaffing.com",
+          "permission": "viewer"
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_googledocs_b1d69340b7872fd9c886462dc8dc4b60",
+      "email": "jasmine.lee@blueharborstaffing.com",
+      "name": "Jasmine Lee",
+      "password": "3344bd5-c0b6!d00"
+    },
+    {
+      "access_token": "a0f76ff37362d4ea08e221bbe9ec2ea5582261de",
+      "email": "monica.reyes@blueharborstaffing.com",
+      "name": "Monica Reyes",
+      "password": "E122d29-0aaf!ea7"
+    },
+    {
+      "access_token": "91fce3a6e93a237e95cbd9ff660d5b9ead38a9d6",
+      "email": "laura.kim@blueharborstaffing.com",
+      "name": "Laura Kim",
+      "password": "7DEc797-5f6a!99a"
+    },
+    {
+      "access_token": "8e13d2125cc5f86fa62f5f6821f5c3a3ce98194f",
+      "email": "victor.chen@blueharborstaffing.com",
+      "name": "Victor Chen",
+      "password": "1AB0c39-884c!65c"
+    },
+    {
+      "access_token": "346da07069b6bf77c11b683e5b5c085be230a519",
+      "email": "nina.patel@pioneerhomegoods.com",
+      "name": "Nina Patel",
+      "password": "BEC2633-116e!699"
+    },
+    {
+      "access_token": "ca8eeccc35371e8319244eb708f27d96ea2ac5b8",
+      "email": "ethan.caldwell@redwoodfulfillment.com",
+      "name": "Ethan Caldwell",
+      "password": "254ddd5-293a!f0e"
+    }
+  ]
+}

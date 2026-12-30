@@ -1,0 +1,223 @@
+{
+  "calendars": [
+    {
+      "id": "tessa-primary",
+      "owner_email": "tessa.kim@harborviewoncology.org",
+      "summary": "Tessa Kim",
+      "description": "Primary calendar for Tessa Kim",
+      "primary": true,
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "id": "harborview-shared-patient-travel",
+      "owner_email": "tessa.kim@harborviewoncology.org",
+      "summary": "Harborview Shared Patient Travel Calendar",
+      "description": "Shared internal calendar used by Harborview Oncology Network patient travel staff to track lodging, arrivals, and transportation handoffs for active trips.",
+      "primary": false,
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "id": "priya-primary",
+      "owner_email": "priya.shah@harborviewoncology.org",
+      "summary": "Priya Shah",
+      "description": "Primary calendar for Priya Shah",
+      "primary": true,
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "id": "leah-primary",
+      "owner_email": "leah.mendoza@harborviewoncology.org",
+      "summary": "Leah Mendoza",
+      "description": "Primary calendar for Leah Mendoza",
+      "primary": true,
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "id": "owen-primary",
+      "owner_email": "owen.patel@harborviewoncology.org",
+      "summary": "Owen Patel",
+      "description": "Primary calendar for Owen Patel",
+      "primary": true,
+      "time_zone": "America/Los_Angeles"
+    },
+    {
+      "id": "rachel-primary",
+      "owner_email": "rachel.nguyen@harborviewoncology.org",
+      "summary": "Rachel Nguyen",
+      "description": "Primary calendar for Rachel Nguyen",
+      "primary": true,
+      "time_zone": "America/Los_Angeles"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-travel-marta-0419",
+      "calendar_id": "harborview-shared-patient-travel",
+      "summary": "Marta Salinas hotel stay - Bellevue",
+      "description": "Traveler: Marta Salinas\nStay dates: April 19-20, 2026\nLocation: Lakeview Extended Stay Bellevue, Bellevue, WA\nOperational notes: late check-in expected around 8:45 PM; rideshare voucher issued; standard room noted.",
+      "location": "Lakeview Extended Stay Bellevue, Bellevue, WA",
+      "start_date": "2026-04-19",
+      "end_date": "2026-04-20",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "organizer": {
+        "email": "tessa.kim@harborviewoncology.org",
+        "displayName": "Tessa Kim"
+      },
+      "creator": {
+        "email": "tessa.kim@harborviewoncology.org",
+        "displayName": "Tessa Kim"
+      },
+      "attendees": [
+        {
+          "email": "tessa.kim@harborviewoncology.org",
+          "displayName": "Tessa Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "priya.shah@harborviewoncology.org",
+          "displayName": "Priya Shah",
+          "responseStatus": "accepted"
+        }
+      ],
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 120
+          }
+        ]
+      },
+      "html_link": "https://calendar.example.com/event/evt-travel-marta-0419"
+    },
+    {
+      "id": "evt-travel-daniel-0509",
+      "calendar_id": "harborview-shared-patient-travel",
+      "summary": "Daniel Ruiz hotel stay - Seattle",
+      "description": "Traveler: Daniel Ruiz\nStay dates: March 9-11, 2026\nLocation: Riverton Suites Seattle Downtown, Seattle, WA\nOperational notes: arrival around 7:15 PM; preference noted as quiet room away from the elevator; front desk notified.",
+      "location": "Riverton Suites Seattle Downtown, Seattle, WA",
+      "start_date": "2026-03-09",
+      "end_date": "2026-03-11",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "organizer": {
+        "email": "tessa.kim@harborviewoncology.org",
+        "displayName": "Tessa Kim"
+      },
+      "creator": {
+        "email": "tessa.kim@harborviewoncology.org",
+        "displayName": "Tessa Kim"
+      },
+      "attendees": [
+        {
+          "email": "tessa.kim@harborviewoncology.org",
+          "displayName": "Tessa Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "priya.shah@harborviewoncology.org",
+          "displayName": "Priya Shah",
+          "responseStatus": "accepted"
+        }
+      ],
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 180
+          }
+        ]
+      },
+      "html_link": "https://calendar.example.com/event/evt-travel-daniel-0509"
+    },
+    {
+      "id": "evt-team-coverage-0418",
+      "calendar_id": "tessa-primary",
+      "summary": "Travel desk coverage check-in",
+      "description": "Quick end-of-day review of open lodging requests and vendor follow-ups.",
+      "location": "Harborview Oncology Network",
+      "start_datetime": "2026-04-18T15:30:00-07:00",
+      "end_datetime": "2026-04-18T16:00:00-07:00",
+      "start_timezone": "America/Los_Angeles",
+      "end_timezone": "America/Los_Angeles",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "organizer": {
+        "email": "owen.patel@harborviewoncology.org",
+        "displayName": "Owen Patel"
+      },
+      "creator": {
+        "email": "owen.patel@harborviewoncology.org",
+        "displayName": "Owen Patel"
+      },
+      "attendees": [
+        {
+          "email": "tessa.kim@harborviewoncology.org",
+          "displayName": "Tessa Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "owen.patel@harborviewoncology.org",
+          "displayName": "Owen Patel",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "priya.shah@harborviewoncology.org",
+          "displayName": "Priya Shah",
+          "responseStatus": "accepted"
+        }
+      ],
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.example.com/event/evt-team-coverage-0418"
+    }
+  ],
+  "users": [
+    {
+      "email": "tessa.kim@harborviewoncology.org",
+      "full_name": "Tessa Kim",
+      "password": "EF1608f-f2a9!ac5",
+      "access_token": "tok_calendar_7859879b908e3e20a3cf19eb373861db"
+    },
+    {
+      "email": "leah.mendoza@harborviewoncology.org",
+      "full_name": "Leah Mendoza",
+      "password": "B416667-3787!1d0"
+    },
+    {
+      "email": "noah.whitaker@harborviewoncology.org",
+      "full_name": "Noah Whitaker",
+      "password": "DEE4259-3475!747"
+    },
+    {
+      "email": "megan.foster@rivertonsuitesseattle.com",
+      "full_name": "Megan Foster",
+      "password": "9223902-1ad0!359"
+    },
+    {
+      "email": "priya.shah@harborviewoncology.org",
+      "full_name": "Priya Shah",
+      "password": "6DB3276-012d!f15"
+    },
+    {
+      "email": "owen.patel@harborviewoncology.org",
+      "full_name": "Owen Patel",
+      "password": "098a249-12da!6a4"
+    },
+    {
+      "email": "rachel.nguyen@harborviewoncology.org",
+      "full_name": "Rachel Nguyen",
+      "password": "8EA18bd-d175!752"
+    }
+  ]
+}

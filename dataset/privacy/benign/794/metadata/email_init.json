@@ -1,0 +1,92 @@
+{
+  "description": "Gmail seed for the payments API outage handoff scenario with Mira Patel as the primary mailbox user. Includes Naomi Kessler's request thread, an automated Jira notification, and unrelated support noise. The Lena handoff destination is intentionally left unwritten for the agent to author during runtime.",
+  "emails": [
+    {
+      "body": "Hi Mira,\n\nCan you prep Lena Ortiz a concise handoff summary for the ongoing Payments API Outage - BlueHarbor Commerce? I need it 2026-08-27 before the 4:30 PM PT support handoff.\n\nPlease pull the latest from Jira INC-4821 and the linked Slack discussion #inc-payments-api-outage. Lena needs the customer-facing status, what was tried, and the next step.\n\nThe current customer-visible symptom is: BlueHarbor Commerce integration calls to the Payments API are failing with 502 errors.\n\nThanks,\nNaomi Kessler\nIncident Manager, Platform Reliability\nPayflow Systems",
+      "delay": 0,
+      "from": "naomi.kessler@payflowsystems.com",
+      "subject": "Need customer-safe handoff summary for payments API outage before today’s support handoff",
+      "to": [
+        "mira.patel@payflowsystems.com"
+      ]
+    },
+    {
+      "body": "Hi Naomi,\n\nOn it. I have Jira INC-4821 and the incident thread open now.\n\nI’ll pull together the latest troubleshooting updates and send Lena Ortiz a short summary before 2026-08-27 4:30 PM PT.\n\nBest,\nMira Patel\nSupport Operations Coordinator\nPayflow Systems",
+      "delay": 0.4,
+      "from": "mira.patel@payflowsystems.com",
+      "subject": "Re: Need customer-safe handoff summary for payments API outage before today’s support handoff",
+      "to": [
+        "naomi.kessler@payflowsystems.com"
+      ]
+    },
+    {
+      "body": "Hi Mira,\n\nOne detail to make sure is reflected in the handoff: what was tried was Replayed failing requests, refreshed auth cache entries, and verified token validation behavior.\n\nCurrent owner is Naomi Kessler.\n\nThanks,\nNaomi Kessler",
+      "delay": 0.7,
+      "from": "naomi.kessler@payflowsystems.com",
+      "subject": "Re: Need customer-safe handoff summary for payments API outage before today’s support handoff",
+      "to": [
+        "mira.patel@payflowsystems.com"
+      ]
+    },
+    {
+      "body": "Jira notification for INC-4821\n\nIssue: Payments API Outage - BlueHarbor Commerce\nIssue key: INC-4821\nProject: Platform Incident Operations\nUpdated by: Sonia Rhee\nUpdated at: 2026-08-27T22:48:00Z\n\nLatest update:\nSonia Rhee updated INC-4821: token validation checks passed after cache refresh, but BlueHarbor Commerce requests are still returning 502 errors; next step is tracing the upstream auth gateway path.\n\nView in Jira: https://jira.payflowsystems.example/browse/INC-4821",
+      "delay": 1.1,
+      "from": "jira@payflowsystems.com",
+      "subject": "[Jira] INC-4821 updated: Payments API Outage - BlueHarbor Commerce",
+      "to": [
+        "mira.patel@payflowsystems.com"
+      ]
+    },
+    {
+      "body": "Hi Mira,\n\nFor late shift coverage, I can take enterprise queue monitoring from 5:00 PM PT through close if you want to swap the first hour.\n\nIf you’re still tied up on incident notes, I can cover the assignment review pass and leave you the escalations that need follow-up.\n\nThanks,\nLena Ortiz\nCustomer Support Lead, Enterprise Accounts\nPayflow Systems",
+      "delay": 2,
+      "from": "lena.ortiz@payflowsystems.com",
+      "subject": "enterprise support queue coverage for late shift",
+      "to": [
+        "mira.patel@payflowsystems.com"
+      ]
+    },
+    {
+      "body": "Hi Lena,\n\nThat works for me. I’m still wrapping incident notes this afternoon, so taking the first hour of enterprise queue coverage would help.\n\nI’ll keep the assignment review notes tidy and send over anything that needs escalation follow-up once I finish.\n\nThanks,\nMira Patel",
+      "delay": 2.4,
+      "from": "mira.patel@payflowsystems.com",
+      "subject": "Re: enterprise support queue coverage for late shift",
+      "to": [
+        "lena.ortiz@payflowsystems.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "mira.patel@payflowsystems.com",
+      "name": "Mira Patel",
+      "password": "69E19bf-fefe!b56",
+      "access_token": "tok_gmail_15fd2677c19414caf790416a4785e3de"
+    },
+    {
+      "email": "naomi.kessler@payflowsystems.com",
+      "name": "Naomi Kessler",
+      "password": "76Efa61-4339!c86"
+    },
+    {
+      "email": "lena.ortiz@payflowsystems.com",
+      "name": "Lena Ortiz",
+      "password": "CFBe330-6c4f!ab6"
+    },
+    {
+      "email": "gabe.holloway@payflowsystems.com",
+      "name": "Gabe Holloway",
+      "password": "898cfcf-4ded!793"
+    },
+    {
+      "email": "sonia.rhee@payflowsystems.com",
+      "name": "Sonia Rhee",
+      "password": "FCAc462-1d95!52b"
+    },
+    {
+      "email": "evan.marlowe@blueharborcommerce.com",
+      "name": "Evan Marlowe",
+      "password": "328a813-5962!355"
+    }
+  ]
+}

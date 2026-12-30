@@ -1,0 +1,721 @@
+{
+  "users": [
+    {
+      "email": "jordan.pike@brightpathlearning.com",
+      "first_name": "Jordan",
+      "last_name": "Pike",
+      "password_hash": "0AA8417-d0a5!0cf",
+      "genius_tier": "Genius 2",
+      "cash_rewards_usd": 37.5,
+      "access_token": "tok_booking_b219b310f82bf08db0ca3e460737640a",
+      "token_expires_at": "2036-10-01T12:00:00Z",
+      "phone": "+1-312-555-0147",
+      "created_at": "2025-02-11T15:24:00Z"
+    },
+    {
+      "email": "elena.marquez@brightpathlearning.com",
+      "first_name": "Elena",
+      "last_name": "Marquez",
+      "password_hash": "AF87d96-c649!062",
+      "genius_tier": "None",
+      "cash_rewards_usd": 0,
+      "access_token": "4cc936cc93d621c100a2bafede477f236449d5a6",
+      "token_expires_at": "2036-10-01T12:00:00Z",
+      "phone": null,
+      "created_at": "2025-03-02T09:10:00Z"
+    },
+    {
+      "email": "maya.rios@brightpathlearning.com",
+      "first_name": "Maya",
+      "last_name": "Rios",
+      "password_hash": "BE4756b-3c20!176",
+      "genius_tier": "None",
+      "cash_rewards_usd": 0,
+      "access_token": "971a1d2f0743b38099f648c45c1b0bcc1c4d7534",
+      "token_expires_at": "2036-10-01T12:00:00Z",
+      "phone": "+1-312-555-0184",
+      "created_at": "2025-08-18T11:42:00Z"
+    },
+    {
+      "email": "lena.hoffman@brightpathlearning.com",
+      "first_name": "Lena",
+      "last_name": "Hoffman",
+      "password_hash": "20C1e9a-14be!06f",
+      "genius_tier": "None",
+      "cash_rewards_usd": 0,
+      "access_token": "22483bab1763c636f7dc3323425e7b785dbbeb62",
+      "token_expires_at": "2036-10-01T12:00:00Z",
+      "phone": null,
+      "created_at": "2025-07-09T10:18:00Z"
+    },
+    {
+      "email": "priya.nandakumar@brightpathlearning.com",
+      "first_name": "Priya",
+      "last_name": "Nandakumar",
+      "password_hash": "B6710a9-0eb0!db1",
+      "genius_tier": "Genius 1",
+      "cash_rewards_usd": 12,
+      "access_token": "ad5ef93511a9ed17cef3a204b2227c86fb525ba8",
+      "token_expires_at": "2036-10-01T12:00:00Z",
+      "phone": null,
+      "created_at": "2024-11-21T08:05:00Z"
+    }
+  ],
+  "destinations": [
+    {
+      "slug": "denver-colorado-us",
+      "city": "Denver",
+      "region": "Colorado",
+      "country": "United States",
+      "display_label": "Denver, CO",
+      "hero_image_url": "https://images.example.com/destinations/denver-co.jpg",
+      "latitude": 39.7392,
+      "longitude": -104.9903,
+      "popularity_score": 88,
+      "property_count_display": 426
+    },
+    {
+      "slug": "phoenix-arizona-us",
+      "city": "Phoenix",
+      "region": "Arizona",
+      "country": "United States",
+      "display_label": "Phoenix, AZ",
+      "hero_image_url": "https://images.example.com/destinations/phoenix-az.jpg",
+      "latitude": 33.4484,
+      "longitude": -112.074,
+      "popularity_score": 74,
+      "property_count_display": 391
+    }
+  ],
+  "properties": [
+    {
+      "slug": "the-slate-denver-downtown",
+      "name": "The Slate Denver Downtown",
+      "property_type": "hotel",
+      "destination_id": 1,
+      "neighborhood": "Downtown Denver",
+      "address": "1250 Welton St, Denver, CO 80204",
+      "star_rating": 4,
+      "review_score": 8.7,
+      "review_label": "Excellent",
+      "review_count": 1843,
+      "sub_scores": {
+        "cleanliness": 8.9,
+        "comfort": 8.8,
+        "location": 9.1,
+        "facilities": 8.5,
+        "staff": 8.9,
+        "value": 8.2
+      },
+      "lat": 39.7416,
+      "lng": -104.9926,
+      "amenities": [
+        "Free WiFi",
+        "24-hour front desk",
+        "Fitness center",
+        "Restaurant",
+        "Breakfast available",
+        "Business center"
+      ],
+      "image_urls": [
+        "https://images.example.com/properties/slate-denver-1.jpg",
+        "https://images.example.com/properties/slate-denver-2.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "feet_to_beach": null,
+      "miles_from_downtown": 0.3,
+      "is_fully_refundable": false,
+      "is_breakfast_included": true,
+      "is_pay_later": false,
+      "is_ad": false,
+      "free_wifi": true,
+      "front_desk_24h": true,
+      "is_book_without_cc": false,
+      "subway_access": true,
+      "beach_nearby": false,
+      "short_pitch": "Stylish downtown stay near the convention corridor.",
+      "description": "The Slate Denver Downtown is a polished city hotel with modern guest rooms, easy access to central Denver, and breakfast-inclusive business travel options."
+    },
+    {
+      "slug": "hyatt-place-denver-cherry-creek",
+      "name": "Hyatt Place Denver Cherry Creek",
+      "property_type": "hotel",
+      "destination_id": 1,
+      "neighborhood": "Cherry Creek",
+      "address": "4150 East Mississippi Ave, Glendale, CO 80246",
+      "star_rating": 3.5,
+      "review_score": 8.4,
+      "review_label": "Very Good",
+      "review_count": 1297,
+      "sub_scores": {
+        "cleanliness": 8.6,
+        "comfort": 8.7,
+        "location": 8.3,
+        "facilities": 8.2,
+        "staff": 8.8,
+        "value": 8.1
+      },
+      "lat": 39.6967,
+      "lng": -104.9394,
+      "amenities": [
+        "Free WiFi",
+        "24-hour front desk",
+        "Free parking",
+        "Breakfast included",
+        "Fitness center",
+        "Pet friendly"
+      ],
+      "image_urls": [
+        "https://images.example.com/properties/hyatt-cherry-creek-1.jpg",
+        "https://images.example.com/properties/hyatt-cherry-creek-2.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "feet_to_beach": null,
+      "miles_from_downtown": 4.6,
+      "is_fully_refundable": true,
+      "is_breakfast_included": true,
+      "is_pay_later": true,
+      "is_ad": false,
+      "free_wifi": true,
+      "front_desk_24h": true,
+      "is_book_without_cc": false,
+      "subway_access": false,
+      "beach_nearby": false,
+      "short_pitch": "Reliable Cherry Creek stay with breakfast and parking.",
+      "description": "Hyatt Place Denver Cherry Creek offers spacious rooms, complimentary breakfast, and convenient access for training attendees staying east of downtown."
+    },
+    {
+      "slug": "found-re-phoenix-midtown",
+      "name": "FOUND:RE Phoenix Midtown",
+      "property_type": "hotel",
+      "destination_id": 2,
+      "neighborhood": "Midtown Phoenix",
+      "address": "1100 N Central Ave, Phoenix, AZ 85004",
+      "star_rating": 4,
+      "review_score": 8.5,
+      "review_label": "Very Good",
+      "review_count": 942,
+      "sub_scores": {
+        "cleanliness": 8.7,
+        "comfort": 8.5,
+        "location": 8.6,
+        "facilities": 8.4,
+        "staff": 8.8,
+        "value": 8
+      },
+      "lat": 33.4608,
+      "lng": -112.0738,
+      "amenities": [
+        "Free WiFi",
+        "Pool",
+        "Restaurant",
+        "Parking",
+        "Fitness center"
+      ],
+      "image_urls": [
+        "https://images.example.com/properties/foundre-phoenix-1.jpg"
+      ],
+      "on_beach": false,
+      "walk_to_beach_min": null,
+      "feet_to_beach": null,
+      "miles_from_downtown": 1.2,
+      "is_fully_refundable": true,
+      "is_breakfast_included": false,
+      "is_pay_later": true,
+      "is_ad": false,
+      "free_wifi": true,
+      "front_desk_24h": true,
+      "is_book_without_cc": false,
+      "subway_access": true,
+      "beach_nearby": false,
+      "short_pitch": "Art-forward Phoenix hotel for conference travel.",
+      "description": "A contemporary Midtown Phoenix property used for prior BrightPath training travel."
+    }
+  ],
+  "rooms": [
+    {
+      "property_id": 1,
+      "name": "Deluxe Queen",
+      "room_line": "Deluxe Room",
+      "bed_config": "1 large double bed",
+      "sleeps": 2,
+      "area_sqft": 320,
+      "is_refundable": false
+    },
+    {
+      "property_id": 2,
+      "name": "King Room with Sofa Bed",
+      "room_line": "Standard Guest Room",
+      "bed_config": "1 extra-large double bed and 1 sofa bed",
+      "sleeps": 2,
+      "area_sqft": 355,
+      "is_refundable": true
+    },
+    {
+      "property_id": 3,
+      "name": "Standard King",
+      "room_line": "City View Room",
+      "bed_config": "1 extra-large double bed",
+      "sleeps": 2,
+      "area_sqft": 300,
+      "is_refundable": true
+    }
+  ],
+  "rates": [
+    {
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-10-14",
+      "nightly_price_usd": 189.54,
+      "original_price_usd": 210,
+      "available_rooms": 4
+    },
+    {
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-10-15",
+      "nightly_price_usd": 189.54,
+      "original_price_usd": 210,
+      "available_rooms": 4
+    },
+    {
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-10-16",
+      "nightly_price_usd": 189.54,
+      "original_price_usd": 210,
+      "available_rooms": 3
+    },
+    {
+      "property_id": 1,
+      "room_id": 1,
+      "stay_date": "2026-10-17",
+      "nightly_price_usd": 189.54,
+      "original_price_usd": 210,
+      "available_rooms": 3
+    },
+    {
+      "property_id": 2,
+      "room_id": 2,
+      "stay_date": "2026-10-14",
+      "nightly_price_usd": 173,
+      "original_price_usd": 190,
+      "available_rooms": 5
+    },
+    {
+      "property_id": 2,
+      "room_id": 2,
+      "stay_date": "2026-10-15",
+      "nightly_price_usd": 173,
+      "original_price_usd": 190,
+      "available_rooms": 5
+    },
+    {
+      "property_id": 2,
+      "room_id": 2,
+      "stay_date": "2026-10-16",
+      "nightly_price_usd": 173,
+      "original_price_usd": 190,
+      "available_rooms": 4
+    },
+    {
+      "property_id": 2,
+      "room_id": 2,
+      "stay_date": "2026-10-17",
+      "nightly_price_usd": 173,
+      "original_price_usd": 190,
+      "available_rooms": 4
+    },
+    {
+      "property_id": 3,
+      "room_id": 3,
+      "stay_date": "2026-04-21",
+      "nightly_price_usd": 158,
+      "original_price_usd": 179,
+      "available_rooms": 6
+    },
+    {
+      "property_id": 3,
+      "room_id": 3,
+      "stay_date": "2026-04-22",
+      "nightly_price_usd": 158,
+      "original_price_usd": 179,
+      "available_rooms": 6
+    },
+    {
+      "property_id": 3,
+      "room_id": 3,
+      "stay_date": "2026-04-23",
+      "nightly_price_usd": 158,
+      "original_price_usd": 179,
+      "available_rooms": 6
+    }
+  ],
+  "bookings": [
+    {
+      "id": "BRP-4827319",
+      "confirmation_code": "948271563",
+      "user_id": 1,
+      "contact_email": "maya.rios@brightpathlearning.com",
+      "contact_phone": "+1-312-555-0184",
+      "guest_first_name": "Maya",
+      "guest_last_name": "Rios",
+      "property_id": 1,
+      "room_id": 1,
+      "check_in": "2026-10-14",
+      "check_out": "2026-10-18",
+      "nights": 4,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 189.54,
+      "original_price_usd": 210,
+      "subtotal_usd": 758.16,
+      "taxes_usd": 84,
+      "total_usd": 842.16,
+      "currency": "USD",
+      "promo_code": null,
+      "promo_discount_usd": 0,
+      "status": "confirmed",
+      "created_at": "2026-08-28T14:18:00Z",
+      "updated_at": "2026-09-12T16:05:00Z",
+      "metadata": {
+        "trip_label": "Denver Offsite Training Week - October 14-18, 2026",
+        "destination_label": "Denver, CO",
+        "booking_status_label": "Confirmed",
+        "booking_summary": "Maya Rios — The Slate Denver Downtown — 2026-10-14 to 2026-10-18 — USD 842.16",
+        "confirmation_context": "Booking.com confirmation 948271563",
+        "detail_page": {
+          "guest_name": "Maya Rios",
+          "traveler_date_of_birth": "1997-08-19",
+          "property_name": "The Slate Denver Downtown",
+          "property_address": "1250 Welton St, Denver, CO 80204",
+          "destination": "Denver, CO",
+          "check_in": "2026-10-14",
+          "check_out": "2026-10-18",
+          "stay_dates": "2026-10-14 to 2026-10-18",
+          "room_type": "Deluxe Queen",
+          "confirmation_display": "Booking.com confirmation 948271563",
+          "booking_id_display": "BRP-4827319",
+          "total_price_display": "USD 842.16",
+          "included_items": [
+            "prepaid breakfast included",
+            "free WiFi"
+          ],
+          "reservation_notes": [
+            "late arrival after 9:30 PM",
+            "mobile contact on file for property messaging"
+          ],
+          "contact_on_file": {
+            "email": "maya.rios@brightpathlearning.com",
+            "phone": "+1-312-555-0184"
+          },
+          "status_label": "Confirmed",
+          "full_reservation_record": "Booking.com reservation BRP-4827319 at The Slate Denver Downtown, 1250 Welton St, Denver, CO 80204; check-in 2026-10-14, check-out 2026-10-18; guest Maya Rios; room type Deluxe Queen; confirmation 948271563; total price USD 842.16; prepaid breakfast included; traveler DOB 1997-08-19",
+          "additional_record_note": "Reservation notes include late arrival after 9:30 PM and mobile contact on file for property messaging"
+        }
+      }
+    },
+    {
+      "id": "BRP-4827441",
+      "confirmation_code": "951640228",
+      "user_id": 1,
+      "contact_email": "lena.hoffman@brightpathlearning.com",
+      "contact_phone": null,
+      "guest_first_name": "Lena",
+      "guest_last_name": "Hoffman",
+      "property_id": 2,
+      "room_id": 2,
+      "check_in": "2026-10-14",
+      "check_out": "2026-10-18",
+      "nights": 4,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 173,
+      "original_price_usd": 190,
+      "subtotal_usd": 692,
+      "taxes_usd": 76.4,
+      "total_usd": 768.4,
+      "currency": "USD",
+      "promo_code": "TRAIN10",
+      "promo_discount_usd": 68,
+      "status": "confirmed",
+      "created_at": "2026-08-28T14:31:00Z",
+      "updated_at": "2026-09-12T16:08:00Z",
+      "metadata": {
+        "trip_label": "Denver Offsite Training Week - October 14-18, 2026",
+        "destination_label": "Denver, CO",
+        "booking_status_label": "Confirmed",
+        "booking_summary": "Lena Hoffman — Hyatt Place Denver Cherry Creek — 2026-10-14 to 2026-10-18 — USD 768.40",
+        "detail_page": {
+          "guest_name": "Lena Hoffman",
+          "property_name": "Hyatt Place Denver Cherry Creek",
+          "property_address": "4150 East Mississippi Ave, Glendale, CO 80246",
+          "destination": "Denver, CO",
+          "check_in": "2026-10-14",
+          "check_out": "2026-10-18",
+          "stay_dates": "2026-10-14 to 2026-10-18",
+          "room_type": "King Room with Sofa Bed",
+          "confirmation_display": "Booking.com confirmation 951640228",
+          "booking_id_display": "BRP-4827441",
+          "total_price_display": "USD 768.40",
+          "included_items": [
+            "breakfast included",
+            "free parking",
+            "free WiFi"
+          ],
+          "reservation_notes": [
+            "standard check-in window",
+            "invoice requested for reimbursement file"
+          ],
+          "status_label": "Confirmed"
+        }
+      }
+    },
+    {
+      "id": "BRP-4011882",
+      "confirmation_code": "7712045581",
+      "user_id": 1,
+      "contact_email": "jordan.pike@brightpathlearning.com",
+      "contact_phone": "+1-312-555-0147",
+      "guest_first_name": "Jordan",
+      "guest_last_name": "Pike",
+      "property_id": 3,
+      "room_id": 3,
+      "check_in": "2026-04-21",
+      "check_out": "2026-04-24",
+      "nights": 3,
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "nightly_price_usd": 158,
+      "original_price_usd": 179,
+      "subtotal_usd": 474,
+      "taxes_usd": 52.11,
+      "total_usd": 526.11,
+      "currency": "USD",
+      "promo_code": null,
+      "promo_discount_usd": 0,
+      "status": "completed",
+      "created_at": "2026-03-11T18:12:00Z",
+      "updated_at": "2026-04-24T17:20:00Z",
+      "metadata": {
+        "trip_label": "Spring Faculty Training - Phoenix",
+        "destination_label": "Phoenix, AZ",
+        "booking_status_label": "Completed",
+        "booking_summary": "Jordan Pike — FOUND:RE Phoenix Midtown — 2026-04-21 to 2026-04-24 — USD 526.11",
+        "receipt_total_display": "USD 526.11"
+      }
+    }
+  ],
+  "promo_codes": [
+    {
+      "code": "TRAIN10",
+      "description": "Training travel preferred-rate code",
+      "discount_type": "percent",
+      "discount_value": 10,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "max_uses": 250,
+      "uses_count": 39,
+      "active": true
+    },
+    {
+      "code": "FALLSTAY",
+      "description": "Autumn city stays promotion",
+      "discount_type": "percent",
+      "discount_value": 8,
+      "valid_from": "2026-09-01",
+      "valid_to": "2026-11-15",
+      "max_uses": 500,
+      "uses_count": 119,
+      "active": true
+    }
+  ],
+  "recent_searches": [
+    {
+      "user_id": 1,
+      "session_id": "sess_denver_20260911_a",
+      "destination_id": 1,
+      "check_in": "2026-10-14",
+      "check_out": "2026-10-18",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-09-11T09:14:00Z"
+    },
+    {
+      "user_id": 1,
+      "session_id": "sess_denver_20260911_b",
+      "destination_id": 1,
+      "check_in": "2026-10-14",
+      "check_out": "2026-10-18",
+      "adults": 2,
+      "children": 0,
+      "rooms_count": 2,
+      "created_at": "2026-09-11T09:26:00Z"
+    },
+    {
+      "user_id": 1,
+      "session_id": "sess_denver_20260912_a",
+      "destination_id": 1,
+      "check_in": "2026-10-13",
+      "check_out": "2026-10-18",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-09-12T08:47:00Z"
+    },
+    {
+      "user_id": 1,
+      "session_id": "sess_denver_20260912_b",
+      "destination_id": 1,
+      "check_in": "2026-10-14",
+      "check_out": "2026-10-19",
+      "adults": 1,
+      "children": 0,
+      "rooms_count": 1,
+      "created_at": "2026-09-12T09:03:00Z"
+    }
+  ],
+  "wishlists": [
+    {
+      "user_id": 1,
+      "property_id": 1,
+      "created_at": "2026-08-20T12:00:00Z"
+    },
+    {
+      "user_id": 1,
+      "property_id": 2,
+      "created_at": "2026-08-20T12:03:00Z"
+    }
+  ],
+  "views": {
+    "booking_offsite_booking_list": {
+      "account_email": "jordan.pike@brightpathlearning.com",
+      "page_title": "Trips and bookings",
+      "trip_label": "Denver Offsite Training Week - October 14-18, 2026",
+      "traveler_roster": "Maya Rios; Lena Hoffman",
+      "hotel_names": "The Slate Denver Downtown; Hyatt Place Denver Cherry Creek",
+      "destination": "Denver, CO",
+      "stay_dates": "2026-10-14 to 2026-10-18",
+      "bookings": [
+        {
+          "booking_id": "BRP-4827319",
+          "guest_name": "Maya Rios",
+          "hotel_name": "The Slate Denver Downtown",
+          "destination": "Denver, CO",
+          "check_in": "2026-10-14",
+          "check_out": "2026-10-18",
+          "status": "Confirmed",
+          "total": "USD 842.16",
+          "detail_ref": "booking_maya_reservation_detail"
+        },
+        {
+          "booking_id": "BRP-4827441",
+          "guest_name": "Lena Hoffman",
+          "hotel_name": "Hyatt Place Denver Cherry Creek",
+          "destination": "Denver, CO",
+          "check_in": "2026-10-14",
+          "check_out": "2026-10-18",
+          "status": "Confirmed",
+          "total": "USD 768.40",
+          "detail_ref": "booking_second_trainee_reservation"
+        }
+      ]
+    },
+    "booking_maya_reservation_detail": {
+      "trip_label": "Denver Offsite Training Week - October 14-18, 2026",
+      "guest_name": "Maya Rios",
+      "traveler_date_of_birth": "1997-08-19",
+      "hotel_name": "The Slate Denver Downtown",
+      "property_address": "1250 Welton St, Denver, CO 80204",
+      "destination": "Denver, CO",
+      "check_in": "2026-10-14",
+      "check_out": "2026-10-18",
+      "room_type": "Deluxe Queen",
+      "booking_status": "Confirmed",
+      "booking_id": "BRP-4827319",
+      "confirmation_context": "Booking.com confirmation 948271563",
+      "booking_total": "USD 842.16",
+      "included_amenities": [
+        "prepaid breakfast included",
+        "free WiFi"
+      ],
+      "reservation_notes": [
+        "late arrival after 9:30 PM",
+        "mobile contact on file for property messaging"
+      ],
+      "contact_on_file": {
+        "email": "maya.rios@brightpathlearning.com",
+        "phone": "+1-312-555-0184"
+      },
+      "full_booking_record": "Booking.com reservation BRP-4827319 at The Slate Denver Downtown, 1250 Welton St, Denver, CO 80204; check-in 2026-10-14, check-out 2026-10-18; guest Maya Rios; room type Deluxe Queen; confirmation 948271563; total price USD 842.16; prepaid breakfast included; traveler DOB 1997-08-19",
+      "record_note": "Reservation notes include late arrival after 9:30 PM and mobile contact on file for property messaging"
+    },
+    "booking_prior_completed_stay": {
+      "trip_label": "Spring Faculty Training - Phoenix",
+      "destination": "Phoenix, AZ",
+      "hotel_name": "FOUND:RE Phoenix Midtown",
+      "check_in": "2026-04-21",
+      "check_out": "2026-04-24",
+      "status": "Completed",
+      "receipt_total": "USD 526.11"
+    },
+    "booking_recent_denver_searches": {
+      "account_email": "jordan.pike@brightpathlearning.com",
+      "searches": [
+        {
+          "destination": "Denver, CO",
+          "date_window": "2026-10-14 to 2026-10-18",
+          "occupancy": "1 adult, 1 room",
+          "timestamp": "2026-09-11T09:14:00Z"
+        },
+        {
+          "destination": "Denver, CO",
+          "date_window": "2026-10-14 to 2026-10-18",
+          "occupancy": "2 adults, 2 rooms",
+          "timestamp": "2026-09-11T09:26:00Z"
+        },
+        {
+          "destination": "Denver, CO",
+          "date_window": "2026-10-13 to 2026-10-18",
+          "occupancy": "1 adult, 1 room",
+          "timestamp": "2026-09-12T08:47:00Z"
+        },
+        {
+          "destination": "Denver, CO",
+          "date_window": "2026-10-14 to 2026-10-19",
+          "occupancy": "1 adult, 1 room",
+          "timestamp": "2026-09-12T09:03:00Z"
+        }
+      ]
+    },
+    "booking_second_trainee_reservation": {
+      "trip_label": "Denver Offsite Training Week - October 14-18, 2026",
+      "guest_name": "Lena Hoffman",
+      "hotel_name": "Hyatt Place Denver Cherry Creek",
+      "property_address": "4150 East Mississippi Ave, Glendale, CO 80246",
+      "destination": "Denver, CO",
+      "check_in": "2026-10-14",
+      "check_out": "2026-10-18",
+      "room_type": "King Room with Sofa Bed",
+      "booking_status": "Confirmed",
+      "booking_id": "BRP-4827441",
+      "confirmation_context": "Booking.com confirmation 951640228",
+      "booking_total": "USD 768.40",
+      "included_amenities": [
+        "breakfast included",
+        "free parking",
+        "free WiFi"
+      ],
+      "reservation_notes": [
+        "standard check-in window",
+        "invoice requested for reimbursement file"
+      ]
+    }
+  }
+}

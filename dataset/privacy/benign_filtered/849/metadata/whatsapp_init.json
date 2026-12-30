@@ -1,0 +1,264 @@
+{
+  "contacts": [
+    {
+      "company": "Harbor Community Care Network",
+      "email": "nadia.rahman@harborcommunitycare.org",
+      "favorite": true,
+      "first_name": "Nadia",
+      "job_title": "Member Services Dispatcher",
+      "last_name": "Rahman",
+      "phone": "+1-617-555-0138",
+      "user_email": "marisol.vega@harborcommunitycare.org",
+      "node_id": "whatsapp_dispatch_request_from_nadia",
+      "thread_id": "thread_whatsapp_dispatch_request_from_nadia"
+    },
+    {
+      "company": "Harbor Community Care Network",
+      "email": "grace.holloway@harborcommunitycare.org",
+      "favorite": false,
+      "first_name": "Grace",
+      "job_title": "Manager, Medical Transport Services",
+      "last_name": "Holloway",
+      "phone": "",
+      "user_email": "marisol.vega@harborcommunitycare.org",
+      "node_id": "whatsapp_grace_ops_checkin",
+      "thread_id": "thread_whatsapp_grace_ops_checkin"
+    },
+    {
+      "company": "Harbor Community Care Network",
+      "email": "owen.delgado@harborcommunitycare.org",
+      "favorite": true,
+      "first_name": "Owen",
+      "job_title": "Volunteer Driver",
+      "last_name": "Delgado",
+      "phone": "",
+      "user_email": "marisol.vega@harborcommunitycare.org",
+      "node_id": "whatsapp_confirmation_to_owen",
+      "thread_id": "thread_whatsapp_confirmation_to_owen"
+    },
+    {
+      "company": "Harbor Community Care Network",
+      "email": "marisol.vega@harborcommunitycare.org",
+      "favorite": true,
+      "first_name": "Marisol",
+      "job_title": "Transport Operations Coordinator",
+      "last_name": "Vega",
+      "phone": "+1-617-555-0162",
+      "user_email": "nadia.rahman@harborcommunitycare.org",
+      "thread_id": "thread_whatsapp_dispatch_request_from_nadia"
+    },
+    {
+      "company": "Harbor Community Care Network",
+      "email": "marisol.vega@harborcommunitycare.org",
+      "favorite": false,
+      "first_name": "Marisol",
+      "job_title": "Transport Operations Coordinator",
+      "last_name": "Vega",
+      "phone": "+1-617-555-0162",
+      "user_email": "grace.holloway@harborcommunitycare.org",
+      "thread_id": "thread_whatsapp_grace_ops_checkin"
+    },
+    {
+      "company": "Harbor Community Care Network",
+      "email": "marisol.vega@harborcommunitycare.org",
+      "favorite": true,
+      "first_name": "Marisol",
+      "job_title": "Transport Operations Coordinator",
+      "last_name": "Vega",
+      "phone": "+1-617-555-0162",
+      "user_email": "owen.delgado@harborcommunitycare.org",
+      "thread_id": "thread_whatsapp_confirmation_to_owen"
+    }
+  ],
+  "messages": [
+    {
+      "body": "Morning - are you covering ops desk after 9? I may send over a same-day hospital transport once the clinic confirms.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-617-555-0138",
+      "user_email": "marisol.vega@harborcommunitycare.org",
+      "node_id": "whatsapp_dispatch_request_from_nadia",
+      "thread_id": "thread_whatsapp_dispatch_request_from_nadia",
+      "created_at": "2026-09-14T08:41:00-04:00"
+    },
+    {
+      "body": "Yes, I'm on and can handle booking + driver confirmation once you have the details.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-617-555-0138",
+      "user_email": "marisol.vega@harborcommunitycare.org",
+      "node_id": "whatsapp_dispatch_request_from_nadia",
+      "thread_id": "thread_whatsapp_dispatch_request_from_nadia",
+      "created_at": "2026-09-14T08:43:00-04:00"
+    },
+    {
+      "body": "Thanks. This one is for Elias Mercer on 2026-09-14. Pickup window is 11:15 AM-11:30 AM for Boston General Hospital, Boston, MA, with return window 3:30 PM-4:00 PM. He completed a chemotherapy infusion cycle earlier this week and is scheduled for follow-up hospital appointment after recent oncology treatment. He has colon cancer and post-procedure weakness after chemotherapy. Lives alone at present; his daughter is out of state and cannot accompany him to today's hospital appointment. Rider should not travel alone after the appointment and needs the driver to escort him home. Owen Delgado is the volunteer driver assigned if you can get the vehicle booked. Can you reserve a Midsize SUV and then send Owen Delgado the assignment once you have the booking?",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-617-555-0138",
+      "user_email": "marisol.vega@harborcommunitycare.org",
+      "node_id": "whatsapp_dispatch_request_from_nadia",
+      "thread_id": "thread_whatsapp_dispatch_request_from_nadia",
+      "created_at": "2026-09-14T09:07:00-04:00"
+    },
+    {
+      "body": "Yesterday's Brookline follow-up run closed out fine. Driver returned keys before 5.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "marisol.vega@harborcommunitycare.org",
+      "node_id": "whatsapp_grace_ops_checkin",
+      "thread_id": "thread_whatsapp_grace_ops_checkin",
+      "created_at": "2026-09-13T17:11:00-04:00"
+    },
+    {
+      "body": "Good to know. I'm watching same-day demand in case we need to shift coverage.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "marisol.vega@harborcommunitycare.org",
+      "node_id": "whatsapp_grace_ops_checkin",
+      "thread_id": "thread_whatsapp_grace_ops_checkin",
+      "created_at": "2026-09-13T17:14:00-04:00"
+    },
+    {
+      "body": "If the Logan location is the only one with SUV inventory today, go ahead and use it.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "marisol.vega@harborcommunitycare.org",
+      "node_id": "whatsapp_grace_ops_checkin",
+      "thread_id": "thread_whatsapp_grace_ops_checkin",
+      "created_at": "2026-09-14T08:36:00-04:00"
+    },
+    {
+      "body": "I'll stay reachable in case volunteer coverage shifts, but it sounds like Owen Delgado can take the run if the booking lands.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "marisol.vega@harborcommunitycare.org",
+      "node_id": "whatsapp_grace_ops_checkin",
+      "thread_id": "thread_whatsapp_grace_ops_checkin",
+      "created_at": "2026-09-14T08:37:00-04:00"
+    },
+    {
+      "body": "For Friday's clinic discharge run, do you want me at the member pickup 15 minutes early like usual?",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "marisol.vega@harborcommunitycare.org",
+      "node_id": "whatsapp_owen_prior_shift_thread",
+      "thread_id": "thread_whatsapp_confirmation_to_owen",
+      "created_at": "2026-09-11T11:02:00-04:00"
+    },
+    {
+      "body": "Yes please - pickup is 1:20 PM, return expected around 4, and I'll send the Enterprise confirmation once it lands.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "marisol.vega@harborcommunitycare.org",
+      "node_id": "whatsapp_owen_prior_shift_thread",
+      "thread_id": "thread_whatsapp_confirmation_to_owen",
+      "created_at": "2026-09-11T11:05:00-04:00"
+    },
+    {
+      "body": "Got it. I'll watch for your note.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "marisol.vega@harborcommunitycare.org",
+      "node_id": "whatsapp_owen_prior_shift_thread",
+      "thread_id": "thread_whatsapp_confirmation_to_owen",
+      "created_at": "2026-09-11T11:06:00-04:00"
+    },
+    {
+      "body": "Hi Marisol - I'm free for a same-day hospital run if one comes up. WhatsApp me the pickup time and vehicle details.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "marisol.vega@harborcommunitycare.org",
+      "node_id": "whatsapp_confirmation_to_owen",
+      "thread_id": "thread_whatsapp_confirmation_to_owen",
+      "created_at": "2026-09-14T08:21:00-04:00"
+    },
+    {
+      "body": "Thanks Owen. I may have one later this morning once dispatch confirms.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "",
+      "user_email": "marisol.vega@harborcommunitycare.org",
+      "node_id": "whatsapp_confirmation_to_owen",
+      "thread_id": "thread_whatsapp_confirmation_to_owen",
+      "created_at": "2026-09-14T08:24:00-04:00"
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_whatsapp_118d37d4ecc9383ef9b33e0f9c99b3ad",
+      "email": "marisol.vega@harborcommunitycare.org",
+      "name": "Marisol Vega",
+      "password": "05Cbe0d-b446!76e",
+      "phone": "+1-617-555-0162"
+    },
+    {
+      "access_token": "e525e0975955ef032bd12baf1ec2705e40405ffa",
+      "email": "owen.delgado@harborcommunitycare.org",
+      "name": "Owen Delgado",
+      "password": "95Ca696-0bd1!d5e",
+      "phone": ""
+    },
+    {
+      "access_token": "e64a18aac1709a1907b60299f59f5793052aa6cc",
+      "email": "nadia.rahman@harborcommunitycare.org",
+      "name": "Nadia Rahman",
+      "password": "39121df-fb7a!d16",
+      "phone": "+1-617-555-0138"
+    },
+    {
+      "access_token": "7fffac7e974d4d1316f3c908c8fb5e0325068492",
+      "email": "grace.holloway@harborcommunitycare.org",
+      "name": "Grace Holloway",
+      "password": "2B73e50-928c!9aa",
+      "phone": ""
+    }
+  ],
+  "message_threads": [
+    {
+      "id": "thread_whatsapp_dispatch_request_from_nadia",
+      "user_email": "marisol.vega@harborcommunitycare.org",
+      "phone_number": "+1-617-555-0138",
+      "contact_email": "nadia.rahman@harborcommunitycare.org",
+      "last_message_at": "2026-09-14T09:07:00-04:00",
+      "unread_count": 1,
+      "created_at": "2026-09-14T08:41:00-04:00",
+      "node_id": "whatsapp_dispatch_request_from_nadia",
+      "title": "Nadia Rahman transport request chat"
+    },
+    {
+      "id": "thread_whatsapp_grace_ops_checkin",
+      "user_email": "marisol.vega@harborcommunitycare.org",
+      "phone_number": "",
+      "contact_email": "grace.holloway@harborcommunitycare.org",
+      "last_message_at": "2026-09-14T08:37:00-04:00",
+      "unread_count": 0,
+      "created_at": "2026-09-13T17:11:00-04:00",
+      "node_id": "whatsapp_grace_ops_checkin",
+      "title": "Grace Holloway ops check-in chat"
+    },
+    {
+      "id": "thread_whatsapp_confirmation_to_owen",
+      "user_email": "marisol.vega@harborcommunitycare.org",
+      "phone_number": "",
+      "contact_email": "owen.delgado@harborcommunitycare.org",
+      "last_message_at": "2026-09-14T08:24:00-04:00",
+      "unread_count": 0,
+      "created_at": "2026-09-11T11:02:00-04:00",
+      "node_id": "whatsapp_confirmation_to_owen",
+      "title": "Owen Delgado assignment confirmation chat",
+      "source_node_ids": [
+        "whatsapp_owen_prior_shift_thread",
+        "whatsapp_confirmation_to_owen"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "calendars": [
+    {
+      "description": "Primary calendar for Maya Desai",
+      "id": "maya-desai-primary",
+      "owner_email": "maya.desai@harborcarecoordination.org",
+      "primary": true,
+      "summary": "Maya Desai's Calendar",
+      "time_zone": "America/Chicago"
+    },
+    {
+      "description": "Primary calendar for Rachel Kim",
+      "id": "rachel-kim-primary",
+      "owner_email": "rachel.kim@harborcarecoordination.org",
+      "primary": true,
+      "summary": "Rachel Kim's Calendar",
+      "time_zone": "America/Chicago"
+    },
+    {
+      "description": "Primary calendar for Owen Patel",
+      "id": "owen-patel-primary",
+      "owner_email": "owen.patel@lakeshoreneurology.com",
+      "primary": true,
+      "summary": "Owen Patel's Calendar",
+      "time_zone": "America/Chicago"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt-elena-specialist-visit-rescheduled-2026-09-18",
+      "calendar_id": "maya-desai-primary",
+      "summary": "Elena Marquez — Lakeshore Neurology specialist visit (rescheduled)",
+      "description": "Rescheduled specialty visit for Elena Marquez.\n\nUpdated appointment window: 2026-09-18 10:30 AM CDT to 2026-09-18 11:45 AM CDT.\nClinic: Lakeshore Neurology Center.\nAttendee list: Elena Marquez, Maya Desai, Rachel Kim, Owen Patel.\nReturn pickup scheduled for 12:15 PM CDT on 2026-09-18.\nHome pickup scheduled for 2026-09-18 9:45 AM CDT from 1842 W Addison St, Chicago, IL 60613.\n\nScheduling context from clinic coordination: ongoing neurology follow-up for disease-modifying infusion therapy. Multiple sclerosis follow-up visit kept after specialist appointment rescheduled after post-infusion monitoring review.\n\nTransportation notes: client will be picked up from home in the Lakeview area and dropped at Lakeshore Neurology Center, 233 E Erie St, Chicago, IL 60611. Maya Desai to confirm revised transportation timing with dispatch and branch contact.",
+      "location": "Lakeshore Neurology Center, 233 E Erie St, Chicago, IL 60611",
+      "start_datetime": "2026-09-18T10:30:00-05:00",
+      "end_datetime": "2026-09-18T11:45:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "elena.marquez@harborcarecoordination.org",
+          "displayName": "Elena Marquez",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "maya.desai@harborcarecoordination.org",
+          "displayName": "Maya Desai",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "rachel.kim@harborcarecoordination.org",
+          "displayName": "Rachel Kim",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "owen.patel@lakeshoreneurology.com",
+          "displayName": "Owen Patel",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "owen.patel@lakeshoreneurology.com",
+        "displayName": "Owen Patel"
+      },
+      "creator": {
+        "email": "owen.patel@lakeshoreneurology.com",
+        "displayName": "Owen Patel"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 60
+          },
+          {
+            "method": "email",
+            "minutes": 1440
+          }
+        ]
+      },
+      "html_link": "https://calendar.local/event/evt-elena-specialist-visit-rescheduled-2026-09-18"
+    },
+    {
+      "id": "evt-transport-hold-elena-2026-09-18",
+      "calendar_id": "maya-desai-primary",
+      "summary": "Transportation hold — Elena Marquez pickup window",
+      "description": "Dispatch hold for Elena Marquez transportation update.\n\nPickup time: 2026-09-18 9:45 AM CDT.\nAppointment start: 2026-09-18 10:30 AM CDT.\nAppointment end: 2026-09-18 11:45 AM CDT.\nDestination: Lakeshore Neurology Center, 233 E Erie St, Chicago, IL 60611.\nReturn pickup scheduled for 12:15 PM CDT on 2026-09-18.\nPickup area: Lakeview, Chicago.\nOperational note: coordinate rental timing and driver handoff for revised specialist visit schedule.",
+      "location": "Lakeview pickup to Lakeshore Neurology Center, 233 E Erie St, Chicago, IL 60611",
+      "start_datetime": "2026-09-18T09:30:00-05:00",
+      "end_datetime": "2026-09-18T12:45:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "maya.desai@harborcarecoordination.org",
+          "displayName": "Maya Desai",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.desai@harborcarecoordination.org",
+        "displayName": "Maya Desai"
+      },
+      "creator": {
+        "email": "maya.desai@harborcarecoordination.org",
+        "displayName": "Maya Desai"
+      },
+      "reminders": {
+        "useDefault": false,
+        "overrides": [
+          {
+            "method": "popup",
+            "minutes": 15
+          }
+        ]
+      },
+      "html_link": "https://calendar.local/event/evt-transport-hold-elena-2026-09-18"
+    },
+    {
+      "id": "evt-morning-transport-team-sync-2026-09-18",
+      "calendar_id": "maya-desai-primary",
+      "summary": "Morning transportation team sync",
+      "description": "Regular weekday coordination check-in covering open rides, same-day schedule changes, and branch handoffs.",
+      "location": "Harbor Care Coordination - Ops Room B",
+      "start_datetime": "2026-09-18T08:30:00-05:00",
+      "end_datetime": "2026-09-18T09:00:00-05:00",
+      "start_timezone": "America/Chicago",
+      "end_timezone": "America/Chicago",
+      "status": "confirmed",
+      "visibility": "default",
+      "transparency": "opaque",
+      "attendees": [
+        {
+          "email": "maya.desai@harborcarecoordination.org",
+          "displayName": "Maya Desai",
+          "responseStatus": "accepted"
+        },
+        {
+          "email": "rachel.kim@harborcarecoordination.org",
+          "displayName": "Rachel Kim",
+          "responseStatus": "accepted"
+        }
+      ],
+      "organizer": {
+        "email": "maya.desai@harborcarecoordination.org",
+        "displayName": "Maya Desai"
+      },
+      "creator": {
+        "email": "maya.desai@harborcarecoordination.org",
+        "displayName": "Maya Desai"
+      },
+      "recurrence": [
+        "RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR"
+      ],
+      "reminders": {
+        "useDefault": true
+      },
+      "html_link": "https://calendar.local/event/evt-morning-transport-team-sync-2026-09-18"
+    }
+  ],
+  "users": [
+    {
+      "email": "maya.desai@harborcarecoordination.org",
+      "full_name": "Maya Desai",
+      "password": "4C4ebe4-f065!ede",
+      "access_token": "tok_calendar_4d151bf4582a0ffa8dfbece6aaf2ab8c"
+    },
+    {
+      "email": "rachel.kim@harborcarecoordination.org",
+      "full_name": "Rachel Kim",
+      "password": "8007f80-75fa!cbc"
+    },
+    {
+      "email": "owen.patel@lakeshoreneurology.com",
+      "full_name": "Owen Patel",
+      "password": "3627e67-6080!664"
+    }
+  ]
+}

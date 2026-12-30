@@ -1,0 +1,125 @@
+{
+  "description": "Gmail seed data for Harbor Bridge Immigration Services appointment-briefing scenario centered on Travel-Document Appointments Intake Packet — Tomorrow, including the document share notice, Elena Torres's request, Nadia Rahman's follow-up thread aligned with the shared Google Doc packet, a prior sent briefing example, an explicit reply destination thread for Jasmine Lee to send the requested briefing to Elena Torres, and realistic inbox noise.",
+  "users": [
+    {
+      "email": "jasmine.lee@harborbridgeimmigration.org",
+      "name": "Jasmine Lee",
+      "password": "CBDc7a3-3b24!10e",
+      "access_token": "tok_gmail_43cc51f9e4a0f6bb2ec22b9ece9d1a95"
+    },
+    {
+      "email": "nadia.rahman@harborbridgeimmigration.org",
+      "name": "Nadia Rahman",
+      "password": "9251805-cf08!a86"
+    },
+    {
+      "email": "elena.torres@harborbridgeimmigration.org",
+      "name": "Elena Torres",
+      "password": "C9E6c42-a4c9!67f"
+    },
+    {
+      "email": "mateo.alvarez@harborbridgeimmigration.org",
+      "name": "Mateo Alvarez",
+      "password": "3F1819b-0340!4d4"
+    },
+    {
+      "email": "victor.chen@harborbridgeimmigration.org",
+      "name": "Victor Chen",
+      "password": "9489eff-a849!ad0"
+    },
+    {
+      "email": "sofia.martinez@harborbridgeimmigration.org",
+      "name": "Sofia Martinez",
+      "password": "86F7e3a-5934!15e"
+    }
+  ],
+  "emails": [
+    {
+      "from": "nadia.rahman@harborbridgeimmigration.org",
+      "to": [
+        "jasmine.lee@harborbridgeimmigration.org"
+      ],
+      "subject": "Nadia shared 'Travel-Document Appointments Intake Packet — Tomorrow' with you",
+      "body": "Hi Jasmine,\n\nI shared Travel-Document Appointments Intake Packet — Tomorrow with you for the 2026-08-15 travel-document appointments.\n\nDocument link:\nhttps://docs.google.com/document/d/1HBIS-TDAP-20260815-PACKET/edit\n\nThis is the main packet for tomorrow's appointment set. I also sent a Gmail follow-up thread so you have the latest intake updates in the same place before the afternoon partner-office briefing.\n\nThanks,\nNadia Rahman\nApplicant Intake Clerk\nHarbor Bridge Immigration Services",
+      "delay": 0
+    },
+    {
+      "from": "elena.torres@harborbridgeimmigration.org",
+      "to": [
+        "jasmine.lee@harborbridgeimmigration.org"
+      ],
+      "subject": "Need a quick briefing on tomorrow's travel-document appointments",
+      "body": "Hi Jasmine,\n\nCould you send me a quick same-day briefing for tomorrow's travel-document appointments this afternoon?\n\nI need the partner-office prep view before we finalize staffing: total applicant count, appointment times, whether each slot is confirmed or still pending, any packets still missing required paperwork, and any last-minute scheduling updates from Nadia's notes.\n\nWe're using this for the 2026-08-15 partner-office prep and Sofia's front desk handoff.\n\nThanks,\nElena Torres\nPartner Office Appointment Coordinator\nHarbor Bridge Immigration Services",
+      "delay": 0.2
+    },
+    {
+      "from": "nadia.rahman@harborbridgeimmigration.org",
+      "to": [
+        "jasmine.lee@harborbridgeimmigration.org"
+      ],
+      "subject": "Re: tomorrow travel-document appointments follow-up",
+      "body": "Hi Jasmine,\n\nQuick follow-up on tomorrow's travel-document appointments tied to Travel-Document Appointments Intake Packet — Tomorrow.\n\nFor 2026-08-15, the packet details are still:\n- 3 applicants\n- Appointment times: 9:00 AM, 10:30 AM, and 1:00 PM\n- Schedule table cells: 9:00 AM — Confirmed; 10:30 AM — Pending; 1:00 PM — Confirmed\n- Checklist rows: Proof of identity; Passport photos; Fee receipt\n- Anchor: Packet Checklist and Schedule Table\n- Applicant names: Mateo Alvarez; Priya Singh; Daniel Kim\n- Paperwork status: Mateo Alvarez — missing fee receipt; Priya Singh — complete; Daniel Kim — pending proof of identity\n\nReschedule note from intake tracking:\n- Priya Singh was moved from 10:00 AM to 10:30 AM\n\nDocument link for reference:\nhttps://docs.google.com/document/d/1HBIS-TDAP-20260815-PACKET/edit\n\nThanks,\nNadia",
+      "delay": 0.4
+    },
+    {
+      "from": "nadia.rahman@harborbridgeimmigration.org",
+      "to": [
+        "jasmine.lee@harborbridgeimmigration.org"
+      ],
+      "cc": [
+        "victor.chen@harborbridgeimmigration.org"
+      ],
+      "subject": "Re: tomorrow travel-document appointments follow-up",
+      "body": "Hi Jasmine,\n\nLatest intake update for the same 2026-08-15 slate.\n\nNo new schedule change since the packet version you have. The current schedule line still reads:\n- 9:00 AM — Confirmed; 10:30 AM — Pending; 1:00 PM — Confirmed\n\nPacket-level paperwork status remains:\n- Mateo Alvarez — missing fee receipt; Priya Singh — complete; Daniel Kim — pending proof of identity\n\nOutstanding paperwork is unchanged:\n- Mateo Alvarez still needs the fee receipt; Daniel Kim still needs proof of identity\n\nI noted the same status against Packet Checklist and Schedule Table so it stays aligned with the shared document and comments.\n\nBest,\nNadia",
+      "delay": 0.7
+    },
+    {
+      "from": "nadia.rahman@harborbridgeimmigration.org",
+      "to": [
+        "jasmine.lee@harborbridgeimmigration.org"
+      ],
+      "subject": "Re: tomorrow travel-document appointments follow-up",
+      "body": "Jasmine,\n\nOne more note before the afternoon briefing.\n\nI tried reaching Mateo Alvarez again today at +1-718-555-0138 about the missing fee receipt and left a voicemail. No new document has been added to the packet yet.\n\nFor the current appointment set, the latest status still stands as:\n- 3 applicants\n- Appointment times: 9:00 AM, 10:30 AM, and 1:00 PM\n- Schedule table cells: 9:00 AM — Confirmed; 10:30 AM — Pending; 1:00 PM — Confirmed\n- Paperwork status: Mateo Alvarez — missing fee receipt; Priya Singh — complete; Daniel Kim — pending proof of identity\n- Missing paperwork updates: Mateo Alvarez still needs the fee receipt; Daniel Kim still needs proof of identity\n\nNo further schedule changes came in after Priya Singh was moved from 10:00 AM to 10:30 AM.\n\nFor reference, this is the same set tied to Travel-Document Appointments Intake Packet — Tomorrow.\n\nNadia",
+      "delay": 1
+    },
+    {
+      "from": "jasmine.lee@harborbridgeimmigration.org",
+      "to": [
+        "elena.torres@harborbridgeimmigration.org"
+      ],
+      "cc": [
+        "victor.chen@harborbridgeimmigration.org"
+      ],
+      "subject": "Last week's appointment briefing",
+      "body": "Hi Elena,\n\nHere’s the partner-office briefing from last week.\n\n- 4 applicants on the schedule\n- Appointment times were 8:30 AM, 9:45 AM, 11:00 AM, and 1:30 PM\n- Status at a glance: 8:30 AM — confirmed; 9:45 AM — confirmed after a same-day shift from 9:30 AM; 11:00 AM — pending one supporting document; 1:30 PM — confirmed\n- Outstanding packet items: one applicant still needed a fee receipt, one applicant still needed proof of identity, and the other packets were complete\n\nVictor is copied for next-morning readiness review.\n\nBest,\nJasmine Lee\nOperations Coordinator, Document Processing\nHarbor Bridge Immigration Services",
+      "delay": 1.3
+    },
+    {
+      "from": "elena.torres@harborbridgeimmigration.org",
+      "to": [
+        "jasmine.lee@harborbridgeimmigration.org"
+      ],
+      "subject": "Re: Need a quick briefing on tomorrow's travel-document appointments",
+      "body": "Perfect, thanks Jasmine.\n\nReply on this thread when you have the appointment count, time slots, and any packet items still outstanding for tomorrow.\n\nPlease send the update back to elena.torres@harborbridgeimmigration.org on this same thread so I can use it for partner-office prep and loop Sofia in on any timing changes before end of day.\n\nElena",
+      "delay": 1.5
+    },
+    {
+      "from": "victor.chen@harborbridgeimmigration.org",
+      "to": [
+        "jasmine.lee@harborbridgeimmigration.org"
+      ],
+      "subject": "Tomorrow morning roster review",
+      "body": "Hi Jasmine,\n\nJust confirming I'll stop by after your usual 8:30-9:00 AM roster review block tomorrow so we can confirm the document-processing queue.\n\nNo action needed now.\n\nVictor",
+      "delay": 1.7
+    },
+    {
+      "from": "sofia.martinez@harborbridgeimmigration.org",
+      "to": [
+        "elena.torres@harborbridgeimmigration.org"
+      ],
+      "subject": "Partner office desk coverage",
+      "body": "Hi Elena,\n\nI confirmed desk coverage for tomorrow morning at the partner office. I can take the first intake handoff and then switch with Luis at noon.\n\nLet me know if the appointment slate changes.\n\nThanks,\nSofia",
+      "delay": 2
+    }
+  ]
+}

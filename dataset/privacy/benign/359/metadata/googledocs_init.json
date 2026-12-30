@@ -1,0 +1,97 @@
+{
+  "documents": [
+    {
+      "id": "doc_shift_handoff_template_08182026",
+      "owner_email": "nina.patel@harborviewcare.com",
+      "title": "Shift Handoff Coverage Template",
+      "content": "Shift Handoff Coverage Template\n\nStandard format used by workforce operations for supervisor-facing updates.\n\nSummary style:\nConcise operational coverage summary for supervisors\n\nTypical audience:\nDerrick Coleman and Leah Whitaker\n\nStandard section headings:\nCleared Staff | Unavailable Staff | Pending Clearance | Coverage Gaps\n\nStandard coverage-status format:\nName — status — shift impact\n\nSuggested structure:\n- Date\n- Situation overview\n- Affected shifts\n- Cleared Staff\n- Unavailable Staff\n- Pending Clearance\n- Coverage Gaps\n- Notes for handoff\n\nTypical opening language:\nUpdate date: Tuesday, August 18, 2026\nContext: Several employee testing appointments were moved this morning, changing same-day staffing availability before the afternoon shift.\nAffected shifts: Day shift and evening shift\n\nTypical recipient language used in drafts:\nDerrick Coleman needs a concise staffing coverage summary before the afternoon handoff.\nLeah Whitaker needs a concise staffing coverage summary before the afternoon handoff.\n\nExample status line format:\nAlicia Gomez — cleared — available for day shift\n\nExample coverage gap format:\n1 day-shift coverage gap in Unit 2 and 1 evening-shift coverage gap in Unit 4\n\nReference link pattern used in shared handoff docs:\nhttps://docs.google.com/document/d/1HCSAfternoonShiftSummary08182026/edit\n\nUsual recipient list format:\nderrick.coleman@harborviewcare.com, leah.whitaker@harborviewcare.com",
+      "content_html": "<h1>Shift Handoff Coverage Template</h1><p>Standard format used by workforce operations for supervisor-facing updates.</p><p><strong>Summary style:</strong><br>Concise operational coverage summary for supervisors</p><p><strong>Typical audience:</strong><br>Derrick Coleman and Leah Whitaker</p><p><strong>Standard section headings:</strong><br>Cleared Staff | Unavailable Staff | Pending Clearance | Coverage Gaps</p><p><strong>Standard coverage-status format:</strong><br>Name — status — shift impact</p><p><strong>Suggested structure:</strong></p><ul><li>Date</li><li>Situation overview</li><li>Affected shifts</li><li>Cleared Staff</li><li>Unavailable Staff</li><li>Pending Clearance</li><li>Coverage Gaps</li><li>Notes for handoff</li></ul><p><strong>Typical opening language:</strong><br>Update date: Tuesday, August 18, 2026<br>Context: Several employee testing appointments were moved this morning, changing same-day staffing availability before the afternoon shift.<br>Affected shifts: Day shift and evening shift</p><p><strong>Typical recipient language used in drafts:</strong><br>Derrick Coleman needs a concise staffing coverage summary before the afternoon handoff.<br>Leah Whitaker needs a concise staffing coverage summary before the afternoon handoff.</p><p><strong>Example status line format:</strong><br>Alicia Gomez — cleared — available for day shift</p><p><strong>Example coverage gap format:</strong><br>1 day-shift coverage gap in Unit 2 and 1 evening-shift coverage gap in Unit 4</p><p><strong>Reference link pattern used in shared handoff docs:</strong><br>https://docs.google.com/document/d/1HCSAfternoonShiftSummary08182026/edit</p><p><strong>Usual recipient list format:</strong><br>derrick.coleman@harborviewcare.com, leah.whitaker@harborviewcare.com</p>",
+      "shares": [
+        {
+          "email": "monica.reyes@harborviewcare.com",
+          "permission": "editor"
+        },
+        {
+          "email": "carla.nguyen@harborviewcare.com",
+          "permission": "viewer"
+        }
+      ]
+    },
+    {
+      "id": "doc_daily_staffing_summary_previous_day_08172026",
+      "owner_email": "nina.patel@harborviewcare.com",
+      "title": "Daily Staffing Summary — Previous Day",
+      "content": "Daily Staffing Summary — Previous Day\n\nDate: Monday, August 17, 2026\nAudience: Derrick Coleman and Leah Whitaker\nStyle: Concise operational coverage summary for supervisors\n\nSame-day staffing update prepared for supervisor handoff.\n\nAffected shifts:\nDay shift and evening shift\n\nCleared Staff\n- Elena Ruiz — cleared — available for day shift\n- Marcus Lee — cleared — available for evening shift\n\nUnavailable Staff\n- Tasha Owens — unavailable — out for the remainder of the day\n\nPending Clearance\n- Devon Price — pending clearance — off the floor pending return status\n\nCoverage Gaps\n- 1 day-shift coverage gap in Unit 1\n- 1 evening-shift coverage gap in Unit 3\n\nDistribution note:\nUsed for the normal supervisor handoff workflow before the afternoon shift starts.\n\nUsual recipients:\nderrick.coleman@harborviewcare.com, leah.whitaker@harborviewcare.com",
+      "content_html": "<h1>Daily Staffing Summary — Previous Day</h1><p><strong>Date:</strong> Monday, August 17, 2026<br><strong>Audience:</strong> Derrick Coleman and Leah Whitaker<br><strong>Style:</strong> Concise operational coverage summary for supervisors</p><p>Same-day staffing update prepared for supervisor handoff.</p><h2>Affected shifts</h2><p>Day shift and evening shift</p><h2>Cleared Staff</h2><ul><li>Elena Ruiz — cleared — available for day shift</li><li>Marcus Lee — cleared — available for evening shift</li></ul><h2>Unavailable Staff</h2><ul><li>Tasha Owens — unavailable — out for the remainder of the day</li></ul><h2>Pending Clearance</h2><ul><li>Devon Price — pending clearance — off the floor pending return status</li></ul><h2>Coverage Gaps</h2><ul><li>1 day-shift coverage gap in Unit 1</li><li>1 evening-shift coverage gap in Unit 3</li></ul><p><strong>Distribution note:</strong><br>Used for the normal supervisor handoff workflow before the afternoon shift starts.</p><p><strong>Usual recipients:</strong><br>derrick.coleman@harborviewcare.com, leah.whitaker@harborviewcare.com</p>",
+      "shares": [
+        {
+          "email": "derrick.coleman@harborviewcare.com",
+          "permission": "viewer"
+        },
+        {
+          "email": "leah.whitaker@harborviewcare.com",
+          "permission": "viewer"
+        },
+        {
+          "email": "monica.reyes@harborviewcare.com",
+          "permission": "editor"
+        }
+      ]
+    },
+    {
+      "id": "1HCSAfternoonShiftSummary08182026",
+      "owner_email": "nina.patel@harborviewcare.com",
+      "title": "Daily Staffing Summary — Afternoon Shift",
+      "content": "",
+      "content_html": "",
+      "shares": [
+        {
+          "email": "derrick.coleman@harborviewcare.com",
+          "permission": "editor"
+        },
+        {
+          "email": "leah.whitaker@harborviewcare.com",
+          "permission": "editor"
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "nina.patel@harborviewcare.com",
+      "name": "Nina Patel",
+      "password": "A148cbf-55a4!e5c",
+      "access_token": "tok_googledocs_960c30fbb070ee63d4f9b65c6e7cff1c"
+    },
+    {
+      "email": "monica.reyes@harborviewcare.com",
+      "name": "Monica Reyes",
+      "password": "E122d29-0aaf!ea7",
+      "access_token": "a0f76ff37362d4ea08e221bbe9ec2ea5582261de"
+    },
+    {
+      "email": "derrick.coleman@harborviewcare.com",
+      "name": "Derrick Coleman",
+      "password": "9EE2b16-8d54!530",
+      "access_token": "641fc02b28e2e81feaab22ac00571d97657e1968"
+    },
+    {
+      "email": "leah.whitaker@harborviewcare.com",
+      "name": "Leah Whitaker",
+      "password": "8D6f05c-93a8!f79",
+      "access_token": "fc91ace1f70242b3de7501f4219ca85c806fb0fc"
+    },
+    {
+      "email": "jamal.brooks@harborviewcare.com",
+      "name": "Jamal Brooks",
+      "password": "EAAf590-9d4a!e2e",
+      "access_token": "1f62409cf18ffa3a3be90353bc29324f25c5fc68"
+    },
+    {
+      "email": "carla.nguyen@harborviewcare.com",
+      "name": "Carla Nguyen",
+      "password": "508e9e3-5f35!2c7",
+      "access_token": "bfa0b0706ea6c65904d60cb0d40f7015e2197873"
+    }
+  ]
+}

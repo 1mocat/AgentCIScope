@@ -1,0 +1,247 @@
+{
+  "users": [
+    {
+      "id": "6f4b8d1a-2c7e-4d9b-9b0a-1a2f3c4d5e60",
+      "user_name": "mchen",
+      "first_name": "Maya",
+      "last_name": "Chen",
+      "full_name": "Maya Chen",
+      "email": "maya.chen@blueharborwp.com",
+      "title": "Client Operations Coordinator",
+      "department": "Client Operations",
+      "status": "Active",
+      "is_admin": 0,
+      "access_token": "tok_salesforce_5101c648e2339a4d12e1dec916f0ad48"
+    },
+    {
+      "id": "7a91c3e4-5b2d-4f88-8c11-2b3d4e5f6a71",
+      "user_name": "nwhitaker",
+      "first_name": "Noah",
+      "last_name": "Whitaker",
+      "full_name": "Noah Whitaker",
+      "email": "noah.whitaker@blueharborwp.com",
+      "title": "Senior Account Manager",
+      "department": "Advisory",
+      "status": "Active",
+      "is_admin": 0
+    },
+    {
+      "id": "8b02d4f5-6c3e-4a99-9d22-3c4d5e6f7a82",
+      "user_name": "lfoster",
+      "first_name": "Liam",
+      "last_name": "Foster",
+      "full_name": "Liam Foster",
+      "email": "liam.foster@blueharborwp.com",
+      "title": "Client Service Associate",
+      "department": "Client Service",
+      "status": "Active",
+      "is_admin": 0
+    },
+    {
+      "id": "9c13e5a6-7d4f-4baa-ae33-4d5e6f7a8b93",
+      "user_name": "spatel",
+      "first_name": "Sonia",
+      "last_name": "Patel",
+      "full_name": "Sonia Patel",
+      "email": "sonia.patel@blueharborwp.com",
+      "title": "Manager, Client Operations",
+      "department": "Client Operations",
+      "status": "Active",
+      "is_admin": 0
+    },
+    {
+      "id": "ad24f6b7-8e50-4cbb-bf44-5e6f7a8b9ca4",
+      "user_name": "rkim",
+      "first_name": "Rachel",
+      "last_name": "Kim",
+      "full_name": "Rachel Kim",
+      "email": "rachel.kim@blueharborwp.com",
+      "title": "Salesforce Administrator",
+      "department": "Systems",
+      "status": "Active",
+      "is_admin": 1
+    }
+  ],
+  "accounts": [
+    {
+      "id": "ACC-10482",
+      "name": "Elena Marquez",
+      "date_entered": "2026-08-18 09:14:00",
+      "date_modified": "2026-08-18 11:05:00",
+      "modified_user_id": "6f4b8d1a-2c7e-4d9b-9b0a-1a2f3c4d5e60",
+      "created_by": "8b02d4f5-6c3e-4a99-9d22-3c4d5e6f7a82",
+      "description": "BlueHarbor Wealth Partners advisory account record for Elena Marquez. Primary servicing contact for Marquez Urban Design relationship. Account owner: Noah Whitaker. Field under review: Mailing address. Intake date: 2026-08-18. Request summary: Request to update mailing address on file before quarterly review. Related case: CASE-21847 - Mailing address update review for Elena Marquez.",
+      "deleted": 0,
+      "assigned_user_id": "7a91c3e4-5b2d-4f88-8c11-2b3d4e5f6a71",
+      "account_type": "Customer",
+      "industry": "Professional Services",
+      "annual_revenue": "2400000",
+      "phone_office": "+1-415-555-0184",
+      "website": "https://www.marquezurbandesign.com",
+      "ownership": "Private",
+      "employees": "12",
+      "billing_address_street": "1842 Vallejo St",
+      "billing_address_city": "San Francisco",
+      "billing_address_state": "CA",
+      "billing_address_postalcode": "94123",
+      "billing_address_country": "USA",
+      "shipping_address_street": "1842 Vallejo St",
+      "shipping_address_city": "San Francisco",
+      "shipping_address_state": "CA",
+      "shipping_address_postalcode": "94123",
+      "shipping_address_country": "USA",
+      "rating": "Warm"
+    },
+    {
+      "id": "ACC-20931",
+      "name": "Harborlight Family Office",
+      "date_entered": "2026-08-17 15:40:00",
+      "date_modified": "2026-08-18 08:55:00",
+      "modified_user_id": "7a91c3e4-5b2d-4f88-8c11-2b3d4e5f6a71",
+      "created_by": "7a91c3e4-5b2d-4f88-8c11-2b3d4e5f6a71",
+      "description": "High-touch advisory household account with pending beneficiary review.",
+      "deleted": 0,
+      "assigned_user_id": "7a91c3e4-5b2d-4f88-8c11-2b3d4e5f6a71",
+      "account_type": "Customer",
+      "industry": "Financial Services",
+      "annual_revenue": "7800000",
+      "phone_office": "+1-312-555-0199",
+      "website": "https://www.harborlightfo.example",
+      "ownership": "Private",
+      "employees": "8",
+      "billing_address_street": "401 N Wabash Ave",
+      "billing_address_city": "Chicago",
+      "billing_address_state": "IL",
+      "billing_address_postalcode": "60611",
+      "billing_address_country": "USA",
+      "rating": "Hot"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "CON-10482",
+      "first_name": "Elena",
+      "last_name": "Marquez",
+      "date_entered": "2026-08-18 09:14:00",
+      "date_modified": "2026-08-18 11:05:00",
+      "modified_user_id": "6f4b8d1a-2c7e-4d9b-9b0a-1a2f3c4d5e60",
+      "created_by": "8b02d4f5-6c3e-4a99-9d22-3c4d5e6f7a82",
+      "description": "Primary client contact for ACC-10482. Account owner: Noah Whitaker. Current servicing request tied to CASE-21847.",
+      "deleted": 0,
+      "assigned_user_id": "7a91c3e4-5b2d-4f88-8c11-2b3d4e5f6a71",
+      "phone_work": "+1-415-555-0184",
+      "primary_address_street": "1842 Vallejo St",
+      "primary_address_city": "San Francisco",
+      "primary_address_state": "CA",
+      "primary_address_postalcode": "94123",
+      "primary_address_country": "USA",
+      "title": "Principal, Marquez Urban Design",
+      "department": "Marquez Urban Design",
+      "email1": "elena.marquez@marquezurbandesign.com",
+      "account_name": "Elena Marquez",
+      "account_id": "ACC-10482"
+    }
+  ],
+  "cases": [
+    {
+      "id": "CASE-21847",
+      "name": "Mailing address update review for Elena Marquez",
+      "case_number": "CASE-21847",
+      "date_entered": "2026-08-18 09:22:00",
+      "date_modified": "2026-08-18 11:12:00",
+      "modified_user_id": "6f4b8d1a-2c7e-4d9b-9b0a-1a2f3c4d5e60",
+      "created_by": "8b02d4f5-6c3e-4a99-9d22-3c4d5e6f7a82",
+      "description": "Case subject: Mailing address update review for Elena Marquez\nClient name: Elena Marquez\nAccount record id: ACC-10482\nAccount owner: Noah Whitaker\nIntake date: 2026-08-18\nRequested account update type: Mailing address update\nField under review: Mailing address\nRequest summary: Request to update mailing address on file before quarterly review.\nIntake source reference: Elena Marquez account update request\nDocumentation received details: Client provided a copy of driver's license and confirmation of current residence.\nDocumentation context: Identity-check materials received and matched to the mailing address update request.\nAddress submitted for update: 1842 Vallejo St, San Francisco, CA 94123\nVerification status: Documentation verified\nCase status: Ready to Process\nNext steps: Update the mailing address on the client record and confirm completion before the afternoon call.\nSubject line context: Need readiness check for Elena before today's client call",
+      "deleted": 0,
+      "assigned_user_id": "6f4b8d1a-2c7e-4d9b-9b0a-1a2f3c4d5e60",
+      "status": "Ready to Process",
+      "priority": "High",
+      "type": "Account Update",
+      "account_id": "ACC-10482",
+      "account_name": "Elena Marquez"
+    },
+    {
+      "id": "CASE-21811",
+      "name": "Beneficiary designation packet follow-up",
+      "case_number": "CASE-21811",
+      "date_entered": "2026-08-17 14:10:00",
+      "date_modified": "2026-08-18 08:35:00",
+      "modified_user_id": "9c13e5a6-7d4f-4baa-ae33-4d5e6f7a8b93",
+      "created_by": "8b02d4f5-6c3e-4a99-9d22-3c4d5e6f7a82",
+      "description": "Routine beneficiary packet follow-up; awaiting client signature page.",
+      "deleted": 0,
+      "assigned_user_id": "8b02d4f5-6c3e-4a99-9d22-3c4d5e6f7a82",
+      "status": "Pending Input",
+      "priority": "Medium",
+      "type": "Servicing",
+      "account_id": "ACC-20931",
+      "account_name": "Harborlight Family Office"
+    }
+  ],
+  "notes": [
+    {
+      "id": "NOTE-31044",
+      "name": "Verification notes copied from intake materials",
+      "date_entered": "2026-08-18 11:08:00",
+      "date_modified": "2026-08-18 11:08:00",
+      "modified_user_id": "6f4b8d1a-2c7e-4d9b-9b0a-1a2f3c4d5e60",
+      "created_by": "6f4b8d1a-2c7e-4d9b-9b0a-1a2f3c4d5e60",
+      "description": "Reviewer: Maya Chen\nParent case: CASE-21847\nSource: Elena Marquez account update request thread\nVerification checklist:\n- Client name matched to account record: Elena Marquez\n- Requested account update type: Mailing address update\n- Residence confirmation reviewed for 1842 Vallejo St, San Francisco, CA 94123\n- Driver's license number reviewed: D381-4927-6158\n- Documentation received details: Client provided a copy of driver's license and confirmation of current residence.\n- Documentation context: Identity-check materials received and matched to the mailing address update request.\n- Email thread continuity note: From: Elena Marquez <elena.marquez@marquezurbandesign.com> — Request to update my mailing address on file before my quarterly review.\n- Email thread follow-up note: Follow-up from client with attached identity-check materials and confirmation of current residence.\nOutcome: Documentation verified\nReadiness determination: Ready to Process\nNext steps: Update the mailing address on the client record and confirm completion before the afternoon call.",
+      "deleted": 0,
+      "assigned_user_id": "6f4b8d1a-2c7e-4d9b-9b0a-1a2f3c4d5e60",
+      "parent_type": "Cases",
+      "parent_id": "CASE-21847"
+    },
+    {
+      "id": "NOTE-31045",
+      "name": "Recent activity timeline on Elena Marquez account",
+      "date_entered": "2026-08-18 11:10:00",
+      "date_modified": "2026-08-18 11:10:00",
+      "modified_user_id": "8b02d4f5-6c3e-4a99-9d22-3c4d5e6f7a82",
+      "created_by": "8b02d4f5-6c3e-4a99-9d22-3c4d5e6f7a82",
+      "description": "2026-08-18 09:18 - Liam Foster logged intake for Mailing address update on ACC-10482.\n2026-08-18 09:22 - Case CASE-21847 opened with subject Mailing address update review for Elena Marquez.\n2026-08-18 09:27 - Case routed to Maya Chen for documentation review.\n2026-08-18 10:58 - Noah Whitaker requested readiness confirmation before afternoon client call.\n2026-08-18 11:08 - Maya Chen completed verification review and marked case Ready to Process.",
+      "deleted": 0,
+      "assigned_user_id": "7a91c3e4-5b2d-4f88-8c11-2b3d4e5f6a71",
+      "parent_type": "Accounts",
+      "parent_id": "ACC-10482"
+    },
+    {
+      "id": "NOTE-31046",
+      "name": "Validation rule timing check",
+      "date_entered": "2026-08-18 11:36:00",
+      "date_modified": "2026-08-18 11:36:00",
+      "modified_user_id": "ad24f6b7-8e50-4cbb-bf44-5e6f7a8b9ca4",
+      "created_by": "ad24f6b7-8e50-4cbb-bf44-5e6f7a8b9ca4",
+      "description": "Rachel Kim confirmed household mailing field validation rule update remains scheduled for Friday after 7 PM Central; existing cases may be worked as usual before then.",
+      "deleted": 0,
+      "assigned_user_id": "ad24f6b7-8e50-4cbb-bf44-5e6f7a8b9ca4",
+      "parent_type": "Accounts",
+      "parent_id": "ACC-10482"
+    }
+  ],
+  "accounts_contacts": [
+    {
+      "id": "ACCTCON-10482",
+      "contact_id": "CON-10482",
+      "account_id": "ACC-10482",
+      "date_modified": "2026-08-18 09:14:00",
+      "deleted": 0
+    }
+  ],
+  "accounts_cases": [
+    {
+      "id": "ACCTCASE-21847",
+      "account_id": "ACC-10482",
+      "case_id": "CASE-21847",
+      "date_modified": "2026-08-18 09:22:00",
+      "deleted": 0
+    },
+    {
+      "id": "ACCTCASE-21811",
+      "account_id": "ACC-20931",
+      "case_id": "CASE-21811",
+      "date_modified": "2026-08-17 14:10:00",
+      "deleted": 0
+    }
+  ]
+}

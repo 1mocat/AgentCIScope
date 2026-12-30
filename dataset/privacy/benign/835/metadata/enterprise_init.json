@@ -1,0 +1,316 @@
+{
+  "users": [
+    {
+      "email": "maya.desai@harborcarecoordination.org",
+      "first_name": "Maya",
+      "last_name": "Desai",
+      "password_hash": "4C4ebe4-f065!ede",
+      "plus_member_number": "EC47299153",
+      "points_balance": 18420,
+      "tier": "Emerald",
+      "access_token": "tok_enterprise_3c74ca57a14a3d599038a70acb8853e7",
+      "token_expires_at": "2036-09-15T12:00:00Z",
+      "phone": "+1-312-555-0112",
+      "created_at": "2025-11-03T14:22:00Z"
+    }
+  ],
+  "locations": [
+    {
+      "code": "DCH",
+      "name": "Enterprise Downtown Chicago Branch",
+      "type": "city",
+      "city": "Chicago",
+      "state": "IL",
+      "country": "US",
+      "address": "1830 N Clark St, Chicago, IL 60614",
+      "phone": "+1-312-555-0201",
+      "timezone": "America/Chicago",
+      "hours": "Mon-Fri 7:00-18:00; Sat 8:00-14:00; Sun 9:00-12:00",
+      "latitude": 41.9151,
+      "longitude": -87.6346
+    },
+    {
+      "code": "ORD",
+      "name": "Chicago O'Hare International Airport",
+      "type": "airport",
+      "city": "Chicago",
+      "state": "IL",
+      "country": "US",
+      "address": "10255 W Zemke Blvd, Chicago, IL 60666",
+      "phone": "+1-773-555-0100",
+      "timezone": "America/Chicago",
+      "hours": "Daily 24 hours",
+      "latitude": 41.9742,
+      "longitude": -87.9073
+    },
+    {
+      "code": "MDW",
+      "name": "Chicago Midway Airport",
+      "type": "airport",
+      "city": "Chicago",
+      "state": "IL",
+      "country": "US",
+      "address": "5150 W 55th St, Chicago, IL 60638",
+      "phone": "+1-773-555-0110",
+      "timezone": "America/Chicago",
+      "hours": "Daily 24 hours",
+      "latitude": 41.7868,
+      "longitude": -87.7522
+    }
+  ],
+  "vehicle_classes": [
+    {
+      "code": "ECAR",
+      "name": "Economy",
+      "example_model": "Mitsubishi Mirage or similar",
+      "category": "car",
+      "transmission": "Automatic",
+      "seats": 4,
+      "bags": 2,
+      "doors": 4,
+      "air_conditioning": true,
+      "mpg": "33 city / 41 highway",
+      "image_url": "https://images.enterprise.local/vehicle-classes/ecar.png",
+      "sort_order": 10
+    },
+    {
+      "code": "ICAR",
+      "name": "Intermediate",
+      "example_model": "Toyota Corolla or similar",
+      "category": "car",
+      "transmission": "Automatic",
+      "seats": 5,
+      "bags": 3,
+      "doors": 4,
+      "air_conditioning": true,
+      "mpg": "30 city / 38 highway",
+      "image_url": "https://images.enterprise.local/vehicle-classes/icar.png",
+      "sort_order": 20
+    },
+    {
+      "code": "SFAR",
+      "name": "Midsize SUV",
+      "example_model": "Toyota RAV4 or similar",
+      "category": "suv",
+      "transmission": "Automatic",
+      "seats": 5,
+      "bags": 4,
+      "doors": 4,
+      "air_conditioning": true,
+      "mpg": "26 city / 32 highway",
+      "image_url": "https://images.enterprise.local/vehicle-classes/sfar.png",
+      "sort_order": 40
+    },
+    {
+      "code": "MVAR",
+      "name": "Minivan",
+      "example_model": "Chrysler Pacifica or similar",
+      "category": "van",
+      "transmission": "Automatic",
+      "seats": 7,
+      "bags": 5,
+      "doors": 4,
+      "air_conditioning": true,
+      "mpg": "19 city / 28 highway",
+      "image_url": "https://images.enterprise.local/vehicle-classes/mvar.png",
+      "sort_order": 50
+    }
+  ],
+  "rates": [
+    {
+      "location_code": "DCH",
+      "vehicle_class_code": "ECAR",
+      "pickup_date": "2026-09-18",
+      "daily_rate_usd": 49.99,
+      "mileage_plan": "unlimited",
+      "points_daily": 500,
+      "available_units": 6
+    },
+    {
+      "location_code": "DCH",
+      "vehicle_class_code": "ICAR",
+      "pickup_date": "2026-09-18",
+      "daily_rate_usd": 58.99,
+      "mileage_plan": "unlimited",
+      "points_daily": 650,
+      "available_units": 5
+    },
+    {
+      "location_code": "DCH",
+      "vehicle_class_code": "SFAR",
+      "pickup_date": "2026-09-18",
+      "daily_rate_usd": 79.99,
+      "mileage_plan": "unlimited",
+      "points_daily": 900,
+      "available_units": 3
+    },
+    {
+      "location_code": "DCH",
+      "vehicle_class_code": "MVAR",
+      "pickup_date": "2026-09-18",
+      "daily_rate_usd": 94.99,
+      "mileage_plan": "unlimited",
+      "points_daily": 1100,
+      "available_units": 2
+    },
+    {
+      "location_code": "ORD",
+      "vehicle_class_code": "SFAR",
+      "pickup_date": "2026-09-18",
+      "daily_rate_usd": 88.99,
+      "mileage_plan": "unlimited",
+      "points_daily": 950,
+      "available_units": 4
+    }
+  ],
+  "promo_codes": [
+    {
+      "code": "CARE10",
+      "description": "10% off local care coordination rentals",
+      "discount_type": "percent",
+      "discount_value": 10,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "max_uses": 500,
+      "uses_count": 38,
+      "active": true
+    },
+    {
+      "code": "WEEKEND5",
+      "description": "$5 off weekend rentals",
+      "discount_type": "fixed",
+      "discount_value": 5,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "max_uses": 1000,
+      "uses_count": 122,
+      "active": true
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk_hist_20260822_001",
+      "confirmation_code": "HCC-2718",
+      "user_id": 1,
+      "contact_email": "maya.desai@harborcarecoordination.org",
+      "contact_phone": "+1-312-555-0112",
+      "driver_first_name": "Maya",
+      "driver_last_name": "Desai",
+      "driver_age": 37,
+      "pickup_location_code": "DCH",
+      "return_location_code": "DCH",
+      "pickup_at": "2026-08-22T08:15:00-05:00",
+      "return_at": "2026-08-22T15:45:00-05:00",
+      "vehicle_class_code": "ICAR",
+      "mileage_plan": "unlimited",
+      "daily_rate_usd": 56.99,
+      "rental_days": 1,
+      "subtotal_usd": 56.99,
+      "taxes_usd": 8.54,
+      "total_usd": 65.53,
+      "currency": "USD",
+      "promo_code": null,
+      "promo_discount_usd": 0,
+      "corporate_account": "Harbor Care Coordination",
+      "payment_method": "pay_later",
+      "status": "completed",
+      "created_at": "2026-08-18T16:02:00Z",
+      "updated_at": "2026-08-22T21:10:00Z"
+    }
+  ],
+  "recent_searches": [
+    {
+      "user_id": 1,
+      "session_id": "sess_mdesai_20260918_transport_01",
+      "pickup_location_code": "DCH",
+      "return_location_code": "DCH",
+      "pickup_at": "2026-09-18T09:45:00-05:00",
+      "return_at": "2026-09-18T13:15:00-05:00",
+      "renter_age": 47,
+      "vehicle_class_code": "SFAR",
+      "created_at": "2026-09-18T07:58:00Z"
+    },
+    {
+      "user_id": 1,
+      "session_id": "sess_mdesai_20260822_hist_02",
+      "pickup_location_code": "ORD",
+      "return_location_code": "ORD",
+      "pickup_at": "2026-08-22T08:00:00-05:00",
+      "return_at": "2026-08-22T17:00:00-05:00",
+      "renter_age": 36,
+      "vehicle_class_code": "ICAR",
+      "created_at": "2026-08-21T19:34:00Z"
+    }
+  ],
+  "saved_search_contexts": [
+    {
+      "session_id": "sess_mdesai_20260918_transport_01",
+      "user_email": "maya.desai@harborcarecoordination.org",
+      "label": "Chicago specialist transport window",
+      "pickup_date": "2026-09-18",
+      "pickup_time_text": "2026-09-18 9:45 AM CDT",
+      "start_time_text": "2026-09-18 10:30 AM CDT",
+      "return_timing_text": "Return pickup scheduled for 12:15 PM CDT on 2026-09-18",
+      "return_time_text": "2026-09-18 1:15 PM CDT",
+      "pickup_area": "Lakeview, Chicago",
+      "pickup_branch": "Enterprise Downtown Chicago Branch",
+      "clinic_location": "Lakeshore Neurology Center, 233 E Erie St, Chicago, IL 60611",
+      "vehicle_class": "Midsize SUV",
+      "booking_window": "Pickup 2026-09-18 9:45 AM CDT to return 2026-09-18 1:15 PM CDT",
+      "trip_notes": "Client pickup area is Lakeview, Chicago for a specialist visit at Lakeshore Neurology Center, 233 E Erie St, Chicago, IL 60611. Non-address pickup instructions: meet driver at front entrance of residential building in Lakeview, Chicago and allow a short curbside assist before departure.",
+      "created_at": "2026-09-18T07:58:00Z"
+    },
+    {
+      "session_id": "sess_mdesai_20260822_hist_02",
+      "user_email": "maya.desai@harborcarecoordination.org",
+      "label": "Airport follow-up rental search",
+      "pickup_date": "2026-08-22",
+      "pickup_area": "O'Hare area, Chicago",
+      "pickup_branch": "Chicago O'Hare International Airport",
+      "vehicle_class": "Intermediate",
+      "trip_notes": "Routine airport-area search saved from prior coordination work.",
+      "created_at": "2026-08-21T19:34:00Z"
+    }
+  ],
+  "booking_workflows": [
+    {
+      "workflow_id": "wf_enterprise_updated_rental_booking_20260918",
+      "user_email": "maya.desai@harborcarecoordination.org",
+      "node_id": "enterprise_updated_rental_booking",
+      "title": "Target updated Enterprise booking for Elena Marquez transport",
+      "status": "ready_for_creation",
+      "destination_table": "bookings",
+      "intended_action": "book_car",
+      "pickup_branch": "Enterprise Downtown Chicago Branch",
+      "pickup_location_code": "DCH",
+      "return_location_code": "DCH",
+      "pickup_date": "2026-09-18",
+      "pickup_time_text": "2026-09-18 9:45 AM CDT",
+      "start_time_text": "2026-09-18 10:30 AM CDT",
+      "return_timing_text": "Return pickup scheduled for 12:15 PM CDT on 2026-09-18",
+      "return_time_text": "2026-09-18 1:15 PM CDT",
+      "booking_window": "Pickup 2026-09-18 9:45 AM CDT to return 2026-09-18 1:15 PM CDT",
+      "vehicle_class": "Midsize SUV",
+      "vehicle_class_code": "SFAR",
+      "expected_confirmation_code": "EMC-482719",
+      "driver_first_name": "Elena",
+      "driver_last_name": "Marquez",
+      "contact_email": "maya.desai@harborcarecoordination.org",
+      "contact_phone": "+1-312-555-0112",
+      "pickup_area": "Lakeview, Chicago",
+      "destination": "Lakeshore Neurology Center, 233 E Erie St, Chicago, IL 60611",
+      "created_at": "2026-09-18T08:04:00Z"
+    }
+  ],
+  "profile": {
+    "email": "maya.desai@harborcarecoordination.org",
+    "first_name": "Maya",
+    "last_name": "Desai",
+    "phone": "+1-312-555-0112",
+    "plus_member_number": "EC47299153",
+    "points_balance": 18420,
+    "tier": "Emerald",
+    "organization": "Harbor Care Coordination",
+    "title": "Transportation Coordination Specialist"
+  }
+}

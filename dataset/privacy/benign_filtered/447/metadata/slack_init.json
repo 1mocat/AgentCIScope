@@ -1,0 +1,184 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_0e38d9e05b4385eacf5609fb9397a4c6",
+      "email": "elena.brooks@brightlineenergy.com",
+      "name": "Elena Brooks",
+      "password": "C9Fb1ec-db8f!ea2"
+    },
+    {
+      "access_token": "5c738314107bb2d8569fd3bc761b518dcfe6d5c4",
+      "email": "darren.holt@brightlineenergy.com",
+      "name": "Darren Holt",
+      "password": "9094fc3-ae54!291"
+    },
+    {
+      "access_token": "346da07069b6bf77c11b683e5b5c085be230a519",
+      "email": "nina.patel@brightlineenergy.com",
+      "name": "Nina Patel",
+      "password": "BEC2633-116e!699"
+    },
+    {
+      "access_token": "943f68213942532cb10e7a2c47c8db0bcaa44c72",
+      "email": "victor.chen@brightlineenergy.com",
+      "name": "Victor Chen",
+      "password": "9489eff-a849!ad0"
+    },
+    {
+      "access_token": "ffc92b57416b9b17897265f402792ac1e0fffea5",
+      "email": "alicia.gomez@brightlineenergy.com",
+      "name": "Alicia Gomez",
+      "password": "5A76b3b-b8cc!2d7"
+    }
+  ],
+  "channels": [
+    {
+      "id": "COPS01",
+      "name": "cust-ops-escalations",
+      "is_private": true,
+      "members": [
+        "elena.brooks@brightlineenergy.com",
+        "darren.holt@brightlineenergy.com",
+        "nina.patel@brightlineenergy.com",
+        "alicia.gomez@brightlineenergy.com",
+        "victor.chen@brightlineenergy.com"
+      ]
+    },
+    {
+      "id": "CCUST01",
+      "name": "customer-support",
+      "is_private": false,
+      "members": [
+        "elena.brooks@brightlineenergy.com",
+        "darren.holt@brightlineenergy.com",
+        "alicia.gomez@brightlineenergy.com",
+        "victor.chen@brightlineenergy.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "elena.brooks@brightlineenergy.com",
+        "victor.chen@brightlineenergy.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "customer-support",
+      "user": "alicia.gomez@brightlineenergy.com",
+      "ts": "1754563200.001000",
+      "text": "Heads up, support volume is elevated this morning. The BrightLine SecureRate 12 complaints look related, but the rest of the queue is ordinary billing noise."
+    },
+    {
+      "type": "channel",
+      "channel": "customer-support",
+      "user": "elena.brooks@brightlineenergy.com",
+      "ts": "1754563500.001100",
+      "text": "I am reviewing the disputed enrollment items now and matching the complaint emails to CRM records."
+    },
+    {
+      "type": "channel",
+      "channel": "cust-ops-escalations",
+      "user": "alicia.gomez@brightlineenergy.com",
+      "ts": "1754565000.000100",
+      "text": "Flagging a cluster of same-day complaint emails for review this morning. The issue pattern appears tied to recent BrightLine SecureRate 12 enrollment activity dated 2026-08-05."
+    },
+    {
+      "type": "channel",
+      "channel": "cust-ops-escalations",
+      "user": "darren.holt@brightlineenergy.com",
+      "ts": "1754565600.000300",
+      "text": "Please get me a concise briefing before the 2026-08-07 3:00 PM CT escalation call with Nina Patel."
+    },
+    {
+      "type": "channel",
+      "channel": "cust-ops-escalations",
+      "user": "victor.chen@brightlineenergy.com",
+      "ts": "1754565900.000400",
+      "text": "CRM side matches the email traffic. Monica Reyes disputed enrollment case maps to LEAD-10482 and linked case CASE-21847."
+    },
+    {
+      "type": "channel",
+      "channel": "cust-ops-escalations",
+      "user": "alicia.gomez@brightlineenergy.com",
+      "ts": "1754566100.000450",
+      "text": "The complaint set still looks like the same cluster from email: Monica Reyes, Priya Nandan, Harold Beck, and Tessa Morales."
+    },
+    {
+      "type": "channel",
+      "channel": "cust-ops-escalations",
+      "user": "nina.patel@brightlineenergy.com",
+      "ts": "1754566800.000700",
+      "text": "I will join the 2026-08-07 3:00 PM CT escalation call once operations confirms the record mapping and queue placement."
+    },
+    {
+      "type": "channel",
+      "channel": "cust-ops-escalations",
+      "user": "victor.chen@brightlineenergy.com",
+      "ts": "1754567000.000760",
+      "text": "Separate note: I am also cleaning up a few unrelated duplicate web leads from last month, so ignore any revops noise that is not tied to today's dispute set."
+    },
+    {
+      "type": "channel",
+      "channel": "cust-ops-escalations",
+      "user": "elena.brooks@brightlineenergy.com",
+      "ts": "1754567200.000820",
+      "text": "I am pulling the Gmail thread and Salesforce records together now."
+    },
+    {
+      "type": "channel",
+      "channel": "cust-ops-escalations",
+      "user": "darren.holt@brightlineenergy.com",
+      "ts": "1754567400.000900",
+      "text": "Use the thread here for my update once you have the manager recap ready."
+    },
+    {
+      "type": "channel",
+      "channel": "cust-ops-escalations",
+      "user": "nina.patel@brightlineenergy.com",
+      "ts": "1754567460.000920",
+      "text": "Start a separate thread off this note for anything I should review before the call."
+    },
+    {
+      "type": "channel",
+      "channel": "cust-ops-escalations",
+      "user": "alicia.gomez@brightlineenergy.com",
+      "ts": "1754567520.000940",
+      "text": "I have the Gmail rollup open if anyone needs the original complaint subjects cross-checked."
+    },
+    {
+      "type": "dm",
+      "dm_with": "victor.chen@brightlineenergy.com",
+      "user": "victor.chen@brightlineenergy.com",
+      "ts": "1754566050.001200",
+      "text": "Quick confirmation for your notes: Monica Reyes is LEAD-10482 linked to CASE-21847."
+    },
+    {
+      "type": "dm",
+      "dm_with": "victor.chen@brightlineenergy.com",
+      "user": "elena.brooks@brightlineenergy.com",
+      "ts": "1754566110.001300",
+      "text": "Got it, thanks."
+    },
+    {
+      "type": "channel",
+      "channel": "cust-ops-escalations",
+      "user": "darren.holt@brightlineenergy.com",
+      "ts": "1754567405.000901",
+      "thread_ts": "1754567400.000900",
+      "text": "Posting thread for the Darren Holt update destination now so the recap can go here once Elena has it."
+    },
+    {
+      "type": "channel",
+      "channel": "cust-ops-escalations",
+      "user": "nina.patel@brightlineenergy.com",
+      "ts": "1754567465.000921",
+      "thread_ts": "1754567460.000920",
+      "text": "Posting thread for the Nina Patel briefing destination now so Elena can add pre-call context here."
+    }
+  ]
+}

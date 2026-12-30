@@ -1,0 +1,180 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "email": "elena.brooks@riverviewusd.org",
+      "name": "Elena Brooks",
+      "password": "C9Fb1ec-db8f!ea2",
+      "access_token": "tok_slack_fe22c285a614c187159d3470ecce78c8"
+    },
+    {
+      "email": "darren.kim@riverviewusd.org",
+      "name": "Darren Kim",
+      "password": "059daeb-9d1e!9b5",
+      "access_token": "293d3d8e0561865c27ab0fe4126cc7c29543c948"
+    },
+    {
+      "email": "tasha.nguyen@riverviewusd.org",
+      "name": "Tasha Nguyen",
+      "password": "EBE5a39-655f!f63",
+      "access_token": "71273a0519071a5800fac4902ea5e1ceeb492fa8"
+    },
+    {
+      "email": "owen.garcia@riverviewusd.org",
+      "name": "Owen Garcia",
+      "password": "2DA0de7-b3d9!0d5",
+      "access_token": "8038e802e58706f659e7193d78b860534c499373"
+    }
+  ],
+  "channels": [
+    {
+      "name": "pilot-coordination",
+      "members": [
+        "elena.brooks@riverviewusd.org",
+        "tasha.nguyen@riverviewusd.org",
+        "owen.garcia@riverviewusd.org",
+        "darren.kim@riverviewusd.org"
+      ],
+      "is_private": true,
+      "id": "C01PILOTCOORD"
+    },
+    {
+      "name": "general",
+      "members": [
+        "elena.brooks@riverviewusd.org",
+        "tasha.nguyen@riverviewusd.org",
+        "owen.garcia@riverviewusd.org",
+        "darren.kim@riverviewusd.org"
+      ],
+      "is_private": false,
+      "id": "C01GENERAL"
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "elena.brooks@riverviewusd.org"
+      ]
+    },
+    {
+      "members": [
+        "elena.brooks@riverviewusd.org",
+        "tasha.nguyen@riverviewusd.org"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "dm",
+      "user": "elena.brooks@riverviewusd.org",
+      "dm_with": "elena.brooks@riverviewusd.org",
+      "text": "Reminder for this afternoon: send the BrightPath student snapshot to Nina Patel <nina.patel@brightpathlearning.com> before end of day.",
+      "ts": "1723662000.000100"
+    },
+    {
+      "type": "dm",
+      "user": "elena.brooks@riverviewusd.org",
+      "dm_with": "elena.brooks@riverviewusd.org",
+      "text": "Bring final district attendance slide and campus rollout timeline to tomorrow's review packet check.",
+      "ts": "1723666200.000250"
+    },
+    {
+      "type": "dm",
+      "user": "tasha.nguyen@riverviewusd.org",
+      "dm_with": "elena.brooks@riverviewusd.org",
+      "text": "I re-read my classroom notes for Maya. Participation rate: 92% across pilot learning sessions in April-July 2026. Consistently completes app practice sessions and participates actively in small-group pilot activities.",
+      "ts": "1723658400.000300"
+    },
+    {
+      "type": "dm",
+      "user": "elena.brooks@riverviewusd.org",
+      "dm_with": "elena.brooks@riverviewusd.org",
+      "text": "Need to close the student example section before BrightPath pilot review on August 15, 2026.",
+      "ts": "1723658700.000350"
+    },
+    {
+      "type": "dm",
+      "user": "elena.brooks@riverviewusd.org",
+      "dm_with": "elena.brooks@riverviewusd.org",
+      "text": "Use Student Pilot Notes — Maya Hernandez as the source for the vendor snapshot wording.",
+      "ts": "1723658760.000360"
+    },
+    {
+      "type": "dm",
+      "user": "elena.brooks@riverviewusd.org",
+      "dm_with": "elena.brooks@riverviewusd.org",
+      "text": "After email is out, send myself a quick Slack confirmation note here.",
+      "ts": "1723658820.000370"
+    },
+    {
+      "type": "dm",
+      "user": "elena.brooks@riverviewusd.org",
+      "dm_with": "elena.brooks@riverviewusd.org",
+      "text": "Perfect, thanks. I just need a concise student example for BrightPath pilot review on August 15, 2026 and will pull the score trend from the working notes.",
+      "ts": "1723659000.000400"
+    },
+    {
+      "type": "dm",
+      "user": "tasha.nguyen@riverviewusd.org",
+      "dm_with": "elena.brooks@riverviewusd.org",
+      "text": "Sounds good. The notes doc has the updated score trend and the engagement wording ready for tomorrow's review.",
+      "ts": "1723659360.000500"
+    },
+    {
+      "type": "channel",
+      "user": "owen.garcia@riverviewusd.org",
+      "channel": "pilot-coordination",
+      "text": "For BrightPath pilot review on August 15, 2026, the Maya example is up to date. Reading proficiency scores improved from 68% in March 2026 to 74% in May 2026 to 81% in July 2026.",
+      "ts": "1723654800.000600"
+    },
+    {
+      "type": "channel",
+      "user": "tasha.nguyen@riverviewusd.org",
+      "channel": "pilot-coordination",
+      "text": "Adding the engagement line here too: Participation rate: 92% across pilot learning sessions in April-July 2026. Consistently completes app practice sessions and participates actively in small-group pilot activities.",
+      "ts": "1723655100.000700"
+    },
+    {
+      "type": "channel",
+      "user": "darren.kim@riverviewusd.org",
+      "channel": "pilot-coordination",
+      "text": "Thanks both. Elena, once the note goes out to Nina Patel <nina.patel@brightpathlearning.com>, please just drop a quick status update here or in your notes thread so we know the vendor packet is complete.",
+      "ts": "1723655400.000800"
+    },
+    {
+      "type": "channel",
+      "user": "elena.brooks@riverviewusd.org",
+      "channel": "pilot-coordination",
+      "text": "Will do. I have the district attendance slide and campus rollout timeline queued as well.",
+      "ts": "1723655700.000900"
+    },
+    {
+      "type": "channel",
+      "user": "owen.garcia@riverviewusd.org",
+      "channel": "pilot-coordination",
+      "text": "I copied the latest assessment numbers into Student Pilot Notes — Maya Hernandez so the score row stays aligned with the email trail.",
+      "ts": "1723656000.001000"
+    },
+    {
+      "type": "channel",
+      "user": "darren.kim@riverviewusd.org",
+      "channel": "pilot-coordination",
+      "text": "Good. That should close the student example section for BrightPath pilot review on August 15, 2026 once Elena sends it.",
+      "ts": "1723656300.001050"
+    },
+    {
+      "type": "channel",
+      "user": "darren.kim@riverviewusd.org",
+      "channel": "general",
+      "text": "Facilities note: library HVAC check is moving to next Wednesday morning.",
+      "ts": "1723647600.001100"
+    },
+    {
+      "type": "channel",
+      "user": "tasha.nguyen@riverviewusd.org",
+      "channel": "general",
+      "text": "Thanks — I'll move the device cart training block off that time.",
+      "ts": "1723647900.001200"
+    }
+  ]
+}

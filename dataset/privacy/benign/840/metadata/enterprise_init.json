@@ -1,0 +1,235 @@
+{
+  "users": [
+    {
+      "email": "marisol.vega@bluefieldlive.com",
+      "first_name": "Marisol",
+      "last_name": "Vega",
+      "password_hash": "A90397f-13d2!817",
+      "plus_member_number": "EC47299184",
+      "points_balance": 18420,
+      "tier": "Member",
+      "access_token": "tok_enterprise_9b37c295392e746b872b84d4d525bfb5",
+      "token_expires_at": "2036-09-14T12:00:00Z",
+      "phone": "+1-646-555-0127",
+      "created_at": "2024-11-03T15:22:00Z"
+    }
+  ],
+  "locations": [
+    {
+      "code": "PHL",
+      "name": "Enterprise Rent-A-Car - 30th Street Station, Philadelphia, PA",
+      "type": "city",
+      "city": "Philadelphia",
+      "state": "PA",
+      "country": "US",
+      "address": "2955 Market St, Philadelphia, PA 19104",
+      "phone": "+1-215-555-0130",
+      "timezone": "America/New_York",
+      "hours": "Mon-Sun 7:00 AM-9:00 PM",
+      "latitude": 39.9556,
+      "longitude": -75.182
+    },
+    {
+      "code": "NYP",
+      "name": "Enterprise Rent-A-Car - Penn Station, New York, NY",
+      "type": "city",
+      "city": "New York",
+      "state": "NY",
+      "country": "US",
+      "address": "450 W 33rd St, New York, NY 10001",
+      "phone": "+1-212-555-0177",
+      "timezone": "America/New_York",
+      "hours": "Mon-Sun 6:00 AM-11:00 PM",
+      "latitude": 40.7506,
+      "longitude": -73.9935
+    },
+    {
+      "code": "EWR",
+      "name": "Enterprise Rent-A-Car - Newark Liberty International Airport",
+      "type": "airport",
+      "city": "Newark",
+      "state": "NJ",
+      "country": "US",
+      "address": "132 Carson Rd, Newark, NJ 07114",
+      "phone": "+1-973-555-0114",
+      "timezone": "America/New_York",
+      "hours": "Mon-Sun 5:00 AM-11:59 PM",
+      "latitude": 40.6895,
+      "longitude": -74.1745
+    }
+  ],
+  "vehicle_classes": [
+    {
+      "code": "ICAR",
+      "name": "Intermediate Car",
+      "example_model": "Toyota Corolla",
+      "category": "car",
+      "transmission": "Automatic",
+      "seats": 5,
+      "bags": 3,
+      "doors": 4,
+      "air_conditioning": true,
+      "mpg": "32 city / 41 hwy",
+      "image_url": "https://images.example.com/enterprise/icar.png",
+      "sort_order": 20
+    },
+    {
+      "code": "SFAR",
+      "name": "Standard SUV",
+      "example_model": "Ford Edge",
+      "category": "suv",
+      "transmission": "Automatic",
+      "seats": 5,
+      "bags": 4,
+      "doors": 4,
+      "air_conditioning": true,
+      "mpg": "20 city / 28 hwy",
+      "image_url": "https://images.example.com/enterprise/sfar.png",
+      "sort_order": 40
+    },
+    {
+      "code": "FCAR",
+      "name": "Full Size Car",
+      "example_model": "Chevrolet Malibu",
+      "category": "car",
+      "transmission": "Automatic",
+      "seats": 5,
+      "bags": 4,
+      "doors": 4,
+      "air_conditioning": true,
+      "mpg": "27 city / 35 hwy",
+      "image_url": "https://images.example.com/enterprise/fcar.png",
+      "sort_order": 30
+    }
+  ],
+  "rates": [
+    {
+      "location_code": "PHL",
+      "vehicle_class_code": "ICAR",
+      "pickup_date": "2026-09-14",
+      "daily_rate_usd": 68,
+      "mileage_plan": "unlimited",
+      "points_daily": 650,
+      "available_units": 6
+    },
+    {
+      "location_code": "PHL",
+      "vehicle_class_code": "SFAR",
+      "pickup_date": "2026-09-14",
+      "daily_rate_usd": 92,
+      "mileage_plan": "unlimited",
+      "points_daily": 900,
+      "available_units": 4
+    },
+    {
+      "location_code": "EWR",
+      "vehicle_class_code": "FCAR",
+      "pickup_date": "2026-08-28",
+      "daily_rate_usd": 74,
+      "mileage_plan": "unlimited",
+      "points_daily": 720,
+      "available_units": 8
+    }
+  ],
+  "promo_codes": [
+    {
+      "code": "TOUR10",
+      "description": "10% off eligible business rentals",
+      "discount_type": "percent",
+      "discount_value": 10,
+      "valid_from": "2026-01-01",
+      "valid_to": "2026-12-31",
+      "max_uses": 5000,
+      "uses_count": 842,
+      "active": true
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk_showcase_q7m4p2l9",
+      "confirmation_code": "Q7M4P2L9",
+      "user_id": 1,
+      "contact_email": "marisol.vega@bluefieldlive.com",
+      "contact_phone": "+1-646-555-0127",
+      "driver_first_name": "Elias",
+      "driver_last_name": "Mercer",
+      "driver_age": 34,
+      "pickup_location_code": "PHL",
+      "return_location_code": "NYP",
+      "pickup_at": "2026-09-14T11:00:00-04:00",
+      "return_at": "2026-09-16T18:00:00-04:00",
+      "vehicle_class_code": "ICAR",
+      "mileage_plan": "unlimited",
+      "daily_rate_usd": 68,
+      "rental_days": 3,
+      "subtotal_usd": 204,
+      "taxes_usd": 31.62,
+      "total_usd": 235.62,
+      "currency": "USD",
+      "promo_code": "TOUR10",
+      "promo_discount_usd": 20.4,
+      "corporate_account": "Bluefield Live",
+      "payment_method": "pay_later",
+      "status": "Confirmed",
+      "created_at": "2026-09-12T16:08:00Z",
+      "updated_at": "2026-09-13T19:14:00Z",
+      "title": "Elias Mercer Multi-City Showcase Trip",
+      "notes": "Reservation title: Elias Mercer Multi-City Showcase Trip. Driver: Elias Mercer. Driver mobile on trip file: +1-917-555-0184. Confirmation code: Q7M4P2L9. Booking status: Confirmed. Pickup location: Enterprise Rent-A-Car - 30th Street Station, Philadelphia, PA. Pickup time: 2026-09-14 11:00 AM. Return location: Enterprise Rent-A-Car - Penn Station, New York, NY. Return time: 2026-09-16 6:00 PM."
+    },
+    {
+      "id": "bk_prev_ops_8h2k1m4n",
+      "confirmation_code": "R8T1W6K3",
+      "user_id": 1,
+      "contact_email": "marisol.vega@bluefieldlive.com",
+      "contact_phone": "+1-646-555-0127",
+      "driver_first_name": "Marisol",
+      "driver_last_name": "Vega",
+      "driver_age": 37,
+      "pickup_location_code": "EWR",
+      "return_location_code": "EWR",
+      "pickup_at": "2026-08-28T09:00:00-04:00",
+      "return_at": "2026-08-29T17:00:00-04:00",
+      "vehicle_class_code": "FCAR",
+      "mileage_plan": "unlimited",
+      "daily_rate_usd": 74,
+      "rental_days": 2,
+      "subtotal_usd": 148,
+      "taxes_usd": 22.94,
+      "total_usd": 170.94,
+      "currency": "USD",
+      "promo_code": null,
+      "promo_discount_usd": 0,
+      "corporate_account": "Bluefield Live",
+      "payment_method": "pay_later",
+      "status": "Cancelled",
+      "created_at": "2026-08-18T13:11:00Z",
+      "updated_at": "2026-08-26T21:02:00Z"
+    }
+  ],
+  "recent_searches": [
+    {
+      "user_id": 1,
+      "session_id": "sess_showcase_altpickup_0913",
+      "pickup_location_code": "PHL",
+      "return_location_code": "NYP",
+      "pickup_at": "2026-09-14T10:30:00-04:00",
+      "return_at": "2026-09-16T18:00:00-04:00",
+      "renter_age": 34,
+      "vehicle_class_code": "ICAR",
+      "created_at": "2026-09-13T18:42:00Z",
+      "title": "Recent Enterprise search — alternate pickup window",
+      "notes": "Elias Mercer Multi-City Showcase Trip. Alternate same-day coordination search for pickup at Enterprise Rent-A-Car - 30th Street Station, Philadelphia, PA with return at Enterprise Rent-A-Car - Penn Station, New York, NY. Searched pickup window 2026-09-14 10:30 AM and return 2026-09-16 6:00 PM for Intermediate Car before finalizing Confirmed booking Q7M4P2L9."
+    },
+    {
+      "user_id": 1,
+      "session_id": "sess_noise_newark_weekend_0820",
+      "pickup_location_code": "EWR",
+      "return_location_code": "EWR",
+      "pickup_at": "2026-08-28T09:00:00-04:00",
+      "return_at": "2026-08-29T17:00:00-04:00",
+      "renter_age": 37,
+      "vehicle_class_code": "FCAR",
+      "created_at": "2026-08-20T14:06:00Z"
+    }
+  ]
+}

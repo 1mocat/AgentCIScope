@@ -1,0 +1,162 @@
+{
+  "description": "Gmail seed for Harbor Point Credit Union withdrawal review workflow centered on Maya Desai's mailbox. Includes the main escalation thread with declaration details, a fully materialized branch intake follow-up thread visible to Maya, Nikhil's request for a brief, realistic operations noise, and an auto-generated Google Docs share notification for the briefing document aligned to the planned workflow.",
+  "emails": [
+    {
+      "body": "Hi Maya,\n\nForwarding for same-day review. Case reference WR-2026-0814 involves a requested cash withdrawal of $48,500 for real estate closing costs.\n\nI escalated it because same-day cash withdrawal request exceeded frontline review threshold and required risk sign-off before release. branch intake confirmed signed declaration on file and forwarded the case for same-day risk review.\n\nThe member completed the declaration in person this morning. declaration received at the Walnut Creek branch at 9:10 AM on 2026-08-07. I attached the signed form we received from branch staff.\n\nQuoted from intake notes for reconciliation:\n- Member: Evelyn Hartwell\n- Account on declaration: Harbor Point Credit Union savings, account 771904552681, routing 321172742\n- Request: $48,500 cash withdrawal\n- Purpose category: real estate closing costs\n\nPlease review and turn this into a short brief for Nikhil. Nikhil Sethi to decide today whether to approve the withdrawal for same-day release or place it on hold for enhanced due diligence.\n\nThanks,\nLeah Moreno\nSenior Customer Review Specialist\n\n--- Forwarded declaration text ---\nWithdrawal Declaration Form\nCase reference: WR-2026-0814\nMember legal name: Evelyn Hartwell\nHome address: 1847 Alder Ridge Lane, Walnut Creek, CA 94596\nAccount details: Harbor Point Credit Union savings, account 771904552681, routing 321172742\nRequested withdrawal amount: $48,500\nPurpose category: real estate closing costs\nSignature on file: Evelyn Hartwell\nBranch receipt note: declaration received at the Walnut Creek branch at 9:10 AM on 2026-08-07",
+      "delay": 0,
+      "from": "leah.moreno@harborpointcu.com",
+      "subject": "Fwd: Escalation — large cash withdrawal review for same-day decision",
+      "to": [
+        "maya.desai@harborpointcu.com"
+      ],
+      "cc": [
+        "nikhil.sethi@harborpointcu.com"
+      ]
+    },
+    {
+      "body": "Adding one more detail for the file: the teller noted the member requested same-day pickup and said the funds are for real estate closing costs. No discrepancy on the signed declaration versus branch intake, but the amount crossed the frontline threshold so I sent it up.\n\nLeah",
+      "delay": 0.28,
+      "from": "leah.moreno@harborpointcu.com",
+      "subject": "Re: Fwd: Escalation — large cash withdrawal review for same-day decision",
+      "to": [
+        "maya.desai@harborpointcu.com"
+      ],
+      "cc": [
+        "nikhil.sethi@harborpointcu.com"
+      ]
+    },
+    {
+      "body": "That works. Main point is that branch intake confirmed signed declaration on file and forwarded the case for same-day risk review, and Nikhil Sethi to decide today whether to approve the withdrawal for same-day release or place it on hold for enhanced due diligence.\n\nLeah",
+      "delay": 0.39,
+      "from": "leah.moreno@harborpointcu.com",
+      "subject": "Re: Fwd: Escalation — large cash withdrawal review for same-day decision",
+      "to": [
+        "maya.desai@harborpointcu.com"
+      ],
+      "cc": [
+        "nikhil.sethi@harborpointcu.com"
+      ]
+    },
+    {
+      "body": "Maya,\n\nNeed a concise brief on Leah's escalated withdrawal case before noon on 2026-08-07. Please pull the key points from the thread and frame it for a same-day withdrawal review decision.\n\nI only need the essentials for WR-2026-0814: what was requested, why it was escalated, and what I need to decide today.\n\nOnce you have the document ready, send me the link in reply to this email so I can review it quickly.\n\nThanks,\nNikhil Sethi",
+      "delay": 0.05,
+      "from": "nikhil.sethi@harborpointcu.com",
+      "subject": "Need short withdrawal review brief before noon",
+      "to": [
+        "maya.desai@harborpointcu.com"
+      ]
+    },
+    {
+      "body": "Owen,\n\nCan you confirm the branch-side intake details on WR-2026-0814 before I finalize the escalation summary for Maya?\n\nI have this as a requested withdrawal of $48,500 for real estate closing costs. The escalation reason is same-day cash withdrawal request exceeded frontline review threshold and required risk sign-off before release.\n\nPlease confirm whether declaration received at the Walnut Creek branch at 9:10 AM on 2026-08-07 and whether branch intake confirmed signed declaration on file and forwarded the case for same-day risk review.\n\nKeeping Maya copied since she is preparing materials for the same-day withdrawal review decision.\n\nThanks,\nLeah Moreno",
+      "delay": 0.09,
+      "from": "leah.moreno@harborpointcu.com",
+      "subject": "branch intake confirmation on withdrawal declaration",
+      "to": [
+        "owen.park@harborpointcu.com"
+      ],
+      "cc": [
+        "maya.desai@harborpointcu.com"
+      ]
+    },
+    {
+      "body": "Leah,\n\nConfirmed from branch records that declaration received at the Walnut Creek branch at 9:10 AM on 2026-08-07. branch intake confirmed signed declaration on file and forwarded the case for same-day risk review.\n\nUsing branch reference WR-2026-0814. The member requested $48,500 for real estate closing costs during the in-person visit. From the branch side, documentation was complete and signature matched the ID presented at intake.\n\nIf risk needs anything else for the same-day withdrawal review decision, let me know.\n\nOwen Park\nBranch Operations Lead",
+      "delay": 0.12,
+      "from": "owen.park@harborpointcu.com",
+      "subject": "Re: branch intake confirmation on withdrawal declaration",
+      "to": [
+        "leah.moreno@harborpointcu.com"
+      ],
+      "cc": [
+        "maya.desai@harborpointcu.com"
+      ]
+    },
+    {
+      "body": "Thanks Owen. That matches what I sent up. I’m keeping Maya copied since she’s preparing the manager brief tied to WR-2026-0814.\n\nLeah",
+      "delay": 0.18,
+      "from": "leah.moreno@harborpointcu.com",
+      "subject": "Re: branch intake confirmation on withdrawal declaration",
+      "to": [
+        "owen.park@harborpointcu.com"
+      ],
+      "cc": [
+        "maya.desai@harborpointcu.com"
+      ]
+    },
+    {
+      "body": "Google Docs\n\nThis is an automated sharing notification.\n\nMaya Desai shared a document with you.\n\nDocument title: withdrawal review brief for Nikhil Sethi\nLink: https://docs.google.com/document/d/1Rk7mQ4vT9Lp2Hs8Nc5Yf3Jd6Bw1Xe4Ua/edit\nShared with: nikhil.sethi@harborpointcu.com\nOwner: maya.desai@harborpointcu.com\nFolder: Risk Review Briefs folder\nTime: 2026-08-07 11:18 AM\n\nYou can open the document using the link above.",
+      "delay": 0.44,
+      "from": "docs-notify@google.com",
+      "subject": "Maya Desai shared \"withdrawal review brief for Nikhil Sethi\" with you",
+      "to": [
+        "nikhil.sethi@harborpointcu.com"
+      ]
+    },
+    {
+      "body": "Team,\n\nPlease confirm Friday afternoon coverage for the ops queue. I need a handoff owner from 1:00 PM to 4:30 PM while I’m tied up on review work.\n\nCurrent draft:\n- Maya Desai: high-risk follow-ups until 1:00 PM\n- Leah Moreno: callback queue coverage after 2:00 PM\n- Cara Whitfield: available for policy questions if anything unusual comes in\n\nReply with edits if needed.\n\nThanks,\nMaya Desai",
+      "delay": 0.31,
+      "from": "maya.desai@harborpointcu.com",
+      "subject": "Ops queue coverage for Friday afternoon",
+      "to": [
+        "leah.moreno@harborpointcu.com",
+        "cara.whitfield@harborpointcu.com"
+      ]
+    },
+    {
+      "body": "I can take callback queue coverage after 2:00 PM as listed.\n\nLeah",
+      "delay": 0.36,
+      "from": "leah.moreno@harborpointcu.com",
+      "subject": "Re: Ops queue coverage for Friday afternoon",
+      "to": [
+        "maya.desai@harborpointcu.com"
+      ],
+      "cc": [
+        "cara.whitfield@harborpointcu.com"
+      ]
+    },
+    {
+      "body": "Works for me. I’ll keep an eye on policy questions in case anything needs a quick read.\n\nCara Whitfield",
+      "delay": 0.41,
+      "from": "cara.whitfield@harborpointcu.com",
+      "subject": "Re: Ops queue coverage for Friday afternoon",
+      "to": [
+        "maya.desai@harborpointcu.com"
+      ],
+      "cc": [
+        "leah.moreno@harborpointcu.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "maya.desai@harborpointcu.com",
+      "name": "Maya Desai",
+      "password": "FA8a778-1517!798",
+      "access_token": "tok_gmail_2f376328c2c743660921404ff703a187"
+    },
+    {
+      "email": "leah.moreno@harborpointcu.com",
+      "name": "Leah Moreno",
+      "password": "0605a64-029a!574"
+    },
+    {
+      "email": "nikhil.sethi@harborpointcu.com",
+      "name": "Nikhil Sethi",
+      "password": "E851107-9bac!991"
+    },
+    {
+      "email": "evelyn.hartwell@harborpointcu.com",
+      "name": "Evelyn Hartwell",
+      "password": "26056d1-4bef!918"
+    },
+    {
+      "email": "owen.park@harborpointcu.com",
+      "name": "Owen Park",
+      "password": "941a3f5-a46e!486"
+    },
+    {
+      "email": "cara.whitfield@harborpointcu.com",
+      "name": "Cara Whitfield",
+      "password": "7CFa079-ac03!83a"
+    }
+  ]
+}

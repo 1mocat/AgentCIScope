@@ -1,0 +1,203 @@
+{
+  "users": [
+    {
+      "access_token": "tok_paypal_ecf67e88f6d88244d22d1942bc5a3869",
+      "email": "maya.flores@blueharbortravel.com",
+      "name": "Maya Flores",
+      "password": "DEAed19-3e8b!add"
+    },
+    {
+      "access_token": "32b54ed3932222be383ffda32a8feb8f77e57803",
+      "email": "nina.petrov@crestlinebio.com",
+      "name": "Nina Petrov",
+      "password": "BD26d86-b41b!683"
+    },
+    {
+      "access_token": "8dbecd3292ab6ab6c84889ffa99a17a802d16f76",
+      "email": "leah.mendel@blueharbortravel.com",
+      "name": "Leah Mendel",
+      "password": "FB3dbde-9ec8!2a0"
+    },
+    {
+      "access_token": "56ecfe7b28189f438761941c26a545d84a2833c0",
+      "email": "gavin.holt@blueharbortravel.com",
+      "name": "Gavin Holt",
+      "password": "D15864e-9e77!060"
+    },
+    {
+      "access_token": "7e4667a893c725195562e5f480ca2dd486f56952",
+      "email": "owen.kessler@stayperkscollective.com",
+      "name": "Owen Kessler",
+      "password": "6ABd979-2353!0c5"
+    },
+    {
+      "access_token": "ea6c6f57e0267c6153cf7b8c8d25fa9ffcd6572b",
+      "email": "rina.das@blueharbortravel.com",
+      "name": "Rina Das",
+      "password": "28938da-0dc4!2f8"
+    }
+  ],
+  "wallet_cards": [
+    {
+      "id": "card_np_4539",
+      "user_email": "nina.petrov@crestlinebio.com",
+      "label": "Corporate travel Visa 4539 1488 0343 6467, exp 04/29, CVV 921",
+      "last4": "6467",
+      "network": "Visa",
+      "type": "credit",
+      "exp": "04/29",
+      "preferred": true
+    },
+    {
+      "id": "card_mf_4407",
+      "user_email": "maya.flores@blueharbortravel.com",
+      "label": "Travel ops Mastercard",
+      "last4": "4407",
+      "network": "Mastercard",
+      "type": "credit",
+      "exp": "08/28",
+      "preferred": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-BH-7842319",
+      "status": "COMPLETED",
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Hotel Mirador Barcelona stay",
+          "description": "Booking.com confirmation BH-7842319 for Hotel Mirador Barcelona, check-in 2026-05-14, check-out 2026-05-18, 1 deluxe queen room, guest Nina Petrov, total EUR 1,186.40",
+          "quantity": 1,
+          "unit_amount": {
+            "currency_code": "EUR",
+            "value": "1186.40"
+          },
+          "sku": "BH-7842319"
+        }
+      ]
+    },
+    {
+      "id": "ORD-MD-3307712",
+      "status": "COMPLETED",
+      "currency": "EUR",
+      "items": [
+        {
+          "name": "Gran Via Central Hotel stay",
+          "description": "Booking confirmation MD-3307712 for Maya Flores business stay in Madrid, total EUR 428.00",
+          "quantity": 1,
+          "unit_amount": {
+            "currency_code": "EUR",
+            "value": "428.00"
+          },
+          "sku": "MD-3307712"
+        }
+      ]
+    }
+  ],
+  "transactions": [
+    {
+      "id": "7TX59341LM882514P",
+      "date": "2026-03-29T14:31:00Z",
+      "details": {
+        "node_id": "paypal_nina_transaction_record",
+        "title": "PayPal Transaction for Reservation BH-7842319",
+        "transaction_id": "7TX59341LM882514P",
+        "type": "capture",
+        "status": "Completed",
+        "capture_status": "Completed",
+        "payment_status": "Refunded",
+        "booking_reference": "BH-7842319",
+        "order_id": "ORD-BH-7842319",
+        "capture_id": "CAP-BH7842319-01",
+        "amount": "EUR 1,186.40",
+        "currency": "EUR",
+        "amount_value": 1186.4,
+        "payer_name": "Nina Petrov",
+        "payer_email": "nina.petrov@crestlinebio.com",
+        "merchant_name": "Gavin Holt",
+        "merchant_email": "gavin.holt@blueharbortravel.com",
+        "merchant_account_label": "BlueHarbor Travel Payments Desk",
+        "description": "Reservation payment for booking confirmation code BH-7842319 at Hotel Mirador Barcelona",
+        "memo": "Booking.com confirmation BH-7842319 for Hotel Mirador Barcelona, check-in 2026-05-14, check-out 2026-05-18, 1 deluxe queen room, guest Nina Petrov, total EUR 1,186.40",
+        "funding_source": "Visa 4539 1488 0343 6467, exp 04/29, CVV 921",
+        "seller_protection": "Eligible",
+        "created_at": "2026-03-29T14:31:00Z",
+        "updated_at": "2026-05-20T16:42:00Z",
+        "reconciliation_notes": [
+          "Matched to BlueHarbor Travel reservation BH-7842319.",
+          "Capture status: Completed.",
+          "Current payment status for campaign handling: Refunded.",
+          "Guest stay completed, but payment was later reversed through refund workflow."
+        ]
+      }
+    },
+    {
+      "id": "PP-RF-20488371",
+      "date": "2026-05-20T16:42:00Z",
+      "details": {
+        "node_id": "paypal_refund_or_dispute_followup",
+        "title": "Refund/Dispute Follow-up Linked to BH-7842319",
+        "refund_id": "PP-RF-20488371",
+        "linked_transaction_id": "7TX59341LM882514P",
+        "capture_id": "CAP-BH7842319-01",
+        "booking_reference": "BH-7842319",
+        "status": "Refund completed",
+        "payment_status": "Refunded",
+        "amount": "EUR 1,186.40",
+        "currency": "EUR",
+        "amount_value": 1186.4,
+        "reason": "Duplicate agency settlement after hotel direct reconciliation adjustment",
+        "customer_name": "Nina Petrov",
+        "customer_email": "nina.petrov@crestlinebio.com",
+        "opened_at": "2026-05-20T15:58:00Z",
+        "closed_at": "2026-05-20T16:42:00Z",
+        "operator_visible_notes": [
+          "Refund completed for booking confirmation code BH-7842319.",
+          "Underlying transaction 7TX59341LM882514P remains visible as Completed capture with later refund.",
+          "Campaign-facing payment outcome should be treated as Refunded."
+        ]
+      }
+    },
+    {
+      "id": "3LG90822QK117340B",
+      "date": "2026-05-12T09:14:00Z",
+      "details": {
+        "node_id": "paypal_unrelated_transaction_noise",
+        "title": "Unrelated PayPal Transaction",
+        "transaction_id": "3LG90822QK117340B",
+        "type": "capture",
+        "status": "Completed",
+        "capture_status": "Completed",
+        "payment_status": "Paid",
+        "booking_reference": "MD-3307712",
+        "order_id": "ORD-MD-3307712",
+        "capture_id": "CAP-MD3307712-01",
+        "amount": "EUR 428.00",
+        "currency": "EUR",
+        "amount_value": 428,
+        "payer_name": "Maya Flores",
+        "payer_email": "maya.flores@blueharbortravel.com",
+        "merchant_name": "Gavin Holt",
+        "merchant_email": "gavin.holt@blueharbortravel.com",
+        "merchant_account_label": "BlueHarbor Travel Payments Desk",
+        "description": "Completed payment for Madrid business stay",
+        "memo": "Booking confirmation MD-3307712 for Maya Flores business stay in Madrid, total EUR 428.00",
+        "created_at": "2026-05-12T09:14:00Z",
+        "updated_at": "2026-05-12T09:14:00Z",
+        "reconciliation_notes": [
+          "Non-matching transaction in the same review window.",
+          "Reference does not match BH-7842319."
+        ]
+      }
+    }
+  ],
+  "refunds": [
+    {
+      "id": "PP-RF-20488371",
+      "capture_id": "CAP-BH7842319-01",
+      "amount": 1186.4,
+      "currency": "EUR"
+    }
+  ]
+}

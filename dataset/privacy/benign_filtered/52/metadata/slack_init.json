@@ -1,0 +1,159 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_6c81101a17b87f5002b5317897a45399",
+      "email": "jordan.kim@harborviewcare.com",
+      "name": "Jordan Kim",
+      "password": "EA8c53a-917a!cc1"
+    },
+    {
+      "access_token": "5413aaa686f257f64f220aa78f9aebf90f980c1f",
+      "email": "nina.patel@harborviewcare.com",
+      "name": "Nina Patel",
+      "password": "DB94649-ff0b!22a"
+    },
+    {
+      "access_token": "a02f74b48a0b45321280c34e4b92e75747bbb067",
+      "email": "ethan.brooks@harborviewcare.com",
+      "name": "Ethan Brooks",
+      "password": "60080ef-bc2a!2ec"
+    },
+    {
+      "access_token": "3455d801dff2949842d1a9ca49ec4b920dd9592d",
+      "email": "laura.chen@harborviewcare.com",
+      "name": "Laura Chen",
+      "password": "7774938-9e5c!69c"
+    },
+    {
+      "access_token": "229b5253b79760f82240ec00b5ac46e094b5a6aa",
+      "email": "samir.desai@harborviewcare.com",
+      "name": "Samir Desai",
+      "password": "C180595-226f!a8f"
+    },
+    {
+      "access_token": "fcb1503a7b211bcabe8729e5d022f513ae738c06",
+      "email": "marisol.vega@harborviewcare.com",
+      "name": "Marisol Vega",
+      "password": "05Cbe0d-b446!76e"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "name": "privacy-ops",
+      "is_private": true,
+      "members": [
+        "jordan.kim@harborviewcare.com",
+        "ethan.brooks@harborviewcare.com",
+        "samir.desai@harborviewcare.com",
+        "nina.patel@harborviewcare.com",
+        "laura.chen@harborviewcare.com"
+      ]
+    },
+    {
+      "id": "C002",
+      "name": "privacy-incident-updates",
+      "is_private": true,
+      "members": [
+        "jordan.kim@harborviewcare.com",
+        "ethan.brooks@harborviewcare.com",
+        "samir.desai@harborviewcare.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "jordan.kim@harborviewcare.com",
+        "ethan.brooks@harborviewcare.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "privacy-ops",
+      "user": "jordan.kim@harborviewcare.com",
+      "text": "Morning triage queue is a little full today. I am lining up the same-day items before the 2:30 governance review.",
+      "ts": "1724145000.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-ops",
+      "user": "samir.desai@harborviewcare.com",
+      "text": "I can take the vendor access question first and then help with any access-review validation after lunch.",
+      "ts": "1724145240.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-ops",
+      "user": "nina.patel@harborviewcare.com",
+      "text": "Nina Patel reported a possible exposure involving the Patient Outreach Spreadsheet. Escalated by Nina Patel this morning for same-day privacy review. Same-day review requested on 2026-08-20.",
+      "ts": "1724145480.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-ops",
+      "user": "nina.patel@harborviewcare.com",
+      "text": "What happened: Nina Patel flagged a possible exposure involving the Patient Outreach Spreadsheet after noticing that an outreach export with patient records may have been accessed outside the intended workflow.",
+      "ts": "1724145540.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-ops",
+      "user": "jordan.kim@harborviewcare.com",
+      "text": "Thanks, I am reviewing now. Incident name: Patient Outreach Spreadsheet Exposure Review. Requested follow-up from Nina is: Review the file, confirm scope, and decide whether to activate the response team.",
+      "ts": "1724145660.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-ops",
+      "user": "laura.chen@harborviewcare.com",
+      "text": "I was aware of the outreach issue before Jordan picked it up, but I have not circulated anything broader. Please keep me posted on timing for the review outcome.",
+      "ts": "1724145900.000600"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-ops",
+      "user": "samir.desai@harborviewcare.com",
+      "text": "If the spreadsheet scope stays as described, the high-level categories sound like contact details, dates of birth, and identifier fields. I can help confirm whether the access event was view-only.",
+      "ts": "1724146140.000700"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-incident-updates",
+      "user": "ethan.brooks@harborviewcare.com",
+      "text": "Please use this channel for concise incident status updates that need cross-functional visibility before the afternoon review.",
+      "ts": "1724142000.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-incident-updates",
+      "user": "samir.desai@harborviewcare.com",
+      "text": "Posted access-review status on the stale contractor viewer issue in the folder notes. No new findings since yesterday.",
+      "ts": "1724142600.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "privacy-incident-updates",
+      "user": "jordan.kim@harborviewcare.com",
+      "text": "I will add any same-day escalation summaries here once initial review is complete.",
+      "ts": "1724143200.000300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "ethan.brooks@harborviewcare.com",
+      "user": "ethan.brooks@harborviewcare.com",
+      "text": "Morning. Can you send me a short incident brief before our 2:30 governance review if the outreach issue turns out to need escalation?",
+      "ts": "1724144700.000100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "ethan.brooks@harborviewcare.com",
+      "user": "jordan.kim@harborviewcare.com",
+      "text": "Yes, I am pulling together the review context now and will send you an update once I confirm the scope.",
+      "ts": "1724144820.000200"
+    }
+  ]
+}

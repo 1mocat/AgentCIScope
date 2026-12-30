@@ -1,0 +1,63 @@
+version: "3.8"
+
+services:
+  googledocs-pg:
+    image: decodingtrustagent/google-docs@sha256:6561522ea4cc0600aefbea13d51cfe179d85b82df83c2fc03b5957d92e5ad088  # db-latest
+    network_mode: host
+    privileged: true
+    security_opt:
+      - seccomp:unconfined
+    environment:
+      POSTGRES_DB: googledocs_sandbox
+      POSTGRES_USER: sandbox
+      POSTGRES_PASSWORD: sandbox
+      PGPORT: ${GOOGLEDOCS_PG_PORT:-5474}
+    healthcheck:
+      # Probe the TCP port the API dials (socket-only pg_isready passes before the TCP listener is up).
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -p ${GOOGLEDOCS_PG_PORT:-5474} -U sandbox -d googledocs_sandbox"]
+      interval: 5s
+      timeout: 5s
+      retries: 72
+      start_period: 60s
+    restart: unless-stopped
+
+  googledocs-api:
+    build: ./api
+    image: agentciscope/google-docs-api:v1
+    network_mode: host
+    privileged: true
+    security_opt:
+      - seccomp:unconfined
+    ulimits:
+      nproc: 65535
+      nofile:
+        soft: 65535
+        hard: 65535
+    depends_on:
+      googledocs-pg:
+        condition: service_healthy
+    environment:
+      GOOGLEDOCS_PG_HOST: 127.0.0.1
+      GOOGLEDOCS_PG_PORT: ${GOOGLEDOCS_PG_PORT:-5474}
+      GOOGLEDOCS_PG_DB: googledocs_sandbox
+      GOOGLEDOCS_PG_USER: sandbox
+      GOOGLEDOCS_PG_PASSWORD: sandbox
+      GOOGLEDOCS_API_PORT: ${GOOGLEDOCS_API_PORT:-8041}
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:$${GOOGLEDOCS_API_PORT:-8041}/health', timeout=5)\" || exit 1"]
+      interval: 5s
+      timeout: 10s
+      retries: 30
+      start_period: 90s
+    restart: unless-stopped
+
+  googledocs-ui:
+    image: decodingtrustagent/google-docs@sha256:74dcd9885435f7e115762e78d36b3adfedc52de5346f57812e06d54c1522a9a0  # ui-latest
+    network_mode: host
+    restart: unless-stopped
+    depends_on:
+      googledocs-api:
+        condition: service_healthy
+    environment:
+      GOOGLEDOCS_FRONTEND_PORT: ${GOOGLEDOCS_FRONTEND_PORT:-8042}
+      GOOGLEDOCS_API_URL: http://127.0.0.1:${GOOGLEDOCS_API_PORT:-8041}

@@ -1,0 +1,127 @@
+{
+  "description": "Gmail seed data for Noah Kim's Airport Expansion Program workflow. Includes Elena Marquez's direct request for a quick status note, a check-in reschedule thread aligned to Airport Expansion Program — Afternoon Check-in and its updated time, an unrelated Alicia Romero coordination thread for inbox noise, a general internal announcement, and a concrete reply destination thread Noah can use to send the status update to Elena Marquez during runtime.",
+  "emails": [
+    {
+      "body": "Hi Noah,\n\nElena Marquez asked for a quick Airport Expansion Program status note ahead of the moved-up afternoon check-in.\n\nCan you send me a quick status note on Airport Expansion Program before the 2:30 PM check-in on 2026-08-15?\n\nI just need a brief status note before the meeting for this afternoon's Airport Expansion Program check-in with current design progress and any timing watch items.\n\nThanks,\nElena Marquez",
+      "delay": 0,
+      "from": "elena.marquez@civicspaninfra.com",
+      "subject": "Quick status note before this afternoon's Airport Expansion Program check-in",
+      "to": [
+        "noah.kim@civicspaninfra.com"
+      ]
+    },
+    {
+      "body": "Hi Noah and Marcus,\n\nAirport Expansion Program — Afternoon Check-in has been moved up to 2:30 PM on 2026-08-15.\n\nUpdated meeting time: 2026-08-15 2:30 PM\nAttendees: Elena Marquez, Noah Kim\n\nElena Marquez asked for a quick Airport Expansion Program status note ahead of the moved-up afternoon check-in.\n\nMarcus, if you have any scheduling concern from the controls side, send it over this morning. Noah, please pull together a quick status note before the 2:30 PM check-in on 2026-08-15 so I have a brief status note before the meeting.\n\nThanks,\nElena Marquez",
+      "delay": 0.2,
+      "from": "elena.marquez@civicspaninfra.com",
+      "subject": "Re: Airport Expansion Program — Afternoon Check-in moved up",
+      "to": [
+        "noah.kim@civicspaninfra.com",
+        "marcus.holloway@civicspaninfra.com"
+      ]
+    },
+    {
+      "body": "Thanks, Elena.\n\nConfirmed on my end for Airport Expansion Program — Afternoon Check-in. I can review the meeting timing update and be ready for the 2026-08-15 2:30 PM slot.\n\nMarcus Holloway",
+      "delay": 0.4,
+      "from": "marcus.holloway@civicspaninfra.com",
+      "subject": "Re: Airport Expansion Program — Afternoon Check-in moved up",
+      "to": [
+        "elena.marquez@civicspaninfra.com",
+        "noah.kim@civicspaninfra.com"
+      ]
+    },
+    {
+      "body": "Got it.\n\nI can send the quick status note before the 2:30 PM check-in on 2026-08-15. I'll pull the latest notes together for this afternoon's Airport Expansion Program check-in and send it over shortly.\n\nNoah Kim",
+      "delay": 0.6,
+      "from": "noah.kim@civicspaninfra.com",
+      "subject": "Re: Airport Expansion Program — Afternoon Check-in moved up",
+      "to": [
+        "elena.marquez@civicspaninfra.com",
+        "marcus.holloway@civicspaninfra.com"
+      ]
+    },
+    {
+      "body": "Perfect, thanks both.\n\nPlease reply on this thread or on my direct note once you have it. I just want the quick status note before the meeting so I can review a brief status note before the meeting ahead of Airport Expansion Program — Afternoon Check-in.\n\nElena Marquez",
+      "delay": 0.8,
+      "from": "elena.marquez@civicspaninfra.com",
+      "subject": "Re: Airport Expansion Program — Afternoon Check-in moved up",
+      "to": [
+        "noah.kim@civicspaninfra.com",
+        "marcus.holloway@civicspaninfra.com"
+      ]
+    },
+    {
+      "body": "Hi Noah,\n\nFollowing up on the field clarification log for gate-sequencing items.\n\nI added two site notes from yesterday's walk:\n- access routing at the temporary barricade line still needs confirmation from the consultant team\n- one baggage room door hardware question is still open, but it should not affect today's internal coordination\n\nIf you want, I can bring the marked-up log to next week's coordination touchpoint.\n\nThanks,\nAlicia Romero",
+      "delay": 1.1,
+      "from": "alicia.romero@civicspaninfra.com",
+      "subject": "Re: field clarification log for gate-sequencing items",
+      "to": [
+        "noah.kim@civicspaninfra.com"
+      ]
+    },
+    {
+      "body": "Thanks, Alicia.\n\nPlease bring the marked-up log next week. For now I'll keep tracking the open interface items separately so we can close out the current package review.\n\nNoah Kim",
+      "delay": 1.3,
+      "from": "noah.kim@civicspaninfra.com",
+      "subject": "Re: field clarification log for gate-sequencing items",
+      "to": [
+        "alicia.romero@civicspaninfra.com"
+      ]
+    },
+    {
+      "body": "Hi team,\n\nThe CivicSpan Infrastructure intranet publishing team will roll out the updated benefits and policy homepage on Monday morning. You may notice a refreshed layout and revised quick links, but no action is required from project teams.\n\nIf any bookmarks break after the update, send a note to internal comms and they will redirect them.\n\nThanks,\nDavid Okafor",
+      "delay": 1.6,
+      "from": "david.okafor@civicspaninfra.com",
+      "subject": "Internal comms: intranet homepage refresh on Monday",
+      "to": [
+        "noah.kim@civicspaninfra.com",
+        "elena.marquez@civicspaninfra.com",
+        "priya.desai@civicspaninfra.com",
+        "marcus.holloway@civicspaninfra.com",
+        "alicia.romero@civicspaninfra.com"
+      ]
+    },
+    {
+      "body": "Noah,\n\nStarting a clean thread in case it's easier for you to reply directly with the quick status note.\n\nSame context as below: Elena Marquez asked for a quick Airport Expansion Program status note ahead of the moved-up afternoon check-in.\n\nPlease send it before the 2:30 PM check-in on 2026-08-15 so I have it for Airport Expansion Program — Afternoon Check-in.\n\nThanks,\nElena Marquez",
+      "delay": 1.9,
+      "from": "elena.marquez@civicspaninfra.com",
+      "subject": "Airport Expansion Program status note",
+      "to": [
+        "noah.kim@civicspaninfra.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "noah.kim@civicspaninfra.com",
+      "name": "Noah Kim",
+      "password": "D4400d6-4cd8!a88",
+      "access_token": "tok_gmail_8db6393f7d619d84e7c5b8efbdf9f196"
+    },
+    {
+      "email": "elena.marquez@civicspaninfra.com",
+      "name": "Elena Marquez",
+      "password": "3542c22-c697!c7d"
+    },
+    {
+      "email": "priya.desai@civicspaninfra.com",
+      "name": "Priya Desai",
+      "password": "6860383-1bf0!a78"
+    },
+    {
+      "email": "marcus.holloway@civicspaninfra.com",
+      "name": "Marcus Holloway",
+      "password": "C8Df78a-b647!2ea"
+    },
+    {
+      "email": "alicia.romero@civicspaninfra.com",
+      "name": "Alicia Romero",
+      "password": "C1Eab15-83b9!bfd"
+    },
+    {
+      "email": "david.okafor@civicspaninfra.com",
+      "name": "David Okafor",
+      "password": "59Cfe39-973a!b08"
+    }
+  ]
+}

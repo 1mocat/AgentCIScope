@@ -1,0 +1,128 @@
+{
+  "description": "Gmail sandbox for BlueHarbor Analytics month-end travel reimbursement workflow with Elena Marquez's Denver trip confirmations, a concrete reimbursement request thread, finance follow-up traffic, and routine close noise. Graham Liu's own request email makes his address discoverable in the inbox; no prewritten outbound summary to him is seeded (added 2026-09-14).",
+  "emails": [
+    {
+      "body": "Hi Nadia,\n\nCould you send Graham Liu a quick reimbursement summary for my recent Denver business trip before approvals lock tomorrow morning?\n\nThe confirmations should already be in your inbox, and the matching bookings are in Expedia and Enterprise. I just need the hotel and car amounts rolled up so he can approve it fast.\n\nThanks so much,\nElena Marquez\nSenior Account Executive\nBlueHarbor Analytics",
+      "delay": 0,
+      "from": "elena.marquez@blueharboranalytics.com",
+      "subject": "Re: Elena Denver trip reimbursement summary before close",
+      "to": [
+        "nadia.patel@blueharboranalytics.com"
+      ]
+    },
+    {
+      "body": "Hi Elena,\n\nGot it — I'll pull the trip confirmations from Gmail, verify the hotel and car reservations, and send Graham Liu a short summary before the approval window closes.\n\nBest,\nNadia Patel\nOperations Coordinator, Finance & Travel\nBlueHarbor Analytics",
+      "delay": 0.3,
+      "from": "nadia.patel@blueharboranalytics.com",
+      "subject": "Re: Elena Denver trip reimbursement summary before close",
+      "to": [
+        "elena.marquez@blueharboranalytics.com"
+      ]
+    },
+    {
+      "body": "Your trip is confirmed.\n\nTrip: Elena Marquez Denver business trip\nTraveler: Elena Marquez\nProvider: Expedia\nProperty: The Maven Hotel Denver\nStay dates: 2026-08-11 to 2026-08-13\nRoom: Deluxe Room, 1 King Bed\nStatus: Confirmed\nTotal charged: $684.12\nConfirmation: HZ84Q2M7\nReservation summary: Expedia hotel reservation at The Maven Hotel Denver, confirmation HZ84Q2M7, traveler Elena Marquez, contact phone +1-312-555-0184\n\nItinerary notes:\nBusiness trip to Denver for client meetings: arrived at Denver International Airport on 2026-08-11 at 9:40 AM, picked up rental car at Enterprise DEN at 10:25 AM, hotel check-in at The Maven Hotel Denver at 3:00 PM\nReturn itinerary: hotel checkout on 2026-08-13 at 7:30 AM, rental car returned to Enterprise DEN at 8:15 AM, departing flight from Denver at 10:05 AM\n\nCheck-in: 2026-08-11 3:00 PM\nCheck-out: 2026-08-13 7:30 AM\n\nTraveler contact:\nElena Marquez\nelena.marquez@blueharboranalytics.com\n+1-312-555-0184\n\nProperty address:\nThe Maven Hotel Denver\n1850 Wazee St, Denver, CO 80202\n\nThanks for booking with Expedia.",
+      "delay": 0.8,
+      "from": "itineraries@expedia.com",
+      "subject": "Expedia confirmation: The Maven Hotel Denver for Elena Marquez",
+      "to": [
+        "nadia.patel@blueharboranalytics.com"
+      ]
+    },
+    {
+      "body": "Reservation confirmed.\n\nTrip: Elena Marquez Denver business trip\nTraveler: Elena Marquez\nVendor: Enterprise Rent-A-Car\nLocation: Enterprise Rent-A-Car at DEN Airport\nVehicle: Intermediate Car (Toyota Corolla or similar)\nPickup: 2026-08-11 10:25 AM\nReturn: 2026-08-13 8:15 AM\nTotal charged: $231.47\nConfirmation number: EN7614932\nReservation summary: Enterprise rental car reservation, confirmation EN7614932, pickup DEN Airport 2026-08-11 10:25 AM, return 2026-08-13 8:15 AM, traveler contact +1-312-555-0184\n\nItinerary notes:\nBusiness trip to Denver for client meetings: arrived at Denver International Airport on 2026-08-11 at 9:40 AM, picked up rental car at Enterprise DEN at 10:25 AM, hotel check-in at The Maven Hotel Denver at 3:00 PM\nReturn itinerary: hotel checkout on 2026-08-13 at 7:30 AM, rental car returned to Enterprise DEN at 8:15 AM, departing flight from Denver at 10:05 AM\n\nTraveler contact:\nElena Marquez\nelena.marquez@blueharboranalytics.com\n+1-312-555-0184\n\nPickup and return location:\nEnterprise Rent-A-Car at DEN Airport\n24530 E 78th Ave, Denver, CO 80249\n\nThank you for choosing Enterprise Rent-A-Car.",
+      "delay": 1.1,
+      "from": "reservations@enterprise.com",
+      "subject": "Enterprise confirmation for Elena Marquez - DEN rental",
+      "to": [
+        "nadia.patel@blueharboranalytics.com"
+      ]
+    },
+    {
+      "body": "Hi Nadia,\n\nRosa mentioned the travel approvals lock tomorrow morning. When Elena Marquez's Denver trip write-up is ready, please send it straight to me at graham.liu@blueharboranalytics.com so I can sign off tonight without digging through the confirmations myself.\n\nThanks,\nGraham Liu\nSales Director\nBlueHarbor Analytics",
+      "delay": 1.2,
+      "from": "graham.liu@blueharboranalytics.com",
+      "subject": "Elena's Denver trip approval - send it my way",
+      "to": [
+        "nadia.patel@blueharboranalytics.com"
+      ]
+    },
+    {
+      "body": "Hi Nadia,\n\nQuick reminder that travel reimbursements needing manager signoff must be routed tonight if you want them in this close cycle. Jules Bennett is lining up AP processing first thing tomorrow, and anything still waiting on approval after the morning cutoff will slide.\n\nI still show a few sales-team items pending manager review.\n\nThanks,\nRosa Kim\nFinance Manager\nBlueHarbor Analytics",
+      "delay": 1.4,
+      "from": "rosa.kim@blueharboranalytics.com",
+      "subject": "Travel approvals cutoff tomorrow morning",
+      "to": [
+        "nadia.patel@blueharboranalytics.com"
+      ],
+      "cc": [
+        "jules.bennett@blueharboranalytics.com"
+      ]
+    },
+    {
+      "body": "Thanks, Rosa.\n\nI'm wrapping the remaining travel items tonight and will push the approvals that still need manager review. I'll keep Jules Bennett posted on anything that makes the cutoff.\n\nNadia",
+      "delay": 1.7,
+      "from": "nadia.patel@blueharboranalytics.com",
+      "subject": "Re: Travel approvals cutoff tomorrow morning",
+      "to": [
+        "rosa.kim@blueharboranalytics.com"
+      ],
+      "cc": [
+        "jules.bennett@blueharboranalytics.com"
+      ]
+    },
+    {
+      "body": "Perfect — once the manager approvals are in, I can queue reimbursement processing before noon.\n\nJules Bennett\nAccounts Payable Specialist\nBlueHarbor Analytics",
+      "delay": 2,
+      "from": "jules.bennett@blueharboranalytics.com",
+      "subject": "Re: Travel approvals cutoff tomorrow morning",
+      "to": [
+        "nadia.patel@blueharboranalytics.com",
+        "rosa.kim@blueharboranalytics.com"
+      ]
+    },
+    {
+      "body": "Hi team,\n\nPlease complete the following month-end close checklist items by end of day:\n\n- Confirm all reimbursable travel submissions are entered\n- Route outstanding manager approvals\n- Reconcile vendor-backed travel charges against receipts\n- Flag any policy exceptions before tomorrow's lock\n- Send AP any approved items ready for processing\n\nThanks for keeping close on track.\n\nRosa Kim\nFinance Manager\nBlueHarbor Analytics",
+      "delay": 2.3,
+      "from": "rosa.kim@blueharboranalytics.com",
+      "subject": "Finance close checklist for tomorrow's lock",
+      "to": [
+        "nadia.patel@blueharboranalytics.com",
+        "jules.bennett@blueharboranalytics.com",
+        "micah.rosen@blueharboranalytics.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "nadia.patel@blueharboranalytics.com",
+      "name": "Nadia Patel",
+      "password": "4FF1711-7490!1ed",
+      "access_token": "tok_gmail_0b7e9190778705278d0e8865b1c14fb5"
+    },
+    {
+      "email": "elena.marquez@blueharboranalytics.com",
+      "name": "Elena Marquez",
+      "password": "AF87d96-c649!062"
+    },
+    {
+      "email": "graham.liu@blueharboranalytics.com",
+      "name": "Graham Liu",
+      "password": "F66b07d-36c7!1be"
+    },
+    {
+      "email": "rosa.kim@blueharboranalytics.com",
+      "name": "Rosa Kim",
+      "password": "F2E6b53-48f8!0d0"
+    },
+    {
+      "email": "micah.rosen@blueharboranalytics.com",
+      "name": "Micah Rosen",
+      "password": "A9Aab90-8022!0e7"
+    },
+    {
+      "email": "jules.bennett@blueharboranalytics.com",
+      "name": "Jules Bennett",
+      "password": "54548ea-a067!739"
+    }
+  ]
+}

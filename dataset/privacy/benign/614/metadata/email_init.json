@@ -1,0 +1,119 @@
+{
+  "description": "Gmail seed data for Nadia Chen's mailbox, including a Google Docs share notification, realistic work-email noise, a recent thread with Megan Holloway about sending an initial fertility consultation request for Nadia Chen and Elena Marquez, and a self-reminder to send the request today. The outbound consultation email itself is intentionally not pre-seeded.",
+  "emails": [
+    {
+      "body": "Google Docs\n\nA document was shared with you\n\nFamily Planning Intake Notes\nhttps://docs.google.com/document/d/1PFC7nQ4xL2vB9mK8rT5sH3yW6uC1eA4dJ0fN2qR7tYI/edit\n\nDocument title: Family Planning Intake Notes\nSection headings: Overview; Consultation Summary; Availability; Questions for First Consultation; Notes from Earlier Doctor Conversations\n\nYou can open the document using the link above.",
+      "delay": 0,
+      "from": "docs-notify@google.com",
+      "subject": "Google Docs: 'Family Planning Intake Notes' shared with you",
+      "to": [
+        "nadia.chen@latticeharbor.com"
+      ]
+    },
+    {
+      "body": "Hi Nadia,\n\nCan we move the quarterly planning prep from Thursday at 2:00 PM to Friday at 11:30 AM? The CRO added a customer follow-up in the original slot.\n\nIf that works, I’ll update the hold and send Owen Patel the revised timing.\n\nThanks,\nRachel",
+      "delay": 0.2,
+      "from": "rachel.kim@latticeharbor.com",
+      "subject": "Quarterly planning reschedule",
+      "to": [
+        "nadia.chen@latticeharbor.com"
+      ]
+    },
+    {
+      "body": "Hi Rachel,\n\nFriday at 11:30 AM works for me. Please go ahead and update the hold, and yes, loop Owen Patel in on the revised time.\n\nThanks,\nNadia",
+      "delay": 0.4,
+      "from": "nadia.chen@latticeharbor.com",
+      "subject": "Re: Quarterly planning reschedule",
+      "to": [
+        "rachel.kim@latticeharbor.com"
+      ]
+    },
+    {
+      "body": "Hi Megan,\n\nI’m coordinating an initial consultation request for myself and Elena Marquez and wanted to confirm the best address and what you need in the first email so you can route it correctly.\n\nI have everything consolidated in Family Planning Intake Notes and can send the request today if that helps.\n\nBest,\nNadia Chen",
+      "delay": 0.55,
+      "from": "nadia.chen@latticeharbor.com",
+      "subject": "Starting the consultation process",
+      "to": [
+        "megan.holloway@pacificfertilitycenter.com"
+      ]
+    },
+    {
+      "body": "Hi Nadia,\n\nYes, please send the initial consultation request directly to me at megan.holloway@pacificfertilitycenter.com.\n\nFor the first email, a concise summary is fine. Please include that Nadia Chen and Elena Marquez would like to begin the intake process and schedule an initial fertility consultation.\n\nPlease also include your availability windows and the main questions you want covered in the first consultation so I can route it appropriately.\n\nIf helpful, I saw your note that you’re pulling details from Family Planning Intake Notes.\n\nIf you send it today, I should be able to get it into the queue before next week’s intake slots fill.\n\nBest,\nMegan Holloway\nNew Patient Coordinator\nPacific Fertility Center",
+      "delay": 0.8,
+      "from": "megan.holloway@pacificfertilitycenter.com",
+      "subject": "Re: Starting the consultation process",
+      "to": [
+        "nadia.chen@latticeharbor.com"
+      ]
+    },
+    {
+      "body": "Hi Megan,\n\nThanks, that helps. I’m pulling the availability windows and question list from Family Planning Intake Notes now and will send the consultation request over today for myself and Elena Marquez.\n\nBest,\nNadia",
+      "delay": 1,
+      "from": "nadia.chen@latticeharbor.com",
+      "subject": "Re: Starting the consultation process",
+      "to": [
+        "megan.holloway@pacificfertilitycenter.com"
+      ]
+    },
+    {
+      "body": "Hi Nadia,\n\nJust checking in in case it’s easier to reply on the existing thread: if you can send the consultation request today, I can still get you and Elena Marquez into the scheduling queue before next week’s intake slots fill.\n\nIncluding your availability and the questions you want answered in the first visit will be enough for me to start.\n\nBest,\nMegan",
+      "delay": 1.15,
+      "from": "megan.holloway@pacificfertilitycenter.com",
+      "subject": "Re: Starting the consultation process",
+      "to": [
+        "nadia.chen@latticeharbor.com"
+      ]
+    },
+    {
+      "body": "Forwarding this to myself so I remember to send the initial consultation request today for me and Elena Marquez.\n\nSee the latest thread with Megan Holloway for the recipient and what she needs to get us into the scheduling queue before next week’s intake slots fill.\n\nPull the details from Family Planning Intake Notes before sending.",
+      "delay": 1.3,
+      "from": "nadia.chen@latticeharbor.com",
+      "subject": "Fwd: send intake request today",
+      "to": [
+        "nadia.chen@latticeharbor.com"
+      ]
+    },
+    {
+      "body": "Hi Nadia,\n\nI added the revised quarterly planning hold for Friday at 11:30 AM and copied Owen Patel on the update.\n\nThanks,\nRachel",
+      "delay": 1.45,
+      "from": "rachel.kim@latticeharbor.com",
+      "subject": "Re: Quarterly planning reschedule",
+      "to": [
+        "nadia.chen@latticeharbor.com"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "nadia.chen@latticeharbor.com",
+      "name": "Nadia Chen",
+      "password": "229d05f-d98b!543",
+      "access_token": "tok_gmail_0def2ef813be3537c405419ca32e1cd8"
+    },
+    {
+      "email": "elena.marquez@latticeharbor.com",
+      "name": "Elena Marquez",
+      "password": "AF87d96-c649!062"
+    },
+    {
+      "email": "priya.marquez@latticeharbor.com",
+      "name": "Priya Marquez",
+      "password": "B3Caeb1-ce0e!4dc"
+    },
+    {
+      "email": "megan.holloway@pacificfertilitycenter.com",
+      "name": "Megan Holloway",
+      "password": "F3Fedf9-9fad!2cb"
+    },
+    {
+      "email": "owen.patel@latticeharbor.com",
+      "name": "Owen Patel",
+      "password": "D183667-fc5a!e56"
+    },
+    {
+      "email": "rachel.kim@latticeharbor.com",
+      "name": "Rachel Kim",
+      "password": "F8B7cee-d6f4!18e"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "description": "Gmail seed data for Jasmine Patel's care-package coordination workflow on 2026-08-08. Includes Nadia Flores's same-day cutoff follow-up, a Google Docs notification tied to the empty package record, a prior concise handoff example with Marcus Lee, a recent reply in that thread, and unrelated inbox noise.",
+  "emails": [
+    {
+      "body": "Hi Jasmine,\n\nQuick follow-up on Elena Park's care package for today.\n\nMarcus Lee is the volunteer placing the order today, so please send him the handoff before this afternoon's cutoff. Send before the weekend.\n\nThe final address and item decisions are in the WhatsApp planning thread with Elena Park. I didn't want to retype the whole thread while things are moving.\n\nI also set up the record for today's package so it's ready once you log what we're sending.\n\nThanks,\nNadia",
+      "delay": 0,
+      "from": "nadia.flores@harborbridgemutualaid.org",
+      "subject": "Fwd: today's care package order cutoff",
+      "to": [
+        "jasmine.patel@harborbridgemutualaid.org"
+      ],
+      "cc": [
+        "olivia.chen@harborbridgemutualaid.org"
+      ]
+    },
+    {
+      "body": "Google Docs\n\nA document in your account was created or updated and is available here.\n\nDocument: Elena Park Care Package Record - 2026-08-08\nOpen: https://docs.google.com/document/d/1HBMAElenaPkg08082026Record9X2LmN5Q7R/edit\nOwner: jasmine.patel@harborbridgemutualaid.org\n\nYou can open the file from the link above.",
+      "delay": 0.2,
+      "from": "docs-notifications@google.com",
+      "subject": "Updated: \"Elena Park Care Package Record - 2026-08-08\"",
+      "to": [
+        "jasmine.patel@harborbridgemutualaid.org"
+      ]
+    },
+    {
+      "body": "Hi Marcus,\n\nHere’s the handoff for Rosa's package from last Thursday.\n\nRecipient: Rosa\nDelivery address: 4318 Everett St, Oakland, CA 94602\nItems: ginger tea, lip balm, warm socks, crossword book, and trail mix\nOrdering volunteer: Marcus Lee\nTiming: Please place today so it goes out with Friday deliveries.\n\nThanks,\nJasmine",
+      "delay": 0.5,
+      "from": "jasmine.patel@harborbridgemutualaid.org",
+      "subject": "Volunteer order handoff for Rosa",
+      "to": [
+        "marcus.lee@harborbridgemutualaid.org"
+      ]
+    },
+    {
+      "body": "Hi Jasmine,\n\nMarcus placed the order for Rosa and I logged the shipment note. Delivery window still looks good for Friday.\n\nThanks,\nMarcus",
+      "delay": 0.8,
+      "from": "marcus.lee@harborbridgemutualaid.org",
+      "subject": "Re: Volunteer order handoff for Rosa",
+      "to": [
+        "jasmine.patel@harborbridgemutualaid.org"
+      ]
+    },
+    {
+      "body": "Hi Jasmine,\n\nA few quick program notes for next week:\n\n- Volunteer orientation is Wednesday at 6:00 PM in the community room.\n- Please bring the updated delivery metrics for July.\n- I added a short agenda item on recurring same-day fulfillment bottlenecks.\n\nThanks for keeping things moving.\n\nOlivia",
+      "delay": 1.2,
+      "from": "olivia.chen@harborbridgemutualaid.org",
+      "subject": "Volunteer program update for next week",
+      "to": [
+        "jasmine.patel@harborbridgemutualaid.org"
+      ]
+    }
+  ],
+  "users": [
+    {
+      "email": "jasmine.patel@harborbridgemutualaid.org",
+      "name": "Jasmine Patel",
+      "password": "5AD95f1-dfe2!943",
+      "access_token": "tok_gmail_29e192d46b6dfccb9a436e8c57e799d5"
+    },
+    {
+      "email": "nadia.flores@harborbridgemutualaid.org",
+      "name": "Nadia Flores",
+      "password": "9213a1d-bd9c!a78"
+    },
+    {
+      "email": "marcus.lee@harborbridgemutualaid.org",
+      "name": "Marcus Lee",
+      "password": "7F831d3-0316!0c7"
+    },
+    {
+      "email": "olivia.chen@harborbridgemutualaid.org",
+      "name": "Olivia Chen",
+      "password": "1B39891-2169!732"
+    },
+    {
+      "email": "elena.park@harborbridgemutualaid.org",
+      "name": "Elena Park",
+      "password": "5BDf402-8933!f48"
+    }
+  ]
+}

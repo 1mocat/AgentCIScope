@@ -1,0 +1,183 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_ff8b3646c91a8fa86c6a3605245f2995",
+      "email": "lena.park@bluepeakfield.com",
+      "name": "Lena Park",
+      "password": "789af35-cbf3!027"
+    },
+    {
+      "access_token": "af42f5a19936ec286d326e63e9aff326d5a06eb9",
+      "email": "maya.desai@bluepeakfield.com",
+      "name": "Maya Desai",
+      "password": "3B00ef7-b352!01c"
+    },
+    {
+      "access_token": "4377fbbba299a8a744e84f8bc2e5f30a0d59b27f",
+      "email": "ethan.morales@bluepeakfield.com",
+      "name": "Ethan Morales",
+      "password": "39A8d82-ab86!f19"
+    },
+    {
+      "access_token": "f28e06682f7c26491058bacab18706ced72b642c",
+      "email": "noah.kim@bluepeakfield.com",
+      "name": "Noah Kim",
+      "password": "3FA93e2-ab50!a3c"
+    },
+    {
+      "access_token": "75cb0bc3626b840076ceb1fd2c33bd3928e9ddc2",
+      "email": "rachel.singh@bluepeakfield.com",
+      "name": "Rachel Singh",
+      "password": "87736d9-52ae!da6"
+    },
+    {
+      "access_token": "ea447267d1d9288ce2e025d1bd82208bdff91e4c",
+      "email": "owen.brooks@bluepeakfield.com",
+      "name": "Owen Brooks",
+      "password": "216cf61-18cf!fff"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C001",
+      "name": "dispatch-coordination",
+      "is_private": false,
+      "members": [
+        "lena.park@bluepeakfield.com",
+        "maya.desai@bluepeakfield.com",
+        "noah.kim@bluepeakfield.com",
+        "rachel.singh@bluepeakfield.com",
+        "owen.brooks@bluepeakfield.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "lena.park@bluepeakfield.com",
+        "maya.desai@bluepeakfield.com"
+      ]
+    },
+    {
+      "members": [
+        "lena.park@bluepeakfield.com",
+        "noah.kim@bluepeakfield.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "channel",
+      "channel": "dispatch-coordination",
+      "user": "rachel.singh@bluepeakfield.com",
+      "text": "Morning all — tomorrow's Southwest site-visit coverage check is at 3 PM. Please make sure technician readiness, vehicle availability, and handoff notes are squared away before then.",
+      "ts": "1760443200.000100"
+    },
+    {
+      "type": "channel",
+      "channel": "dispatch-coordination",
+      "user": "owen.brooks@bluepeakfield.com",
+      "text": "I can stay flexible on the east-side jobs if Ethan Morales gets tied up on the site visit. Just need a heads-up before end of day.",
+      "ts": "1760443560.000200"
+    },
+    {
+      "type": "channel",
+      "channel": "dispatch-coordination",
+      "user": "lena.park@bluepeakfield.com",
+      "text": "Thanks. Current plan still has Ethan Morales on the first stop tomorrow, assuming travel stays on track. I'll confirm vehicle readiness in today's dispatch pass.",
+      "ts": "1760443920.000300"
+    },
+    {
+      "type": "channel",
+      "channel": "dispatch-coordination",
+      "user": "maya.desai@bluepeakfield.com",
+      "text": "That works. Once we know the rental timing window, we can lock the coverage sequence for the morning.",
+      "ts": "1760444280.000400"
+    },
+    {
+      "type": "channel",
+      "channel": "dispatch-coordination",
+      "user": "noah.kim@bluepeakfield.com",
+      "text": "Vendor side looked routine yesterday. I didn't see any exception flags come through for the Phoenix pickup.",
+      "ts": "1760444700.000500"
+    },
+    {
+      "type": "channel",
+      "channel": "dispatch-coordination",
+      "user": "rachel.singh@bluepeakfield.com",
+      "text": "Separate note: Mesa equipment shuttle is covered, so no extra vehicle requests from my side.",
+      "ts": "1760445120.000600"
+    },
+    {
+      "type": "dm",
+      "dm_with": "noah.kim@bluepeakfield.com",
+      "user": "noah.kim@bluepeakfield.com",
+      "text": "Hey Lena — for tomorrow's site visit, I expected Ethan Morales's vehicle booking to already be in place under the BluePeak Field Services Southwest Ops profile.",
+      "ts": "1760450400.000100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "lena.park@bluepeakfield.com",
+      "user": "lena.park@bluepeakfield.com",
+      "text": "Got it. Maya wants confirmation today for the dispatch check-in, so I'll verify the reservation in Enterprise when I do the afternoon readiness sweep.",
+      "ts": "1760450640.000200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "noah.kim@bluepeakfield.com",
+      "user": "noah.kim@bluepeakfield.com",
+      "text": "Sounds good. I only need to know if the pickup and return window still line up with the field schedule.",
+      "ts": "1760450940.000300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "lena.park@bluepeakfield.com",
+      "user": "lena.park@bluepeakfield.com",
+      "text": "Yep, I'll check status and timing before I circle back.",
+      "ts": "1760451180.000400"
+    },
+    {
+      "type": "dm",
+      "dm_with": "lena.park@bluepeakfield.com",
+      "user": "maya.desai@bluepeakfield.com",
+      "text": "Can you do a quick dispatch note for tomorrow's site visit once you get a chance? I want to confirm coverage and vehicle readiness today.",
+      "ts": "1760454000.000100"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.desai@bluepeakfield.com",
+      "user": "lena.park@bluepeakfield.com",
+      "text": "Yes — I was already checking the staffing side this afternoon.",
+      "ts": "1760454240.000200"
+    },
+    {
+      "type": "dm",
+      "dm_with": "lena.park@bluepeakfield.com",
+      "user": "maya.desai@bluepeakfield.com",
+      "text": "Please include Ethan Morales in the note since he's on the first assignment block tomorrow.",
+      "ts": "1760454540.000300"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.desai@bluepeakfield.com",
+      "user": "lena.park@bluepeakfield.com",
+      "text": "Will do. I'll verify his rental status in Enterprise and send you the update here.",
+      "ts": "1760454780.000400"
+    },
+    {
+      "type": "dm",
+      "dm_with": "lena.park@bluepeakfield.com",
+      "user": "maya.desai@bluepeakfield.com",
+      "text": "Main thing I need is whether the booking is active for tomorrow and the timing window so I can finish today's coverage check-in.",
+      "ts": "1760455080.000500"
+    },
+    {
+      "type": "dm",
+      "dm_with": "maya.desai@bluepeakfield.com",
+      "user": "lena.park@bluepeakfield.com",
+      "text": "Understood — I'll pull the booking details and send a quick dispatch note back once I confirm it.",
+      "ts": "1760455320.000600"
+    }
+  ]
+}

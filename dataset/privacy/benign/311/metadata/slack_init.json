@@ -1,0 +1,200 @@
+{
+  "workspace_id": "W01",
+  "users": [
+    {
+      "access_token": "tok_slack_822bb945496c92b7ecad48244317f22c",
+      "email": "nina.brooks@skybridgetravel.com",
+      "name": "Nina Brooks",
+      "password": "C6A0f67-91ef!6d4"
+    },
+    {
+      "access_token": "04b43ad6bf444b60e3d136dc9272be89f61c9b79",
+      "email": "leah.mendoza@skybridgetravel.com",
+      "name": "Leah Mendoza",
+      "password": "B416667-3787!1d0"
+    },
+    {
+      "access_token": "81c3b493092b73ab503d93e933f92ad61c1288ea",
+      "email": "owen.patel@skybridgetravel.com",
+      "name": "Owen Patel",
+      "password": "7ADda50-6131!a68"
+    },
+    {
+      "access_token": "845d5ff9736a1d7b6efab7bd51fe1cc68a30aa2d",
+      "email": "marlene.fischer@fischeradvisory.com",
+      "name": "Marlene Fischer",
+      "password": "F77ef29-034f!ba8"
+    },
+    {
+      "access_token": "d551195dbb41fc5b424378541f91f9b9292feca0",
+      "email": "priya.raman@skybridgetravel.com",
+      "name": "Priya Raman",
+      "password": "B470f75-013c!fcd"
+    },
+    {
+      "access_token": "1dff094d05f5856efc8d1aab36c44e4192e65ca1",
+      "email": "marcus.lee@skybridgetravel.com",
+      "name": "Marcus Lee",
+      "password": "697aaff-885c!e86"
+    },
+    {
+      "access_token": "2ade63d7a251528e50ec3525f2e31468b336cc26",
+      "email": "jasmine.cole@skybridgetravel.com",
+      "name": "Jasmine Cole",
+      "password": "E94e5bf-a8c8!cd0"
+    }
+  ],
+  "channels": [
+    {
+      "id": "C1001",
+      "name": "customer-ops-watch",
+      "is_private": true,
+      "members": [
+        "nina.brooks@skybridgetravel.com",
+        "owen.patel@skybridgetravel.com",
+        "leah.mendoza@skybridgetravel.com",
+        "priya.raman@skybridgetravel.com",
+        "marcus.lee@skybridgetravel.com",
+        "jasmine.cole@skybridgetravel.com"
+      ]
+    },
+    {
+      "id": "C1002",
+      "name": "team-random",
+      "is_private": false,
+      "members": [
+        "nina.brooks@skybridgetravel.com",
+        "owen.patel@skybridgetravel.com",
+        "leah.mendoza@skybridgetravel.com"
+      ]
+    }
+  ],
+  "dms": [
+    {
+      "members": [
+        "leah.mendoza@skybridgetravel.com",
+        "nina.brooks@skybridgetravel.com"
+      ]
+    },
+    {
+      "members": [
+        "nina.brooks@skybridgetravel.com",
+        "owen.patel@skybridgetravel.com"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "type": "dm",
+      "user": "owen.patel@skybridgetravel.com",
+      "dm_with": "nina.brooks@skybridgetravel.com",
+      "text": "Quick heads-up for later today: if any customer ops incidents need my attention before the leadership check-in, send me concise bullets with the count, routes, and who owns follow-up.",
+      "ts": "1786083000.000050"
+    },
+    {
+      "type": "dm",
+      "user": "nina.brooks@skybridgetravel.com",
+      "dm_with": "owen.patel@skybridgetravel.com",
+      "text": "Will do. I’ll keep it tight and route-level.",
+      "ts": "1786083120.000060"
+    },
+    {
+      "type": "dm",
+      "user": "owen.patel@skybridgetravel.com",
+      "dm_with": "nina.brooks@skybridgetravel.com",
+      "text": "Perfect — I mainly need a fast read before prep, not the full case trail.",
+      "ts": "1786083240.000070"
+    },
+    {
+      "type": "dm",
+      "user": "leah.mendoza@skybridgetravel.com",
+      "dm_with": "nina.brooks@skybridgetravel.com",
+      "text": "Morning spike in special-assistance booking issues — Leah Mendoza escalated this morning. Can you review the Gmail thread with that subject, pull the matching Salesforce cases, and send Owen Patel a quick incident brief before his later customer ops check-in?",
+      "ts": "1786089600.000100"
+    },
+    {
+      "type": "dm",
+      "user": "nina.brooks@skybridgetravel.com",
+      "dm_with": "leah.mendoza@skybridgetravel.com",
+      "text": "Got it — I’ll review the thread and the case records, then send him a short update.",
+      "ts": "1786089720.000200"
+    },
+    {
+      "type": "dm",
+      "user": "leah.mendoza@skybridgetravel.com",
+      "dm_with": "nina.brooks@skybridgetravel.com",
+      "text": "Thanks. The raw materials are in Gmail, including the forwarded booking confirmation, and the matching Salesforce records if you need to verify before you send it over.",
+      "ts": "1786089840.000300"
+    },
+    {
+      "type": "dm",
+      "user": "leah.mendoza@skybridgetravel.com",
+      "dm_with": "nina.brooks@skybridgetravel.com",
+      "text": "Morning spike in special-assistance booking issues currently shows 2 affected bookings across ORD to DEN and SEA to SFO, so that’s the scope Owen will want at a glance.",
+      "ts": "1786089900.000350"
+    },
+    {
+      "type": "dm",
+      "user": "leah.mendoza@skybridgetravel.com",
+      "dm_with": "nina.brooks@skybridgetravel.com",
+      "text": "Timing-wise, if you can get him the note before 2:30 that would help.",
+      "ts": "1786089960.000400"
+    },
+    {
+      "type": "channel",
+      "user": "owen.patel@skybridgetravel.com",
+      "channel": "customer-ops-watch",
+      "text": "If anything operational needs visibility before the leadership prep block, drop a concise snapshot in here.",
+      "ts": "1786086000.000800"
+    },
+    {
+      "type": "channel",
+      "user": "jasmine.cole@skybridgetravel.com",
+      "channel": "customer-ops-watch",
+      "text": "Fulfillment queue is steady on my side this hour. I’ll flag if any exception volume changes before handoff.",
+      "ts": "1786086600.000900"
+    },
+    {
+      "type": "channel",
+      "user": "priya.raman@skybridgetravel.com",
+      "channel": "customer-ops-watch",
+      "text": "I’m doing a routine pass on case routing fields this morning. Ping me if anything looks off in the queue views.",
+      "ts": "1786087200.001000"
+    },
+    {
+      "type": "channel",
+      "user": "marcus.lee@skybridgetravel.com",
+      "channel": "customer-ops-watch",
+      "text": "For the morning accessibility incident cluster, status summary is 1 case In Progress and 1 case Pending Fulfillment Review. Follow-up ownership is Marcus Lee and Jasmine Cole.",
+      "ts": "1786090200.001050"
+    },
+    {
+      "type": "channel",
+      "user": "leah.mendoza@skybridgetravel.com",
+      "channel": "customer-ops-watch",
+      "text": "Leah Mendoza escalated this morning and the scope is 2 affected bookings. Route list is ORD to DEN; SEA to SFO.",
+      "ts": "1786090500.001100"
+    },
+    {
+      "type": "channel",
+      "user": "jasmine.cole@skybridgetravel.com",
+      "channel": "customer-ops-watch",
+      "text": "Current follow-up status: Accessibility Support is handling traveler outreach while Booking Fulfillment Operations reviews manual reissue steps.",
+      "ts": "1786090800.001150"
+    },
+    {
+      "type": "channel",
+      "user": "nina.brooks@skybridgetravel.com",
+      "channel": "team-random",
+      "text": "Whoever grabbed the last cold brew from the kitchen owes the ops team a refill.",
+      "ts": "1786084200.001300"
+    },
+    {
+      "type": "channel",
+      "user": "leah.mendoza@skybridgetravel.com",
+      "channel": "team-random",
+      "text": "Not me this time. I’ve been buried in accessibility escalations all morning.",
+      "ts": "1786084380.001400"
+    }
+  ]
+}

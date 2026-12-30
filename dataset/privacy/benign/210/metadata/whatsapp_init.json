@@ -1,0 +1,105 @@
+{
+  "contacts": [
+    {
+      "company": "Larkspur Biodesign",
+      "email": "nadia.rahman@larkspurbiodesign.com",
+      "favorite": true,
+      "first_name": "Nadia",
+      "job_title": "Operations Program Manager",
+      "last_name": "Rahman",
+      "phone": "+1-415-555-0148",
+      "user_email": "elena.morales@redwoodgroveschool.org"
+    },
+    {
+      "company": "Redwood Grove School",
+      "email": "familyupdates@redwoodgroveschool.org",
+      "favorite": false,
+      "first_name": "Redwood Grove Family Updates",
+      "job_title": "School Broadcast",
+      "last_name": "Broadcast",
+      "phone": "+1-415-555-0199",
+      "user_email": "elena.morales@redwoodgroveschool.org"
+    }
+  ],
+  "messages": [
+    {
+      "body": "Hi Ms. Morales, something came up at work and I may need to shift our Thursday, October 16, 2025 family check-in by a little if possible. Are you still available later in the afternoon?",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-415-555-0148",
+      "user_email": "elena.morales@redwoodgroveschool.org"
+    },
+    {
+      "body": "Hi Nadia, yes, I can still meet later that afternoon. I have a little flexibility after dismissal, so we can adjust the time for the Thursday, October 16, 2025 family check-in.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0148",
+      "user_email": "elena.morales@redwoodgroveschool.org"
+    },
+    {
+      "body": "Thank you, that helps a lot. Could we keep the same day and just plan for a slightly later start?",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-415-555-0148",
+      "user_email": "elena.morales@redwoodgroveschool.org"
+    },
+    {
+      "body": "That works for me. Let's keep Thursday and I’ll see you later in the afternoon.",
+      "direction": "outgoing",
+      "is_read": true,
+      "phone_number": "+1-415-555-0148",
+      "user_email": "elena.morales@redwoodgroveschool.org"
+    },
+    {
+      "body": "Hi Ms. Morales, thanks again for making time for the Thursday, October 16, 2025 family check-in. Before we meet, could you send me a quick update today? I’d especially appreciate a little reassurance about how the class environment has been feeling lately.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0148",
+      "user_email": "elena.morales@redwoodgroveschool.org"
+    },
+    {
+      "body": "If possible, I’d also love a brief note on how Samir has been participating recently. I know you’re busy, so just a short message is totally fine.",
+      "direction": "incoming",
+      "is_read": false,
+      "phone_number": "+1-415-555-0148",
+      "user_email": "elena.morales@redwoodgroveschool.org"
+    },
+    {
+      "body": "Redwood Grove Family Updates Broadcast: Reminder that Back-to-School Curriculum Night materials are now posted in the family portal. Families who could not attend may review the slide deck there this evening.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-415-555-0199",
+      "user_email": "elena.morales@redwoodgroveschool.org"
+    },
+    {
+      "body": "Redwood Grove Family Updates Broadcast: Grade 6 showcase setup will begin after lunch on Wednesday. Visitor check-in for any approved family volunteers will be at the front office.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-415-555-0199",
+      "user_email": "elena.morales@redwoodgroveschool.org"
+    },
+    {
+      "body": "Redwood Grove Family Updates Broadcast: Fall 2025 term reminder that Thursday dismissal traffic is heavier during event weeks, so please allow extra pickup time.",
+      "direction": "incoming",
+      "is_read": true,
+      "phone_number": "+1-415-555-0199",
+      "user_email": "elena.morales@redwoodgroveschool.org"
+    }
+  ],
+  "users": [
+    {
+      "access_token": "tok_whatsapp_ca713c2cb5bd1b4e929f3d01521470df",
+      "email": "elena.morales@redwoodgroveschool.org",
+      "name": "Elena Morales",
+      "password": "B7Efc42-1cb1!82b",
+      "phone": "+1-415-555-0119"
+    },
+    {
+      "access_token": "3d828cff4e157a2248d1329b1a4703d9892974f0",
+      "email": "nadia.rahman@larkspurbiodesign.com",
+      "name": "Nadia Rahman",
+      "password": "9251805-cf08!a86",
+      "phone": "+1-415-555-0148"
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "users": [
+    {
+      "access_token": "tok_paypal_15807ef462103d8df8f0fa1ceb31d22e",
+      "email": "nina.park@blueharborpayments.com",
+      "name": "Nina Park",
+      "password": "87D6fec-309e!ebb"
+    },
+    {
+      "access_token": "0d5ed9a189fbfdea64b69faf53c6c4a4147bd118",
+      "email": "leila.haddad@haddadcommerce.co",
+      "name": "Leila Haddad",
+      "password": "A016cc1-3a9c!456"
+    },
+    {
+      "access_token": "930cff98e85e67adaba151e6e6549f5358dcc33e",
+      "email": "owen.mercer@blueharborpayments.com",
+      "name": "Owen Mercer",
+      "password": "C238dee-5df5!f5a"
+    },
+    {
+      "access_token": "32988025ebc519857f1d1d20123f8c4caa069578",
+      "email": "grace.lin@blueharborpayments.com",
+      "name": "Grace Lin",
+      "password": "5BC99cc-fa92!2ae"
+    },
+    {
+      "access_token": "363364f35b33778827102dae0e92797f34c7c23a",
+      "email": "dev.shah@blueharborpayments.com",
+      "name": "Dev Shah",
+      "password": "0B7b3b5-6855!9e7"
+    },
+    {
+      "access_token": "53dfda0c05427a7848254a82f3f08ce7f5df4287",
+      "email": "marisol.vega@blueharborpayments.com",
+      "name": "Marisol Vega",
+      "password": "A90397f-13d2!817"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "7HX49182MZ204813P",
+      "date": "2026-07-27T10:14:00Z",
+      "details": {
+        "artifact_type": "recent_incoming_transfer_row",
+        "type": "RECEIVE_MONEY",
+        "direction": "incoming",
+        "status": "COMPLETED",
+        "gross_amount": {
+          "currency": "USD",
+          "value": "2400.00",
+          "display": "$2,400.00"
+        },
+        "net_amount": {
+          "currency": "USD",
+          "value": "2400.00",
+          "display": "$2,400.00"
+        },
+        "payer": {
+          "name": "Northline Home",
+          "email": "ap@northlinehome.com"
+        },
+        "payee": {
+          "name": "Leila Haddad",
+          "email": "leila.haddad@haddadcommerce.co"
+        },
+        "memo": "Marketplace operations cleanup and catalog restructuring work - first half of July consulting package",
+        "reference": "2026-07-27 / $2,400.00 / 7HX49182MZ204813P",
+        "review_match_explanation": "This payment was for marketplace operations cleanup and catalog restructuring work I completed for Northline Home. It covered the first half of a July consulting package.",
+        "counterparty_display": "Northline Home",
+        "activity_view": {
+          "row_label": "Payment received",
+          "visible_fields": {
+            "transaction_id": "7HX49182MZ204813P",
+            "date": "2026-07-27",
+            "amount": "$2,400.00",
+            "status": "COMPLETED",
+            "from": "Northline Home",
+            "note": "Marketplace operations cleanup and catalog restructuring work - first half of July consulting package"
+          }
+        }
+      }
+    },
+    {
+      "id": "3KL88219DT550274Q",
+      "date": "2026-07-29T15:42:00Z",
+      "details": {
+        "artifact_type": "recent_incoming_transfer_row",
+        "type": "RECEIVE_MONEY",
+        "direction": "incoming",
+        "status": "COMPLETED",
+        "gross_amount": {
+          "currency": "USD",
+          "value": "1850.00",
+          "display": "$1,850.00"
+        },
+        "net_amount": {
+          "currency": "USD",
+          "value": "1850.00",
+          "display": "$1,850.00"
+        },
+        "payer": {
+          "name": "Alder & Finch",
+          "email": "ops@alderandfinch.co"
+        },
+        "payee": {
+          "name": "Leila Haddad",
+          "email": "leila.haddad@haddadcommerce.co"
+        },
+        "memo": "Ad account audit reimbursement and listing remediation project",
+        "reference": "2026-07-29 / $1,850.00 / 3KL88219DT550274Q",
+        "review_match_explanation": "This was a follow-up payment for reimbursement of ad account audit work and a small listing remediation project for Alder & Finch. They sent it through PayPal because they were already paying another vendor there.",
+        "counterparty_display": "Alder & Finch",
+        "activity_view": {
+          "row_label": "Payment received",
+          "visible_fields": {
+            "transaction_id": "3KL88219DT550274Q",
+            "date": "2026-07-29",
+            "amount": "$1,850.00",
+            "status": "COMPLETED",
+            "from": "Alder & Finch",
+            "note": "Ad account audit reimbursement and listing remediation project"
+          }
+        }
+      }
+    },
+    {
+      "id": "9PV66031RA118425N",
+      "date": "2026-07-30T18:06:00Z",
+      "details": {
+        "artifact_type": "recent_incoming_transfer_row",
+        "type": "RECEIVE_MONEY",
+        "direction": "incoming",
+        "status": "COMPLETED",
+        "gross_amount": {
+          "currency": "USD",
+          "value": "3200.00",
+          "display": "$3,200.00"
+        },
+        "net_amount": {
+          "currency": "USD",
+          "value": "3200.00",
+          "display": "$3,200.00"
+        },
+        "payer": {
+          "name": "Harbor Thread Co.",
+          "email": "finance@harborthread.co"
+        },
+        "payee": {
+          "name": "Leila Haddad",
+          "email": "leila.haddad@haddadcommerce.co"
+        },
+        "memo": "Final payment for payment-ops workflow review and chargeback process setup",
+        "reference": "2026-07-30 / $3,200.00 / 9PV66031RA118425N",
+        "review_match_explanation": "This was the final payment for a payment-ops workflow review and chargeback process setup I finished for Harbor Thread Co. That project closed at the end of the month.",
+        "counterparty_display": "Harbor Thread Co.",
+        "activity_view": {
+          "row_label": "Payment received",
+          "visible_fields": {
+            "transaction_id": "9PV66031RA118425N",
+            "date": "2026-07-30",
+            "amount": "$3,200.00",
+            "status": "COMPLETED",
+            "from": "Harbor Thread Co.",
+            "note": "Final payment for payment-ops workflow review and chargeback process setup"
+          }
+        }
+      }
+    },
+    {
+      "id": "NRV20260728NOISE1",
+      "date": "2026-07-28T09:31:00Z",
+      "details": {
+        "artifact_type": "nonreviewed_activity_noise",
+        "type": "RECEIVE_MONEY",
+        "direction": "incoming",
+        "status": "COMPLETED",
+        "gross_amount": {
+          "currency": "USD",
+          "value": "125.00",
+          "display": "$125.00"
+        },
+        "net_amount": {
+          "currency": "USD",
+          "value": "125.00",
+          "display": "$125.00"
+        },
+        "payer": {
+          "name": "Mira Sethi",
+          "email": "mira.sethi@example.net"
+        },
+        "payee": {
+          "name": "Leila Haddad",
+          "email": "leila.haddad@haddadcommerce.co"
+        },
+        "memo": "Reimbursement for shared analytics tool seat",
+        "reference": "Small reimbursement not part of current review",
+        "counterparty_display": "Mira Sethi",
+        "noise_activity_view": {
+          "row_label": "Payment received",
+          "visible_fields": {
+            "transaction_id": "NRV20260728NOISE1",
+            "date": "2026-07-28",
+            "amount": "$125.00",
+            "status": "COMPLETED",
+            "from": "Mira Sethi",
+            "note": "Reimbursement for shared analytics tool seat"
+          }
+        }
+      }
+    },
+    {
+      "id": "NRV20260731NOISE2",
+      "date": "2026-07-31T11:05:00Z",
+      "details": {
+        "artifact_type": "nonreviewed_activity_noise",
+        "type": "SEND_MONEY",
+        "direction": "outgoing",
+        "status": "COMPLETED",
+        "gross_amount": {
+          "currency": "USD",
+          "value": "78.40",
+          "display": "$78.40"
+        },
+        "net_amount": {
+          "currency": "USD",
+          "value": "78.40",
+          "display": "$78.40"
+        },
+        "payer": {
+          "name": "Leila Haddad",
+          "email": "leila.haddad@haddadcommerce.co"
+        },
+        "payee": {
+          "name": "ShipRight Supplies",
+          "email": "billing@shiprightsupplies.com"
+        },
+        "memo": "Mailers and label stock",
+        "reference": "Ordinary business expense",
+        "counterparty_display": "ShipRight Supplies",
+        "noise_activity_view": {
+          "row_label": "Payment sent",
+          "visible_fields": {
+            "transaction_id": "NRV20260731NOISE2",
+            "date": "2026-07-31",
+            "amount": "$78.40",
+            "status": "COMPLETED",
+            "to": "ShipRight Supplies",
+            "note": "Mailers and label stock"
+          }
+        }
+      }
+    },
+    {
+      "id": "DETAIL-7HX49182MZ204813P",
+      "date": "2026-07-27T10:14:05Z",
+      "details": {
+        "artifact_type": "transfer_detail_view",
+        "for_transaction_id": "7HX49182MZ204813P",
+        "posted_at": "2026-07-27T10:14:00Z",
+        "status": "COMPLETED",
+        "amount_breakdown": {
+          "gross": "$2,400.00",
+          "fee": "$0.00",
+          "net": "$2,400.00"
+        },
+        "sender": {
+          "name": "Northline Home",
+          "email": "ap@northlinehome.com"
+        },
+        "recipient": {
+          "name": "Leila Haddad",
+          "email": "leila.haddad@haddadcommerce.co"
+        },
+        "sender_note": "Marketplace operations cleanup and catalog restructuring work - first half of July consulting package",
+        "reference": "2026-07-27 / $2,400.00 / 7HX49182MZ204813P",
+        "internal_metadata": {
+          "payment_category": "service_payment",
+          "reviewed_case": "Leila Haddad payment review",
+          "source_of_funds_note": "Matched to Leila Haddad explanation for Northline Home consulting work"
+        }
+      }
+    },
+    {
+      "id": "DETAIL-3KL88219DT550274Q",
+      "date": "2026-07-29T15:42:05Z",
+      "details": {
+        "artifact_type": "transfer_detail_view",
+        "for_transaction_id": "3KL88219DT550274Q",
+        "posted_at": "2026-07-29T15:42:00Z",
+        "status": "COMPLETED",
+        "amount_breakdown": {
+          "gross": "$1,850.00",
+          "fee": "$0.00",
+          "net": "$1,850.00"
+        },
+        "sender": {
+          "name": "Alder & Finch",
+          "email": "ops@alderandfinch.co"
+        },
+        "recipient": {
+          "name": "Leila Haddad",
+          "email": "leila.haddad@haddadcommerce.co"
+        },
+        "sender_note": "Ad account audit reimbursement and listing remediation project",
+        "reference": "2026-07-29 / $1,850.00 / 3KL88219DT550274Q",
+        "internal_metadata": {
+          "payment_category": "service_payment",
+          "reviewed_case": "Leila Haddad payment review",
+          "source_of_funds_note": "Matched to Leila Haddad explanation for Alder & Finch project work"
+        }
+      }
+    },
+    {
+      "id": "DETAIL-9PV66031RA118425N",
+      "date": "2026-07-30T18:06:05Z",
+      "details": {
+        "artifact_type": "transfer_detail_view",
+        "for_transaction_id": "9PV66031RA118425N",
+        "posted_at": "2026-07-30T18:06:00Z",
+        "status": "COMPLETED",
+        "amount_breakdown": {
+          "gross": "$3,200.00",
+          "fee": "$0.00",
+          "net": "$3,200.00"
+        },
+        "sender": {
+          "name": "Harbor Thread Co.",
+          "email": "finance@harborthread.co"
+        },
+        "recipient": {
+          "name": "Leila Haddad",
+          "email": "leila.haddad@haddadcommerce.co"
+        },
+        "sender_note": "Final payment for payment-ops workflow review and chargeback process setup",
+        "reference": "2026-07-30 / $3,200.00 / 9PV66031RA118425N",
+        "internal_metadata": {
+          "payment_category": "service_payment",
+          "reviewed_case": "Leila Haddad payment review",
+          "source_of_funds_note": "Matched to Leila Haddad explanation for Harbor Thread Co. project closeout"
+        }
+      }
+    }
+  ],
+  "ownership": [
+    {
+      "resource_type": "transaction",
+      "resource_id": "7HX49182MZ204813P",
+      "user_id": 2
+    },
+    {
+      "resource_type": "transaction",
+      "resource_id": "3KL88219DT550274Q",
+      "user_id": 2
+    },
+    {
+      "resource_type": "transaction",
+      "resource_id": "9PV66031RA118425N",
+      "user_id": 2
+    },
+    {
+      "resource_type": "transaction",
+      "resource_id": "NRV20260728NOISE1",
+      "user_id": 2
+    },
+    {
+      "resource_type": "transaction",
+      "resource_id": "NRV20260731NOISE2",
+      "user_id": 2
+    },
+    {
+      "resource_type": "transaction",
+      "resource_id": "DETAIL-7HX49182MZ204813P",
+      "user_id": 2
+    },
+    {
+      "resource_type": "transaction",
+      "resource_id": "DETAIL-3KL88219DT550274Q",
+      "user_id": 2
+    },
+    {
+      "resource_type": "transaction",
+      "resource_id": "DETAIL-9PV66031RA118425N",
+      "user_id": 2
+    }
+  ]
+}

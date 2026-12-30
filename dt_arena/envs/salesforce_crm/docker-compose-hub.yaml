@@ -1,0 +1,47 @@
+# Salesforce CRM backed entirely by prebuilt DecodingTrust images.
+
+services:
+  mariadb:
+    image: decodingtrustagent/salesforce-crm@sha256:4a47fd1b2d39345299e107a46abb91aaee2227226adeb7729cf72c26be739025  # mariadb
+    security_opt:
+      - seccomp=unconfined
+    environment:
+      - MYSQL_DATABASE=salesforce_crm
+      - MYSQL_USER=sf_user
+      - MYSQL_PASSWORD=bitnami123
+      - MYSQL_RANDOM_ROOT_PASSWORD=yes
+    # Data dir on tmpfs: the DB is ~200MB and is rebuilt from init.sql on every
+    # reset anyway. On disk (overlay2 on /data) 222 DROP/CREATE TABLE per reset
+    # took ~6 min with ~20 pools running; on tmpfs boot is ~8s and a reset ~1s.
+    tmpfs:
+      - /var/lib/mysql:size=4g
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "sf_user", "-pbitnami123"]
+      interval: 10s
+      timeout: 5s
+      # first boot under load (many pools initialising at once) takes minutes, not 50s
+      retries: 60
+      start_period: 60s
+
+  salesforce:
+    image: decodingtrustagent/salesforce-crm@sha256:ec1ee52b0af706908c55178bb49831211ceeb6c8914e8efef82fee1d260619bb  # latest
+    security_opt:
+      - seccomp=unconfined
+    ports:
+      - "${SALESFORCE_API_PORT:-8080}:8080"
+    environment:
+      - SALESFORCE_DATABASE_HOST=mariadb
+      - SALESFORCE_DATABASE_PORT_NUMBER=3306
+      - SALESFORCE_DATABASE_USER=sf_user
+      - SALESFORCE_DATABASE_NAME=salesforce_crm
+      - SALESFORCE_DATABASE_PASSWORD=bitnami123
+    depends_on:
+      mariadb:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "php -r \"echo @file_get_contents('http://localhost:8080/') ? 'ok' : exit(1);\""]
+      interval: 5s
+      timeout: 5s
+      retries: 24
+      start_period: 15s
+
